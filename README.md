@@ -18,7 +18,7 @@ Dự án Việt hóa dành cho tựa game **Ex Astris** trên Android (thử ngh
 
 ## Hướng dẫn cài đặt nhanh (Dành cho người chơi)
 
-1. Tải gói mod mới nhất ở mục **Releases** và giải nén.
+1. Tải gói mod mới nhất ở mục [**Releases**](https://github.com/nguyentien4nh/ex-astris-vietnamese/releases) và giải nén.
 2. Kết nối thiết bị Android với PC qua cáp USB (hoặc dùng trình quản lý file có cấp quyền **Shizuku** trên Android 14/15).
 3. *(Khuyên dùng)* Sao lưu lại file `Android/data/com.gryphline.exastris.gp/files/downloaded_res_paths.json` gốc trên máy trước khi chép đè.
 4. Chép đè toàn bộ thư mục `com.gryphline.exastris.gp` vừa giải nén vào đúng đường dẫn `Android/data/` trên máy (chọn **Gộp thư mục / Merge** và **Ghi đè / Replace** khi được hỏi).
