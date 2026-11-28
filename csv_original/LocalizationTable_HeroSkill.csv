@@ -1,0 +1,218 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+hero01_skill1,升皎弦,Rising Crescent,昇月撃,라이징 크레센트,升皎弦,
+hero01_skill2,碎冰魄,Shattering Thrust,幻月砕き,샤터링 스러스트,碎冰魄,
+hero01_skill3,斩盈溢,Orbits of Auros,月白斬り,오비트 오브 아우로스,斬盈溢,
+hero01_skill6,凝粹霜满,Burst of Purity,無垢なる清輝,버스트 오브 퓨리티,凝粹霜滿,
+hero01_skill7,银光倾泻,Auroblast,砕け散る銀光,오로블라스트,銀光傾瀉,
+hero01_skill8,寒光散乱,Cold Vortex,揺らぎ寒光,콜드 보텍스,寒光散亂,
+hero01_skill9,斩零落,Winnower of Auros,月白斬り・極,윈노윙 플러리,斬零落,
+hero02_skill1,直环焰,Fire Hew,炎威斬,멸화참,直環焰,
+hero02_skill2,叠影交错,Umbral Crosscut,切裂斬,첩영베기,疊影交錯,
+hero02_skill3,黑焰冲日,Dark Sunrise,破竹斬,흑염일섬,黑焰衝日,
+hero02_skill4,复归反射,Skirmish Reflex,乱流斬,섬광난무,復歸反射,
+hero02_skill5,陀螺透,Whirling Cleave,旋回斬,선풍참,陀螺透,
+hero02_skill6,弥焰斩,Swooping Falchion,落焔斬,비천격무,彌焰斬,
+hero02_skill7,速影追,Umbral Flurry,速影撃,그림자 쌍수격,速影追,
+hero02_skill8,逐影追,Umbral Spin,幻影撃,그림자 추격,逐影追,
+hero02_skill9,风影追,Umbral Twister,風影撃,바람 그림자 습격,風影追,
+hero03_skill1,黄金钩爪,Gold Claws,鋭爪猛撃,골드 클로,黃金鉤爪,
+hero03_skill2,黄金翼扫,Gold Swipe,黄金翼掃,골드 스와이프,黃金翼掃,
+hero03_skill3,黄金扑袭,Gold Pounce,梟猛急襲,골드 파운스,黃金撲襲,
+hero03_skill4,黄金甩尾,Gold Whiplash,尾羽薙倒,골드 위플래쉬,黃金甩尾,
+hero03_skill5,黄金猛浪,Gold Tsunami Slam,猛禽突進,골드 쓰나미 슬램,黃金猛浪,
+hero03_skill6,黄金垂坠,Gold Astrosmash,鳥獣落撃,골드 아스트로 스매시,黃金垂墜,
+hero04_skill1,风鸣腔,Roiling Clasp,紫電,로일링 클래스프,風鳴腔,
+hero04_skill2,风透膛,Mending Coil,清風,멘딩 코일,風透膛,
+hero05_skill1,锈焰重燃,Rustfyre Ignition,銹焔の爆燃,러스트파이어 이그니션,鏽焰重燃,
+hero05_skill2,鼎垂千轫,Foundry Cleave,地鳴り,파운드리 클리브,鼎垂千軔,
+hero05_skill3,锈焰轮转,Rustfyre Gyro,銹焔の渦巻,러스트파이어 지로,鏽焰輪轉,
+hero05_skill4,鼎垂回旋,Foundry Riven,岩刺し,파운드리 리븐,鼎垂迴旋,
+hero05_skill5,锈焰直刃,Rustfyre Eruption,銹焔の焚焼,러스트파이어 이러프션,鏽焰直刃,
+hero05_skill6,鼎垂千轮,Foundry Splitter,山揺れ,파운드리 스플리터,鼎垂千輪,
+hero01_skill1_info,"薇³挥枪上挑，[keyword=skill_keyword_HitFly text=击飞]敌方，造成中等伤害。
+该技能可对敌方进行[keyword=skill_keyword_AirAtk text=浮空追击]。","Vi³ performs an upper thrust with her spear. The attack [keyword=skill_keyword_HitFly text=lifts] the target into the air and deals medium DMG. 
+This skill can perform [keyword=skill_keyword_AirAtk text=aerial strikes].","Vi³は槍を突き上げて敵を空中に[keyword=skill_keyword_HitFly text=打ち上げ]、中ダメージを与える。
+このスキルは[keyword=skill_keyword_AirAtk text=空中追撃]が可能。","비³가 스피어를 휘둘러 적을 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 하고 일정량의 피해를 줍니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_AirAtk text=공중 추격]을 할 수 있습니다.","薇³揮槍上挑，[keyword=skill_keyword_HitFly text=擊飛]敵方，造成中等傷害。
+該技能可對敵方進行[keyword=skill_keyword_AirAtk text=浮空追擊]。",
+hero01_skill2_info,"薇³使用长枪发动突刺，使原质在枪尖处爆发，对敌方进行一次[keyword=skill_keyword_LowHit text=下段]攻击，造成中等伤害，并使敌方的稳定性在本回合内受到的伤害增加。
+该技能为[keyword=skill_keyword_FirstAtk text=先攻技能]。","Vi³ lunges forward for a spear thrust and detonates Astrom at its tip. This is a [keyword=skill_keyword_LowHit text=lower] attack that deals medium DMG on the target and causes it to take more Balance Damage within this turn. 
+This is a [keyword=skill_keyword_FirstAtk text=starting skill].","Vi³は槍で突き刺し、原質を槍先で爆発させ、[keyword=skill_keyword_LowHit text=下段]への攻撃を行う。敵に中ダメージを与え、このターンでは敵が受ける体勢ダメージがアップ。
+このスキルは[keyword=skill_keyword_FirstAtk text=初発スキル]。","비³가 스피어로 버스팅 트러스트를 사용하여 스피어 끝에 있는 아스트롬을 폭발시켜 적에게 1회의 [keyword=skill_keyword_LowHit text=하단] 공격을 통해 일정량의 피해를 주고, 적이 해당 턴 내에 받는 균형 피해가 증가합니다. 
+해당 스킬은 [keyword=skill_keyword_FirstAtk text=선공 스킬]입니다.","薇³使用長槍發動突刺，使原質在槍尖處爆發，對敵方進行一次[keyword=skill_keyword_LowHit text=下段]攻擊，造成中等傷害，並使敵方的穩定性在本回合內受到的傷害增加。
+該技能為[keyword=skill_keyword_FirstAtk text=先攻技能]。",
+hero01_skill3_info,"薇³对敌方发动[keyword=skill_keyword_LowHit text=下段]连续斩击，造成中等伤害。
+该技能可对敌方进行[keyword=skill_keyword_LieAtk text=倒地追击]。","Vi³ unleashes a flurry of [keyword=skill_keyword_LowHit text=lower] slashes that deal medium DMG on the target. 
+This skill can perform [keyword=skill_keyword_LieAtk text=downed strikes].","Vi³は[keyword=skill_keyword_LowHit text=下段]へ通常の連続斬撃を繰り出し、敵に中ダメージを与える。
+このスキルは[keyword=skill_keyword_LieAtk text=転倒追撃]が可能。","비³가 적에게 [keyword=skill_keyword_LowHit text=하단] 연속 공격으로 일정량의 피해를 줍니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_LieAtk text=넘어진 상태 추격]을 할 수 있습니다.","薇³對敵方發動[keyword=skill_keyword_LowHit text=下段]連續斬擊，造成中等傷害。
+該技能可對敵方進行[keyword=skill_keyword_LieAtk text=倒地追擊]。",
+hero01_skill6_info,薇³释放构成枪尖的铎金碎片，随后使碎片迅速收拢，对一定<color=#03887d>范围</color>内的敌方造成少量伤害，并[keyword=skill_keyword_Gather text=聚拢]敌方。,Vi³ unleashes a blast of spear shrapnel before quickly bringing them together. Deals minor DMG to enemies <color=#03887d>within range</color> and [keyword=skill_keyword_Gather text=pulls them in].,Vi³は槍先を構成するドロニウムの欠片を放出したあと集合させ、一定<color=#03887d>範囲</color>内の敵に小ダメージを与え、敵を[keyword=skill_keyword_Gather text=集合]させる。,비³가 스피어 끝에 도로늄 조각을 방출하고 신속하게 수축시켜 일정한 <color=#03887d>범위</color>내의 적에게 소량의 피해를 줍니다. 해당 스킬은 적을 한 곳에 [keyword=skill_keyword_Gather text=끌어모으기]를 할 수 있습니다.,薇³釋放構成槍尖的鐸金碎片，隨後使碎片迅速收攏，對一定<color=#03887d>範圍</color>內的敵方造成少量傷害，並[keyword=skill_keyword_Gather text=聚集]敵方。,
+hero01_skill7_info,"薇³将枪尖原质压缩到临界值，再瞬间释放，对敌方进行[keyword=skill_keyword_UpperHit text=上段]攻击，造成中等伤害。
+该技能可对敌方进行[keyword=skill_keyword_AirAtk text=浮空追击]。","Vi³ focuses Astrom into the tip of her spear beyond its threshold before releasing the energy in an instant. This is an [keyword=skill_keyword_UpperHit text=upper] attack that deals medium DMG. 
+This skill can perform [keyword=skill_keyword_AirAtk text=aerial strikes].","Vi³は原質を極限まで圧縮して瞬時に爆発させ、敵に[keyword=skill_keyword_UpperHit text=上段]への攻撃を行い中ダメージを与える。
+このスキルは[keyword=skill_keyword_AirAtk text=空中追撃]が可能。","비³가 스피어 끝에 있는 아스트롬을 한계치까지 압축한 후 순간적으로 폭발시켜, 적에게 [keyword=skill_keyword_UpperHit text=상단] 공격을 통해 일정량의 피해를 줍니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_AirAtk text=공중 추격]을 할 수 있습니다.","薇³將槍尖原質壓縮到臨界點，再瞬間釋放，對敵方進行[keyword=skill_keyword_UpperHit text=上段]攻擊，造成中等傷害。
+該技能可對敵方進行[keyword=skill_keyword_AirAtk text=浮空追擊]。",
+hero01_skill8_info,"薇³释放构成枪尖的铎金碎片，使碎片不断回旋，持续对<color=#03887d>范围</color>内的敌方造成少量伤害，最后将敌方[keyword=skill_keyword_HitFly text=击飞]。
+该技能可对敌方进行[keyword=skill_keyword_LieAtk text=倒地追击]。","Vi³ unleashes a spinning vortex of spear shrapnel that deals continuous minor DMG on enemies <color=#03887d>within range</color> and then [keyword=skill_keyword_HitFly text=lifts] them into the air. 
+This skill can perform [keyword=skill_keyword_LieAtk text=downed strikes].","Vi³は槍先を構成するドロニウムの欠片を放出し回転させながら、<color=#03887d>範囲</color>内の敵に持続小ダメージを与えた最後に、敵を[keyword=skill_keyword_HitFly text=打ち上げ]る。
+このスキルは[keyword=skill_keyword_LieAtk text=転倒追撃]が可能。","비³가 스피어 끝에 도로늄 조각을 방출하여 끊임없이 회전시켜 지속적으로 <color=#03887d>범위</color>내의 적에게 소량의 피해를 주고, 마지막에 적을 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 합니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_LieAtk text=넘어진 상태 추격]을 할 수 있습니다.","薇³釋放構成槍尖的鐸金碎片，使碎片不斷迴旋，持續對<color=#03887d>範圍</color>內的敵方造成少量傷害，最後將敵方[keyword=skill_keyword_HitFly text=擊飛]。
+該技能可對敵方進行[keyword=skill_keyword_LieAtk text=倒地追擊]。",
+hero01_skill9_info,"薇³从莱那里习得的[keyword=skill_keyword_EndSkill text=终结]武技。原本是剑术，薇³将其改为枪术，对敌方进行[keyword=skill_keyword_LowHit text=下段]攻击，造成大量伤害。
+这一技能，薇³目前还不太熟练。
+该技能可对敌方进行[keyword=skill_keyword_LieAtk text=倒地追击]。","An [keyword=skill_keyword_EndSkill text=empowered] fighting technique that Vi³ learned from Lam. She then adapted the blade art into a spear technique. This is a [keyword=skill_keyword_LowHit text=lower] attack that deals huge DMG. 
+Vi³ hasn't quite mastered it. 
+This skill can perform [keyword=skill_keyword_LieAtk text=downed strikes].",Vi³がΛから教わった[keyword=skill_keyword_EndSkill text=痛撃]スキル。剣術を元にVi³が改良した槍術で、敵に[keyword=skill_keyword_LowHit text=下段]への攻撃を行い、大ダメージを与える。,"비³가 라이에게 배운 [keyword=skill_keyword_EndSkill text=궁극기]입니다. 원래는 검술이었지만 비³가 이를 창술로 변경하였고, 적에게 [keyword=skill_keyword_LowHit text=하단] 공격을 통해 대량의 피해를 줍니다. 
+비³의 해당 기술은 아직 서투르다고 합니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_LieAtk text=넘어진 상태 추격]을 할 수 있습니다.","薇³從萊那裡習得的[keyword=skill_keyword_EndSkill text=終結]武技。原本是劍術，薇³將其改為槍術，對敵方進行[keyword=skill_keyword_LowHit text=下段]攻擊，造成大量傷害。
+這一技能，薇³目前還不太熟練。
+該技能可對敵方進行[keyword=skill_keyword_LieAtk text=倒地追擊]。",
+hero02_skill1_info,"雁挥舞长剑发动迅猛的纵向斩击，对敌方造成中等伤害，同时可以将命中的敌方[keyword=skill_keyword_KnockDown text=击坠]或[keyword=skill_keyword_HitDown text=击倒]。
+该技能为[keyword=skill_keyword_FirstAtk text=先攻技能]。","Yan strikes the enemy with a quick and vicious swing of her saber. The hit deals medium DMG and either [keyword=skill_keyword_KnockDown text=drops] or [keyword=skill_keyword_HitDown text= knocks down] the target hit. 
+This is a [keyword=skill_keyword_FirstAtk text=starting skill].","雁は長剣を振りかざして猛烈な斬撃を放ち、敵に中ダメージを与える。同時に、命中した敵を[keyword=skill_keyword_KnockDown text=打ち落とす]、または[keyword=skill_keyword_HitDown text=ダウン]させることが可能。
+このスキルは[keyword=skill_keyword_FirstAtk text=初発スキル]。","옌이 블레이드를 세로로 휘두르며 맹렬한 참격을 가해 적에게 일정량의 피해를 주고, 명중한 적을 [keyword=skill_keyword_KnockDown text=추락] 혹은 [keyword=skill_keyword_HitDown text=쓰러짐]으로 만듭니다. 
+해당 스킬은 [keyword=skill_keyword_FirstAtk text=선공 스킬]입니다.","雁揮舞長劍發動迅猛的縱向斬擊，對敵方造成中等傷害，同時可以將命中的敵方[keyword=skill_keyword_KnockDown text=擊墜]或[keyword=skill_keyword_HitDown text=擊倒]。
+該技能為[keyword=skill_keyword_FirstAtk text=先攻技能]。",
+hero02_skill2_info,"雁使用长剑和匕首，对敌方进行[keyword=skill_keyword_LowHit text=下段]斩击，造成中等伤害。
+该技能可对敌方进行[keyword=skill_keyword_LieAtk text=倒地追击]。","Yan slashes with her saber and dagger to perform a [keyword=skill_keyword_LowHit text=lower] attack that deals medium DMG. 
+This skill can perform [keyword=skill_keyword_LieAtk text=downed strikes].","雁は長剣と短剣の2本で[keyword=skill_keyword_LowHit text=下段]へ斬撃を打ち込み、敵に中ダメージを与える。
+このスキルは[keyword=skill_keyword_LieAtk text=転倒追撃]が可能。","옌이 블레이드와 단검으로 [keyword=skill_keyword_LowHit text=하단] 참격을 하여 적에게 일정량의 피해를 줍니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_LieAtk text=넘어진 상태 추격]을 할 수 있습니다.","雁使用長劍和匕首，對敵方進行[keyword=skill_keyword_LowHit text=下段]斬擊，造成中等傷害。
+該技能可對敵方進行[keyword=skill_keyword_LieAtk text=倒地追擊]。",
+hero02_skill3_info,"雁自下而上挥舞长剑，[keyword=skill_keyword_HitFly text=击飞]敌方，并造成中等伤害。
+该技能为[keyword=skill_keyword_FirstAtk text=先攻技能]。","Yan swings her saber upward, [keyword=skill_keyword_HitFly text=lifting] the target into the air and dealing medium DMG. 
+This is a [keyword=skill_keyword_FirstAtk text=starting skill].","雁は長剣を振り上げて敵を[keyword=skill_keyword_HitFly text=打ち上げ]、中ダメージを与える。
+このスキルは[keyword=skill_keyword_FirstAtk text=初発スキル]。","옌이 블레이드를 올려 베어 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 하고, 적에게 일정량의 피해를 줍니다. 
+해당 스킬은 [keyword=skill_keyword_FirstAtk text=선공 스킬]입니다.","雁自下而上揮舞長劍，[keyword=skill_keyword_HitFly text=擊飛]敵方，並造成中等傷害。
+該技能為[keyword=skill_keyword_FirstAtk text=先攻技能]。",
+hero02_skill4_info,"雁高速冲刺，对敌方进行[keyword=skill_keyword_LowHit text=下段]攻击，对敌方造成中等伤害，并以残留的斩波对<color=#03887d>范围</color>内的敌方造成多次少量伤害。
+该技能可对敌方进行[keyword=skill_keyword_LieAtk text=倒地追击]。","Yan dashes forward to perform a [keyword=skill_keyword_LowHit text=lower] attack that deals medium DMG to the enemy and leaves a lingering slash impact that deals multiple hits of minor DMG to enemies <color=#03887d>within the AOE</color>. 
+This skill can perform [keyword=skill_keyword_LieAtk text=downed strikes].","雁は素早く突進し、[keyword=skill_keyword_LowHit text=下段]への攻撃を行う。敵に中ダメージを与え、斬撃の余波で一定<color=#03887d>範囲</color>内の敵に小ダメージを数回与える。
+このスキルは[keyword=skill_keyword_LieAtk text=転倒追撃]が可能。","옌이 빠르게 돌진하여 [keyword=skill_keyword_LowHit text=하단] 공격을 통해 적에게 일정량의 피해를 주고 남은 검기가 <color=#03887d>범위</color> 내의 적에게 여러 번의 소량의 피해를 줍니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_LieAtk text=넘어진 상태 추격]을 할 수 있습니다.","雁高速衝刺，對敵方進行[keyword=skill_keyword_LowHit text=下段]攻擊，對敵方造成中等傷害，並以殘留的斬波對<color=#03887d>範圍</color>內的敵方造成多次少量傷害。
+該技能可對敵方進行[keyword=skill_keyword_LieAtk text=倒地追擊]。",
+hero02_skill5_info,"雁将长剑抛至空中高速旋转，对距离内的敌方进行多次[keyword=skill_keyword_UpperHit text=上段]攻击，每次造成少量伤害，然后向前奔跑跳起，借助重力挥剑下劈[keyword=skill_keyword_KnockDown text=击坠]敌方，造成中等伤害。
+该技能可对敌方进行[keyword=skill_keyword_AirAtk text=浮空追击]。","Yan throws her saber into the air and spins it rapidly, unleashing multiple [keyword=skill_keyword_UpperHit text=upper] hits that deal minor DMG to enemies within range. Yan then leaps upwards to grab the saber and performs a downward cleave, [keyword=skill_keyword_KnockDown text=dropping] the target and dealing medium DMG. 
+This skill can perform [keyword=skill_keyword_AirAtk text=aerial strikes].","雁は長剣を空中に投げて回転させ、一定距離内の敵に[keyword=skill_keyword_UpperHit text=上段]への攻撃を繰り出し、小ダメージを数回与える。その後前方へ突撃し、ジャンプして空中の長剣を振り下ろして敵を[keyword=skill_keyword_KnockDown text=打ち落とし]、中ダメージを与える。
+このスキルは[keyword=skill_keyword_AirAtk text=空中追撃]が可能。","옌이 블레이드를 하늘로 던져 고속으로 회전시켜 공격 범위 내의 적에게 여러 번 [keyword=skill_keyword_UpperHit text=상단] 공격을 통해 소량의 피해를 주고, 다시 앞으로 돌진하여 뛰어올라 중력을 사용해 검을 내리찍어 적을 [keyword=skill_keyword_KnockDown text=추락]시키고 일정량의 피해를 줍니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_AirAtk text=공중 추격]을 할 수 있습니다.","雁將長劍拋至空中高速旋轉，對距離內的敵方進行多次[keyword=skill_keyword_UpperHit text=上段]攻擊，每次造成少量傷害，然後向前奔跑跳起，借助重力揮劍下劈[keyword=skill_keyword_KnockDown text=擊墜]敵方，造成中等傷害。
+該技能可對敵方進行[keyword=skill_keyword_AirAtk text=浮空追擊]。",
+hero02_skill6_info,"雁旋转身体跳起蓄力，进行多次[keyword=skill_keyword_UpperHit text=上段]攻击，每次造成少量伤害，然后发动[keyword=skill_keyword_UpperHit text=上段]斩击，造成中等伤害并[keyword=skill_keyword_EndSkill text=终结]敌方。
+该技能可对敌方进行[keyword=skill_keyword_AirAtk text=浮空追击]。","Yan jumps up while performing a spinning sweep of her saber, delivering multiple [keyword=skill_keyword_UpperHit text=upper] hits that deal minor DMG. She then performs an [keyword=skill_keyword_EndSkill text=empowered] [keyword=skill_keyword_UpperHit text=upper] slash that deals medium DMG on the target. 
+This skill can perform [keyword=skill_keyword_AirAtk text=aerial strikes].","雁は体を回転させジャンプし、力を溜め、[keyword=skill_keyword_UpperHit text=上段]への攻撃を繰り出して小ダメージを数回与える。その後[keyword=skill_keyword_UpperHit text=上段]への斬撃で中ダメージを与え、敵に[keyword=skill_keyword_EndSkill text=痛撃]を与える。
+このスキルは[keyword=skill_keyword_AirAtk text=空中追撃]が可能。","옌이 몸을 회전시켜 힘껏 뛰어올라 힘을 모은 후 여러 번 [keyword=skill_keyword_UpperHit text=상단] 공격을 통해 적에게 소량의 피해를 준 후, 다시 [keyword=skill_keyword_UpperHit text=상단] 참격을 하여 일정량의 피해를 주고 [keyword=skill_keyword_EndSkill text=궁극기]를 사용합니다. 
+ 해당 스킬은 적에게 [keyword=skill_keyword_AirAtk text=공중 추격]을 할 수 있습니다.","雁旋轉身體跳起蓄力，進行多次[keyword=skill_keyword_UpperHit text=上段]攻擊，每次造成少量傷害，然後發動[keyword=skill_keyword_UpperHit text=上段]斬擊，造成中等傷害並[keyword=skill_keyword_EndSkill text=終結]敵方。
+該技能可對敵方進行[keyword=skill_keyword_AirAtk text=浮空追擊]。",
+hero03_skill1_info,"锰挥舞前爪进行[keyword=skill_keyword_LowHit text=下段]攻击，[keyword=skill_keyword_HitDown text=击倒]敌方，造成中等伤害。
+该技能为[keyword=skill_keyword_FirstAtk text=先攻技能]。","Mn swings its front claws fiercely to perform a [keyword=skill_keyword_LowHit text=lower] attack that [keyword=skill_keyword_HitDown text=knocks down] the enemy and deals medium DMG. 
+This is a [keyword=skill_keyword_FirstAtk text=starting skill].","マンガンは爪で[keyword=skill_keyword_LowHit text=下段]への攻撃を行い、中ダメージを与え、敵を[keyword=skill_keyword_HitDown text=ダウン]させる。
+このスキルは[keyword=skill_keyword_FirstAtk text=初発スキル]。","망가니즈가 묵직한 앞발을 휘둘러 [keyword=skill_keyword_LowHit text=하단] 공격을 통해 적을 [keyword=skill_keyword_HitDown text=쓰러짐]으로 만들고 일정량의 피해를 줍니다.
+해당 스킬은 [keyword=skill_keyword_FirstAtk text=선공 스킬]입니다.","錳揮舞前爪進行[keyword=skill_keyword_LowHit text=下段]攻擊，[keyword=skill_keyword_HitDown text=擊倒]敵方，造成中等傷害。
+該技能為[keyword=skill_keyword_FirstAtk text=先攻技能]。",
+hero03_skill2_info,锰回转身体，用尾巴进行[keyword=skill_keyword_LowHit text=下段]横扫攻击，造成中等<color=#03887d>范围</color>伤害并[keyword=skill_keyword_Gather text=聚拢]敌方。,"Mn swings its body to deliver a [keyword=skill_keyword_LowHit text=lower] tail sweep attack, dealing medium <color=#03887d>AOE</color> DMG and [keyword=skill_keyword_Gather text=pulling in] enemies.",マンガンは体を回転させて尻尾で[keyword=skill_keyword_LowHit text=下段]への攻撃を繰り出し、敵を[keyword=skill_keyword_Gather text=集合]させて中<color=#03887d>範囲</color>ダメージを与える。,"망가니즈가 몸을 회전시켜 꼬리로 [keyword=skill_keyword_LowHit text=하단] 공격을 통해 적들에게 일정량의 <b>범위</b> 피해를 주고, 한 곳에 [keyword=skill_keyword_Gather text=끌어모으기]를 할 수 있습니다.",錳回轉身體，用尾巴進行[keyword=skill_keyword_LowHit text=下段]橫掃攻擊，造成中等<color=#03887d>範圍</color>傷害並[keyword=skill_keyword_Gather text=聚集]敵方。,
+hero03_skill3_info,"锰飞身扑向敌方，在与敌方靠近的情况下，利用前爪制造多次少量伤害并对敌方进行[keyword=skill_keyword_AirAtk text=浮空追击]。
+落地时，再次进行[keyword=skill_keyword_LowHit text=下段]猛击，造成中等<color=#03887d>范围</color>伤害并对敌方进行[keyword=skill_keyword_LieAtk text=倒地追击]。","Mn pounces at its target, raking it with its front claws to deal multiple hits that deal minor DMG followed by an [keyword=skill_keyword_AirAtk text=aerial strike]. 
+Upon landing, Mn delivers another vicious [keyword=skill_keyword_LowHit text=lower] hit that deals medium <color=#03887d>AOE</color> DMG followed by a [keyword=skill_keyword_LieAtk text=downed strike] on the enemy.","マンガンは敵に近づいて小ダメージを数回与え、敵を[keyword=skill_keyword_AirAtk text=空中追撃]する。
+着地の際に[keyword=skill_keyword_LowHit text=下段]へ猛撃を叩き込み、敵に中<color=#03887d>範囲</color>ダメージを与え、敵を[keyword=skill_keyword_LieAtk text=転倒追撃]する。","망가니즈가 몸을 날려 적에게 다가가 앞발을 휘둘러 연속 공격으로 여러 번의 소량의 피해를 주고, 적에게 [keyword=skill_keyword_AirAtk text=공중 추격]을 합니다.
+땅에 떨어지면서 추가로 강한 [keyword=skill_keyword_LowHit text=하단] 공격으로 일정량의 <color=#03887d>범위</color> 피해를 주고, 적에게 [keyword=skill_keyword_LieAtk text=넘어진 상태 추격]을 합니다.","錳飛身撲向敵方，在與敵方靠近的情況下，利用前爪製造多次少量傷害並對敵方進行[keyword=skill_keyword_AirAtk text=浮空追擊]。
+落地時，再次進行[keyword=skill_keyword_LowHit text=下段]猛擊，造成中等<color=#03887d>範圍</color>傷害並對敵方進行[keyword=skill_keyword_LieAtk text=倒地追擊]。",
+hero03_skill4_info,"锰甩动尾巴抽打敌方，造成中等伤害，并将命中的敌方[keyword=skill_keyword_KnockDown text=击坠]或[keyword=skill_keyword_HitDown text=击倒]。
+该技能可对敌方进行[keyword=skill_keyword_AirAtk text=浮空追击]。","Mn whips the target with its tail, dealing medium DMG and either [keyword=skill_keyword_KnockDown text=drops] or [keyword=skill_keyword_HitDown text=knocks down] the enemy hit.
+This skill can perform [keyword=skill_keyword_AirAtk text=aerial strikes].","マンガンは羽で敵を攻撃し中ダメージを与え、攻撃が命中した敵を[keyword=skill_keyword_KnockDown text=打ち落とす]、または[keyword=skill_keyword_HitDown text=ダウン]させる。
+このスキルは[keyword=skill_keyword_AirAtk text=空中追撃]が可能。","망가니즈가 꼬리를 휘둘러 적에게 일정량의 피해를 주고, 명중한 적을 [keyword=skill_keyword_KnockDown text=추락] 혹은 [keyword=skill_keyword_HitDown text=쓰러짐]으로 만듭니다.
+해당 스킬은 [keyword=skill_keyword_AirAtk text=공중 추격]을 할 수 있습니다.","錳甩動尾巴抽打敵方，造成中等傷害，並將命中的敵方[keyword=skill_keyword_KnockDown text=擊墜]或[keyword=skill_keyword_HitDown text=擊倒]。
+該技能可對敵方進行[keyword=skill_keyword_AirAtk text=浮空追擊]。",
+hero03_skill5_info,"锰蓄力向前冲撞，造成中等伤害。
+该技能可对敌方进行[keyword=skill_keyword_AirAtk text=浮空追击]。","Mn charges forward like a ram and deals medium DMG. 
+This skill can perform [keyword=skill_keyword_AirAtk text=aerial strikes].","マンガンは力を溜めて前方へ突進し、中ダメージを与える。
+このスキルは[keyword=skill_keyword_AirAtk text=空中追撃]が可能。","망가니즈가 힘을 모아 적에게 충돌하여 일정량의 피해를 줍니다.
+해당 스킬은 [keyword=skill_keyword_AirAtk text=공중 추격]을 할 수 있습니다.","錳蓄力向前衝撞，造成中等傷害。
+該技能可對敵方進行[keyword=skill_keyword_AirAtk text=浮空追擊]。",
+hero03_skill6_info,"锰从地面起跳，利用高速运动的原质流制造火焰，对敌方进行[keyword=skill_keyword_UpperHit text=上段]攻击，造成多次少量伤害。之后，以俯身下扑的姿态对敌方造成大量伤害，[keyword=skill_keyword_HitFly text=击飞]并[keyword=skill_keyword_EndSkill text=终结]敌方。
+该技能可对敌方进行[keyword=skill_keyword_AirAtk text=浮空追击]。
+该技能可对敌方进行[keyword=skill_keyword_LieAtk text=倒地追击]。","Mn leaps up and creates fire with jets of high speed Astrom that unleashes multiple [keyword=skill_keyword_UpperHit text=upper] hits that deal minor DMG to the enemy. He then swoops downwards to deliver an [keyword=skill_keyword_EndSkill text=empowered] hit that deals huge DMG and [keyword=skill_keyword_HitFly text=lifts] the enemy into the air. 
+This skill can perform [keyword=skill_keyword_AirAtk text=aerial strikes]. 
+This skill can perform [keyword=skill_keyword_LieAtk text=downed strikes].","マンガンはジャンプして、高速で流れる原質から炎を形成し、敵に[keyword=skill_keyword_UpperHit text=上段]への攻撃を繰り出し、小ダメージを数回与える。その後急降下して大ダメージを与え敵に[keyword=skill_keyword_EndSkill text=痛撃]を与えて[keyword=skill_keyword_HitFly text=打ち上げる]。
+このスキルは[keyword=skill_keyword_AirAtk text=空中追撃]が可能。
+このスキルは[keyword=skill_keyword_LieAtk text=転倒追撃]が可能。","망가니즈가 힘껏 뛰어올라 아스트롬이 빠르게 흐르며 형성된 불꽃으로 적에게 [keyword=skill_keyword_UpperHit text=상단] 공격을 통해 여러 번의 소량의 피해를 줍니다. 그 후 적을 덮쳐 대량의 피해를 주고 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 하여 [keyword=skill_keyword_EndSkill text=궁극기]를 사용합니다.
+해당 스킬은 적에게 [keyword=skill_keyword_AirAtk text=공중 추격]을 할 수 있습니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_LieAtk text=넘어진 상태 추격]을 할 수 있습니다.","錳從地面起跳，利用高速運動的原質流製造火焰，對敵方進行[keyword=skill_keyword_UpperHit text=上段]攻擊，造成多次少量傷害。之後，以俯身下撲的姿態對敵方造成大量傷害，[keyword=skill_keyword_HitFly text=擊飛]並[keyword=skill_keyword_EndSkill text=終結]敵方。
+該技能可對敵方進行[keyword=skill_keyword_AirAtk text=浮空追擊]。
+該技能可對敵方進行[keyword=skill_keyword_LieAtk text=倒地追擊]。",
+hero04_skill1_info,"援护：对敌方造成中等伤害。
+主动：对敌方造成大量伤害。
+基于零²风鸣腔的特性，为敌方赋予易伤效果，持续2回合。","Assist: Deals medium DMG on the target. 
+Active: Deals huge DMG on the target. 
+ZERO² uses the properties of Roiling Clasp to inflict Vulnerable on the enemy for 2 turns.","支援：目標に中ダメージを与える。
+戦闘：目標に大ダメージを与える。
+それから2ターンの間、0²の紫電の特性をもとに敵に被ダメージ増加の効果を付与する。","어시스트: 적에게 일정량의 피해를 줍니다.
+액티브: 적에게 대량의 피해를 줍니다.
+레이²의 로일링 클래스프의 특성을 활용하여 적에게 취약 효과를 부여하고 해당 효과는 2턴 동안 지속됩니다.","援護：對敵方造成中等傷害。
+主動：對敵方造成大量傷害。
+基於零²風鳴腔的特性，為敵方賦予易傷效果，持續2回合。",
+hero04_skill2_info,"援护：为我方全体角色恢复少量活性值。
+主动：为我方全体角色恢复少量活性值。
+基于零²风透膛的特性，为我方赋予减伤效果，持续2回合。","Assist: Minor Vitality restoration for all party members.
+Active: Minor Vitality restoration for all party members. 
+ZERO² uses the properties of Mending Coil to grant Fortified on all party members for 2 turns.","支援：味方全体の活性値を少量回復させる。
+戦闘：味方全体の活性値を少量回復させる。
+それから2ターンの間、0²の清風の特性をもとに味方に被ダメージ軽減の効果を付与する。","어시스트: 파티원 전체의 활력을 소량 회복시킵니다. 
+액티브: 파티원 전체의 활력을 소량 회복시킵니다. 
+레이²의 멘딩 코일의 특성을 활용하여 파티원에게 피해 감소 효과를 부여하고 해당 효과는 2턴 동안 지속됩니다.","援護：為我方全體角色恢復少量活性值。
+主動：為我方全體角色恢復少量活性值。
+基於零²風透膛的特性，為我方賦予減傷效果，持續2回合。",
+hero05_skill1_info,"德特驱使灰体从口部喷吐出多颗火焰形原质团进行[keyword=skill_keyword_LowHit text=下段]攻击，[keyword=skill_keyword_HitDown text=击倒]敌方，造成多次少量伤害。同时，德特填充1颗[keyword=skill_keyword_AfterShift text=影质]。
+该技能可对敌方进行[keyword=skill_keyword_LieAtk text=倒地追击]。","Deter commands his Symbiont to spit multiple fiery Astrom orbs to perform a [keyword=skill_keyword_LowHit text=lower] attack that deals multiple hits of minor DMG, [keyword=skill_keyword_HitDown text=knocks down] the target, and grants 1 [keyword=skill_keyword_AfterShift text=Umbrom]. 
+This skill can perform [keyword=skill_keyword_LieAtk text=downed strikes].","ディタは灰体に炎タイプの原質団を複数放出させ、[keyword=skill_keyword_LowHit text=下段]へ攻撃し小ダメージを数回与える。敵を[keyword=skill_keyword_HitDown text=ダウン]させて、自身が[keyword=skill_keyword_AfterShift text=影質]を1つ獲得する。
+このスキルは[keyword=skill_keyword_LieAtk text=転倒追撃]が可能。","디터가 심비온트의 입에서 여러 개의 화염 형태의 클러스터즈 오브 아스트롬을 뿜어내도록 하여 적에게 [keyword=skill_keyword_LowHit text=하단] 공격을 하여 [keyword=skill_keyword_HitDown text=쓰러짐]으로 만들고 여러 번의 소량의 피해를 줍니다. 동시에 디터가 1개의 [keyword=skill_keyword_AfterShift text=움브롬]을 획득합니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_LieAtk text=넘어진 상태 추격]을 할 수 있습니다.","德特驅使灰體從口部噴吐出多顆火焰形原質團進行[keyword=skill_keyword_LowHit text=下段]攻擊，[keyword=skill_keyword_HitDown text=擊倒]敵方，造成多次少量傷害。同時，德特填充1顆[keyword=skill_keyword_AfterShift text=影質]。
+該技能可對敵方進行[keyword=skill_keyword_LieAtk text=倒地追擊]。",
+hero05_skill2_info,"德特驱使灰体对敌方进行冲撞，[keyword=skill_keyword_KnockDown text=击坠]或[keyword=skill_keyword_HitDown text=击倒]敌方，造成中等伤害。同时，德特填充1颗[keyword=skill_keyword_Afterlight text=光质]。
+该技能为[keyword=skill_keyword_FirstAtk text=先攻技能]。","Deter commands his Symbiont to ram the enemy. The skill deals medium DMG, either [keyword=skill_keyword_KnockDown text=drops] or [keyword=skill_keyword_HitDown text=knocks down] the enemy, and grants 1 [keyword=skill_keyword_Afterlight text=Photom]. 
+This is a [keyword=skill_keyword_FirstAtk text=starting skill].","ディタは灰体に体当たりをさせて敵に中ダメージを与える。敵を[keyword=skill_keyword_KnockDown text=打ち落とす]か、[keyword=skill_keyword_HitDown text=ダウン]させて、[keyword=skill_keyword_Afterlight text=光質]を1つ獲得する。
+このスキルは[keyword=skill_keyword_FirstAtk text=初発スキル]。","디터가 심비온트를 적에게 충돌시켜 [keyword=skill_keyword_KnockDown text=추락] 혹은 [keyword=skill_keyword_HitDown text=쓰러짐]으로 만들고 일정량의 피해를 줍니다. 동시에 디터가 1개의 [keyword=skill_keyword_Afterlight text=포톰]을 획득합니다. 
+해당 스킬은 [keyword=skill_keyword_FirstAtk text=선공 스킬]입니다.","德特驅使灰體對敵方進行衝撞，[keyword=skill_keyword_KnockDown text=擊墜]或[keyword=skill_keyword_HitDown text=擊倒]敵方，造成中等傷害。同時，德特填充1顆[keyword=skill_keyword_Afterlight text=光質]。
+該技能為[keyword=skill_keyword_FirstAtk text=先攻技能]。",
+hero05_skill3_info,"德特驱使灰体高速旋转，形成原质火轮对敌方造成多次少量伤害。之后，再向地面投掷火轮，利用火轮爆炸制造<color=#03887d>大范围</color>中等伤害。该技能会使德特清空所有[keyword=skill_keyword_Afterlight text=光质]，并填充2颗[keyword=skill_keyword_AfterShift text=影质]。
+该技能可对敌方进行[keyword=skill_keyword_LieAtk text=倒地追击]。","Deter transforms his Symbiont into a spinning fire wheel of Astrom, dealing multiple hits of minor DMG on the target. He then hurls the wheel to the ground, triggering an explosion that deals medium DMG to a <color=#03887d>large area</color>. Casting this skill spends all stored [keyword=skill_keyword_Afterlight text=Photoms] and grants 2 [keyword=skill_keyword_AfterShift text=Umbroms]. 
+This skill can perform [keyword=skill_keyword_LieAtk text=downed strikes].","ディタは灰体を高速回転させ原質の火車を作り出し、敵に小ダメージを数回与える。その後地面に投げつけて大爆発を引き起こし、敵に中<color=#03887d>広範囲</color>ダメージを与える。このスキルは自身のすべての[keyword=skill_keyword_Afterlight text=光質]を消費し、かわりに[keyword=skill_keyword_AfterShift text=影質]を2つ獲得する。
+このスキルは[keyword=skill_keyword_LieAtk text=転倒追撃]が可能。","디터가 심비온트를 고속 회전시켜 아스트롬 화염 바퀴를 만들어 적에게 여러 번의 소량의 피해를 줍니다. 그 후 지면으로 던지며 큰 폭발을 일으켜 일정량의 <color=#03887d>광범위</color> 피해를 줍니다. 해당 스킬은 디터의 모든 [keyword=skill_keyword_Afterlight text=포톰]을 소모하고, 2개의 [keyword=skill_keyword_AfterShift text=움브롬]을 획득합니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_LieAtk text=넘어진 상태 추격]을 할 수 있습니다.","德特驅使灰體高速旋轉，形成原質火輪對敵方造成多次少量傷害。之後，再向地面投擲火輪，利用火輪爆炸製造<color=#03887d>大範圍</color>中等傷害。該技能會使德特清空所有[keyword=skill_keyword_Afterlight text=光質]，並填充2顆[keyword=skill_keyword_AfterShift text=影質]。
+該技能可對敵方進行[keyword=skill_keyword_LieAtk text=倒地追擊]。",
+hero05_skill4_info,"德特配合灰体向前冲锋，进行多次踢击，造成多次少量伤害。最后，将敌方[keyword=skill_keyword_KnockDown text=击坠]，造成中等伤害。该技能会使德特清空所有[keyword=skill_keyword_AfterShift text=影质]，并填充2颗[keyword=skill_keyword_Afterlight text=光质]。
+该技能可对敌方进行[keyword=skill_keyword_AirAtk text=浮空追击]。","Deter and his Symbiont charge forward together to unleash a flurry of kicks, dealing multiple hits of minor DMG. The final hit [keyword=skill_keyword_KnockDown text=drops] the target and deals medium DMG. Casting the skill spends all stored [keyword=skill_keyword_AfterShift text=Umbroms] and grants 2 [keyword=skill_keyword_Afterlight text=Photoms]. 
+This skill can perform [keyword=skill_keyword_AirAtk text=aerial strikes].","ディタは灰体と共に前方へ突撃し数回の蹴り攻撃を行い、小ダメージを数回与える。その後敵を[keyword=skill_keyword_KnockDown text=打ち落とし]て中ダメージを与える。このスキルは自身のすべての[keyword=skill_keyword_AfterShift text=影質]を消費し、かわりに[keyword=skill_keyword_Afterlight text=光質]を2つ獲得する。
+このスキルは[keyword=skill_keyword_AirAtk text=空中追撃]が可能。","디터가 심비온트와 함께 앞으로 돌진하며 수차례 발을 휘둘러 적에게 여러 번의 소량의 피해를 줍니다. 마지막에는 적을 [keyword=skill_keyword_KnockDown text=추락]시켜 일정량의 피해를 줍니다. 해당 스킬은 자신의 모든 [keyword=skill_keyword_AfterShift text=움브롬]을 소모하고, 2개의 [keyword=skill_keyword_Afterlight text=포톰]을 획득합니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_AirAtk text=공중 추격]을 할 수 있습니다.","德特配合灰體向前衝鋒，進行多次踢擊，造成多次少量傷害。最後，將敵方[keyword=skill_keyword_KnockDown text=擊墜]，造成中等傷害。該技能會使德特清空所有[keyword=skill_keyword_AfterShift text=影質]，並填充2顆[keyword=skill_keyword_Afterlight text=光質]。
+該技能可對敵方進行[keyword=skill_keyword_AirAtk text=浮空追擊]。",
+hero05_skill5_info,"德特向前挥动剑柄，[keyword=skill_keyword_HitFly text=击飞]敌方，造成中等伤害。之后，德特驱使灰体进行追加攻击，造成多次少量伤害。该技能会使所有[keyword=skill_keyword_Afterlight text=光质]转化为[keyword=skill_keyword_AfterShift text=影质]，并填充1颗[keyword=skill_keyword_AfterShift text=影质]。
+该技能可对敌方进行[keyword=skill_keyword_AirAtk text=浮空追击]。","Deter unleashes a forward swing with his blade, dealing medium DMG and [keyword=skill_keyword_HitFly text=lifting] the target into the air. His Symbiont then performs a follow-up attack that deals multiple hits of minor DMG. Using this skill converts all stored [keyword=skill_keyword_Afterlight text=Photoms] into [keyword=skill_keyword_AfterShift text=Umbroms] and grants 1 [keyword=skill_keyword_AfterShift text=Umbrom]. 
+This skill can perform [keyword=skill_keyword_AirAtk text=aerial strikes].","ディタは大剣の柄で攻撃し、中ダメージを与えて敵を[keyword=skill_keyword_HitFly text=打ち上げ]る。その後灰体で追加攻撃を行い、小ダメージを数回与える。このスキルはすべての[keyword=skill_keyword_AfterShift text=光質]を[keyword=skill_keyword_Afterlight text=影質]に変換させ、さらに[keyword=skill_keyword_Afterlight text=影質]を1つ獲得する。
+このスキルは[keyword=skill_keyword_AirAtk text=空中追撃]が可能。","디터가 앞으로 칼자루를 휘둘러 적을 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 하고 일정량의 피해를 줍니다. 그다음에 심비온트가 추가 공격을 통해 여러 번의 소량의 피해를 줍니다. 해당 스킬은 자신의 모든 [keyword=skill_keyword_Afterlight text=포톰]을 [keyword=skill_keyword_AfterShift text=움브롬]으로 전환하고, 1개의 [keyword=skill_keyword_AfterShift text=움브롬]을 추가로 획득합니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_AirAtk text=공중 추격]을 할 수 있습니다.","德特向前揮動劍柄，[keyword=skill_keyword_HitFly text=擊飛]敵方，造成中等傷害。之後，德特驅使灰體進行追加攻擊，造成多次少量傷害。該技能會使所有[keyword=skill_keyword_Afterlight text=光質]轉化為[keyword=skill_keyword_AfterShift text=影質]，並填充1顆[keyword=skill_keyword_AfterShift text=影質]。
+該技能可對敵方進行[keyword=skill_keyword_AirAtk text=浮空追擊]。",
+hero05_skill6_info,"德特驱使灰体嵌入地面高速旋转进行[keyword=skill_keyword_LowHit text=下段]攻击，造成多次少量伤害，随后，灰体再向上冲击[keyword=skill_keyword_HitFly text=击飞]敌方，造成中等伤害。该技能会使所有[keyword=skill_keyword_AfterShift text=影质]转化为[keyword=skill_keyword_Afterlight text=光质]，并填充1颗[keyword=skill_keyword_Afterlight text=光质]。
+该技能可对敌方进行[keyword=skill_keyword_LieAtk text=倒地追击]。","Deter directs his Symbiont to perform a partially burrowed spin, unleashing a [keyword=skill_keyword_LowHit text=lower] attack that deals multiple hits of minor DMG. He then controls the Symbiont to burst out of the ground, dealing medium DMG and [keyword=skill_keyword_HitFly text=lifting] the target into the air. Using this skill converts all stored [keyword=skill_keyword_AfterShift text=Umbroms] into [keyword=skill_keyword_Afterlight text=Photoms], and grants 1 [keyword=skill_keyword_Afterlight text=Photoms]. 
+This skill can perform [keyword=skill_keyword_LieAtk text=downed strikes].","ディタは灰体を地面に潜り込ませてから高速回転させ、[keyword=skill_keyword_LowHit text=下段]へ攻撃し小ダメージを数回与える。その後上方へ突進させ中ダメージを与えて敵を[keyword=skill_keyword_HitFly text=打ち上げ]る。このスキルはすべての[keyword=skill_keyword_Afterlight text=影質]を[keyword=skill_keyword_AfterShift text=光質]に変換させ、さらに[keyword=skill_keyword_AfterShift text=光質]を1つ獲得する。
+このスキルは[keyword=skill_keyword_LieAtk text=転倒追撃]が可能。","디터가 심비온트를 땅속으로 넣어 빠르게 회전시켜 [keyword=skill_keyword_LowHit text=하단] 공격을 통해 적에게 여러 번의 소량의 피해를 준 후, 심비온트가 다시 위로 충돌하면서 적에게 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 하고 일정량의 피해를 줍니다. 해당 스킬은 자신의 모든 [keyword=skill_keyword_AfterShift text=움브롬]을 [keyword=skill_keyword_Afterlight text=포톰]으로 전환하고, 1개의 [keyword=skill_keyword_Afterlight text=포톰]을 추가로 획득합니다. 
+해당 스킬은 적에게 [keyword=skill_keyword_LieAtk text=넘어진 상태 추격]을 할 수 있습니다.","德特驅使灰體嵌入地面高速旋轉進行[keyword=skill_keyword_LowHit text=下段]攻擊，造成多次少量傷害，隨後，灰體再向上衝擊[keyword=skill_keyword_HitFly text=擊飛]敵方，造成中等傷害。該技能會使所有[keyword=skill_keyword_AfterShift text=影質]轉化為[keyword=skill_keyword_Afterlight text=光質]，並填充1顆[keyword=skill_keyword_Afterlight text=光質]。
+該技能可對敵方進行[keyword=skill_keyword_LieAtk text=倒地追擊]。",
+skill_keyword_FirstAtk,若该技能为1回合内首个被使用的技能，回复1<color=#03887d>行动点</color>,"If this skill is the first skill cast in a turn, restores 1 <color=#03887d>AP</color>.",このターンで最初に使用されたスキルがこのスキルの場合、<color=#03887d>AP</color>が1回復する,해당 스킬은 턴 중에 가장 첫 번째 순서로 사용할 경우 <color=#03887d>행동력</color> 1포인트를 회복합니다.,若該技能為1回合內首個被使用的技能，恢復1<color=#03887d>行動值</color>,
+skill_keyword_MultiAtk,若该技能命中至少3个敌方，回复1<color=#03887d>行动点</color>,"If this skill hits 3 or more enemies, restores 1 <color=#03887d>AP</color>.",このスキルが3体以上の敵に命中した場合、<color=#03887d>AP</color>が1回復する,해당 스킬은 최소한 3명의 적을 명중하면 <color=#03887d>행동력</color> 1포인트를 회복합니다.,若該技能命中至少3個敵方，恢復1<color=#03887d>行動值</color>,
+skill_keyword_AirAtk,若该技能命中处于<color=#03887d>浮空状态</color>的敌方，重置其<color=#03887d>浮空状态</color>持续时间，回复1<color=#03887d>行动点</color>，并使其受到的伤害提升5%，效果可叠加，最多提升15%，持续1回合,"If this skill hits an <color=#03887d>airborne</color> enemy, resets its <color=#03887d>airborne</color> duration countdown. Also restores 1 <color=#03887d>AP</color>. The enemy also suffers +5% DMG Taken (stacks up to +15%) for 1 turn.",このスキルが<color=#03887d>漂空状態</color>の敵に命中した場合、その<color=#03887d>漂空状態</color>の持続時間をリセットし、<color=#03887d>AP</color>を1回復させる。また、1ターンの間に敵の被ダメージ+5%、重ね掛け可能（最大15%までアップ可能）,"해당 스킬은 <color=#03887d>공중에 떠있는 상태</color>의 적을 명중할 경우, 적의 <color=#03887d>공중에 떠있는 상태</color>의 지속 시간을 초기화하고 <color=#03887d>행동력</color> 1포인트를 회복합니다. 적이 받는 피해가 5% 증가하며 효과가 중첩되면서 최대 15%까지 증가하고 1턴 동안 지속됩니다.",若該技能命中處於<color=#03887d>浮空狀態</color>的敵方，重置其<color=#03887d>浮空狀態</color>持續時間，恢復1<color=#03887d>行動點</color>，並使其受到的傷害提升5%，效果可疊加，最多提升15%，持續1回合,
+skill_keyword_LieAtk,若该技能命中处于<color=#03887d>倒地状态</color>的敌方，重置其<color=#03887d>倒地状态</color>持续时间，回复1<color=#03887d>行动点</color>,"If this skill hits a <color=#03887d>downed</color> enemy, resets its <color=#03887d>downed</color> duration countdown. Also restores 1 <color=#03887d>AP</color>.",このスキルが<color=#03887d>転倒状態</color>の敵に命中した場合、その<color=#03887d>転倒状態</color>の持続時間はリセットされ、<color=#03887d>AP</color>を1回復する,"해당 스킬은 <color=#03887d>넘어진 상태</color>의 적을 명중할 경우, 적의 <color=#03887d>넘어진 상태</color>의 지속 시간을 초기화하고 <color=#03887d>행동력</color> 1포인트를 회복합니다.",若該技能命中處於<color=#03887d>倒地狀態</color>的敵方，重置其<color=#03887d>倒地狀態</color>持續時間，恢復1<color=#03887d>行動值</color>,
+skill_keyword_KnockDown,若该技能命中处于<color=#03887d>浮空状态</color>的敌方，会将其击落，使其进入<color=#03887d>倒地状态</color>，并产生额外的<color=#03887d>稳定性伤害</color>,"If this skill hits an <color=#03887d>airborne</color> enemy, it drops that enemy, inflicts <color=#03887d>downed</color> upon it, and deals additional <color=#03887d>Balance Damage</color>.",このスキルが<color=#03887d>漂空状態</color>の敵に命中した場合、その敵を打ち落として<color=#03887d>転倒</color>させ、さらに追加の<color=#03887d>体勢ダメージ</color>を与える,해당 스킬은 <color=#03887d>공중에 떠있는 상태</color>의 적을 명중하면 공중에서 스트라이크 다운시켜 <color=#03887d>넘어진 상태</color>로 만들고 추가로 <color=#03887d>균형 피해</color>를 줍니다.,若該技能命中處於<color=#03887d>浮空狀態</color>的敵方，會將其擊落，使其進入<color=#03887d>倒地狀態</color>，並產生額外的<color=#03887d>穩定性傷害</color>,
+skill_keyword_EndSkill,该技能将消耗剩余的所有<color=#03887d>行动点</color>以造成更高伤害，每消耗1<color=#03887d>行动点</color>，伤害提升10%,This skill spends all remaining <color=#03887d>AP</color> to deal more DMG. Each AP spent gives +10% DMG Dealt.,このスキルはすべての<color=#03887d>AP</color>を消費し高ダメージを敵に与える。<color=#03887d>AP</color>を1消費するごとに、ダメージが10％アップ,"해당 스킬은 남은<color=#03887d>행동력</color>을 모두 소모하여 적에게 더 높은 피해를 주고, 매번 행동력 1포인트를 소모할 때마다 피해가 10% 증가합니다.",該技能將消耗剩餘的所有<color=#03887d>行動值</color>以造成更高傷害，每消耗1<color=#03887d>行動值</color>，傷害提升10%,
+skill_keyword_HitFly,该技能可以使敌方进入<color=#03887d>浮空状态</color>,This skill can inflict <color=#03887d>airborne</color> on the enemy.,このスキルは敵を<color=#03887d>漂空状態</color>にさせることができる,해당 스킬은 적을 <color=#03887d>공중에 떠있는 상태</color>로 만듭니다.,該技能可以使敵方進入<color=#03887d>浮空狀態</color>,
+skill_keyword_HitDown,该技能可以使敌方进入<color=#03887d>倒地状态</color>,This skill can inflict <color=#03887d>downed</color> on the enemy.,このスキルは敵を<color=#03887d>転倒状態</color>にさせることができる,해당 스킬은 적을 <color=#03887d>넘어진 상태</color>로 만듭니다.,該技能可以使敵方進入<color=#03887d>倒地狀態</color>,
+skill_keyword_UpperHit,该技能仅能命中位于高处的敌方，例如因被[keyword=skill_keyword_HitFly text=击飞]而处于<color=#03887d>浮空状态</color>的敌方，或[keyword=buffDescription_9999993 text=高大]的敌方,"This skill can only hit enemies at elevated positions. Examples: Enemies who become <color=#03887d>airborne</color> after being [keyword=skill_keyword_HitFly text=lifted], or [keyword=buffDescription_9999993 text=Giant] enemies.",このスキルは高いところにいる敵にしか命中しない。例えば、[keyword=skill_keyword_HitFly text=打ち上げ]られて<color=#03887d>漂空状態</color>の敵や[keyword=buffDescription_9999993 text=巨体]の敵など,해당 스킬은 높은 곳에 있는 적만 명중할 수 있습니다. 예를 들면 [keyword=skill_keyword_HitFly text=공중으로 띄우기]로 인해 <color=#03887d>공중에 떠있는 상태</color>의 적이나 [keyword=buffDescription_9999993 text=큰 체구]의 적이 있습니다.,該技能僅能命中位於高處的敵方，例如因被[keyword=skill_keyword_HitFly text=擊飛]而處於<color=#03887d>浮空狀態</color>的敵方，或[keyword=buffDescription_9999993 text=高大]的敵方,
+skill_keyword_LowHit,该技能不能命中位于高处的敌方，例如因被[keyword=skill_keyword_HitFly text=击飞]而处于<color=#03887d>浮空状态</color>的敌方,This skill cannot hit enemies at elevated positions. Examples: Enemies who become <color=#03887d>airborne</color> after being [keyword=skill_keyword_HitFly text=lifted].,このスキルは高いところにいる敵には命中しない。例えば、[keyword=skill_keyword_HitFly text=打ち上げ]られて<color=#03887d>漂空状態</color>の敵など,해당 스킬은 높은 곳에 있는 적을 명중할 수 없습니다. 예를 들면 [keyword=skill_keyword_HitFly text=공중으로 띄우기]로 인해 <color=#03887d>공중에 떠있는 상태</color>의 적이 있습니다.,該技能不能命中位於高處的敵方，例如因被[keyword=skill_keyword_HitFly text=擊飛]而處於<color=#03887d>浮空狀態</color>的敵方,
+skill_keyword_Buff,该技能将为我方单位施加<color=#03887d>增益效果</color>,This skill can <color=#03887d>buff</color> our party members.,このスキルは味方に<color=#03887d>バフ</color>を付与する,해당 스킬은 파티원에게 <color=#03887d>버프</color>를 부여합니다.,該技能將為我方單位施加<color=#03887d>增益效果</color>,
+skill_keyword_Debuff,该技能将为敌方单位施加<color=#03887d>减益效果</color>,This skill can <color=#03887d>debuff</color> enemy units.,このスキルは敵に<color=#03887d>デバフ</color>を付与する,해당 스킬은 적에게 <color=#03887d>디버프</color>를 부여합니다.,該技能將為敵方單位施加<color=#03887d>減益效果</color>,
+skill_keyword_Gather,该技能将一定<color=#03887d>范围</color>内的敌方聚集，拉入我方攻击范围,This skill can pull enemy units within a certain <color=#03887d>range</color> into our attack range.,このスキルは一定<color=#03887d>範囲</color>内の敵を味方の攻撃範囲内に引き寄せることができる,해당 스킬은 일정한 <color=#03887d>범위</color> 내의 적을 파티원의 공격 범위로 끌어들입니다.,該技能將一定<color=#03887d>範圍</color>內的敵方聚集，拉入我方攻擊範圍,
+skill_keyword_AOE,该技能范围较大，可以影响到目标敌方及其附近的敌方,"This skill has a large area of effect, and can affect both the target and enemies nearby.",このスキルは効果が広範囲に及び、目標の敵およびその周辺の敵にも効果を与える,해당 스킬은 광범위하게 적용되어 대상과 주변 적에게 영향을 줄 수 있습니다.,該技能範圍較大，可以影響到目標敵方及其附近的敵方,
+skill_keyword_Afterlight,德特用于制造武器的材料，在光质较多的情况下锻造大剑,Weapon forging material for Deter. Having more Photoms lets him forge a Claymore.,ディタが武器の製造に使用する素材。光質が多い場合は大剣を造り出す,디터의 무기 제작에 사용되는 재료입니다. 포톰이 더 많을 때 클레이모어를 제작합니다.,德特用於製造武器的材料，在光質較多的情況下鍛造大劍,
+skill_keyword_AfterShift,德特用于制造武器的材料，在影质较多的情况下锻造战锤,Weapon forging material for Deter. Having more Umbroms lets him forge a Hammer.,ディタが武器の製造に使用する素材。影質が多い場合はハンマーを造り出す,디터의 무기 제작에 사용되는 재료입니다. 움브롬이 더 많을 때 워해머를 제작합니다.,德特用於製造武器的材料，在影質較多的情況下鍛造戰錘,
+skill_keyword_Smash,连续3次遭受[keyword=skill_keyword_AirAtk text=浮空追击]或[keyword=skill_keyword_LieAtk text=倒地追击]而被击溃，3秒内受到的伤害提升15%,"Enemies can become shattered with 3 consecutive [keyword=skill_keyword_AirAtk text=aerial strikes] or [keyword=skill_keyword_LieAtk text=downed strikes], making them suffer 15% more DMG for 3s.",目標は[keyword=skill_keyword_AirAtk text=空中追撃]または[keyword=skill_keyword_LieAtk text=転倒追撃]を3回連続受けた場合、それからの3秒間に被ダメージが15％アップ,"연속으로 3번 [keyword=skill_keyword_AirAtk text=공중 추격] 혹은 [keyword=skill_keyword_LieAtk text=넘어진 상태 추격]을 받아 격파되면, 3초 동안 받는 피해가 15% 증가합니다.",連續3次遭受[keyword=skill_keyword_AirAtk text=浮空追擊]或[keyword=skill_keyword_LieAtk text=倒地追擊]而被擊潰，3秒內受到的傷害提升15%,

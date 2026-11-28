@@ -1,0 +1,95 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+CG_C01_RS_Main1001001_CarRepair_001,完全不动了啊——,Không nhúc nhích chút nào luôn...,あれ、止まっちゃったね。,전혀 안 움직여져─,完全不動了啊——,CG_C01_RS_Main1001001_CarRepair_001
+CG_C01_RS_Main1001001_CarRepair_002,你会修？,Cô biết sửa à?,直せるか？,수리할 줄 알아?,你會修？,CG_C01_RS_Main1001001_CarRepair_002
+CG_C01_RS_Main1001001_CarRepair_003,嗯哼，你试试看。,"Ừm hứm, cô thử xem.",よし、こんなもんかな！,"에헴, 다시 시동 걸어 봐.",嗯哼，你試試看。,CG_C01_RS_Main1001001_CarRepair_003
+CG_C01_RS_Main1001001_CarRepair_004,咳咳咳……,Khụ khụ khụ...,ゴッゴホン、ゴホン……,캑캑...,咳咳咳……,CG_C01_RS_Main1001001_CarRepair_004
+CG_C01_RS_Main1001001_CarRepair_005,真是完美的修理，故障升级了。,Một màn sửa chữa hoàn hảo — mức độ hỏng hóc vừa nâng cấp thêm một bậc.,…私からは「依然修理が必要である」とだけ。,...난 여전히 수리할 필요가 있다고 생각해.,真是完美的修理，故障升級了。,CG_C01_RS_Main1001001_CarRepair_005
+CG_C01_RS_Main1001001_CarRepair_006,啊哈哈哈……,À hahaha...,ありゃりゃ……ごめん。,아하하하...,啊哈哈哈……,CG_C01_RS_Main1001001_CarRepair_006
+CG_C01_RS_Main1001001_CarRepair_007,说实在的，哪里能修车？,"Nói nghiêm túc đi, ở đâu có chỗ sửa xe?",……修理できる場所はないのか？,주변에 알만한 정비소 없어?,說實在的，哪裡能修車？,CG_C01_RS_Main1001001_CarRepair_007
+CG_C01_RS_Main1001001_CarRepair_008,往前走应该有个车站，先到那里去吧。,"Đi thẳng phía trước chắc có một nhà ga, tới đó trước đã nhé.","確か、この先に駅があったはずだよ。
+あそこならなんとかなるかも！","앞으로 좀 더 가면 역이 있을 거야, 우선 그쪽으로 가보자.",往前走應該有個車站，先到那裡去吧。,CG_C01_RS_Main1001001_CarRepair_008
+CT_C01_RS_Main1001001_DefeatButterfly_001,特赫莱特闯入了这里。,Lũ Trygonyte tràn vào đây rồi.,これ……テヘレット？,테켈레트가 여기까지 쳐들어왔어.,特赫萊特闖入了這裡。,CT_C01_RS_Main1001001_DefeatButterfly_001
+CT_C01_RS_Main1001001_DefeatButterfly_002,数量不多，可以解决。,"Số lượng không nhiều, xử lý được.",この数ならば、問題ない。,"수가 많지 않아, 처리할 수 있을 거 같아.",數量不多，可以解決。,CT_C01_RS_Main1001001_DefeatButterfly_002
+CT_C01_RS_Main1001001_MeetStationManager_001,喂——薇³小姐，这里。,"NÀY—cô Vi³, trên này cơ.",Vi³お嬢さん！　こっちです！,"여기─ 비³ 아가씨, 여깁니다.",喂——薇³小姐，這裡。,CT_C01_RS_Main1001001_MeetStationManager_001
+CT_C01_RS_Main1001001_MeetStationManager_002,啊！是站长先生。,A! Là ông Trưởng ga!,あ！もしかして…駅長さん！,아! 역장 님!,啊！是站長先生。,CT_C01_RS_Main1001001_MeetStationManager_002
+CT_C01_RS_Main1001001_MeetStationManager_003,快，快上来。,"Mau, mau lên đây đi.",早く、こちらへーー！,"어서, 어서 올라오세요.",快，快上來。,CT_C01_RS_Main1001001_MeetStationManager_003
+DLG_C01_RS_Main1001002_TalkwithStationMaster_001,满汐湖站与GT2316号失去联系。,Ga Hồ Mãn Tịch vừa mất liên lạc với tàu GT2316.,"暴風によって
+列車……GT2316号との通信は途絶えてしまいました。",풀타이드 호수역과 GT2316호의 연락이 끊어졌습니다.,滿汐湖站與GT2316號失去聯繫。,DLG_C01_RS_Main1001002_TalkwithStationMaster_001
+DLG_C01_RS_Main1001002_TalkwithStationMaster_002,风暴对本站也造成危险影响，正在恢复通信，等待支援。,Cơn Bão cũng quét qua nhà ga này. Tôi đang khôi phục liên lạc và chờ chi viện.,"当駅においても暴風の影響は深刻です…
+現在は通信の復旧を急ぎ、応援の到着を待っているところです。",스톰은 역에도 막대한 영향을 끼쳤습니다. 현재는 통신을 복구하고 지원을 기다리는 중입니다.,風暴對本站也造成危險影響，正在恢復通訊，等待支援。,DLG_C01_RS_Main1001002_TalkwithStationMaster_002
+DLG_C01_RS_Main1001002_TalkwithStationMaster_003,真好，还能再见到你，感谢你们平安到来。,"Tốt quá, lại được gặp cháu. Cảm ơn trời vì hai cô đều bình an.","それにしても、お嬢さんにまた会えるとは…
+ご無事で本当に何よりですーー","다행입니다, 다시 만날 수 있다니. 무사히 온 것만으로도 천만다행입니다.",真好，還能再見到你，感謝你們平安到來。,DLG_C01_RS_Main1001002_TalkwithStationMaster_003
+DLG_C01_RS_Main1001002_TalkwithStationMaster_004,是的，我又来啦，站长，锰也很高兴呢！,"Vâng, cháu lại tới đây, Trưởng ga! Manganese cũng vui lắm!","駅長さんも無事で本当によかった…
+ふふ、マンガンもすっごく喜んでるみたい！","역장님께서 무사하다니 정말 다행이네요... 헤헤, 망가니즈도 엄청 좋아하는 것 같아요!",是的，我又來啦，站長，錳也很高興呢！,DLG_C01_RS_Main1001002_TalkwithStationMaster_004
+DLG_C01_RS_Main1001002_TalkwithStationMaster_005,您知道吗？这次我不是自己，我带上了地球调查员！,"Ông biết không? Lần này cháu không đi một mình đâu, cháu đi cùng một Điều tra viên Trái Đất đấy!","あ、そうそう！
+今回はこの子も一緒なんだ。地球から来た調査員さんだよ！","아, 이번에는 저 혼자 온 게 아니라 지구의 조사원이랑 같이 왔어요.",您知道嗎？這次我不是自己，我帶上了地球調查員！,DLG_C01_RS_Main1001002_TalkwithStationMaster_005
+DLG_C01_RS_Main1001002_TalkwithStationMaster_006,您好，这里已经很多年没见过地球客人了，欢迎您的到来。,Xin chào. Đã lâu lắm rồi nơi đây mới đón một vị khách từ Trái Đất. Rất hoan nghênh cô.,それはそれは。初めまして、地球からのお客様にお会いするのは何年ぶりでしょう…ようこそお越しくださいました。,"안녕하십니까, 지구에서 오신 손님은 정말 오랜만입니다. 오신 것을 환영합니다.",您好，這裡已經很多年沒見過地球客人了，歡迎您的到來。,DLG_C01_RS_Main1001002_TalkwithStationMaster_006
+DLG_C01_RS_Main1001002_TalkwithStationMaster_007,雁。,Yan.,雁だ。よろしく。,옌이에요.,雁。,DLG_C01_RS_Main1001002_TalkwithStationMaster_007
+DLG_C01_RS_Main1001002_TalkwithStationMaster_008,什么？,Gì cơ?,……雁？,...옌?,什麼？,DLG_C01_RS_Main1001002_TalkwithStationMaster_008
+DLG_C01_RS_Main1001002_TalkwithStationMaster_009,我叫雁。,Tôi tên là Yan.,……私の名だが。,내 이름은 옌.,我叫雁。,DLG_C01_RS_Main1001002_TalkwithStationMaster_009
+DLG_C01_RS_Main1001002_TalkwithStationMaster_010,哎呀，我是薇³。,"À phải rồi, tôi là Vi³.","あ、そういえば…　自己紹介もしてなかったね！
+私はVi³。　改めてよろしくね！","아, 그러고 보니... 자기소개를 아직 하지 않았네! 난 비³. 잘 부탁해!",哎呀，我是薇³。,DLG_C01_RS_Main1001002_TalkwithStationMaster_010
+DLG_C01_RS_Main1001002_TalkwithStationMaster_011,你们从轨道的那一端走来，难道也是从列车上来吗？,"Hai cô đi bộ từ phía đường ray tới, chẳng lẽ cũng ở trên chuyến tàu đó sao?","線路の向こうから来たということは、
+あなたがたもあの列車に乗っていたのですか？","저쪽 레일 끝에서 걸어오시던데, 혹시 열차에서 오신 겁니까?",你們從軌道的那一端走來，難道也是從列車上來嗎？,DLG_C01_RS_Main1001002_TalkwithStationMaster_011
+DLG_C01_RS_Main1001002_TalkwithStationMaster_012,是的，站长先生，那列车……,"Vâng, thưa Trưởng ga, nhưng chuyến tàu đó...",うん…　その…駅長さん、実はあの列車は……,"맞아요, 역장님. 그 열차는...",是的，站長先生，那列車……,DLG_C01_RS_Main1001002_TalkwithStationMaster_012
+DLG_C01_RS_Main1001002_TalkwithStationMaster_013,我知道，那列车在风暴中失事了。,"Tôi biết, chuyến tàu đã gặp nạn trong Cơn Bão.",暴風に襲われたのですね？,그 열차가 스톰으로 사고가 났다는 건 알고 있습니다.,我知道，那列車在風暴中失事了。,DLG_C01_RS_Main1001002_TalkwithStationMaster_013
+DLG_C01_RS_Main1001002_TalkwithStationMaster_014,有一位先生也从那列车上来，他已经告诉了我。,"Có một vị khách khác cũng đi trên chuyến tàu đó, ông ấy đã kể hết cho tôi rồi.","実は、先に教えてくれた方がいたんです。
+その方も列車に乗っていたようで…",그 열차에서 오신 분이 계시는 데 그분께서 이미 알려주셨습니다.,有一位先生也從那列車上來，他已經告訴了我。,DLG_C01_RS_Main1001002_TalkwithStationMaster_014
+DLG_C01_RS_Main1001002_TalkwithStationMaster_015,对了，我正准备给他拿点药。也给你们一份吧，应该会有用的。,"À suýt quên, tôi đang định lấy chút thuốc cho ông ấy. Hai cô cũng cầm một phần đi, chắc sẽ có ích.","ちょうど薬を彼のところに持って行くところです。
+あなた方もおひとつどうぞ。今後、役に立つことでしょう。","아차, 그분한테 약을 드리려고 하던 중이었는데, 여러분들도 좀 드리겠습니다. 언젠간 쓸데가 있을 겁니다.",對了，我正準備給他拿點藥。也給你們一份吧，應該會有用的。,DLG_C01_RS_Main1001002_TalkwithStationMaster_015
+DLG_C01_RS_Main1001002_TalkwithStationMaster_016,阿尔林铎的药剂，暴毙几率仅0.13%，雁……别急！,"Dược phẩm Allindo — tỉ lệ tử vong tức thì chỉ có 0,13% thôi. Yan... bình tĩnh nào!","これは……惑星アリンドの薬品ですね。
+地球人が服用後に急死する確率は0.13%ほど……
+って、雁！　待ちなさい！","알린도의 약품, 급사할 확률은 0.13%. 옌... 멈춰!",阿爾林鐸的藥劑，暴斃機率僅0.13%，雁……別急！,DLG_C01_RS_Main1001002_TalkwithStationMaster_016
+DLG_C01_RS_Main1001002_TalkwithStationMaster_017,老先生，我的摩托车发生了故障，请问这里有人能修理吗？,"Thưa ông, xe mô-tô của tôi bị hỏng. Ở đây có ai sửa được không?","駅長。
+先程の暴風に巻き込まれてモーターレイが壊れてしまったのだが…　修理できる者に心当たりはないか？","어르신, 제 모터레이가 고장이 났는데, 혹시 이곳에 차를 수리할 만한 사람이 있을까요?",老先生，我的摩托車發生了故障，請問這裡有人能修理嗎？,DLG_C01_RS_Main1001002_TalkwithStationMaster_017
+DLG_C01_RS_Main1001002_TalkwithStationMaster_018,或者，我需要工具。,Hoặc cho tôi mượn dụng cụ cũng được.,あるいは、修理道具を借りることができないだろうか。,"아니면, 수리할 만한 도구라도.",或者，我需要工具。,DLG_C01_RS_Main1001002_TalkwithStationMaster_018
+DLG_C01_RS_Main1001002_TalkwithStationMaster_019,修理东西，需要体内原质流速保持高频且稳定。,Sửa chữa đòi hỏi Dòng Nguyên Chất trong cơ thể phải lưu chuyển ở tần số cao và ổn định.,そうですね…　この星では何をするにも、安定的かつ強い原質流速が必要になります。,물건을 수리하려면 체내에 있는 아스트로 플로우를 빠르고 안정적으로 유지해야 합니다.,修理東西，需要體內原質流速保持高頻且穩定。,DLG_C01_RS_Main1001002_TalkwithStationMaster_019
+DLG_C01_RS_Main1001002_TalkwithStationMaster_020,我已经进入老年，原质流速逐渐放缓。,"Tôi đã có tuổi rồi, Dòng Nguyên Chất cũng chậm dần đi.","私のような老人は、そこまでの原質流速を持っていません。
+お力になれないでしょう…",전 이미 나이가 들어 아스트로 플로우가 점차 느려지고 있습니다.,我已經進入老年，原質流速逐漸放緩。,DLG_C01_RS_Main1001002_TalkwithStationMaster_020
+DLG_C01_RS_Main1001002_TalkwithStationMaster_021,如果您要找会修地球车的人，去满汐湖的聚落打听一个精通机械的年轻人。,"Nếu cô cần người sửa xe Trái Đất, hãy tới làng Hồ Mãn Tịch hỏi thăm một thanh niên rất giỏi máy móc.","しかし、満汐湖の集落には機械に詳しい青年がいるはずです。
+地球の乗り物でも修理できるかもしれません。",혹시 지구의 차를 수리할 만한 사람을 찾으시는 거라면 풀타이드 호수의 촌락에 가시면 거기에 기계를 다룰 줄 아는 젊은이가 있습니다.,如果您要找會修地球車的人，去滿汐湖的聚落打聽一個精通機械的年輕人。,DLG_C01_RS_Main1001002_TalkwithStationMaster_021
+DLG_C01_RS_Main1001002_TalkwithStationMaster_022,从这里沿着轨道向前。,Cứ đi dọc đường ray từ đây là tới.,ここから、レールに沿ってまっすぐ行った先に満汐湖の集落があります。,이 레일을 따라 앞으로 쭉 가시면 됩니다.,從這裡沿著軌道向前。,DLG_C01_RS_Main1001002_TalkwithStationMaster_022
+DLG_C01_RS_Main1001002_TalkwithStationMaster_023,满汐湖吗，我也正要到那里去。,Hồ Mãn Tịch à? Tôi cũng đang định tới đó đây.,"満汐湖……
+奇遇だね、私もそこに行こうとしてたの。",풀타이드 호수요? 마침 저도 거기에 가려던 참이었어요.,滿汐湖嗎？我也正要到那裡去。,DLG_C01_RS_Main1001002_TalkwithStationMaster_023
+DLG_C01_RS_Main1001002_TalkwithStationMaster_024,本站的列车已经全部停运，从这里去满汐湖，你们可以开走我的沸石号。,"Toàn bộ tàu ở ga này đều đã ngừng chạy. Từ đây tới Hồ Mãn Tịch, hai cô cứ lấy chiếc xe Zeolite của tôi mà đi.","ただ、申し訳ないことに当駅の列車はすべて運休中…
+ですから、私のヴィークル……ゼオライト号を使ってください。",이 역에 있는 열차는 운행이 모두 중지됐습니다. 여기서 풀타이드 호수에 가시려면 저의 제올라이트를 타고 가시면 됩니다.,本站的列車已經全部停運，從這裡去滿汐湖，你們可以開走我的沸石號。,DLG_C01_RS_Main1001002_TalkwithStationMaster_024
+DLG_C01_RS_Main1001002_TalkwithStationMaster_025,一辆足够宽敞的接驳车，能将你们安全送到。,Chiếc xe trung chuyển đó đủ rộng rãi và sẽ đưa hai cô tới nơi an toàn.,私のゼオライト号はあなたがたを目的地まで無事に送ってくれるでしょう。,캠핑카는 충분히 넓으니까 안전하게 여러분을 목적지까지 모실 수 있을 겁니다.,一輛足夠寬敞的接駁車，能將你們安全送到。,DLG_C01_RS_Main1001002_TalkwithStationMaster_025
+DLG_C01_RS_Main1001002_TalkwithStationMaster_026,它的启动器被我放在二楼。,Bộ khởi động tôi để ở trên tầng hai.,問題は……ゼオライト号の起動器がある駅の2階は、今とても危険な状態だということです。,"문제는... 제올라이트의 기동기가 역의 2층에 있는데, 그곳은 지금 매우 위험한 상황이라는 겁니다.",它的啟動器被我放在二樓。,DLG_C01_RS_Main1001002_TalkwithStationMaster_026
+DLG_C01_RS_Main1001002_TalkwithStationMaster_027,不要担心，我们可以搞定。,"Đừng lo, chúng cháu tự lấy được mà.",大丈夫！　私たちで何とかするよ。,"걱정 마세요, 저희가 알아서 할게요.",不要擔心，我們可以搞定。,DLG_C01_RS_Main1001002_TalkwithStationMaster_027
+DLG_C01_RS_Main1001002_TalkwithStationMaster_028,锰留在这里保护站长先生吧，我和调查员小姐过去就好。,"Manganese ở lại đây bảo vệ ông Trưởng ga nhé, mình với Cô điều tra viên lên lấy là được.","マンガンはここでお留守番。
+私と調査員さんの２人で行ってくるから、駅長さんのこと、よろしくね。",망가니즈는 여기 남아서 역장님을 보호해 줘. 우리 둘이 가면 돼.,錳留在這裡保護站長先生吧，我和調查員小姐過去就好。,DLG_C01_RS_Main1001002_TalkwithStationMaster_028
+DLG_C01_RS_Main1001002_Option_001,关于那辆列车…,Về chuyến tàu đó...,あの列車について……,그 열차에 대해서...,關於那輛列車……,
+DLG_C01_RS_Main1001002_Option_002,请问有药吗？,Ông có thuốc không?,薬はある？,혹시 약 있나요?,請問有藥嗎？,
+DLG_C01_RS_Main1001002_Option_003,请问哪里可以修车？,Ở đâu có thể sửa xe?,モーターレイの修理をしたいんだけど……,혹시 어디서 차를 수리할 수 있을까요?,請問哪裡可以修車？,
+CT_C01_RS_Main1001003_AnotherPassenger_001,是另一位乘客。,Là một hành khách khác trên chuyến tàu đó.,駅長さんが言ってた、もうひとりのお客さんかな。,다른 승객도 있네.,是另一位乘客。,CT_C01_RS_Main1001003_AnotherPassenger_001
+CT_C01_RS_Main1001003_Controller_001,这是什么？,Đây là cái gì?,…これは何だ？,이건 뭐지?,這是什麼？,CT_C01_RS_Main1001003_Controller_001
+CT_C01_RS_Main1001003_Controller_002,应该是满汐湖站的控制器，我能感到里面有原质在涌动。,"Chắc là bộ điều khiển của Ga Hồ Mãn Tịch, tôi cảm nhận được Nguyên Chất đang cuộn chảy bên trong.",このなかから原質の流れを感じる……多分、この駅のコントローラじゃないかな。,이건 아마도 풀타이드 호수역의 컨트롤러 같아. 안에서 아스트롬이 요동치는 게 느껴져.,應該是滿汐湖站的控制器，我能感到裡面有原質在湧動。,CT_C01_RS_Main1001003_Controller_002
+CT_C01_RS_Main1001003_Controller_003,嗯……这不是我们应该使用的东西。,Ừm... thứ này ta không nên đụng vào đâu.,私たちにはあまり関係ないものだと思うけど…,음... 우리가 사용할 수 있는 물건이 아닌 거 같아.,嗯……這不是我們應該使用的東西。,CT_C01_RS_Main1001003_Controller_003
+CT_C01_RS_Main1001003_Controller_004,怎么了，你对这个感兴趣吗？,"Sao thế, cô hứng thú với nó à?",どうしたの？　なにか気になる？,왜 그래? 이 물건에 관심 있어?,怎麼了，你對這個感興趣嗎？,CT_C01_RS_Main1001003_Controller_004
+CT_C01_RS_Main1001003_Controller_005,嗯，第一次见到这样的控制器。,"Ừ, lần đầu thấy bộ điều khiển kiểu này.",ああ、こんなコントローラを見るのは初めてで……,"응, 이런 컨트롤러는 처음 봤어.",嗯，第一次見到這樣的控制器。,CT_C01_RS_Main1001003_Controller_005
+CT_C01_RS_Main1001003_Controller_006,走吧，正事要紧。,"Đi thôi, việc chính quan trọng hơn.",ーーすまない、先に進もう。,"가자, 중요한 일이 있잖아.",走吧，正事要緊。,CT_C01_RS_Main1001003_Controller_006
+CT_C01_RS_Main1001003_FindtheKey_001,是这个。,Là cái này.,これが起動器だな。,이거인 거 같은데.,是這個。,CT_C01_RS_Main1001003_FindtheKey_001
+CT_C01_RS_Main1001003_FindtheKey_002,应该没错。走吧，回去找站长先生。,"Chắc đúng rồi đấy. Đi thôi, quay lại gặp ông Trưởng ga.",よし！　駅長さんとマンガンのところへ戻ろっか。,맞는 거 같아. 역장님한테 돌아가자.,應該沒錯。走吧，回去找站長先生。,CT_C01_RS_Main1001003_FindtheKey_002
+DLG_C01_RS_Main1001004_Return_001,对，没错，就是这个启动器。,"Đúng rồi, chính là bộ khởi động này.",ああ、こちらで間違いありません！,"맞습니다, 이게 바로 기동기입니다.",對，沒錯，就是這個啟動器。,DLG_C01_RS_Main1001004_Return_001
+DLG_C01_RS_Main1001004_Return_002,用它可以启动停车场里最大的那辆接驳车。,Dùng nó để khởi động chiếc xe trung chuyển lớn nhất ngoài bãi đỗ.,これを使えば、駐車場にある一番大きなヴィークル、ゼオライト号を起動できます。,이걸 사용하면 주차장에 있는 가장 큰 캠핑카를 작동시킬 수 있습니다.,用它可以啟動停車場裡最大的那輛接駁車。,DLG_C01_RS_Main1001004_Return_002
+DLG_C01_RS_Main1001004_Return_003,坐上车，从这里一直向前，很快就可以看到满汐湖。,"Lên xe rồi cứ chạy thẳng từ đây, chẳng mấy chốc sẽ thấy Hồ Mãn Tịch.",ゼオライト号なら…満汐湖まではあっという間でしょう。,차를 타고 이쪽으로 계속 직진하시면 얼마 안 가 풀타이드 호수가 보일 겁니다.,坐上車，從這裡一直向前，很快就可以看到滿汐湖。,DLG_C01_RS_Main1001004_Return_003
+DLG_C01_RS_Main1001004_Return_004,去吧，我来为你们重启轨道。,"Đi đi, tôi sẽ kích hoạt lại đường ray cho hai cô.",お気をつけて。レールの再起動は私にお任せください。,"어서 가십시오, 제가 다시 레일을 열겠습니다.",去吧，我來為你們重啟軌道。,DLG_C01_RS_Main1001004_Return_004
+CG_C01_RS_Main1001005_FindtheCar_001,这辆车……把它交给我们，真的好吗？,Chiếc xe này... giao cho chúng cháu thật sự ổn chứ ạ?,このヴィークル……本当に使ってもいいの？,이 차... 저희가 타고 가도 정말 괜찮아요?,這輛車……把它交給我們，真的好嗎？,CG_C01_RS_Main1001005_FindtheCar_001
+CG_C01_RS_Main1001005_FindtheCar_002,哈哈……车就是用来开的。,Haha... Xe sinh ra là để chạy mà.,えぇ、もちろんですとも。,허허... 차는 타고 가라고 있는 거 아니겠습니까.,哈哈……車就是用來開的。,CG_C01_RS_Main1001005_FindtheCar_002
+CG_C01_RS_Main1001005_FindtheCar_003,让它跟着你们一起旅行，比留在我这里更好。,Để nó đi chu du cùng hai cô vẫn hơn là nằm phủ bụi ở chỗ tôi.,こいつも、あなた方と一緒のほうが嬉しいでしょう。,여기 있는 것보단 여러분들과 함께 여행하는 것이 더 어울릴 거 같습니다.,讓它跟著你們一起旅行，比留在我這裡更好。,CG_C01_RS_Main1001005_FindtheCar_003
+CG_C01_RS_Main1001005_FindtheCar_004,那您呢？车站既然已经停运，要和我们一起走吗？,"Thế còn ông thì sao? Nhà ga ngừng chạy rồi, ông đi cùng chúng cháu nhé?",駅長さんは？　よければ、いっしょに行こうよ。,역장님은요? 이미 역도 운행이 정지됐는데 저희랑 같이 가시는 게 어떠세요?,那您呢？車站既然已經停運，要和我們一起走嗎？,CG_C01_RS_Main1001005_FindtheCar_004
+CG_C01_RS_Main1001005_FindtheCar_005,自从来到这里后，我从未离开过，现在也不能。,"Từ ngày đến đây tôi chưa từng rời đi, và bây giờ cũng thế.",残念ですが、私はここを離れるわけにはいきません。,저는 이곳에 온 후부터 단 한 번도 떠난 적이 없습니다. 지금도 마찬가지입니다.,自從來到這裡後，我從未離開過，現在也不能。,CG_C01_RS_Main1001005_FindtheCar_005
+CG_C01_RS_Main1001005_FindtheCar_006,我的职责便是帮助乘客，完成每个人的旅程。,"Trách nhiệm của tôi là giúp đỡ hành khách, để mỗi người đều trọn vẹn hành trình của mình.",私の仕事はお客様の旅を支え、ご無事をお祈りすることですから。,승객분들이 여정을 잘 하실 수 있도록 도와드리는 것이 제 역할입니다.,我的職責便是幫助乘客，完成每個人的旅程。,CG_C01_RS_Main1001005_FindtheCar_006
+CG_C01_RS_Main1001005_FindtheCar_007,那就再见了，站长先生。,"Vậy tạm biệt ông nhé, Trưởng ga.",ありがとう、駅長さん。,"알겠어요, 그럼 안녕히 계세요. 역장님.",那就再見了，站長先生。,CG_C01_RS_Main1001005_FindtheCar_007
+CG_C01_RS_Main1001005_FindtheCar_008,谢谢，再见。,"Cảm ơn ông, tạm biệt.",助力、感謝する。,"감사합니다, 안녕히 계세요.",謝謝，再見。,CG_C01_RS_Main1001005_FindtheCar_008
+CG_C01_RS_Main1001005_FindtheCar_009,再见，以及……,"Tạm biệt, và...",お二人とも、いってらっしゃいませ。そして……,안녕히 가십시오. 그리고...,再見，以及……,CG_C01_RS_Main1001005_FindtheCar_009
+CG_C01_RS_Main1001005_FindtheCar_010,欢迎来到阿尔林铎，祝您旅途愉快。,"Chào mừng đến với Allindo, chúc cô thượng lộ bình an.","ようこそ、惑星アリンドへ！
+この旅があなたにとって、最高の思い出となりますようにーー",알린도에 오신 것을 환영합니다. 부디 즐거운 여행 되시길 바랍니다.,歡迎來到阿爾林鐸，祝您旅途愉快。,CG_C01_RS_Main1001005_FindtheCar_010
+CG_C01_RS_Main1001005_SationMasterwithHe_001,您也要走了吗？,Ngài cũng định đi sao?,おや……？　あなたも出発されるのですか。,당신도 떠나시려고 하십니까?,您也要走了嗎？,CG_C01_RS_Main1001005_SationMasterwithHe_001
+CG_C01_RS_Main1001005_SationMasterwithHe_002,我有自己要遵守的诺言。,Tôi có lời hứa của riêng mình phải giữ.,……果たすべき約束があるんでな。,저는 꼭 지켜야 할 약속이 있습니다.,我有自己要遵守的諾言。,CG_C01_RS_Main1001005_SationMasterwithHe_002
+CG_C01_RS_Main1001005_SationMasterwithHe_003,每个人都是一条河流，都有要去的地方。,"Mỗi người đều là một dòng sông, đều có nơi mình phải chảy về.",人は誰しも一本の川。それぞれ流れ行き着く先がある、か……,모든 사람은 한 줄기의 강처럼 저마다 흘러가야 할 곳으로 흘러갈 것입니다.,每個人都是一條河流，都有要去的地方。,CG_C01_RS_Main1001005_SationMasterwithHe_003
+CG_C01_RS_Main1001005_SationMasterwithHe_004,我将守候各位乘客，直至最后一刻。,"Tôi sẽ ở lại chờ đón các hành khách, cho đến giây phút cuối cùng.",……では、お客様もいってらっしゃいませ。,저는 마지막 순간까지 승객 여러분을 지킬 겁니다.,我將守候各位乘客，直至最後一刻。,CG_C01_RS_Main1001005_SationMasterwithHe_004
+CG_C01_RS_Main1001005_StudySleep_001,我们的目的地是满汐湖，那里有一座聚落。,"Điểm đến của chúng ta là Hồ Mãn Tịch, ở đó có một ngôi làng.",私たちの目的地は満汐湖……正確には、そこにある集落だよ。,"우리가 갈 곳은 풀타이드 호수야, 거기에 촌락이 있어.",我們的目的地是滿汐湖，那裡有一座聚落。,CG_C01_RS_Main1001005_StudySleep_001
+CG_C01_RS_Main1001005_StudySleep_002,距离到达还有一段时间，调查员小姐。,"Còn phải đi một lúc nữa mới tới, Cô điều tra viên.",あ、でも到着にはまだ時間がかかるから。,도착하려면 아직 시간이 좀 남았어. 조사원 아가씨.,距離到達還有一段時間，調查員小姐。,CG_C01_RS_Main1001005_StudySleep_002
+CG_C01_RS_Main1001005_StudySleep_003,你可以在那边的床上休息一会。,Cô có thể chợp mắt một lát trên giường đằng kia.,調査員さんはそこのベッドで少し休んでて。,저기 있는 침대에서 잠깐 쉬어도 돼.,你可以在那邊的床上休息一會。,CG_C01_RS_Main1001005_StudySleep_003
+CG_C01_RS_Main1001005_StudySleep_004,那是什么？,Cái gì thế kia?,あれは……？,저건 뭐야?,那是什麼？,CG_C01_RS_Main1001005_StudySleep_004

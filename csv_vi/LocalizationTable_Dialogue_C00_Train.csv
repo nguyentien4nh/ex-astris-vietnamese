@@ -1,0 +1,150 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+CG_C00_TA_Main_EntertheGame_001,您好  本次列车为GT2316号,Xin chào. Đây là chuyến tàu số hiệu GT2316.,この列車はGT2316号――,"승객 여러분, 안녕하십니까? 이 열차는 GT2316호입니다.",您好，本次列車為GT2316號。,CG_C00_TA_Main_EntertheGame_001
+CG_C00_TA_Main_EntertheGame_002,从垂头边境开往满汐湖的直达列车,Chuyến tàu chạy thẳng từ Biên Giới Thùy Đầu đến Hồ Mãn Tịch.,『項垂れの境』発『満汐湖』行きです。,우리 열차는 보우헤드 국경부터 풀타이드 호수까지 가는 열차입니다.,從垂頭邊境開往滿汐湖的直達列車。,CG_C00_TA_Main_EntertheGame_002
+CG_C00_TA_Main_EntertheGame_003,列车中途停靠满汐湖站整修。今日……,Tàu sẽ dừng bảo dưỡng tại Ga Hồ Mãn Tịch. Hôm nay...,"満汐湖駅では車両メンテナンスが行われる予定です。
+繰り返します……",현재 열차 조정으로 풀타이드 호수역에서 잠시 정차될 예정입니다. 오늘...,列車中途停靠滿汐湖站整修。今日……,CG_C00_TA_Main_EntertheGame_003
+CG_C00_TA_Main_EntertheGame_004,"雁,再确认一次任务目标","Yan, xác nhận lại mục tiêu nhiệm vụ lần nữa nào.",雁。任務内容を確認してください。,"옌, 임무를 다시 한번 확인해 봐.",雁，再確認一次任務目標。,CG_C00_TA_Main_EntertheGame_004
+CG_C00_TA_Main_EntertheGame_005,还没睡醒吗,Vẫn chưa tỉnh ngủ à?,意識がはっきりされませんか？,아직도 자는 거야?,還沒睡醒嗎？,CG_C00_TA_Main_EntertheGame_005
+CG_C00_TA_Main_EntertheGame_006,调整中,Đang thích nghi.,……調整中だ。,일어나는 중.,調整中。,CG_C00_TA_Main_EntertheGame_006
+CG_C00_TA_Main_EntertheGame_007,停靠车站距离满汐湖已经不远,Ga dừng sắp tới đã rất gần Hồ Mãn Tịch rồi.,じきに満汐湖へ到着します。,멈춘 역에서 풀타이드 호수까지는 멀지 않아.,停靠車站距離滿汐湖已經不遠。,CG_C00_TA_Main_EntertheGame_007
+CG_C00_TA_Main_EntertheGame_008,你需要先取回你的摩托车  准备下车,Cô cần lấy lại xe mô-tô trước và chuẩn bị xuống tàu.,"まずはあなたの愛車――モーターレイを取りに行きましょう。
+そうそう、降車の準備も忘れずに。",우선 모터레이부터 찾아야 하니까 내릴 준비해.,你需要先取回你的摩托車，準備下車。,CG_C00_TA_Main_EntertheGame_008
+CG_C00_TA_Main_EntertheGame_009,您是地球人，对吧？,"Cô là người Trái Đất, đúng không?",あなたは、地球の方……ですよね？,"안녕하세요, 지구에서 온 분이시죠?",您是地球人，對吧？,EM_Hero01_Happy_01
+CG_C00_TA_Main_EntertheGame_010,……,......,……,...,……,EM_Hero02_Unhappy_01_B
+DLG_C00_TA_Normal_Passengers_001,地之上，云之下，山丘里住着娜杰拉。,"Trên mặt đất, dưới tầng mây, trong đồi có lũ Najara.",地の上、雲の下、山の丘にナジェラが住んでいる〜！,하늘과 땅 사이 언덕에는 나자라가 살고 있죠.,地之上，雲之下，山丘裡住著娜杰拉。,EM_Bnpc_Smile_01
+DLG_C00_TA_Normal_Passengers_002,特赫莱特的翅膀荧光亮，库奇奇奇的脑袋叠高高，伊利斯的钻头咣咣响。,"Cánh Trygonyte lấp lánh sáng, đầu Koúkekeke xếp chồng cao, mũi khoan Iris kêu rầm rĩ.",テヘレットの翼はキ〜ラキラ〜。クキキキの頭はぴょーんぴょんっ。イリスのドリルがグ〜リグリ〜！,"테켈레트의 날개는 반짝반짝, 쿠키키의 머리는 차곡차곡, 이리스의 뿔은 쿵쾅쿵쾅.",特赫萊特的翅膀螢光亮，庫奇奇奇的腦袋疊高高，伊利斯的鑽頭咣咣響。,EM_Gnpc_Interesting_01
+DLG_C00_TA_Normal_Passengers_003,这是一首阿尔林铎的童谣。,Đây là một bài đồng dao của trẻ em Allindo.,それはアリンドの童謡ですね。,이 곡은 알린도 동요잖아.,這是一首阿爾林鐸的童謠。,EM_Drone1_Confirm_01
+DLG_C00_TA_Normal_Passengers_004,是的，小机器人，你也知道！,Đúng rồi! Sao chú rô-bốt nhỏ cũng biết thế!,そうだよ！　ロボットさんも知ってるの？,맞아요. 작은 로봇님도 알고 있네요!,是的，小機器人，你也知道！,EM_Bnpc_Confirm_01_B
+DLG_C00_TA_Normal_Passengers_005,嗯——准确来说，我是智慧的小机器人。,"Khụ—chính xác mà nói, tôi là rô-bốt nhỏ thông minh.",もちろん。私は博識なロボットですから。,네─ 좀 더 정확하게 말하자면 전 인공지능 로봇이죠.,嗯——準確來說，我是智慧的小機器人。,EM_Drone1_Acknowledge_01
+DLG_C00_TA_Normal_Passengers_006,地球来的客人，您的右手非常不一般。,"Vị khách từ Trái Đất ơi, cánh tay phải của cô thật khác thường.",地球から来た客人ね。不思議な右腕を持っているようね。,먼 지구에서 온 손님의 오른손이 예사롭지가 않군요.,地球來的客人，您的右手非常不一般。,EM_Fnpc_Interesting_01
+DLG_C00_TA_Normal_Passengers_007,如果它一直在阿尔林铎，会变成什么样呢？,"Nếu nó cứ ở lại Allindo mãi, không biết sẽ biến thành gì nhỉ?",ずっとアリンドにいたら…この右腕はどうなるのかしら？,만약 오른손이 계속 알린도에 머문다면 나중에 어떻게 변할지 궁금하군요?,如果它一直在阿爾林鐸，會變成什麼樣呢？,
+DLG_C00_TA_Normal_Passengers_008,……,......,……,...,……,EM_Hero02_Smile_01
+DLG_C00_TA_Normal_Passengers_009,又到了满汐湖的风利利疯长的时候。,Lại đến mùa Furinrin ở Hồ Mãn Tịch sinh sôi nảy nở rồi.,満汐湖のフリリンが旬の季節になったわね。,또 풀타이드 호수에 푸린린이 자라는 시기가 찾아왔네요.,又到了滿汐湖的風利利瘋長的時候。,EM_Fnpc_Smile_01
+DLG_C00_TA_Normal_Passengers_010,推荐地球来的客人去尝一下。,Khách từ Trái Đất nhất định nên nếm thử một lần nhé.,地球から来た客人にお勧めだよ。,먼 지구에서 오신 손님께 꼭 맛보시라고 추천해 드리고 싶네요.,推薦地球來的客人去嚐一下。,
+DLG_C00_TA_Normal_Passengers_011,薪格森里是不是不太平？我见到库奇奇奇的脑袋忙着搬家。,Trong Zin-Gerzen đang có chuyện chẳng lành à? Tôi thấy mấy cái đầu Koúkekeke đang hối hả dọn nhà.,最近、ジングゼンの方がなんか物騒みたいだ…俺はクキキキの頭があちこち走り回る光景を見たんだ。,진 거젠 쪽에 무슨 일이 생긴 거 같은데? 방금 쿠키키키 머리가 후다닥 도망치는 걸 봤어.,薪格森裡是不是不太平？我見到庫奇奇奇的腦袋忙著搬家。,EM_Mnpc_Sigh_01
+DLG_C00_TA_Normal_Passengers_012,有大事要发生，就会有这种迹象。,Hễ sắp có chuyện lớn là y như rằng thấy dấu hiệu đó.,きっと、何かとんでもないことが起きる前兆なのかもな。,"무슨 일이 터질 때면, 항상 저런 현상들이 나타나던데.",有大事要發生，就會有這種跡象。,
+CT_C00_TA_Normal_Announcements_001,各位乘客，列车前方遇见不明气流，可能引起晃动。,"Kính thưa quý hành khách, tàu phía trước gặp luồng khí bất thường, có thể gây rung lắc.","お客様にお知らせいたします。
+進行方向に未確認気流の発生を確認しました。
+車内が大きく揺れる恐れがあります。",승객 여러분께 잠시 안내 말씀 드리겠습니다. 우리 열차는 기류 변화로 흔들릴 수 있습니다.,各位乘客，列車前方遇見不明氣流，可能引起晃動。,CT_C00_TA_Normal_Announcements_001
+CT_C00_TA_Normal_Announcements_002,如震感对您造成困扰，请及时与乘务人员联系。,"Nếu cảm thấy khó chịu vì rung chấn, xin kịp thời liên hệ nhân viên trên tàu.",体調の優れないお客様は、係員にお声がけください。,열차의 흔들림으로 도움이 필요하신 분께서는 저희 승무원에게 말씀해 주시기 바랍니다.,如震感對您造成困擾，請及時與車上服務人員聯繫。,CT_C00_TA_Normal_Announcements_002
+DLG_C00_TA_Main_OpenBackpack_001,您好，也是从垂头边境上车的吗？,"Xin chào, cô cũng lên tàu từ Biên Giới Thùy Đầu à?","あの……
+あなたも項垂れの境から乗車されたのですか？","안녕하세요, 혹시 보우헤드 국경에서 타셨나요?",您好，也是從垂頭邊境上車的嗎？,DLG_C00_TA_Main_OpenBackpack_001
+DLG_C00_TA_Main_OpenBackpack_002,抱歉，我看到地球人就忍不住搭话。,"Xin lỗi nhé, cứ thấy người Trái Đất là tôi không kìm được muốn bắt chuyện.","あぁ、すみません。
+地球の方を見かけると、つい話しかけたくなってしまうんです。","죄송해요, 지구인만 보면 입이 근질근질해서 못 참겠어요.",抱歉，我看到地球人就忍不住搭話。,DLG_C00_TA_Main_OpenBackpack_002
+DLG_C00_TA_Main_OpenBackpack_003,过去在日风港，我和一位地球人关系不错呢。,"Trước đây ở Cảng Nhật Phong, tôi từng thân với một người bạn Trái Đất lắm.",日風港にいた頃、地球出身で仲の良い友人がいて。,"예전에 윈드워드 포트에 있었는데, 그때 친했던 지구인 친구가 있었거든요.",過去在日風港，我和一位地球人關係不錯呢。,DLG_C00_TA_Main_OpenBackpack_003
+DLG_C00_TA_Main_OpenBackpack_004,嗯……我是从垂头边境上车的。,Ừm... Tôi lên tàu ở Biên Giới Thùy Đầu.,……ええ、項垂れの境からです。,네... 보우헤드 국경에서 탔어요.,嗯……我是從垂頭邊境上車的。,DLG_C00_TA_Main_OpenBackpack_004
+DLG_C00_TA_Main_OpenBackpack_005,我去垂头边境的山上寻找新的水源。,Tôi vừa lên núi ở Biên Giới Thùy Đầu để tìm nguồn nước mới.,私は項垂れの境の山へ新しい水源地を探しに行っていたんです。,전 보우헤드 국경의 산속에 있는 새로운 수원지를 찾으러 가는 중이랍니다.,我去垂頭邊境的山上尋找新的水源。,DLG_C00_TA_Main_OpenBackpack_005
+DLG_C00_TA_Main_OpenBackpack_006,如果在那边开辟一片新的箱湖……,Nếu mở thêm được một Hồ Hộp mới ở đó thì...,水源地はいくらあっても困ることはありませんから……,그쪽에 새로운 워터박스를 개척할 수만 있다면...,如果在那邊開闢一片新的箱湖……,DLG_C00_TA_Main_OpenBackpack_006
+DLG_C00_TA_Main_OpenBackpack_007,看我带回来一箱菌子，新鲜的食材，是送给同事的礼物。,Xem tôi mang về cả thùng nấm tươi làm quà cho đồng nghiệp này.,"あ、そうだ。これ…
+新鮮でしょう？　同僚へのお土産なんですが。",제가 가져온 버섯들 좀 보세요. 엄청 신선하죠. 동료들에게 나눠 줄 선물이랍니다.,看我帶回來一箱菌子，新鮮的食材，是送給同事的禮物。,DLG_C00_TA_Main_OpenBackpack_007
+DLG_C00_TA_Main_OpenBackpack_008,也给你一个，请收下吧。,"Tặng cô một cây nữa, cứ nhận đi nhé.",よろしければ、おひとつどうぞ。,"여기 하나 드릴 테니, 받으세요.",也給你一個，請收下吧。,DLG_C00_TA_Main_OpenBackpack_008
+DLG_C00_TA_Main_OpenBackpack_009,好，谢谢。,"Được, cảm ơn.",ありがとう。,"네, 감사합니다.",好，謝謝。,DLG_C00_TA_Main_OpenBackpack_009
+DLG_C00_TA_Normal_Passengers_013,哇酷，外星朋友，我是一名商人。,"Chà, ngầu quá, bạn từ ngoài hành tinh! Tôi là thương nhân.",なんと…まさか別の星からやってきたとは…どうも初めまして。俺は商人だ。,"와우, 외계 행성 친구분! 전 상인입니다.",哇酷！外星朋友，我是一名商人。,EM_Mnpc_Happy_01
+DLG_C00_TA_Normal_Passengers_014,虽然现在不方便向您展示商品，但再遇到，你有需要就找我呀。,"Giờ chưa tiện bày hàng cho cô xem, nhưng sau này gặp lại, cần gì cứ tìm tôi nhé.",今はちょっと訳ありで商品を見せることはできないが、今度会ったらまた声をかけてくれよな。,지금은 물건을 보여드리기 힘들 것 같네요. 다음에 다시 필요한 물건이 있으시면 저를 찾아주세요.,雖然現在不方便向您展示商品，但再遇到，你有需要就找我呀。,EM_Mnpc_Confirm_01_B
+DLG_C00_TA_Normal_Passengers_015,这不是你该来的地方，地球人。,"Đây không phải nơi cô nên đến đâu, người Trái Đất.",地球人…ここはお前みたいな奴が来るべきところではない。,"지구인, 이곳은 당신이 올 곳이 아니야.",這不是你該來的地方，地球人。,EM_Mnpc_Angry_01_B
+DLG_C00_TA_Normal_Passengers_016,看看你右手上的莱拉环吧，小姐。,"Nhìn chiếc Vòng Laylah trên cổ tay phải của cô đi, thưa cô.",右腕にライラリングをつけている。,"오른손에 있는 라일라 링을 보세요, 아가씨.",看看你右手上的萊拉環吧，小姐。,EM_Mnpc_Interesting_01
+DLG_C00_TA_Normal_Passengers_017,它让我们看起来是同类，事实上，我们如此不同。,"Nó khiến chúng ta trông như đồng loại, nhưng thực chất ta khác nhau một trời một vực.",同類だと錯覚させようとしているのか？こんなにも違うというのに。,그게 저희와 같은 동족으로 보이게 할 수는 있지만 엄연히 따지면 저희는 다릅니다.,它讓我們看起來是同類，事實上，我們如此不同。,
+DLG_C00_TA_Normal_Passengers_018,多色的光芒是莱拉对星尘的指引，引导着我们流淌的方向。,Ánh sáng muôn màu của Laylah soi đường cho Tinh Trần và dẫn lối dòng chảy của chúng ta.,色とりどりの光はライラがアストリスを導くためのもの、そして私たちの流れを導いてくれます。,라일라의 형형색색의 빛은 아스트리스를 향해 비추고 우리가 흘러가야 할 곳으로 인도하리라.,多色的光芒是萊拉對星塵的指引，引導著我們流淌的方向。,EM_Mnpc_Worship_01_B
+DLG_C00_TA_Normal_Passengers_019,有许多野外的雕塑都是过去留下的。,Rất nhiều bức tượng ngoài hoang dã đều là di tích từ quá khứ để lại.,外にある数多くの彫刻は、過去が遺したもの。,바깥에 있는 조각상들 모두 과거에 남겨진 것들이니.,有許多野外的雕塑都是過去留下的。,
+DLG_C00_TA_Normal_Passengers_020,那代表莱拉的莅临，就像她掉下一片羽毛，却成就一座山丘。,Chúng tượng trưng cho sự giáng lâm của Laylah — Người chỉ đánh rơi một chiếc lông vũ mà hóa thành cả ngọn núi hùng vĩ.,ライラの降臨を意味しているんです。舞い落ちる一本の羽根が、一つの丘になったように……,라일라 님께서 강림하심이라. 그분의 깃털의 한 깃이 떨어져 언덕을 만드신 것처럼.,那代表萊拉的蒞臨，就像她掉下一片羽毛，卻成就一座山丘。,EM_Mnpc_Proud_01
+DLG_C00_TA_Normal_Passengers_021,坐太久了，腰椎有点吃不消哇。,"Ngồi lâu quá, cái lưng chịu không nổi nữa rồi.",ったく…長時間座っているせいで腰が痛いよ,너무 오래 앉아있었더니 허리가 다 쑤시네.,坐太久了，腰椎有點吃不消哇。,
+DLG_C00_TA_Normal_Passengers_022,我不想努力了，姐姐。,"Em không muốn cố gắng nữa đâu, chị ơi.",もう疲れちゃったよ。お姉ちゃん。,"난 더 이상 노력하고 싶지 않아, 언니.",我不想努力了，姐姐。,EM_Fnpc_Sad_01_B
+DLG_C00_TA_Normal_Passengers_023,别闹，打起精神来啊！,"Đừng làm nũng nữa, chấn chỉnh tinh thần lên xem nào!",そんなこと言わないの！ほら、元気出して！,쓸데없는 소리 하지 말고 정신 똑바로 차려!,別鬧，打起精神來啊！,EM_Fnpc_Angry_01
+DLG_C00_TA_Normal_Passengers_024,终于要回家了，莎一个人在家一定很寂寞。,"Cuối cùng cũng sắp về nhà rồi, Sharr ở nhà một mình chắc cô đơn lắm.",やっと家に帰れるわ。あの子を一人にしてしまって…きっと寂しがってるわ。,드디어 집에 돌아가는데 샤가 집에 혼자 있으면 분명 외로울 거야.,終於要回家了，莎一個人在家一定很寂寞。,EM_Fnpc_Confirm_01
+DLG_C00_TA_Normal_Passengers_025,这次回家多陪陪她，总让她和玩偶自言自语也不是个办法。,"Lần này về phải ở bên con bé nhiều hơn, cứ để nó nói chuyện một mình với búp bê mãi không ổn đâu.",今回帰ったらちゃんとそばにいてあげよう。あの子、いつもぬいぐるみに話しかけてて…可哀想に…,이번에는 집에 돌아가면 더 많이 챙겨줘야지. 계속 인형이랑 혼잣말하는 게 좋은 방법은 아니니까.,這次回家多陪陪她，總讓她和玩偶自言自語也不是個辦法。,EM_Mnpc_Confirm_01_B
+Choice_C00_TA_Other_CognitiveTime_001,需要,Cần,お願い,네,需要,
+Choice_C00_TA_Other_CognitiveTime_002,不需要,Không cần,必要ない,아니요,不需要,
+DLG_C00_TA_Other_CognitiveTime_001,哦？是阿尔林铎时仪。,Ồ? Là Thời Nghi của Allindo.,ほう？　アリンド記録儀ですね。,에? 알린도의 크로노리스네.,哦？是阿爾林鐸時儀。,EM_Drone1_Surprise_01
+DLG_C00_TA_Other_CognitiveTime_002,阿尔林铎以第一次记录完整的黄月周期为起点。,Allindo lấy lần đầu tiên ghi nhận trọn vẹn một chu kỳ Hoàng Nguyệt làm mốc khởi đầu.,アリンドでは、初めて記録した完全な黄月（オーロス）周期を記録の起点としています。,알린도는 첫 모든 오로스 주기를 기록할 수 있는 날짜를 기점으로 삼았어.,阿爾林鐸以第一次記錄完整的黃月週期為起點。,
+DLG_C00_TA_Other_CognitiveTime_003,每一个大刻度，表示一个黄月周期，大约为地球的3.54年。,"Mỗi vạch lớn biểu thị một chu kỳ Hoàng Nguyệt, tương đương khoảng 3,54 năm Trái Đất.",この大きな目盛りが、1つの黄月周期を表します。黄月周期というのは地球でいうと、約3.54年にあたります。,각각의 큰 눈금은 오로스 주기를 나타내고 지구로 따지면 대략 3.54년이라는 시간이야.,每一個大刻度，表示一個黃月週期，大約為地球的3.54年。,EM_Drone1_Confirm_01
+DLG_C00_TA_Other_CognitiveTime_004,每一个小刻度，是将黄月周期切割成80等分，相当于地球的月份。,"Mỗi vạch nhỏ chia chu kỳ Hoàng Nguyệt thành 80 phần bằng nhau, tương đương một tháng trên Trái Đất.",小さな目盛りは、黄月周期を80等分したものであり、「月」に相当します。,각각의 작은 눈금은 오로스 주기를 80개로 나눈 눈금이고 지구의 한 달의 시간과 같아.,每一個小刻度，是將黃月週期切割成80等分，相當於地球的月份。,
+DLG_C00_TA_Other_CognitiveTime_005,你看，有刻度的球体，相当于我们的太阳，叫做黄月。,"Nhìn xem, khối cầu có khắc vạch tương đương Mặt Trời của chúng ta, gọi là Hoàng Nguyệt.",それから、これを見てください。目盛りのある球体は黄月（オーロス）と言い、いわゆるここでの「太陽」のことです。,"봐봐, 눈금이 있는 구체는 우리로 따지면 태양이고 오로스라고 불러.",你看，有刻度的球體，相當於我們的太陽，叫做黃月。,
+DLG_C00_TA_Other_CognitiveTime_006,小球体的中间的缝隙是整个时仪的指针，这颗小球也代表阿尔林铎。,Khe hở giữa khối cầu nhỏ là kim chỉ của toàn bộ Thời Nghi; khối cầu nhỏ ấy chính là Allindo.,中央にある隙間は記録儀の針を表しており、この球体はアリンド全体を指しています。,"작은 구체의 중간의 틈은 전체적인 시곗바늘을 나타내고, 작은 구체는 알린도를 나타내지.",小球體中間的縫隙是整個時儀的指針，這顆小球也代表阿爾林鐸。,
+DLG_C00_TA_Other_CognitiveTime_007,当然，你进入阿尔林铎会发现，这里除了都燃和夏塔拉之间的日夜交接。,"Tất nhiên, khi đặt chân lên Allindo, cô sẽ thấy ngoài ranh giới ngày đêm giữa Doran và Shadarra...",もちろん、アリンドに入るとお分かりになることでしょうが、ドランとシャダラに接している、つまり昼夜の境以外に,알린도에 도착하면 자연스레 알게 되겠지만 도란과 샤다라 사이에는 낮과 밤만 있어.,當然，你進入阿爾林鐸會發現，這裡除了都燃和夏塔拉之間的日夜交接。,EM_Drone1_Acknowledge_01
+DLG_C00_TA_Other_CognitiveTime_008,是没什么天气、季节变化的。,...nơi đây hầu như không có biến đổi thời tiết hay mùa màng nào.,天気や季節の変化もほとんどありません。,날씨나 계절의 변화가 딱히 없지.,是沒什麼天氣、季節變化的。,
+DLG_C00_TA_Other_CognitiveTime_009,你需要我为你解读下这辆列车上的时仪吗？,Cô có cần tôi giải thích về chiếc Thời Nghi trên chuyến tàu này không?,この列車の記録儀について説明しましょうか？,열차에 있는 크로노리스에 대해 설명해 줄까?,你需要我為你解讀下這輛列車上的時儀嗎？,
+DLG_C00_TA_Other_CognitiveTime_010,时仪记录了这辆列车的服务年限，大约是五又三分之一大刻。,Thời Nghi này ghi lại niên hạn phục vụ của con tàu: khoảng năm và một phần ba vạch lớn.,記録儀には、この列車が運行開始してからどれぐらい経ったかが記録されています。おおよそ5と3分の1の黄月周期ですね。,크로노리스에는 그 열차의 총 운행 시간이 기록되어 있어. 대략 5와 1/3 큰 눈금이네.,時儀記錄了這輛列車的服務年限，大約是五又三分之一大刻。,EM_Drone1_Confirm_01
+DLG_C00_TA_Other_CognitiveTime_011,大约是地球上二十年，正好与地球人大面积从都燃撤离的时间相符合。,Tương đương khoảng 20 năm Trái Đất — trùng khớp đúng thời điểm người Trái Đất rút khỏi Doran.,地球の時間に換算すると、約20年です。ちょうど地球人が全面的にドランから撤退した時間と一致しています。,"지구상으로 약 20년 전이니까, 지구인들이 대규모로 도란에서 철수한 시간이랑 같네.",大約是地球上二十年，正好與地球人大面積從都燃撤離的時間相符合。,
+DLG_C00_TA_Other_CognitiveTime_012,列车也大约同时投入使用。,Con tàu có lẽ cũng được đưa vào vận hành vào khoảng thời gian đó.,この列車も同時期に運行を開始しました。,이 열차는 아마 그때 같이 사용한 것 같아.,列車也大約同時投入使用。,
+DLG_C00_TA_Other_CognitiveRecords_001,雁，需要复习坐标箱的知识吗？,"Yan, cô có cần ôn lại kiến thức về Hộp Tọa Độ không?",雁、オプスキューラについての説明は必要ですか？,"옌, 옵스큐라의 사용법에 대해 알려줄까?",雁，需要複習座標箱的知識嗎？,
+Choice_C00_TA_Other_CognitiveRecords_001,需要,Cần,お願い,응,需要,
+Choice_C00_TA_Other_CognitiveRecords_002,不需要,Không cần,必要ない,아니,不需要,
+DLG_C00_TA_Other_CognitiveRecords_002,这是阿尔林铎人用来记录信息的仪器，路过的人都可以读取这些信息。,Đây là thiết bị người Allindo dùng để lưu trữ thông tin; bất kỳ ai đi ngang qua đều có thể đọc.,これはアリンド人が情報を記録するために使用するものです。ここを通る人は誰でも読むことができます。,이건 알린도인들이 정보를 기록하는 장치야. 길 가는 사람들도 쉽게 정보를 읽을 수 있지.,這是阿爾林鐸人用來記錄資訊的儀器，路過的人都可以讀取這些資訊。,
+DLG_C00_TA_Other_CognitiveRecords_003,它具备储物的作用，能在里面搜到一些东西。,"Nó cũng có chức năng cất giữ đồ vật, cô có thể tìm thấy vài thứ bên trong.",収納機能もあり、もちろん中のものを取り出すことも可能です。,그건 저장하는 용도로 많이 쓰여서 찾거나 검색할 수 있어.,它具備儲物的作用，能在裡面搜到一些東西。,
+DLG_C00_TA_Other_CognitiveRecords_004,坐标箱本质上模拟了阿尔林铎的凿刻仪式。,"Về bản chất, Hộp Tọa Độ mô phỏng Nghi Thức Khắc Ghi của người Allindo.",オプスキューラは本質的にはアリンドの「銘刻」の儀式を模倣したものです。,옵스큐라는 알린도의 각인 의식을 본 떠 만든 거야.,座標箱本質上模擬了阿爾林鐸的鑿刻儀式。,
+CT_C00_TA_EmergencyBroadcast_001,未知原因巨大波动！未知原因巨大波动！,Chấn động cực lớn chưa rõ nguyên nhân! Chấn động cực lớn chưa rõ nguyên nhân!,"原因不明の大きな揺れが発生しています。
+原因不明の大きな揺れが発生しています。",이상 파동 감지! 이상 파동 감지!,未知原因巨大波動！未知原因巨大波動！,CG_C00_TA_EmergencyBroadcast_001
+CG_C00_TA_EmergencyBroadcast_002,正在急停，正在急停，请大家不要慌张！,"Đang phanh khẩn cấp, đang phanh khẩn cấp, xin mọi người giữ bình tĩnh!","緊急停止、緊急停止ーー
+安全確保のため緊急停止いたしました…",급정차 중입니다. 진정하시고 제 자리를 지켜주시길 바랍니다!,正在急停，正在急停，請大家不要慌張！,CG_C00_TA_EmergencyBroadcast_002
+CT_C00_TA_Main_GuidedRunning_001,到货厢了，雁，再走一段取回你的摩托车。,"Tới toa hàng rồi, Yan. Đi thêm đoạn nữa để lấy xe mô-tô của cô.","目的車両に到着。
+雁、モーターレイを取りに向かってください。","화물칸에 도착했어. 옌, 조금만 더 가면 모터레이를 찾을 수 있어.",到貨廂了，雁，再走一段取回你的摩托車。,CT_C00_TA_Main_GuidedRunning_001
+CT_C00_TA_Main_Emergencies_001,情况不对，快跑，雁！,"Tình hình không ổn rồi, CHẠY MAU, YAN!",雁、嫌な予感がします。急いで脱出しましょう。,"뭔가 이상해, 도망쳐, 옌!",情況不對，快跑，雁！,CT_C00_TA_Main_Emergencies_001
+CG_C00_TA_Main_IntheStorm_001,雁 下车！,"YAN, NHẢY KHỎI TÀU!",飛び降りますよ、雁！,"옌, 내려야 해!",雁，下車！,CG_C00_TA_Main_IntheStorm_001
+CG_C00_TA_Main_IntheStorm_002,[阿尔林铎古语] 远客登临，回环将破……,Cô đã từng chiêm ngưỡng cảnh sắc Allindo chưa?,あなたにも見てほしいな。,알린도의 풍경을 본 적이 있어?,你見過阿爾林鐸的風景嗎？,CG_C00_TA_Main_IntheStorm_002
+CG_C00_TA_Main_IntheStorm_003,什么？,Gì cơ?,え？,응?,什麼？,CG_C00_TA_Main_IntheStorm_003
+CG_C00_TA_Main_IntheStorm_004,[阿尔林铎古语] 古老谶语如是说~,Mong là cô sẽ được thấy chúng.,この星のいろんな姿。,난 네가 봤으면 좋겠어.,我希望你能看見。,CG_C00_TA_Main_IntheStorm_004
+CG_C00_TA_Main_IntheStorm_005,遗留物 不用在意,"Vật tàn dư thôi, đừng bận tâm.",遺留品。気にしないでいいよ。,"남겨진 물건일 뿐이야, 신경 쓰지 마.",遺留物，不用在意。,CG_C00_TA_Main_IntheStorm_005
+CG_C00_TA_Main_IntheStorm_006,谢谢,Cảm ơn.,……ありがとう。,고마워.,謝謝。,CG_C00_TA_Main_IntheStorm_006
+CG_C00_TA_Main_IntheStorm_007,喂！你很强啊！,NÀY! Cô mạnh thật đấy!,ねえ！　あなたって強い…よね！？　ねえってば！,너! 강하구나!,喂！你很強啊！,CG_C00_TA_Main_IntheStorm_007
+CT_C00_TA_Main_BeforeMeettheMonster_001,你需要找到摩托车。,Cô phải tìm lại xe mô-tô đã.,雁、急いでモーターレイを探さなくては…,모터레이를 찾아야 해.,你需要找到摩托車。,CT_C00_TA_Main_BeforeMeettheMonster_001
+CT_C00_TA_Main_BeforeMeettheMonster_002,我们现在在外星。,Chúng ta đang ở hành tinh lạ đấy.,我々は今、別の惑星にいる……,우리는 지금 외계 행성에 있어.,我們現在在外星。,CT_C00_TA_Main_BeforeMeettheMonster_002
+CT_C00_TA_Main_BeforeMeettheMonster_003,你是不准备回去了吗？,Cô không định quay về nữa sao?,戻りたくないのですか？,안 돌아갈 거야?,你是不準備回去了嗎？,CT_C00_TA_Main_BeforeMeettheMonster_003
+CT_C00_TA_Main_BeforeMeettheMonster_004,当然要回去。,Đương nhiên là phải về.,まさか、そんなことはない…,당연히 돌아가야지.,當然要回去。,CT_C00_TA_Main_BeforeMeettheMonster_004
+CT_C00_TA_Main_BattleGuide_001,刚捡回一条命，不要勉强啊。,"Vừa thoát chết trong gang tấc, đừng gắng sức quá.","せっかく危機を脱したばかりだというのに…
+雁、ここは慎重にいきましょう。","겨우 살아남았는데, 너무 무리하지 마.",剛撿回一條命，不要勉強啊。,EM_Drone1_Surprise_01
+CT_C00_TA_Main_BattleGuide_002,没事，这种程度的战斗我还能应付。,"Không sao, cỡ này tôi vẫn xoay xở được.","問題ない。
+これくらい対処できる。","괜찮아, 이 정도 전투쯤이야.",沒事，這種程度的戰鬥我還能應付。,EM_Hero02_Unhappy_01
+CT_C00_TA_Main_BattleGuide_003,好，收束莱拉环原质束，准备迎击。,"Rõ. Tập trung Tia Nguyên Chất trong Vòng Laylah, chuẩn bị giao chiến.",ライラリング原質線を収束します。迎撃用意。,"좋아, 라일라 링 아스트로스펙트를 수집해서 공격을 준비해.",好，收束萊拉環原質束，準備迎擊。,EM_Drone1_Happy_01
+CT_C00_TA_Main_BattleGuide_004,雁，你的伤势，还是赶紧治疗一下吧。,"Yan, vết thương của cô cần xử lý ngay lập tức.",雁。受けた傷を早急に治療してください。,"옌, 다쳤잖아. 어서 치료하는 게 좋겠어.",雁，你的傷勢，還是趕快治療一下吧。,EM_Drone1_Unhappy_01
+CT_C00_TA_Main_BattleGuide_005,收到。,Đã rõ.,ああ。,알았어.,收到。,EM_Hero02_Astonished_01
+CT_C00_TA_Main_BattleGuide_006,快进攻啊，雁！,"Tấn công tiếp đi, Yan!",雁、今です！　迎撃を！,"빨리 공격해, 옌!",快進攻啊，雁！,EM_Drone1_Surprise_01
+CT_C00_TA_Main_BattleGuide_007,等最佳时机，给它一个痛快。,Chờ đúng thời cơ kết liễu nó.,このタイミングを待っていた。,한 방 먹이려고 기회를 엿보는 중이야.,等最佳時機，給它一個痛快。,EM_Hero02_Alert_01_B
+CT_C00_TA_Main_DefenseGuide_001,它要攻过来了，快进入防御姿态！,"Nó sắp tấn công rồi, mau vào thế Phòng thủ!","敵が攻撃してきます。
+さあ、防御態勢をとってください。",곧 공격해올 거야. 방어 상태로 전환해!,它要攻過來了，快進入防禦姿態！,EM_Drone1_Acknowledge_01
+CT_C00_TA_Main_DefenseGuide_002,过早解除防御姿态极其危险，注意观察，注意耐心。,Hạ phòng thủ quá sớm cực kỳ nguy hiểm. Quan sát kỹ và kiên nhẫn.,"防御態勢の解除は慎重に。
+状況を整理して、冷静に判断してください。",성급하게 방어 상태를 해제하면 위험해. 주변을 경계하고 인내심을 가져야 해.,過早解除防禦姿態極其危險，注意觀察，注意耐心。,EM_Drone1_Unhappy_01
+CT_C00_TA_Main_TipsforDanger_001,危险等级过高，不是你能处理过来的。,"Mức độ nguy hiểm quá cao, một mình cô không xử lý nổi đâu.",危険な状態です。雁、あなた一人では対処できません。,"위험 등급이 너무 높아, 네가 처리하기엔 힘들겠어.",危險等級過高，不是你能處理過來的。,EM_Drone1_Unhappy_01
+CG_C00_TA_Main_JointheTeam_001,需要帮手吗？,Cần giúp một tay không?,助けに来たよ！,도움이 필요해?,需要幫手嗎？,CG_C00_TA_Main_JointheTeam_001
+CG_C00_TA_Main_JointheTeam_002,多管闲事。,Lo chuyện bao đồng.,危険だ。下がれ。,남 걱정하시네.,多管閒事。,CG_C00_TA_Main_JointheTeam_002
+CG_C00_TA_Main_JointheTeam_003,这是我的优点呢，感谢夸奖。,"Đó là ưu điểm của tôi đấy, cảm ơn đã khen nhé!",大丈夫！　こう見えても強いんだから！,"그게 내 장점인데, 칭찬으로 들을게.",這是我的優點呢，感謝誇獎。,CG_C00_TA_Main_JointheTeam_003
+CT_C00_TA_Main_ComboGuide_001,一对二太勉强了，我来帮忙！,"Một chọi hai quá sức lắm, để tôi giúp!","２体を相手に、ひとりじゃ危険だよ。
+ここは助け合わなきゃ！",혼자서 둘을 상대하기엔 무리야. 내가 도와줄게!,一對二太勉強了，我來幫忙！,EM_Hero01_Praise_01
+CT_C00_TA_Main_ComboGuide_002,要上了。,Lên thôi.,……わかった。いくぞ。,가자.,要上了。,EM_Hero02_Alert_01_B
+CT_C00_TA_Main_ComboGuide_003,切记，计划好你的一招一式，不要浪费出手的机会。,"Nhớ tính toán từng chiêu thức, đừng lãng phí lượt ra tay.","一手ずつよく考えて行動しないとね。
+チャンスを無駄にしないためにも！",이것만은 꼭 기억해. 행동들 하나하나 잘 계획해서 공격의 기회를 놓치면 안 돼.,切記，計劃好你的一招一式，不要浪費出手的機會。,CT_C00_TA_Main_ComboGuide_003
+CT_C00_TA_Main_ComboGuide_004,当心！敌人要攻过来了！,Cẩn thận! Địch sắp đánh tới rồi!,敵がくる！　気をつけて！,조심해! 적이 공격해 올 거야!,小心！敵人要攻過來了！,EM_Hero01_Confirm_01
+CT_C00_TA_Main_RelieveGuide_001,厉害啊。,Khá lắm.,素晴らしい防御です。,대단해.,厲害啊。,EM_Drone1_Happy_01
+CT_C00_TA_Main_RelieveGuide_002,哇，你闪得不错！,"Oa, cô né đẹp thật đấy!",さすが！　うまくやりすごせたね！,"와, 잘 피하는데!",哇，你閃得不錯！,EM_Hero01_Interesting_01
+CT_C00_TA_Main_RelieveGuide_003,马马虎虎。,Cũng tạm thôi.,…当たり前だ。,그냥 대충 한 건데.,馬馬虎虎。,EM_Hero02_Unhappy_01
+CT_C00_TA_Main_RelieveGuide_004,不要脱离防御状态。注意，幽魂进攻瞬间——,Đừng thoát trạng thái Phòng thủ. Chú ý ngay khoảnh khắc u hồn vung đòn—,"防御したまま相手をよく見て！
+相手が攻撃してくるタイミングに合わせて…","방어 상태를 해제하면 안 돼. 잘 봐, 유령이 공격하는 순간─",不要脫離防禦狀態。注意，幽魂進攻瞬間——,EM_Hero01_Praise_01
+CT_C00_TA_Main_RelieveGuide_005,出击！用一次精确“回光”，来瓦解敌方的攻击。,NGAY LÚC NÀY! Đỡ Đòn chuẩn xác để hóa giải đòn địch.,今だよ！　ブロックして攻撃を無効化するの！,"지금이야! 정확하게 ""막기""로 적의 공격을 무너뜨릴 수 있어.",出擊：用一次精確「招架」，來瓦解敵方的攻擊。,EM_Hero01_Praise_01_B
+CT_C00_TA_Main_RelieveGuide_006,懂了。,Hiểu rồi.,なるほど……承知した。,이해했어.,懂了。,EM_Hero02_Confirm_01
+CT_C00_TA_Main_RewardGuide_001,敌人陷入虚弱了，快进攻！不要停！,"Địch suy yếu rồi, tấn công ngay! Đừng dừng lại!","相手が弱ってきてる！
+今が攻撃のチャンスだよ！",적이 허약에 빠졌어. 어서 공격해! 멈추지 마!,敵人陷入虛弱了，快進攻！不要停！,EM_Hero01_Praise_01_B
+CT_C00_TA_Main_RewardGuide_002,敌人虚弱了！进攻！一举击溃对方！,Địch yếu rồi! Tấn công! Hạ gục chúng một lượt luôn!,今がチャンス！　一気にいくよ！,적이 허약 상태야! 공격! 적을 한방에 날려버려!,敵人虛弱了！進攻！一舉擊潰對方！,EM_Hero01_Confirm_01
+CG_C00_TA_Main_EscapefromtheStorm_001,太多了……,Đông quá...,数が多すぎるよ～！,너무 많은데...,太多了……,CG_C00_TA_Main_EscapefromtheStorm_001
+CG_C00_TA_Main_EscapefromtheStorm_002,上车！,Lên xe!,乗れ！,빨리 타!,上車！,CG_C00_TA_Main_EscapefromtheStorm_002
+BK_C00_TA_Main_ProactiveWarfare_001,我们可以主动发起战斗，抢占先机更易于取得胜利！,"Ta có thể chủ động khai chiến, giành thế tiên phong sẽ dễ thắng hơn!","よーし、攻撃開始！
+先手を取って一気に蹴散らすよ！",우리가 선공을 해서 기선제압을 하면 더욱 손쉽게 이길 수 있어!,我們可以主動發起戰鬥，搶佔先機更易於取得勝利！,EM_Hero02_Confirm_01
+BK_C00_TA_Main_ProactiveWarfare_002,唔，硬抗似乎不能完全抵消伤害呢...,"Ưm, đỡ chay hình như không triệt tiêu hết sát thương được...",防御しても、ちょっとはダメージを受けちゃうけど……,"음, 단순히 막는다고 해서 모든 피해를 막아내는 건 아닌 것 같네...",唔，硬扛似乎不能完全抵消傷害呢……,EM_Hero01_Detest_01
+BK_C00_TA_Main_ProactiveWarfare_003,试试看在敌人攻击击中的瞬间，精准反击吧！,Thử phản công chuẩn xác ngay khoảnh khắc đòn địch sắp trúng xem sao!,相手の攻撃に合わせて、反撃するよ！,적의 공격이 명중하는 순간에 정확히 반격해 봐!,試試看在敵人攻擊擊中的瞬間，精準反擊吧！,EM_Hero01_Praise_01_B
+BK_C00_TA_Main_ProactiveWarfare_004,嘿嘿，我厉害吧！,"Hì hì, tôi giỏi đúng không?",えへへ、やったね…！,"헤헤, 나 좀 잘하는 거 같아!",嘿嘿，我厲害吧！,EM_Hero01_Chuckle_01_B
+BK_C00_TA_Main_ProactiveWarfare_005,很好，精确的反击让我们免受伤害。,Tốt lắm. Đỡ Đòn đúng nhịp sẽ triệt tiêu toàn bộ sát thương.,よくできましたね。うまく反撃すればダメージを防ぐことができます。,아주 훌륭해요. 정확하게 반격을 하면 피해를 입지 않아요.,很好，精確的反擊讓我們免受傷害。,EM_Drone1_Happy_01
+BK_C00_TA_Main_ProactiveWarfare_006,敌人分析完毕，可以随时查看情报。,"Đã phân tích xong kẻ địch, cô có thể xem thông tin bất cứ lúc nào.",敵に対する分析が完了しました。いつでも情報を確認できます。,적 분석 완료. 정보를 수시로 확인할 수 있습니다.,敵人分析完畢，可以隨時查看情報。,EM_Drone1_Confirm_01
+BK_C00_TA_Main_ProactiveWarfare_007,熵核充能完毕，可以进行辅助打击。,"Lõi Entropy đã nạp đầy, có thể tung đòn chi viện.",エントロピースが満タンになりました。いつでも攻撃できます。,엔트로피스 충전 완료. 보조 공격을 할 수 있습니다.,熵核充能完畢，可以進行輔助打擊。,EM_Drone1_Confirm_01
+BK_C00_TA_Main_ComboGuide_001,好机会！,Cơ hội tốt!,今だ！,지금이야!,好機會！,EM_Hero02_Alert_01_B
+BK_C00_TA_Main_ComboGuide_002,漂亮！竟然能衔接上我的攻击！,Đẹp mắt quá! Cô nối chiêu ngay sau đòn của tôi luôn!,"すごい！
+私たち、相性バッチリだね！",훌륭해! 내 공격과 연계할 수 있다니!,漂亮！竟然能銜接上我的攻擊！,EM_Hero01_Interesting_01
+BK_C00_TA_Main_ComboGuide_003,嗯，由你先攻削弱敌人，我来伺机追击。,"Ừ, cô đánh mở màn làm suy yếu địch, tôi canh thời cơ truy kích.",先に攻撃して相手を弱らせて！　隙を見て追撃するから！,"응, 네가 우선 적을 허약하게 만들면 내가 추격을 할 거야.",嗯，由你先攻削弱敵人，我來伺機追擊。,EM_Hero02_BitterSmile_01
+BK_C00_TA_Main_ComboGuide_004,敌人被击倒了！好机会！,Địch bị Đánh Ngã rồi! Cơ hội đây!,よし、こちらは対処完了…,적이 쓰러졌어! 지금이야!,敵人被擊倒了！好機會！,EM_Hero02_Alert_01_B
+BK_C00_TA_Main_ComboGuide_005,这次由我来追击！,Lần này để tôi truy kích!,こっちは私に任せて！,이번에는 내가 추격할게!,這次由我來追擊！,EM_Hero01_Praise_01_B
+CT_C00_TA_Main_SportsFootage_001,雁，现在需要去拿回你的摩托车，先找到通向货舱的门。,"Yan, giờ phải đi lấy lại xe mô-tô của cô. Trước tiên tìm cánh cửa dẫn sang toa hàng.","雁、モーターレイの確保が最優先ですからね。
+まずは貨物室に行かなくては。","옌, 이제 너의 모터레이를 찾으러 갈 거야, 먼저 화물칸으로 통하는 문을 찾아야 해.",雁，現在需要去拿回你的摩托車，先找到通向貨艙的門。,CT_C00_TA_Main_SportsFootage_001
+BK_C00_TA_Main_changeofGuard_001,换我来抗它的进攻！,Đổi sang tôi! Để tôi hứng đòn của nó!,今度は私が防ぐよ！,내가 대신 공격을 막을게!,換我來扛它的進攻！,EM_Hero01_Praise_01_B
+BK_C00_TA_Main_AmonsterMmerges_001,有东西冒出来挡住了去路。,Có thứ gì đó nhảy ra chắn đường rồi.,目の前に敵の大きな反応です！,무언가 나타나서 길을 막았어.,有東西冒出來擋住了去路。,BK_C00_TA_Main_AmonsterMmerges_001
+BK_C00_TA_Main_AmonsterMmerges_002,闯过去！,Xông qua thôi!,…突破する。,돌파해!,闖過去！,BK_C00_TA_Main_AmonsterMmerges_002
+CT_C00_TA_Main_FindaMotorbike_001,摩托车在那里！,Xe mô-tô ở đằng kia!,あれは…モーターレイがありましたよ！,모터레이가 저기 있다!,摩托車在那裡！,CT_C00_TA_Main_FindaMotorbike_001
+CT_C00_TA_Main_FindaMotorbike_003,走，把它取回来。,Đi lấy lại nó thôi.,確保に向かう。,어서 가서 가져오자.,走，把它取回來。,CT_C00_TA_Main_FindaMotorbike_003
+BK_C00_TA_Main_KeepFighting_001,没完没了……,Chẳng thấy hồi kết...,キリがないな……,끝이 없네...,沒完沒了……,BK_C00_TA_Main_KeepFighting_001
+BK_C00_TA_Main_KeepFighting_002,闪开！,Né ra!,道を開けろ…！,비켜!,閃開！,BK_C00_TA_Main_KeepFighting_002

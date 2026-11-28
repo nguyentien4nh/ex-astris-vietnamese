@@ -1,0 +1,7 @@
+*.apk
+*.xapk
+*.ab
+_tmp_*
+__pycache__/
+*.pyc
+*.bak

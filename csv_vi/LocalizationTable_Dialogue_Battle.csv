@@ -1,0 +1,256 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+BK_All_Common_V3_Ult_001,光华流转，沉浸在莱拉的辉煌中吧！,"Ánh sáng luân chuyển, hãy chìm trong vinh quang của Laylah!",レット・ザ・ライト・フロウ、ライラの輝きに溺れよ！,"라이트 회전, 라일라의 영광의 빛에 빠져라!",光華流轉，沉浸在萊拉的輝煌中吧！,BK_All_Common_V3_Ult_001
+BK_All_Common_V3_Ult_002,光华淬灭，淹没在莱拉的洪流中吧！,"Ánh sáng tắt lịm, hãy chìm trong cơn lũ của Laylah!",クエンチ・ザ・ライト、ライラの奔流に飲み込まれよ！,"라이트 퀀칭, 라일라의 홍수에 잠겨라!",光華淬滅，淹沒在萊拉的洪流中吧！,BK_All_Common_V3_Ult_002
+BK_All_Common_Yan_Ult_001,排除开始。,Bắt đầu thanh trừ.,排除開始,배제 시작.,排除開始。,BK_All_Common_Yan_Ult_001
+BK_All_Common_Yan_Ult_002,目标歼灭。,Mục tiêu đã bị diệt.,殲滅完了,대상 섬멸.,目標殲滅。,BK_All_Common_Yan_Ult_002
+BK_All_Common_O2_Ult_001,奏响风间乐章。,Tấu lên khúc nhạc giữa làn gió.,風の音色を奏でましょう,바람의 악장을 연주해 드리죠.,奏響風間樂章。,BK_All_Common_O2_Ult_001
+BK_All_Common_O2_Ult_002,跃动潮涌巨浪。,Hãy để cơn sóng lớn cuộn trào.,舞い踊りなさい、狂乱の波よ,거센 파도를 일으켜드리죠.,躍動潮湧巨浪。,BK_All_Common_O2_Ult_002
+BK_All_Common_Dete_Ult_001,黑色的烈焰，耸立山峦燃尽。,"Ngọn lửa đen, thiêu rụi núi non trùng điệp.",黒き炎よ、連山を燃やし尽くせ,검은 불꽃이 솟구쳐 모든 산을 태우리라.,黑色的烈焰，聳立山巒燃盡。,BK_All_Common_Dete_Ult_001
+BK_All_Common_Dete_Ult_002,黑色的怒火，倒转巅峰踏平。,"Cơn thịnh nộ đen, san phẳng đỉnh cao ngạo nghễ.",黒き怒りよ、頂の地を薙ぎ倒せ,검은 분노가 모든 것을 삼키리라.,黑色的怒火，倒轉巔峰踏平。,BK_All_Common_Dete_Ult_002
+BK_All_Common_V3_Skill_001,就是现在！,Ngay lúc này!,今だよ！,지금이야!,就是現在！,BK_All_Common_V3_Skill_001
+BK_All_Common_Yan_Skill_001,注意回避。,Chú ý né tránh.,回避を怠るな,회피에 주의해.,注意迴避。,BK_All_Common_Yan_Skill_001
+BK_All_Common_O2_Skill_001,抓住律动。,Nắm bắt nhịp điệu.,リズムをしっかり見極めますよ,리듬을 읽어보죠.,抓住律動。,BK_All_Common_O2_Skill_001
+BK_All_Common_Dete_Skill_001,放马过来！,Nhào vô đây!,かかってこい！,덤벼라!,放馬過來！,BK_All_Common_Dete_Skill_001
+BK_All_Common_V3_Dead_001,不能倒在这里……,Không thể gục ngã ở đây...,私にはまだやるべきことが……,여기서 무너질 순 없어...,不能倒在這裡……,BK_All_Common_V3_Dead_001
+BK_All_Common_V3_Dead_002,靠各位了……,Trông cậy vào mọi người...,後は任せるね……,뒷일을 부탁해...,靠各位了……,BK_All_Common_V3_Dead_002
+BK_All_Common_Yan_Dead_001,任务失败……,Nhiệm vụ thất bại...,任務失敗……,임무 실패...,任務失敗……,BK_All_Common_Yan_Dead_001
+BK_All_Common_Yan_Dead_002,请求支援……,Yêu cầu chi viện...,増援を要請する……,지원 요청...,請求支援……,BK_All_Common_Yan_Dead_002
+BK_All_Common_O2_Dead_001,抱歉……我先离开……,Xin lỗi... tôi đành lui trước...,皆さん…申し訳ありません……,죄송해요... 먼저 떠나서...,抱歉……我先離開……,BK_All_Common_O2_Dead_001
+BK_All_Common_O2_Dead_002,不能停在这里……,Không thể dừng lại ở đây...,こんな所で立ち止まるわけには……,여기서 멈출 순 없어요...,不能停在這裡……,BK_All_Common_O2_Dead_002
+BK_All_Common_Mn_Dead_001,咕哩咕……,Gù-ri-gù...,グ…リィ……,구리구...,咕哩咕……,BK_All_Common_Mn_Dead_001
+BK_All_Common_Dete_Dead_001,是我没守护好……,Là tôi chưa bảo vệ tốt...,俺としたことが……,결국 지켜내지 못했어...,是我沒守護好……,BK_All_Common_Dete_Dead_001
+BK_All_Common_Dete_Dead_002,不能在这里倒下……,Không thể ngã xuống nơi này...,ここで倒れるわけには……,여기서 쓰러질 순 없어...,不能在這裡倒下……,BK_All_Common_Dete_Dead_002
+BK_All_Common_V3_Award_001,就是现在！,Ngay lúc này!,今だよ！,지금이야!,就是現在！,BK_All_Common_V3_Award_001
+BK_All_Common_V3_Award_002,好极啦，好极啦，好极啦！,"Tuyệt quá, tuyệt quá, TUYỆT QUÁ!",やったね！,"좋았어, 좋았어, 좋았어!",好極啦！好極啦！好極啦！,BK_All_Common_V3_Award_002
+BK_All_Common_Yan_Award_001,进入最佳打击状态。,Vào tư thế tấn công tối ưu.,今だ！　攻撃態勢！,최적의 공격 상태야.,進入最佳打擊狀態。,BK_All_Common_Yan_Award_001
+BK_All_Common_Yan_Award_002,对准缺口发起猛攻。,"Nhắm sơ hở, tổng công!",隙を狙え！,빈틈을 노린 강력한 공격이야.,對準缺口發起猛攻。,BK_All_Common_Yan_Award_002
+BK_All_Common_O2_Award_001,精确位置找准。,Đã xác định điểm đánh chuẩn xác.,目標確認、行きますよ！,정확한 위치를 찾았어요.,精確位置找準。,BK_All_Common_O2_Award_001
+BK_All_Common_O2_Award_002,瞬间打击达成。,Đã hoàn thành đòn đánh chớp nhoáng.,攻撃のチャンスです,빠른 공격이 성공했어요.,瞬間打擊達成。,BK_All_Common_O2_Award_002
+BK_All_Common_Mn_Award_001,咕哩咕！,GÙ-RI-GÙ!,グリーグリー！,구리구!,咕哩咕！,BK_All_Common_Mn_Award_001
+BK_All_Common_Dete_Award_001,抓住时机！,Nắm lấy thời cơ!,タイミングを見極める！,기회를 놓치면 안 됩니다!,抓住時機！,BK_All_Common_Dete_Award_001
+BK_All_Common_Dete_Award_002,不能错过一瞬！,Không được bỏ lỡ khoảnh khắc này!,攻撃のチャンスを見逃すな！,한순간도 놓쳐선 안 됩니다.,不能錯過一瞬！,BK_All_Common_Dete_Award_002
+BK_All_Common_V3_HP_001,还可以忍耐。,Vẫn còn chịu được.,まだ耐えられる,아직까지 참을만해.,還可以忍耐。,BK_All_Common_V3_HP_001
+BK_All_Common_V3_HP_002,还可以坚持。,Vẫn còn gắng gượng được.,まだ戦える,아직까지 견딜만해.,還可以堅持。,BK_All_Common_V3_HP_002
+BK_All_Common_Yan_HP_001,状态稳定。,Trạng thái ổn định.,身体機能安定,상태 안정.,狀態穩定。,BK_All_Common_Yan_HP_001
+BK_All_Common_Yan_HP_002,状态恢复。,Đã hồi phục trạng thái.,身体機能回復,상태 회복.,狀態恢復。,BK_All_Common_Yan_HP_002
+BK_All_Common_O2_HP_001,药剂确认服用，生命能量达成恢复。,"Xác nhận đã dùng dược phẩm, năng lượng sinh mệnh đã phục hồi.",薬剤の服用を確認。生命エネルギー回復しました,"약품 사용, 회복이 완료됐어요.",藥劑確認服用，生命能量達成恢復。,BK_All_Common_O2_HP_001
+BK_All_Common_O2_HP_002,我还能再撑一段时间。,Tôi vẫn còn trụ được.,私はまだ戦えます,전 아직 버틸 수 있어요.,我還能再撐一段時間。,BK_All_Common_O2_HP_002
+BK_All_Common_Mn_HP_001,咕哩咕。,Gù-ri-gù.,グリッグリ～！,구리구.,咕哩咕。,BK_All_Common_Mn_HP_001
+BK_All_Common_Dete_HP_001,舵手无所谓消耗生命！,Lái tàu chẳng ngại tiêu hao sinh mệnh!,こんな傷、舵取りにとって安いもんだぜ！,조타수는 목숨 따윈 아깝지 않습니다.,舵手無所謂消耗生命！,BK_All_Common_Dete_HP_001
+BK_All_Common_Dete_HP_002,挺住！,Cố trụ vững lên!,歯を食いしばれ！,버텨야 해!,挺住！,BK_All_Common_Dete_HP_002
+BK_C01_Common_V3_StartBattle_001,随时进入状态。,Lúc nào cũng sẵn sàng.,準備完了,언제든 준비되어 있다고.,隨時進入狀態。,BK_C01_Common_V3_StartBattle_001
+BK_C01_Common_V3_StartBattle_002,开始战斗！是这样吗？,Bắt đầu chiến đấu! Nói thế này đúng không?,戦闘開始！　で合ってるかな？,전투 시작! 이렇게?,開始戰鬥！是這樣嗎？,BK_C01_Common_V3_StartBattle_002
+BK_C02_Common_V3_StartBattle_001,随时进入状态。,Lúc nào cũng sẵn sàng.,いつでも戦える,언제든 준비되어 있다고.,隨時進入狀態。,BK_C02_Common_V3_StartBattle_001
+BK_C02_Common_V3_StartBattle_002,潮水涌来，只能踏浪前往。,"Thủy triều dâng rồi, chỉ còn cách đạp sóng tiến lên.",波が押し寄せてきたら、それを越えるまでだよ,바닷물이 들어오면 파도를 타고 나아갈 수밖에.,潮水湧來，只能踏浪前往。,BK_C02_Common_V3_StartBattle_002
+BK_C03_Common_V3_StartBattle_001,早点结束这些。,Kết thúc chuyện này sớm thôi.,早く終わらせよう,빨리 끝내버리자.,早點結束這些。,BK_C03_Common_V3_StartBattle_001
+BK_C03_Common_V3_StartBattle_002,我听见你们的叹息。,Tôi nghe thấy tiếng thở dài của các người.,かかってこい,너희들의 한숨 소리를 들었어.,我聽見你們的嘆息。,BK_C03_Common_V3_StartBattle_002
+BK_C01_Common_Yan_StartBattle_001,麻烦，即刻清除。,Phiền phức. Dọn sạch ngay.,邪魔者は排除すべき,"귀찮게 하네, 바로 처리해 줄게.",麻煩，即刻清除。,BK_C01_Common_Yan_StartBattle_001
+BK_C01_Common_Yan_StartBattle_002,进攻是最好的防御。,Tấn công là cách phòng thủ tốt nhất.,攻撃こそ最大の防御,공격이 최고의 방어지.,進攻是最好的防禦。,BK_C01_Common_Yan_StartBattle_002
+BK_C02_Common_Yan_StartBattle_001,别犹豫，动手。,"Đừng chần chừ, ra tay đi.",迷うな、やれ！,"망설이지 마, 움직여.",別猶豫，動手。,BK_C02_Common_Yan_StartBattle_001
+BK_C02_Common_Yan_StartBattle_002,速战速决。,Đánh nhanh thắng nhanh.,速戦即決で行こう,속전속결.,速戰速決。,BK_C02_Common_Yan_StartBattle_002
+BK_C03_Common_Yan_StartBattle_001,我不会对挡路的东西心软。,Tôi không nương tay với kẻ ngáng đường đâu.,私の前に立ちはだかるなら容赦はしない,내 앞길을 가로막는 놈에겐 자비는 없어.,我不會對擋路的東西心軟。,BK_C03_Common_Yan_StartBattle_001
+BK_All_Common_Roy_StartBattle_001,摄像机准备就绪。,Máy quay đã sẵn sàng.,カメラ、準備完了,카메라 준비 완료.,攝影機準備就緒。,BK_All_Common_Roy_StartBattle_001
+BK_All_Common_Roy_StartBattle_002,状态调整至最佳。,Trạng thái đã điều chỉnh về mức tối ưu.,最善の状態に調整しました,컨디션 최상 조절 완료.,狀態調整至最佳。,BK_All_Common_Roy_StartBattle_002
+BK_All_Common_Roy_StartBattle_003,与您同行是我的荣幸。,Đồng hành cùng cô là vinh hạnh của tôi.,あなたと同行できて、光栄です,당신과 함께 할 수 있어서 영광이에요.,與您同行是我的榮幸。,BK_All_Common_Roy_StartBattle_003
+BK_All_Common_Mn_StartBattle_001,咕哩咕！,GÙ-RI-GÙ!,グリグ～！,구리구!,咕哩咕！,BK_All_Common_Mn_StartBattle_001
+BK_C02_Common_O2_StartBattle_001,别莽撞，注意区分不同敌人的作战风格。,"Đừng vội vàng, hãy quan sát lối đánh của từng kẻ địch.",焦らず、敵の戦闘スタイルを分析しましょう,경솔하게 굴지 말고 주의 깊게 적들의 전투 방식을 파악하세요.,別莽撞，注意區分不同敵人的作戰風格。,BK_C02_Common_O2_StartBattle_001
+BK_C02_Common_O2_StartBattle_002,别冲动，注意配合。,"Đừng nóng vội, chú ý phối hợp.",仲間との連携を意識しつつ、慎重にいきましょう,흥분하지 말고 협동하세요.,別衝動，注意配合。,BK_C02_Common_O2_StartBattle_002
+BK_C03_Common_O2_StartBattle_001,让它们安静下来。,Hãy để chúng yên nghỉ.,黙ってもらいます,그들을 평온하게 해주세요.,讓它們安靜下來。,BK_C03_Common_O2_StartBattle_001
+BK_C02_Common_Dete_StartBattle_001,来吧，来吧，来吧。,"Nào, nhào vô hết đây!",どんとこい！,덤벼라 덤벼.,來吧，來吧，來吧。,BK_C02_Common_Dete_StartBattle_001
+BK_C02_Common_Dete_StartBattle_002,没有舵手会畏惧航海！,Không người lái tàu nào sợ hải trình cả!,出航に怯える舵取りはいねぇ！,항해를 두려워하는 조타수는 없습니다!,沒有舵手會畏懼航海！,BK_C02_Common_Dete_StartBattle_002
+BK_C03_Common_Dete_StartBattle_001,没有夏塔拉人会退缩。,Không người Shadarra nào chịu lùi bước.,シャダラ人は怯まねぇ,샤다라인은 결코 물러서지 않습니다.,沒有夏塔拉人會退縮。,BK_C03_Common_Dete_StartBattle_001
+BK_C01_Common_V3andYan_StartBattle_001,雁，你准备好了吗？,"Yan, cậu sẵn sàng chưa?",雁、準備はいい？,"옌, 준비됐어?",雁，你準備好了嗎？,BK_C01_Common_V3andYan_StartBattle_001
+BK_C01_Common_V3andYan_StartBattle_002,嗯。,Ừ.,ああ,응.,嗯。,BK_C01_Common_V3andYan_StartBattle_002
+BK_C02_Common_V3andYan_StartBattle_001,雁，你准备好了没？,"Yan, cậu sẵn sàng chưa đấy?",雁、準備はできた？,"옌, 준비 다 끝났어?",雁，你準備好了沒？,BK_C02_Common_V3andYan_StartBattle_001
+BK_C02_Common_V3andYan_StartBattle_002,……,......,……,...,……,BK_C02_Common_V3andYan_StartBattle_002
+BK_C03_Common_YanandV3_StartBattle_001,嗨，打起精神来。,"Này, vực dậy tinh thần đi.",気を引き締めろ,"야, 정신 차려.",嗨，打起精神來。,BK_C03_Common_YanandV3_StartBattle_001
+BK_C03_Common_YanandV3_StartBattle_002,好。,Ừ.,わかった！,그래.,好。,BK_C03_Common_YanandV3_StartBattle_002
+BK_C01_Common_V3andMn_StartBattle_001,加油，加油，加油——,"Cố lên nào, Manganese—",マンガンあなたの番よ！,"화이팅, 화이팅, 화이팅!",加油，加油，加油——,BK_C01_Common_V3andMn_StartBattle_001
+BK_C01_Common_V3andMn_StartBattle_002,咕哩咕——咕哩咕——咕哩咕——,Gù-ri-gù—gù-ri-gù—GÙ-RI-GÙ!,グリ～グ！　グリ～グ！　グリ～グ！,구리구~ 구리구~ 구리구~,咕哩咕——咕哩咕——咕哩咕——,BK_C01_Common_V3andMn_StartBattle_002
+BK_C02_Common_V3andMn_StartBattle_001,加油，锰！,"Cố lên, Manganese!",マンガン、頑張れ！,"화이팅, 망가니즈!",加油，錳！,BK_C02_Common_V3andMn_StartBattle_001
+BK_C02_Common_V3andMn_StartBattle_002,咕哩咕——,GÙ-RI-GÙ!,グリリ～グリ～！,구리구~,咕哩咕——,BK_C02_Common_V3andMn_StartBattle_002
+BK_C01_Common_RoyandYan_StartBattle_001,前方突发敌袭，调查员雁准备作战。,"Phía trước bất ngờ có địch tập kích. Điều tra viên Yan, chuẩn bị tác chiến.",前方に敵を確認！　雁、戦闘準備をしてください！,"전방 기습 공격, 조사원 옌, 전투 준비.",前方突發敵襲，調查員雁準備作戰。,BK_C01_Common_RoyandYan_StartBattle_001
+BK_C01_Common_RoyandYan_StartBattle_002,是。,Rõ.,了解,알았어.,是。,BK_C01_Common_RoyandYan_StartBattle_002
+BK_C02_Common_RoyandYan_StartBattle_001,你准备好了吗，雁？,"Cô sẵn sàng chưa, Yan?",準備はできましたか、雁,"준비 다 됐어, 옌?",你準備好了嗎，雁？,BK_C02_Common_RoyandYan_StartBattle_001
+BK_C02_Common_RoyandYan_StartBattle_002,哦！,Ồ!,もちろん,응!,嗯！,BK_C02_Common_RoyandYan_StartBattle_002
+BK_C03_Common_YanandRoy_StartBattle_001,我感觉到莱拉在附近。,Tôi cảm nhận được Laylah ở ngay gần đây.,近くにライラを感じる,라일라가 근처에 있다는 걸 느껴져.,我感覺到萊拉在附近。,BK_C03_Common_YanandRoy_StartBattle_001
+BK_C03_Common_YanandRoy_StartBattle_002,集中注意力。,Tập trung vào.,油断は禁物です,집중해.,集中注意力。,BK_C03_Common_YanandRoy_StartBattle_002
+BK_C02_Common_V3andO2_StartBattle_001,零²小姐，合作愉快！,"Cô ZERO², hợp tác vui vẻ nhé!",0²さん、よろしくね！,"레이² 씨, 잘해보죠!",零²小姐，合作愉快！,BK_C02_Common_V3andO2_StartBattle_001
+BK_C02_Common_V3andO2_StartBattle_002,合作愉快。,Hợp tác vui vẻ.,こちらこそ、よろしくお願いします,잘 부탁해요.,合作愉快。,BK_C02_Common_V3andO2_StartBattle_002
+BK_C03_Common_DeteandYan_StartBattle_001,地球来的朋友，很高兴与你联手。,"Người bạn từ Trái Đất, rất vui được sát cánh cùng cô.",地球から来た友と一緒に戦えるなんて、ワクワクするぜ！,지구에서 오신 분과 손을 잡게 되어 정말 기쁩니다.,地球來的朋友，很高興與你聯手。,BK_C03_Common_DeteandYan_StartBattle_001
+BK_C03_Common_DeteandYan_StartBattle_002,知道了。,Biết rồi.,どうも,알겠어요.,知道了。,BK_C03_Common_DeteandYan_StartBattle_002
+BK_C02_Common_RoyandO2_StartBattle_001,小姐，您的作战姿态非常优雅。,"Thưa cô, tư thế tác chiến của cô thật tao nhã.",実に優雅で華麗な戦いです,"아가씨, 당신의 전투 자세는 정말 우아하네요.",小姐，您的作戰姿態非常優雅。,BK_C02_Common_RoyandO2_StartBattle_001
+BK_C02_Common_RoyandO2_StartBattle_002,谢谢。,Cảm ơn.,お褒めいただきありがとうございます,고마워요.,謝謝。,BK_C02_Common_RoyandO2_StartBattle_002
+BK_C01_Common_V3_Win_001,赢了！,Thắng rồi!,勝ったね！,이겼다!,贏了！,BK_C01_Common_V3_Win_001
+BK_C01_Common_V3_Win_002,我们一定选择了最佳战术！,Chắc chắn chúng ta đã chọn chiến thuật đỉnh nhất!,私達はきっと最善を尽くしたわ！,우린 분명 최고의 전략을 펼친 거야!,我們一定選擇了最佳戰術！,BK_C01_Common_V3_Win_002
+BK_C02_Common_V3_Win_001,又结束了一场战斗。,Lại xong thêm một trận nữa.,また一つの戦いを乗り越えたね,또 한 번의 전투가 끝났네.,又結束了一場戰鬥。,BK_C02_Common_V3_Win_001
+BK_C02_Common_V3_Win_002,虽然刚打完，但我体力充沛。,Xong rồi mà tôi vẫn còn sung lắm!,まだまだ行けるよ！,방금 끝났는데 아직도 체력이 넘쳐나.,雖然剛打完，但我體力充沛。,BK_C02_Common_V3_Win_002
+BK_C03_Common_V3_Win_001,结束了。,Kết thúc rồi.,終わったね,다 끝났어.,結束了。,BK_C03_Common_V3_Win_001
+BK_C01_Common_Yan_Win_001,收工。,Xong việc.,戦闘終了,완료.,收工。,BK_C01_Common_Yan_Win_001
+BK_C01_Common_Yan_Win_002,还不够尽兴。,Vẫn chưa đã tay.,この程度か,흥이 나기엔 좀 역부족이군.,還不夠盡興。,BK_C01_Common_Yan_Win_002
+BK_C02_Common_Yan_Win_001,麻烦可够多了。,Rắc rối đúng là nhiều thật.,やれやれだ,귀찮은 일은 이미 충분히 많아.,麻煩可夠多了。,BK_C02_Common_Yan_Win_001
+BK_C03_Common_Yan_Win_001,我们还有更重要的事，必须完成。,Chúng ta còn việc quan trọng hơn phải hoàn thành.,もっと大切なことが残っている……やり遂げなくては,우리에겐 더 중요한 일이 있으니 반드시 완료해야 해.,我們還有更重要的事，必須完成。,BK_C03_Common_Yan_Win_001
+BK_All_Common_Roy_Win_001,完美的记录。,Ghi hình hoàn hảo.,完璧なデータが取れました,완벽한 기록이야.,完美的記錄。,BK_All_Common_Roy_Win_001
+BK_All_Common_Roy_Win_002,经验再次升级。,Kinh nghiệm lại tăng thêm một bậc.,再びレベルアップです,경험은 성장의 원동력.,經驗再次升級。,BK_All_Common_Roy_Win_002
+BK_C02_Common_Dete_Win_001,我状态不错。,Đang vào phom lắm đấy!,調子いいぜ,최상의 컨디션입니다.,我狀態不錯。,BK_C02_Common_Dete_Win_001
+BK_C02_Common_Dete_Win_002,真好，能再次和人并肩作战。,"Tuyệt thật, lại được sát cánh chiến đấu cùng mọi người.",背中を任せられる仲間がいるってのは、心強いぜ,또 한 번 여러분과 함께 전투를 할 수 있어서 좋습니다.,真好，能再次和人並肩作戰。,BK_C02_Common_Dete_Win_002
+BK_C03_Common_Dete_Win_001,我把最后的热血留在这里。,"Nhiệt huyết cuối cùng của tôi, gửi lại nơi đây!",俺の最後の熱血をここに！,저의 마지막 뜨거운 피를 이곳에 남깁니다.,我把最後的熱血留在這裡。,BK_C03_Common_Dete_Win_001
+BK_All_Common_O2_Win_001,我又掌握了新的信息。,Tôi lại nắm thêm được thông tin mới.,新しい情報を手に入れました,저는 또 새로운 정보를 얻었어요.,我又掌握了新的資訊。,BK_All_Common_O2_Win_001
+BK_All_Common_O2_Win_002,战斗结束，该总结一下了。,"Trận đấu kết thúc, nên tổng kết lại một chút.",また成長しましたね,전투 끝났으니 정리해야죠.,戰鬥結束，該總結一下了。,BK_All_Common_O2_Win_002
+BK_C01_Common_V3andYan_Win_001,雁，你真厉害。,"Yan, cậu giỏi thật đấy.",雁、すごい！,"옌, 넌 정말 대단해.",雁，你真厲害。,BK_C01_Common_V3andYan_Win_001
+BK_C01_Common_V3andYan_Win_002,好。,Ừ.,どうも,그래.,好。,BK_C01_Common_V3andYan_Win_002
+BK_C02_Common_V3andYan_Win_001,雁，你果然很厉害。,"Yan, quả nhiên cậu rất lợi hại.",雁はやっぱりすごいね！,"옌, 넌 역시 대단해.",雁，你果然很厲害。,BK_C02_Common_V3andYan_Win_001
+BK_C02_Common_V3andYan_Win_002,知道了。,Biết rồi.,大袈裟だ,알고 있어.,知道了。,BK_C02_Common_V3andYan_Win_002
+BK_C01_Common_RoyandYan_Win_001,你的表现很出色。,Cô thể hiện rất xuất sắc.,大活躍ですね,멋진 전투였어.,你的表現很出色。,BK_C01_Common_RoyandYan_Win_001
+BK_C01_Common_RoyandYan_Win_002,哦。,Ồ.,そうか,응.,哦。,BK_C01_Common_RoyandYan_Win_002
+BK_C02_Common_RoyandYan_Win_001,雁，你好像很享受呢。,"Yan, trông cô có vẻ rất tận hưởng nhỉ.",雁、とても楽しんでいるように見えます,"옌, 엄청 즐기고 있는 거 같네.",雁，你好像很享受呢。,BK_C02_Common_RoyandYan_Win_001
+BK_C02_Common_RoyandYan_Win_002,打架就是要畅快。,Đánh nhau thì phải sảng khoái chứ.,スッキリした戦いだったから,싸움은 통쾌해야지.,打架就是要暢快。,BK_C02_Common_RoyandYan_Win_002
+BK_C02_Common_V3andO2_Win_001,零²小姐，合作超级愉快！,"Cô ZERO², hợp tác siêu vui luôn!",0²さん、お疲れ様！,"레이² 씨, 함께 해서 너무 즐거웠어요!",零²小姐，合作超級愉快！,BK_C02_Common_V3andO2_Win_001
+BK_C02_Common_V3andO2_Win_002,谢谢你的肯定。,"Cảm ơn cô, cô Vi³ cũng vất vả rồi.",ふふっ、Vi³さんもお疲れ様です,좋게 봐줘서 고마워요.,謝謝你的肯定。,BK_C02_Common_V3andO2_Win_002
+BK_C02_Common_O2andYan_Win_001,雁，你的行动非常成熟。,Yan ra đòn rất chuẩn xác.,さすが雁です,"옌, 대단한 실력이네요.",雁，你的行動非常成熟。,BK_C02_Common_O2andYan_Win_001
+BK_C02_Common_O2andYan_Win_002,好。,Ừ.,ありがとう,고마워요.,好。,BK_C02_Common_O2andYan_Win_002
+BK_C03_Common_YanandO2_Win_001,地球在落日后，等来一个天明。,"Trên Trái Đất, sau khi mặt trời lặn rồi sẽ lại đến bình minh.",地球では、暗い夜の後に必ず夜明けが来る,지구는 해가 지면 날이 밝기를 기다려요.,地球在落日後，等來一個天明。,BK_C03_Common_YanandO2_Win_001
+BK_C03_Common_YanandO2_Win_002,你们的轮回充满希望。,Vòng tuần hoàn của các cô tràn đầy hy vọng.,地球の輪廻は希望に満ちていますね,당신들의 윤회는 희망이 가득하네요.,你們的輪迴充滿希望。,BK_C03_Common_YanandO2_Win_002
+BK_C02_Common_V3andDete_Win_001,先生，您的灰体超级帅！,"Anh Deter, Thể Xám của anh ngầu kinh khủng!",ディタさんの灰体は本当にカッコいいね！,"아저씨, 심비온트가 너무 멋있어요!",先生，您的灰體超級帥！,BK_C02_Common_V3andDete_Win_001
+BK_C02_Common_V3andDete_Win_002,我也觉得！,Tôi cũng thấy thế!,だろう？　俺もそう思う！,저도 그렇게 생각합니다!,我也覺得！,BK_C02_Common_V3andDete_Win_002
+BK_C03_Common_DeteandV3_Win_001,过去有许多人向往都燃的明媚。,Trước kia từng có nhiều người khao khát ánh nắng rực rỡ của Doran.,昔は多くのシャダラ人がドランの光に憧れていた,과거에는 많은 사람들이 도란의 햇볕을 갈망했습니다.,過去有許多人嚮往都燃的明媚。,BK_C03_Common_DeteandV3_Win_001
+BK_C03_Common_DeteandV3_Win_002,让我们把光带回来。,Hãy mang ánh sáng trở lại nào.,光をもって帰ろう,우리가 빛을 갖고 돌아와요.,讓我們把光帶回來。,BK_C03_Common_DeteandV3_Win_002
+BK_All_Common_V3andMn_Win_001,好样的，锰！,"Giỏi lắm, Manganese!",マンガン、よくやったね！,"잘했어, 망가니즈!",好樣的，錳！,BK_All_Common_V3andMn_Win_001
+BK_All_Common_V3andMn_Win_002,咕哩咕！,GÙ-RI-GÙ!,グッリーグ！,구리구!,咕哩咕！,BK_All_Common_V3andMn_Win_002
+BK_All_Common_V3_Kill_001,清理干净啦。,Dọn sạch sẽ rồi nhé.,片付いたね,청소 완료.,清理乾淨啦~,BK_All_Common_V3_Kill_001
+BK_All_Common_Yan_Kill_001,击败目标。,Đã hạ mục tiêu.,ターゲット、撃破完了,대상 처치 완료.,擊敗目標。,BK_All_Common_Yan_Kill_001
+BK_All_Common_Dete_Kill_001,干得漂亮！,Đánh đẹp lắm!,やるな！,잘했습니다!,幹得漂亮！,BK_All_Common_Dete_Kill_001
+BK_All_Common_Roy_Magic_001,瞄准目标，释放有效熵核。,"Nhắm mục tiêu, phóng Lõi Entropy phù hợp.",ターゲットをロックオンしました。エントロピース発動準備,"대상 조준, 엔트로피스 방출.",瞄準目標，釋放有效熵核。,BK_All_Common_Roy_Magic_001
+BK_All_Common_V3_LowHP_001,状况有点糟糕呢……,Tình hình hơi căng rồi đấy...,ちょっと危ないかも……,상황이 안 좋아...,狀況有點糟糕呢……,BK_All_Common_V3_LowHP_001
+BK_All_Common_Yan_LowHP_001,有点难办。,Hơi khó nhằn đấy.,まずい……,조금 곤란한데.,有點難辦。,BK_All_Common_Yan_LowHP_001
+BK_All_Common_O2_LowHP_001,比我想象中艰难……,Khó hơn tôi tưởng...,想像以上に厳しい状況です……,생각보다 어렵네요...,比我想像中艱難……,BK_All_Common_O2_LowHP_001
+BK_All_Common_Dete_LowHP_001,嘿，对方有点实力。,"Hừ, đối thủ cũng có thực lực đấy.",なかなかやるじゃねえか,"흠, 강한 상대군요.",嘿，對方有點實力。,BK_All_Common_Dete_LowHP_001
+BK_All_Common_V3_CD_001,原质溢满！,Nguyên Chất tràn đầy!,原質がいっぱいになったよ！,아스트롬이 가득해!,原質溢滿！,BK_All_Common_V3_CD_001
+BK_All_Common_Yan_CD_001,能量充沛！,Năng lượng đã đầy!,エネルギー充填完了！,에너지가 넘쳐흘러!,能量充沛！,BK_All_Common_Yan_CD_001
+BK_All_Common_O2_CD_001,准备奏响乐章！,Chuẩn bị tấu nhạc!,音色を奏でる準備ができました！,연주할 준비가 끝났어요!,準備奏響樂章！,BK_All_Common_O2_CD_001
+BK_All_Common_Dete_CD_001,核心就绪！,Lõi đã sẵn sàng!,よし、準備できたぜ,궁극기 준비 완료했습니다!,核心就緒！,BK_All_Common_Dete_CD_001
+BK_All_Common_Roy_MagicCD_001,熵核准备就绪。,Lõi Entropy đã sẵn sàng.,エントロピース、発動準備完了,엔트로피스 준비 완료.,熵核準備就緒。,BK_All_Common_Roy_MagicCD_001
+BK_C01_Monster_Special_Shiedcrab_001,娜杰拉进入防御状态，普通攻击很难击破它的硬壳。,"Najara vào thế phòng thủ rồi, đòn thường khó phá vỡ vỏ cứng của nó lắm.",ナジェラが防御状態に入った……こうなったら通常攻撃はもう効かないよ,"나자라가 방어 상태로 돌입했어, 일반 공격으로는 저 단단한 껍데기를 뚫기는 힘들겠어.",娜杰拉進入防禦狀態，普通攻擊很難擊破牠的硬殼。,BK_C01_Monster_Special_Shiedcrab_001
+BK_C01_Monster_Special_Shiedcrab_002,幸好零²小姐给了我们熵核，刚好用来对付它们。,"May mà cô ZERO² cho chúng ta Lõi Entropy, vừa khéo dùng đối phó chúng.",幸い0²さんからもらったエントロピースがあるわ。さっそく試してみよう,"다행히 레이² 씨가 준 엔트로피스가 있으니까, 이걸 사용하면 되겠다.",幸好零²小姐給了我們熵核，剛好用來對付牠們。,BK_C01_Monster_Special_Shiedcrab_002
+BK_C01_Monster_Special_Shiedcrab_003,试试。,Thử xem.,ああ,어서 해봐.,試試。,BK_C01_Monster_Special_Shiedcrab_003
+BK_C01_Monster_Special_Shiedcrab_004,小心那些身上带有红色结晶的娜杰拉。,Cẩn thận mấy con Najara mang tinh thể đỏ.,体に赤い鉱物が生えるナジェラには要注意よ,몸에 붉은 결정체 있는 나자라는 조심해야 해.,小心那些身上帶有紅色結晶的娜杰拉。,BK_C01_Monster_Special_Shiedcrab_004
+BK_C01_Monster_Special_Shiedcrab_005,它们比普通娜杰拉更厉害些。,Chúng mạnh hơn Najara thường đấy.,彼らは金属だって打ち抜ける原質線を放つから,일반 나자라 보다 훨씬 강해.,牠們比普通娜杰拉更厲害些。,BK_C01_Monster_Special_Shiedcrab_005
+BK_C01_Monster_Special_Shiedcrab_006,能释放原质束，会对我们造成伤害。,Tia Nguyên Chất chúng bắn ra rất đau đấy.,普通のナジェラよりずっと手強いの！,아스트로스펙트를 발사하면 우린 더 큰 피해를 받게 돼.,能釋放原質束，會對我們造成傷害。,BK_C01_Monster_Special_Shiedcrab_006
+BK_C01_Monster_Special_CrystalPhage_001,啊，快击败它！,"A, hạ nó nhanh lên!",早く倒して！,"아, 어서 처치해!",啊，快擊敗牠！,BK_C01_Monster_Special_CrystalPhage_001
+BK_C01_Monster_Special_CrystalPhage_002,斯卡列普最擅长逃跑，让它逃走就麻烦了！,"Scarb giỏi chạy trốn lắm, để nó chuồn mất là phiền to!",スカープは逃げるのがすごく上手だから、一度でも逃げられたら大変よ！,"스카브는 도망을 잘 치니까, 도망가게 놔두면 안 돼!",斯卡列普最擅長逃跑，讓牠逃走就麻煩了！,BK_C01_Monster_Special_CrystalPhage_002
+BK_C01_Monster_Special_FanMonster_001,卡普普帕的弱点在扇叶，只要我们能招架住它的攻击……,"Điểm yếu của Kapupupa là cánh quạt, chỉ cần ta đỡ được đòn của nó...",カププパの弱点は羽根よ！私達が攻撃をちゃんと受け止めないと……,"카푸푸파의 약점은 날개야, 우리가 공격을 막아 낼 수만 있으면...",卡普普帕的弱點在扇葉，只要我們能招架住牠的攻擊……,BK_C01_Monster_Special_FanMonster_001
+BK_C01_Monster_Special_FanMonster_002,注意集中，精准防御。,"Tập trung cao độ, phòng thủ chuẩn xác.",よく集中して、完全防御を狙ってください,"주의 집중, 정밀 방어.",注意集中，精準防禦。,BK_C01_Monster_Special_FanMonster_002
+BK_C01_Monster_Special_FanMonster_003,它在召集特赫莱特？,Nó đang gọi Trygonyte à?,テヘレットを呼び寄せているのか？,저게 지금 테켈레트들을 불러 모으고 있는 거야?,牠在召集特赫萊特？,BK_C01_Monster_Special_FanMonster_003
+BK_C01_Monster_Special_FanMonster_004,不对，是特赫莱特在吸取它的原质，让它更狂躁。,"Không, là Trygonyte đang hút Nguyên Chất khiến nó càng cuồng nộ hơn.",いや違う、あれはテヘレットに原質を吸収されているんだわ。だから凶暴化していたのね,"아니야, 저 테켈레트들이 그것의 아스트롬을 흡수하면서 오히려 더 난폭하게 만들고 있어.",不對，是特赫萊特在吸取牠的原質，讓牠更狂躁。,BK_C01_Monster_Special_FanMonster_004
+BK_C01_Monster_Special_DrillWolf_001,伊利斯是强大的动物，被它头顶的钻头角碰到会造成极大的创伤。,"Iris rất mạnh, trúng chiếc sừng khoan trên đầu nó sẽ bị thương nặng đấy.",イリスは危険な動物よ……あの螺旋角で突かれたら大変なことになるわ,이리스는 매우 강한 동물이야. 머리 위에 있는 드릴 헤드에 공격당하면 큰 상처를 입을 거야.,伊利斯是強大的動物，被牠頭頂的鑽頭角碰到會造成極大的創傷。,BK_C01_Monster_Special_DrillWolf_001
+BK_C01_Monster_Special_DrillWolf_002,不过，角也是它脆弱的地方。,Nhưng chiếc sừng cũng chính là điểm yếu của nó.,ちなみに、イリスの弱点もその角なの,그러나 그 뿔이 약점이기도 해.,不過，角也是牠脆弱的地方。,BK_C01_Monster_Special_DrillWolf_002
+BK_C01_Monster_Special_DrillWolf_003,我们尽量避开它的攻击，再想办法反击。,Cố né đòn của nó rồi tìm cách phản công.,攻撃をかわしながら、反撃の隙を伺おう,우린 최대한 공격을 피하고 반격할 방법을 찾아야 해.,我們儘量避開牠的攻擊，再想辦法反擊。,BK_C01_Monster_Special_DrillWolf_003
+BK_C01_Monster_Special_DrillWolf_004,它进入虚弱状态了，继续攻击！,"Nó Suy Yếu rồi, tấn công tiếp đi!",イリスが衰弱状態に入った！　攻撃を止めないで！,허약 상태에 빠졌어. 계속 공격해!,牠進入虛弱狀態了，繼續攻擊！,BK_C01_Monster_Special_DrillWolf_004
+BK_C01_Monster_Special_DrillWolf_005,一旦让它恢复过来，我们又要从头开始对付它。,Để nó hồi phục lại là phải đánh từ đầu đấy.,体力を回復されたら、また一からやり直しね,저게 다시 회복되면 또 처음부터 다시 해야 해.,一旦讓牠恢復過來，我們又要從頭開始對付牠。,BK_C01_Monster_Special_DrillWolf_005
+BK_C01_Monster_Special_Jenga_001,库奇奇奇可以有无数个脑袋，每个脑袋都能独立生活。,"Koúkekeke có vô số cái đầu, mỗi cái đều sống độc lập được.",クキキキの頭は何個でも積み上げることが可能なの、どの頭も独立した個体として生きていけるから,쿠키키키는 수많은 머리가 있어. 각각의 머리마다 전부 독립적으로 생활을 할 수 있지.,庫奇奇奇可以有無數個腦袋，每個腦袋都能獨立生活。,BK_C01_Monster_Special_Jenga_001
+BK_C01_Monster_Special_Jenga_002,试图击飞只能把它们打散。,Cố Hất Tung chỉ khiến chúng tách tán ra thôi.,打ち上げても散らかるだけだよ,"그것을 처치하려면, 먼저 머리들을 분산시켜 공격해야 해.",試圖擊飛只能把牠們打散。,BK_C01_Monster_Special_Jenga_002
+BK_C02_Monster_Special_LarvaeDesertDolphin_001,它在做什么？,Nó đang làm gì thế?,こいつは何をしているんだ？,저건 지금 뭐 하고 있는 거죠?,牠在做什麼？,BK_C02_Monster_Special_LarvaeDesertDolphin_001
+BK_C02_Monster_Special_LarvaeDesertDolphin_002,小型啾呦呦会释放信息素呼唤大型同类，这在野外非常常见。,"Juyoyo con sẽ phát tín hiệu gọi đồng loại trưởng thành, ngoài tự nhiên hay gặp lắm.",小型のジュヨヨはトゥレイスを放出することで大型のジュヨヨを呼び寄せます……野外ではよくある光景ですね,작은 덩치의 쥬요요는 트레이스를 방출해서 큰 덩치의 동족을 소환하죠. 야외에서 흔히 볼 수 있어요.,小型啾呦呦會釋放訊息素呼喚大型同類，這在野外非常常見。,BK_C02_Monster_Special_LarvaeDesertDolphin_002
+BK_C02_Monster_Special_LarvaeDesertDolphin_003,如果放着不管，它马上就会逃跑。,Bỏ mặc là nó chuồn ngay đấy.,放っておけば、すぐ逃げるでしょう,그냥 놔두면 금방 도망칠 거예요.,如果放著不管，牠馬上就會逃跑。,BK_C02_Monster_Special_LarvaeDesertDolphin_003
+BK_C02_Monster_Special_LarvaeDesertDolphin_004,它又喊了。,Nó lại kêu nữa rồi.,また鳴いている,또 울부짖네.,牠又喊了。,BK_C02_Monster_Special_LarvaeDesertDolphin_004
+BK_C02_Monster_Special_LarvaeDesertDolphin_005,打不过就找帮手，虽然赖皮但有用。,"Đánh không lại thì gọi hội, chơi xấu nhưng hiệu quả phết.",敵わない敵に対し、仲間の救援を求めるとは非常に賢いですね,"못 이길 거 같으니까 도움을 요청하는 거지, 생떼 부리는 거 같지만 나름 쓸모는 있어.",打不過就找幫手，雖然賴皮但有用。,BK_C02_Monster_Special_LarvaeDesertDolphin_005
+BK_C02_Monster_Special_LarvaeDesertDolphin_006,它逃跑了。,Nó chạy mất rồi.,逃げたぞ,도망갔어.,牠逃跑了。,BK_C02_Monster_Special_LarvaeDesertDolphin_006
+BK_C02_Monster_Special_LarvaeDesertDolphin_007,啾呦呦在存活状态下掉落的甜蜜眼泪，是非常珍贵的怪物材料，最好放过它吧。,"Nước mắt ngọt Juyoyo rơi ra lúc còn sống là nguyên liệu cực quý, tốt nhất nên tha cho nó.",生きたジュヨヨが流した甘い涙……こんなに貴重な素材をいただいたのですから、ここは見逃してあげましょう,쥬요요가 살아있을 때 흘린 단맛 티어는 아주 귀한 몬스터 재료니까 놔주는 게 좋겠어요.,啾呦呦在存活狀態下掉落的甜蜜眼淚，是非常珍貴的怪物材料，最好放過牠吧。,BK_C02_Monster_Special_LarvaeDesertDolphin_007
+BK_C02_Monster_Special_LarvaeDesertDolphin_008,甜蜜眼泪？,Nước mắt ngọt?,甘い涙？,단맛 티어?,甜蜜眼淚？,BK_C02_Monster_Special_LarvaeDesertDolphin_008
+BK_C02_Monster_Special_LarvaeDesertDolphin_009,就是这个。,Chính là thứ này.,これだよ,바로 이거야.,就是這個。,BK_C02_Monster_Special_LarvaeDesertDolphin_009
+BK_C02_Monster_Special_DesertDolphin_001,注意，啾呦呦进入潜地攻击状态。,"Chú ý, Juyoyo vào tư thế tiềm sa tập kích rồi.",皆さん、気を付けてください。ジュヨヨが潜地攻撃状態に入りました,"주의하세요, 쥬요요가 버로잉 어택 상태로 진입했어요.",注意，啾呦呦進入潛地攻擊狀態。,BK_C02_Monster_Special_DesertDolphin_001
+BK_C02_Monster_Special_DesertDolphin_002,该怎么防御？,Phòng thủ thế nào đây?,どうやって対処するんだ？,방어는 어떻게 해요?,該怎麼防禦？,BK_C02_Monster_Special_DesertDolphin_002
+BK_C02_Monster_Special_DesertDolphin_003,尝试使用【震弦】熵核，保持警觉。,"Thử dùng Lõi Entropy [Chấn Huyền], giữ cảnh giác.",警戒しつつ、「震動」のエントロピースを試してみましょう,주변을 잘 살피면서 [컨커션] 엔트로피스를 사용해 보세요.,嘗試使用「震弦」熵核，保持警覺。,BK_C02_Monster_Special_DesertDolphin_003
+BK_C02_Monster_Special_DesertDolphin_004,啾呦呦下潜，提高警惕。,"Juyoyo chui xuống đất rồi, cảnh giác lên.",地下からの攻撃に備えてください,"쥬요요가 땅속으로 들어갔어요, 주의하세요.",啾呦呦下潛，提高警惕。,BK_C02_Monster_Special_DesertDolphin_004
+BK_C02_Monster_Special_DesertDolphin_005,启用【震弦】熵核。,Kích hoạt Lõi Entropy [Chấn Huyền].,「震動」のエントロピース、発動,[컨커션] 엔트로피스 사용.,啟用「震弦」熵核。,BK_C02_Monster_Special_DesertDolphin_005
+BK_C02_Monster_Special_DesertDolphin_006,搞定！,Xong!,やった～！,됐어!,搞定！,BK_C02_Monster_Special_DesertDolphin_006
+BK_C02_Monster_Special_DesertDolphin_007,就是现在。,Ngay lúc này.,今だよ,바로 지금.,就是現在。,BK_C02_Monster_Special_DesertDolphin_007
+BK_C02_Monster_Special_RidingDesertDolphin_001,这东西还能骑？,Con này cưỡi được luôn à?,乗れるのか？　こいつ,이건 탈 수도 있는 거야?,這東西還能騎？,BK_C02_Monster_Special_RidingDesertDolphin_001
+BK_C02_Monster_Special_RidingDesertDolphin_002,不光能，还跑得飞快。,Không chỉ cưỡi được mà còn chạy nhanh như bay ấy.,乗れるよ！　しかもすっごく速いんだ！,탈 수만 있는 게 아니라 엄청 빨라.,不光能，還跑得飛快。,BK_C02_Monster_Special_RidingDesertDolphin_002
+BK_C02_Monster_Special_SharpDesertDolphin_001,好像比刚才的粉色寿司卷强点了。,Trông mạnh hơn cuộn sushi màu hồng lúc nãy một chút nhỉ.,さっきのピンク色した巻き寿司よりマシかも,방금 그 분홍색 스시롤보다 좀 강한 것 같아.,好像比剛才的粉色壽司捲強點了。,BK_C02_Monster_Special_SharpDesertDolphin_001
+BK_C02_Monster_Special_SharpDesertDolphin_002,倒也不必小看。,Cũng đừng nên coi thường đối thủ.,軽視するのはよくありませんよ,절대로 얕잡아보면 안 돼.,倒也不必小看。,BK_C02_Monster_Special_SharpDesertDolphin_002
+BK_C02_Monster_Special_BljnDesertDolphin_001,最厉害的家伙？,Con mạnh nhất bầy à?,あれがここで一番強い奴なのか？,제일 강한 놈이라고?,最厲害的傢伙？,BK_C02_Monster_Special_BljnDesertDolphin_001
+BK_C02_Monster_Special_BljnDesertDolphin_002,不要掉以轻心，雁，是它掌控这片区域。,"Đừng chủ quan, Yan, nó là chúa tể vùng này đấy.",はい。あれはこのエリアの主です。決して油断してはいけません、雁,"방심하면 안 돼요. 옌 씨, 그게 이 지역을 다 장악하고 있어요.",不要掉以輕心，雁，是牠掌控這片區域。,BK_C02_Monster_Special_BljnDesertDolphin_002
+BK_C02_Monster_Special_BljnDesertDolphin_003,是共语鲸啼。,Là Cộng Ngữ Kình Đề.,鳴音召喚です,하모닉 코러스예요.,是共語鯨啼。,BK_C02_Monster_Special_BljnDesertDolphin_003
+BK_C02_Monster_Special_BljnDesertDolphin_004,它召唤出来的啾呦呦的啼叫能增强它的力量，小心！,"Tiếng kêu của đám Juyoyo nó triệu hồi sẽ tăng sức mạnh cho nó, cẩn thận!",気を付けてください！　彼を呼び寄せたジュヨヨの鳴き声によって強化されています！,그것이 소환한 쥬요요의 울음소리는 자신의 힘을 강화시켜요. 조심하세요!,牠召喚出來的啾呦呦的啼叫能增強牠的力量，小心！,BK_C02_Monster_Special_BljnDesertDolphin_004
+BK_C02_Monster_Special_BljnDesertDolphin_005,攻击它召唤出来的啾呦呦！,Đánh đám Juyoyo nó vừa triệu hồi trước!,呼び寄せられたジュヨヨを攻撃してください,소환된 쥬요요를 공격하세요!,攻擊牠召喚出來的啾呦呦！,BK_C02_Monster_Special_BljnDesertDolphin_005
+BK_C02_Monster_Special_BljnDesertDolphin_006,又来了，提高警惕！,"Lại nữa rồi, đề cao cảnh giác!",油断するな、また来るぞ！,"또 온다, 조심해!",又來了，提高警惕！,BK_C02_Monster_Special_BljnDesertDolphin_006
+BK_C02_Monster_Special_BljnDesertDolphin_007,它看起来好疼……,Trông nó đau đớn quá...,すごく苦しそう……,엄청 아파 보이는데...,牠看起來好疼……,BK_C02_Monster_Special_BljnDesertDolphin_007
+BK_C02_Monster_Special_BljnDesertDolphin_008,珍贵的礼物。,Một món quà quý giá.,大切な贈り物,진귀한 선물이네.,珍貴的禮物。,BK_C02_Monster_Special_BljnDesertDolphin_008
+BK_C02_Monster_Special_BljnDesertDolphin_009,哎，未来还能再遇见它吗？,"Ôi, sau này liệu có gặp lại nó nữa không nhỉ?",また会えるかな……,"음, 나중에 또다시 만날 수 있을까?",哎，未來還能再遇見牠嗎？,BK_C02_Monster_Special_BljnDesertDolphin_009
+BK_C02_Monster_Special_BlackStrap_001,是莱手下的水手，擅长用长鞭形武器进行远程攻击。,"Là thủy thủ dưới trướng Lam, giỏi dùng roi đánh tầm xa.",Λのところの船員！　遠距離攻撃が得意な鞭の使い手だよ！,"라이 밑에서 일하는 선원이야, 채찍처럼 생긴 무기로 원거리에서 공격을 해.",是萊手下的水手，擅長用長鞭形武器進行遠程攻擊。,BK_C02_Monster_Special_BlackStrap_001
+BK_C02_Monster_Special_BlackTramp_001,是流民，夏塔拉人。,"Là Dân lưu vong, người Shadarra.",シャダラ出身の流浪者だ,유랑민이지만 샤다라인이기도 해.,是流民，夏塔拉人。,BK_C02_Monster_Special_BlackTramp_001
+BK_C02_Monster_Special_BlackLookOut_001,是船队瞭望员，不过他们身上挂着小型灰体。夏塔拉人吗？,"Là trinh sát của đoàn tàu, nhưng mang theo Thể Xám nhỏ. Người Shadarra sao?",船隊の見張り人だね！　体に小型の灰体がついてるし、もしかしてシャダラ人？,"배의 견시원이야, 그런데 몸에 작은 심비온트가 있어. 샤다라인일까?",是船隊瞭望員，不過他們身上掛著小型灰體。夏塔拉人嗎？,BK_C02_Monster_Special_BlackLookOut_001
+BK_C02_Monster_Special_BlackLookOut_002,跟攻击我们车的夏塔拉女人使用一样的攻击方式。,Lối đánh giống hệt người phụ nữ Shadarra đã tấn công xe chúng ta.,私達の車を襲ったシャダラの女と、同じ攻撃パターンだ,우리 캠핑카를 공격했던 그 샤다라 여자와 같은 공격 방식을 사용하고 있어.,跟攻擊我們車的夏塔拉女人使用一樣的攻擊方式。,BK_C02_Monster_Special_BlackLookOut_002
+BK_C02_Monster_Special_BlackLookOut_003,注意防御。,Chú ý phòng thủ.,気を抜かないでください,공격에 대비하세요.,注意防禦。,BK_C02_Monster_Special_BlackLookOut_003
+BK_C02_Monster_Special_BlackLookOut_004,危险，防御！,"Nguy hiểm, phòng thủ!",危険です、早く防御を！,"위험해요, 방어하세요!",危險，防禦！,BK_C02_Monster_Special_BlackLookOut_004
+BK_C02_Monster_Special_BlackLookOut_005,暂时解除危险。,Tạm thời qua cơn nguy hiểm.,しばらく安心できそうだな,잠시나마 위기에서 벗어난 것 같아.,暫時解除危險。,BK_C02_Monster_Special_BlackLookOut_005
+BK_C02_Monster_Special_BlackLookOut_006,可以通过这些战斗吸取经验，再遇到那位夏塔拉小姐就有办法了。,"Tích lũy kinh nghiệm từ mấy trận này, lần sau gặp lại cô gái Shadarra kia ta sẽ có cách đối phó.",ここでの戦闘で成長できたら、今度あのシャダラのお姉さんと遭遇しても大丈夫だね,이 전투들을 통해 경험이 쌓으면 나중에 그 샤다라 여자분을 만나도 해결책이 생길 거야.,可以透過這些戰鬥吸取經驗，再遇到那位夏塔拉小姐就有辦法了。,BK_C02_Monster_Special_BlackLookOut_006
+BK_C02_Monster_Special_SecondValkyrie_001,她在蓄力。,Cô ta đang tụ lực.,彼女は力を蓄えている,그녀가 에너지 충전을 하고 있어.,她在蓄力。,BK_C02_Monster_Special_SecondValkyrie_001
+BK_C02_Monster_Special_SecondValkyrie_002,阻止她。,Ngăn cô ta lại.,止めないと,막아야 해.,阻止她。,BK_C02_Monster_Special_SecondValkyrie_002
+BK_C02_Monster_Special_SecondValkyrie_003,不行，无法阻止。,"Không được, không ngăn nổi.",もう手遅れです,"안돼요, 막을 수 없어요.",不行，無法阻止。,BK_C02_Monster_Special_SecondValkyrie_003
+BK_C02_Monster_Special_SecondValkyrie_004,已经结束了。,Kết thúc rồi.,終わりだ,이제 끝이다.,已經結束了。,BK_C02_Monster_Special_SecondValkyrie_004
+BK_C02_Monster_Special_SecondValkyrie_005,正面迎击将造成致命危害，紧急躲避！,"Đỡ trực diện sẽ gây thương vong chí mạng, né tránh khẩn cấp!",命の危険を感知、緊急回避！　緊急回避！,"정면으로 맞서면 치명적이야, 어서 피해.",正面迎擊將造成致命危害，緊急躲避！,BK_C02_Monster_Special_SecondValkyrie_005
+BK_C02_Monster_Special_SecondValkyrie_006,使用【光屏】熵核防御。,Dùng Lõi Entropy [Quang Bình] để phòng thủ.,「守護」のエントロピースで防御してください,[배리어] 엔트로피스를 사용하여 방어하세요.,使用「光屏」熵核防禦。,BK_C02_Monster_Special_SecondValkyrie_006
+BK_C02_Monster_Special_SecondValkyrie_007,再一次！,Thêm lần nữa!,もう一度！,한 번 더!,再一次！,BK_C02_Monster_Special_SecondValkyrie_007
+BK_C02_Monster_Special_SecondValkyrie_008,防御奏效,Đỡ được rồi.,防いだ,방어 효과가 발동됐어.,防禦奏效。,BK_C02_Monster_Special_SecondValkyrie_008
+BK_C02_Monster_Special_SecondValkyrie_009,继续。,Tiếp tục.,まだだ！,계속.,繼續。,BK_C02_Monster_Special_SecondValkyrie_009
+BK_C02_Monster_Special_SecondValkyrie_010,雕虫小技。,Trò vặt.,くだらない小細工を！,잔재주 따위는 통하지 않아.,雕蟲小技。,BK_C02_Monster_Special_SecondValkyrie_010
+BK_C02_Monster_Special_DogRed_001,快看它的脑袋，要爆啦！,"Nhìn đầu nó kìa, sắp nổ rồi!",頭を見て、なんだかもうパンクしそうだよ！,"저 머리 좀 봐, 곧 터질 거 같아!",快看牠的腦袋，要爆啦！,BK_C02_Monster_Special_DogRed_001
+BK_C02_Monster_Special_DogRed_002,可以提前诱导它爆炸，借此干掉它。我们在安全距离内不受影响。,Có thể dụ nó nổ sớm để hạ luôn. Đứng xa đủ khoảng cách an toàn ta sẽ không sao.,事前に誘導爆発させていれば倒せます。ちゃんと安全距離を保てば、こちらが被害に遭うことはないでしょう,"폭발을 미리 유도해서 처리할 수 있어요, 그럼 우리는 안전거리 내에 있어서 피해를 받지 않아요.",可以提前誘導牠爆炸，借此幹掉牠。我們在安全距離內不受影響。,BK_C02_Monster_Special_DogRed_002
+BK_C02_Monster_Special_DogBlue_001,小心蓝头的马斯噶拉，它的攻击非常迅速。,"Cẩn thận con Mascarar đầu xanh, nó đánh nhanh lắm.",頭が青いマスカには要注意です。彼らの攻撃の速さは脅威ですよ,파란색 머리의 마스케이라는 매우 빠른 속도로 공격하니 조심하세요.,小心藍頭的馬斯噶拉，牠的攻擊非常迅速。,BK_C02_Monster_Special_DogBlue_001
+BK_C02_Monster_Special_DogYellow_001,这是黄头马斯噶拉，它的脑袋非常坚硬。,"Đây là Mascarar đầu vàng, sọ nó cứng cực kỳ.",あれは頭が黄色のマスカです。特徴は、頭がとても頑丈なことですね,"저건 노란색 머리의 마스케이라예요, 머리가 매우 단단해요.",這是黃頭馬斯噶拉，牠的腦袋非常堅硬。,BK_C02_Monster_Special_DogYellow_001
+BK_C02_Monster_Special_DogYellow_002,然后呢？,Rồi sao nữa?,それで？,그래서요?,然後呢？,BK_C02_Monster_Special_DogYellow_002
+BK_C02_Monster_Special_DogYellow_003,被砸到会很疼哦。,Bị nó húc trúng thì đau điếng đấy nhé.,当たったらすごく痛いんです,저 머리에 받히면 많이 아플 거예요.,被砸到會很痛哦！,BK_C02_Monster_Special_DogYellow_003
+BK_C02_Monster_Special_WhiteLancer_001,是莱手下的精英舵手。,Là Lái Tàu Tinh Nhuệ của Lam.,Λのところの精鋭舵手だ,라이 님 밑에서 일하는 숙련된 조타수입니다.,是萊手下的精英舵手。,BK_C02_Monster_Special_WhiteLancer_001
+BK_C02_Monster_Special_WhiteLancer_002,他们很强，千万小心！,"Họ mạnh lắm, hết sức cẩn thận!",油断するな。こいつらは手強いぞ。,실력이 뛰어나니 조심하시길 바랍니다.,他們很強，千萬小心！,BK_C02_Monster_Special_WhiteLancer_002
+BK_C02_Monster_Special_WhiteLancer_003,他们弱下来了，趁现在继续攻击，防止他们缓过来！,"Họ yếu xuống rồi, đánh bồi ngay đừng để họ kịp hồi sức!",弱ってきた！　よし、このまま押し切る！,"그들이 허약해졌어, 이틈에 계속 공격해서 회복하는 걸 막아야 해!",他們弱下來了，趁現在繼續攻擊，防止他們緩過來！,BK_C02_Monster_Special_WhiteLancer_003
+BK_C02_Monster_Special_WhiteLancer_004,莱手下这样的精英部下还不少，遇见了要当心。,"Dưới trướng Lam không thiếu chiến binh tinh nhuệ kiểu này, gặp phải thì nhớ cẩn thận.",Λのところにはこいつらみたいな精鋭戦力が結構いるから、遭ったら絶対油断するなよ,라이 님 밑에는 이런 숙련된 부하들이 많습니다. 만나면 꼭 조심하셔야 합니다.,萊手下這樣的精英部下還不少，遇見了要小心。,BK_C02_Monster_Special_WhiteLancer_004
+BK_C02_Monster_Special_Prince_001,好像……很熟悉？,Trông... quen quá?,どこかで見たような……,뭔가... 낯이 익은데?,好像……很熟悉？,BK_C02_Monster_Special_Prince_001
+BK_C02_Monster_Special_Prince_002,和薇³小姐几乎一样的招式，但更强。,"Chiêu thức gần như y hệt cô Vi³, nhưng mạnh hơn nhiều.",より高威力がある点を除けば、Vi³さんの技とほぼ同じです,비³ 씨와 거의 흡사한 공격 방식이지만 더 강해.,和薇³小姐幾乎一樣的招式，但更強。,BK_C02_Monster_Special_Prince_002
+BK_C02_Monster_Special_Prince_003,玩闹到此为止。,Trò đùa chấm dứt tại đây.,遊びはここまでだ,장난은 여기까지 하지.,玩鬧到此為止。,BK_C02_Monster_Special_Prince_003
+BK_C02_Monster_Special_Prince_004,就这点本事了吗？,Chỉ có thế thôi sao?,この程度か？,겨우 이 정도 밖에 안되는 것인가?,就這點本事了嗎？,BK_C02_Monster_Special_Prince_004
+BK_C02_Monster_Special_Prince_005,凭你们不能阻止我。,Cỡ các ngươi không cản nổi ta đâu.,君達じゃ、この私を止められない,너희들 실력으론 나를 막을 수 없다.,憑你們不能阻止我。,BK_C02_Monster_Special_Prince_005
+BK_C02_Monster_Special_Prince_006,你成长了，足够站在我的面前。,"Em đã trưởng thành rồi, đủ sức đứng trước mặt ta.",私の前に立ちはだかるほどに成長したな,"많이 컸구나, 내 눈앞 저 멀리에 있을 정도로.",你成長了，足夠站在我的面前。,BK_C02_Monster_Special_Prince_006
+BK_C02_Monster_Special_Prince_007,我们为起飞付出一切，不会就此放弃。,"Chúng ta đã hy sinh tất cả cho chuyến hải trình, tuyệt đối không bỏ cuộc.",旅立ちに全てを捧げた私達にとって、退路なんてものは最初から存在しない,"우린 이륙을 위해 모든 것을 받쳤어, 절대 이대로 포기할 수는 없다.",我們為起飛付出一切，不會就此放棄。,BK_C02_Monster_Special_Prince_007
+BK_C02_Monster_Special_Prince_008,继续攻过来吧，让我看看你的实力。,"Tấn công tiếp đi, cho ta thấy thực lực của em.",さあ、続けなさい。君の力を見せてもらおう,"계속 공격해 보아라, 네 실력 좀 보자꾸나.",繼續攻過來吧，讓我看看你的實力。,BK_C02_Monster_Special_Prince_008
+BK_C03_Monster_Special_StardustFiend_001,风暴中遇到过的怪物？,Quái vật từng gặp trong Cơn Bão sao?,暴風の中で遭った怪物？,스톰에서 만났던 몬스터?,風暴中遇到過的怪物？,BK_C03_Monster_Special_StardustFiend_001
+BK_C03_Monster_Special_StardustFiend_002,没错，是幽游怪，薪格森中的它们更危险。,"Đúng vậy, là U Hồn. Lũ ở Zin-Gerzen còn nguy hiểm hơn nhiều.",はい、これらのクリーチャーはレイスと言います。ジングゼンのレイスはもっと危険です,"맞아, 유령이야. 진 거젠에 있는 것들은 더 위험해.",沒錯，是幽遊怪，薪格森中的它們更危險。,BK_C03_Monster_Special_StardustFiend_002
+BK_C03_Monster_Special_StardustFiend_003,当心它和你的连接。它受到伤害时，被它连接的对象同样会受损。,Cẩn thận khi nó liên kết với cô. Nó chịu sát thương thì người bị nối cũng trúng đòn theo.,リンクに気を付けてください。リンクされたら、ダメージの分担を強いられてしまいます,"너와 연결된 걸 조심해, 저게 피해를 입으면 연결된 대상도 같은 피해를 입게 돼.",小心它和你的連接。它受到傷害時，被它連接的對象同樣會受損。,BK_C03_Monster_Special_StardustFiend_003
+BK_C03_Monster_Special_StardustFiend_004,它把自己的原质扩散出去，以此修复同类？,Nó phát tán Nguyên Chất của chính mình để chữa cho đồng loại à?,自分の原質を撒き散らすことで、同族達を癒しているの？,저건 자신의 아스트롬을 분산시켜 동족을 회복시키는 건가?,它把自己的原質擴散出去，以此修復同類？,BK_C03_Monster_Special_StardustFiend_004
+BK_C03_Monster_Special_NightBeast_001,它的头也要爆炸？,Đầu nó cũng sắp nổ à?,こいつの頭もパンクするのか？,저 머리도 터지는 거야?,它的頭也要爆炸？,BK_C03_Monster_Special_NightBeast_001
+BK_C03_Monster_Special_NightBeast_002,我们在日风港地区见过类似的。,Ở Cảng Nhật Phong chúng ta từng thấy loại tương tự.,日風港で似たようなケースを見たことがあります,윈드워드 포트에서 비슷한 걸 본 적이 있어.,我們在日風港地區見過類似的。,BK_C03_Monster_Special_NightBeast_002
+BK_C03_Monster_Special_NightWarden_001,他在防御。,Hắn đang phòng thủ.,あいつ、防御してる,그가 방어하고 있습니다.,他在防禦。,BK_C03_Monster_Special_NightWarden_001
+BK_C03_Monster_Special_NightWarden_002,他们能复活这些灰体？,Họ hồi sinh được đám Thể Xám này sao?,あの監視者達はこの灰体を復活できるの？,그들은 저 심비온트들을 부활시킬 수 있는 건가요?,他們能復活這些灰體？,BK_C03_Monster_Special_NightWarden_002
+BK_C03_Monster_Special_NightWarden_003,是的，只要环境中原质浓度足够，监管者就可以再造灰体。,"Đúng vậy, chỉ cần nồng độ Nguyên Chất môi trường đủ cao, Giám Sát Viên có thể tái tạo Thể Xám.",ああ、環境中の原質濃度さえ足りていれば、何度でもできる。,그렇습니다. 주변에 있는 아스트롬 농도가 충분해지면 감시자는 심비온트를 다시 만들 수 있습니다.,是的，只要環境中原質濃度足夠，監管者就可以再造灰體。,BK_C03_Monster_Special_NightWarden_003
+BK_C03_Monster_Special_NightWarden_004,我们必须击败监管者，才能结束战斗。,Ta phải hạ Giám Sát Viên trước mới kết thúc được trận này.,監視者を倒さない限り、この戦いは終わらない,저희는 반드시 저 감시자를 해치워야만 전투를 끝낼 수 있습니다.,我們必須擊敗監管者，才能結束戰鬥。,BK_C03_Monster_Special_NightWarden_004
+BK_C03_Monster_Special_Astero_001,她的动作……和刚才的类似！,Động tác của cô ta... giống lúc nãy!,この動き……さっきと一緒だ！,그녀의 동작은... 아까와 비슷해!,她的動作……和剛才的類似！,BK_C03_Monster_Special_Astero_001
+BK_C03_Monster_Special_Astero_002,小心！星的战斗非常多变，同种姿态可能采用不同的攻击方式。,"Cẩn thận! Lối đánh của Astero biến hóa khôn lường, cùng một tư thế có thể ra đòn khác hẳn nhau.",気をつけろ！　アステロの戦闘スタイルは多い。同じ態勢でも違う攻め方をしてくる可能性があるぞ,조심하십시오! 아스테로 님의 전투는 변화무쌍해서 같은 자세라도 다른 공격일 수도 있습니다.,小心！星的戰鬥非常多變，同種姿態可能採用不同的攻擊方式。,BK_C03_Monster_Special_Astero_002
+BK_C03_Monster_Special_Astero_003,小心那只黑鹰，它的俯冲非常迅猛！,"Cẩn thận con đại bàng đen kia, cú bổ nhào của nó nhanh khủng khiếp!",黒い鷹に気をつけろ！　あれのダイブはかなり痛いぞ！,저 검은 매를 조심하셔야 합니다. 급강하를 사용하는 공격은 상당히 빠릅니다!,小心那隻黑鷹，它的俯衝非常迅猛！,BK_C03_Monster_Special_Astero_003
+BK_C03_Monster_Special_Astero_004,我们躲不过去，只能采用回光！,"Né không kịp đâu, chỉ có thể Đỡ Đòn!",かわすのは無理そうだ。ブロックに専念するぞ！,공격을 피할 수 없으니 워딩 라이트를 사용하셔야 합니다.,我們躲不過去，只能採用迴光！,BK_C03_Monster_Special_Astero_004
+BK_C03_Monster_Special_Astero_005,那只黑龙的攻击我们招架不住，只能采用匿影！,"Đòn của con hắc long kia đỡ không nổi đâu, chỉ có thể Né Tránh!",あの黒龍の攻撃は防げなさそうだ。回避するしかねぇ！,저 검은 용의 공격은 저희들이 감당할 수 없으니 그림자 회피를 사용하셔야 합니다.,那隻黑龍的攻擊我們招架不住，只能採用匿影！,BK_C03_Monster_Special_Astero_005
+BK_C03_Monster_Special_Astero_006,怎么回事……感觉动不了……,Chuyện gì thế này... không cử động được...,どう、いうこと……？なんだか……うまくうごけない……！,어떻게 된 일이지... 몸을 움직일 수가 없어...,怎麼回事……感覺動不了……,BK_C03_Monster_Special_Astero_006
+BK_C03_Monster_Special_Astero_007,无尽的火焰，灼烧垂头的玫瑰。,"Ngọn lửa vô tận, thiêu rụi đóa hồng cúi đầu.",終わりなき焔が、首垂れた薔薇を焼き尽くす,끝이 없는 불꽃이 물들어가는 장미를 태우리라.,無盡的火焰，灼燒垂頭的玫瑰。,BK_C03_Monster_Special_Astero_007
+BK_C03_Monster_Special_Astero_008,冰冷的太阳，遍及沉默的大地。,"Vầng thái dương băng giá, phủ khắp mặt đất lặng câm.",凍える太陽が、沈黙の大地を遍く照らす,얼어붙은 태양이 조용한 대지를 가득 채우리라.,冰冷的太陽，遍及沉默的大地。,BK_C03_Monster_Special_Astero_008
+BK_C03_Monster_Special_Astero_009,我们奋不顾身，抬起大地，大地颠倒，我们站在苍穹之顶。,"Ta hiến thân nâng dậy mặt đất, lật ngược càn khôn, kiêu hãnh đứng trên đỉnh vòm trời.",我々は恐れることなく大地を高く挙げ……大地が傾けば、我々は蒼穹の頂きにて立つ,우리는 몸을 던져 대지를 들어 올려 뒤집고 우리는 하늘의 꼭대기에 서있으리라.,我們奮不顧身，抬起大地，大地顛倒，我們站在蒼穹之頂。,BK_C03_Monster_Special_Astero_009
+BK_C03_Monster_Special_Astero_010,星，停下来，太阳已经熄灭。,"Astero, dừng lại đi, mặt trời đã tắt rồi.",アステロ、もうやめて。太陽の明かりは消えたわ,"아스테로 씨, 멈추세요. 태양은 이미 꺼졌어요.",星，停下來，太陽已經熄滅。,BK_C03_Monster_Special_Astero_010
+BK_C03_Monster_Special_Astero_011,它正重新升起。,Nó đang mọc lại rồi đây.,いいえ。再び昇り始めている,그건 다시 떠오르고 있다.,它正重新升起。,BK_C03_Monster_Special_Astero_011
+BK_C01_Monster_Special_Hearth_001,先生，住手！它不再是风信。,"Thưa ông, dừng tay! Nó không còn là Hyacinth nữa.",やめて、ハースさん！あれはもうヒヤシンスさんじゃないから！,"아저씨, 멈추세요! 저건 더 이상 히아신스 씨가 아니에요.",先生，住手！牠不再是風信。,BK_C01_Monster_Special_Hearth_001
+BK_C01_Monster_Special_Hearth_002,不关你的事。,Không liên quan đến cô.,君とは無関係だ,네가 상관할 일이 아니야.,不關你的事。,BK_C01_Monster_Special_Hearth_002
+BK_C01_Monster_Special_Hearth_003,星尘生物永远飞不出阿尔林铎，这是风信留下的信息！,"Sinh Vật Tinh Trần không bao giờ bay khỏi Allindo được, đó là lời nhắn Hyacinth để lại!",アストラモーフは一生アリンドから出られないって、ヒヤシンスさんがメッセージを残してたの！,아스트라몰프는 영원히 알린도를 떠날 수 없다. 이게 히아신스 씨가 남긴 말이에요.,星塵生物永遠飛不出阿爾林鐸，這是風信留下的訊息！,BK_C01_Monster_Special_Hearth_003
+BK_C01_Monster_Special_Hearth_004,自由是她的心愿。,Tự do là tâm nguyện của con bé.,彼女は自由を望んでいた,자유가 그녀의 소망이었어.,自由是她的心願。,BK_C01_Monster_Special_Hearth_004
+BK_C01_Monster_Special_Hearth_005,您不能违背她的心情。,Ông không thể làm trái tâm nguyện của cô ấy.,ヒヤシンスさんの意志を無視するの？,그녀의 마음을 저버려선 안 돼요.,您不能違背她的心願。,BK_C01_Monster_Special_Hearth_005
+BK_C01_Monster_Special_Hearth_006,违背她的是你们！,Kẻ làm trái ý con bé là các ngươi!,あの子の意志を無視したのは貴様らだ！,그 아이의 마음을 저버린 건 바로 너희들이야!,違背她的是你們！,BK_C01_Monster_Special_Hearth_006
+BK_C01_Monster_Special_Hearth_007,放马过来！,Nhào vô đây!,かかってくるがいい！,덤벼라!,放馬過來！,BK_C01_Monster_Special_Hearth_007
+BK_C01_Monster_Special_Hearth_008,他好像更猛了。,Ông ta hình như mạnh hơn rồi.,今までより攻撃が激しくなるぞ,그가 더 강해진 거 같아.,他好像更猛了。,BK_C01_Monster_Special_Hearth_008
+BK_C01_Monster_Special_Hearth_009,先生……先生您不能再继续消耗下去！,Thưa ông... ông không thể tự vắt kiệt mình thế này nữa!,ハースさん！……ハースさん、これ以上消耗しちゃうと……！,아저씨... 더 이상 소모하시면 안 돼요!,先生……先生您不能再繼續消耗下去！,BK_C01_Monster_Special_Hearth_009
+BK_C01_Monster_Special_Hearth_010,你们无法阻止我！,Các ngươi không cản nổi ta đâu!,貴様らごときでは俺を止められない！,너희들은 날 막을 수 없다!,你們無法阻止我！,BK_C01_Monster_Special_Hearth_010
+BK_C01_Monster_Special_Hearth_011,先生……停下来吧……,Thưa ông... xin hãy dừng lại đi...,ハースさん……もう、やめて……,아저씨... 그만하세요...,先生……停下來吧……,BK_C01_Monster_Special_Hearth_011
+BK_C01_Monster_Special_Hearth_012,攻势越猛，破绽越多，他越来越狂暴。,"Đánh càng hăng sơ hở càng nhiều, ông ta đang cuồng nộ lên rồi.",攻撃が激しくなるほど、隙が多くなって、狂暴化が進むみたいだ,"공격이 거세질수록 허점은 많아지고, 점점 더 광폭해지고 있어.",攻勢越猛，破綻越多，他越來越狂暴。,BK_C01_Monster_Special_Hearth_012
+BK_C01_Monster_Special_Hearth_013,先生，住手！,"Thưa ông, dừng tay lại!",ハースさん！もうやめてください！,아저씨... 이제 멈추세요!,先生，住手！,BK_C01_Monster_Special_Hearth_013
+BK_C01_Monster_Special_Hearth_014,闭嘴！,Im miệng!,黙れ！,닥쳐라!,閉嘴！,BK_C01_Monster_Special_Hearth_014
+BK_C01_Monster_Special_Hearth_015,求您听听风信小姐真正的心愿吧……先生。,Xin ông hãy lắng nghe tâm nguyện thật sự của cô Hyacinth đi... thưa ông.,ヒヤシンスさんの本当の願いを、どうか……ハースさん！,부디 히아신스 씨가 진정으로 원하는 것을 들어주세요... 아저씨.,求您聽聽風信小姐真正的心願吧……先生。,BK_C01_Monster_Special_Hearth_015
+BK_C01_Monster_Special_Hearth_016,是我在保护她，不是要毁掉她的你们！,"Chính ta mới đang bảo vệ con bé, không phải lũ muốn hủy hoại nó như các ngươi!",あの子を守っているのは俺だ。壊そうとする貴様らとは違ってな！,"난 그 아이를 지키려는 거지, 그 아이를 파괴하려는 게 아니란 말이야!",是我在保護她，不是要毀掉她的你們！,BK_C01_Monster_Special_Hearth_016
+BK_C01_Monster_Special_Hearth_017,她将自由！,Con bé sẽ được tự do!,これで、彼女は自由になれるんだ！,그 아이는 자유를 얻을 거야!,她將自由！,BK_C01_Monster_Special_Hearth_017
+BK_C01_Monster_Special_Hearth_018,你在亲手毁掉她！,Ông đang tự tay hủy hoại cô ấy đấy!,ヒヤシンスさんを壊しているのはハースさんだよ！,당신의 손으로 직접 그녀를 파괴시키고 있어요!,你在親手毀掉她！,BK_C01_Monster_Special_Hearth_018
+BK_C01_Monster_Special_Hearth_019,我要她自由！,Ta muốn con bé được tự do!,俺はあの子を自由にするんだ！,난 그 아이가 자유롭길 원해!,我要她自由！,BK_C01_Monster_Special_Hearth_019

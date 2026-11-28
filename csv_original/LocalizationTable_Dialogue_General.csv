@@ -1,0 +1,219 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+dialogue_battle_01_01,它缩进自己的硬壳里了。,,,,,
+dialogue_battle_01_02,一般的攻击好像对它没什么效果了。,,,,,
+dialogue_battle_01_03,嗯，它进入了防御状态。,,,,,
+dialogue_battle_01_04,如果能够使用突刺类攻击的话……应该会奏效的。,,,,,
+dialogue_battle_01_05,那就击穿它的防御。,,,,,
+dialogue_battle_02_01,这是……它要逃走了，快，尽快击败它！,,,,,
+dialogue_battle_03_01,如果找时机成功招架掉它的攻击的话……,,,,,
+dialogue_battle_03_02,应该可以顺势击碎它的扇叶。雁！,,,,,
+dialogue_battle_04_01,召唤了一个新的集群吗？,,,,,
+dialogue_battle_04_02,不好，它应该在吸取它们的能量。不能让它继续为自己充能了。,,,,,
+dialogue_battle_04_03,那就先击败这些蝴蝶！,,,,,
+dialogue_battle_05_01,注意，结构解析已经完毕，现在我能为你们提供精确的战场支援了。,,,,,
+dialogue_battle_05_02,释放不同的结构会带来不同的效果，仔细观察敌人的特征，我会随时配合你们。,,,,,
+dialogue_battle_06_01,据说独角们都拥有很高的智力，有着变化多端的攻击方式。,,,,,
+dialogue_battle_06_02,我也……只在书本上看到过这种生物。,,,,,
+dialogue_battle_06_03,交给我吧。它的角应该是它的主要攻击方式，但过度使用一定会有弱点。,,,,,
+dialogue_battle_06_04,尽量格挡它的攻击，在格挡的时候找准它的弱点进行反击。,,,,,
+dialogue_battle_06_05,就是现在，打断它的攻击！,,,,,
+dialogue_battle_07_01,它应该进入虚弱状态了。利用它的弱势抓紧攻击，不要给它恢复的机会！,,,,,
+dialogue_battle_08_01,它现在的攻击欲望变得非常强烈。,,,,,
+dialogue_battle_08_02,小心！现在应该很难去打断它的行动了。尽可能地去防御它的攻击。,,,,,
+dialogue_battle_09_01_01,准备……,,,,,
+dialogue_battle_09_01_02,录像机就绪！,,,,,
+dialogue_battle_09_02_01,放轻松，放轻松。,,,,,
+dialogue_battle_09_03_01,喀喀喀喀——,,,,,
+dialogue_battle_10_01_01,轻松。,,,,,
+dialogue_battle_10_01_02,并且写意。,,,,,
+dialogue_battle_10_02_01,呼——,,,,,
+dialogue_battle_10_03_01,每一场胜利，都是艰难的胜利。,,,,,
+dialogue_battle_11_01_01,完美的时机。,,,,,
+dialogue_battle_11_01_02,以及更多的弹药！,,,,,
+dialogue_battle_11_02_01,就是现在！,,,,,
+dialogue_battle_11_03_01,在我的子弹面前，你总会露出破绽。,,,,,
+dialogue_battle_12_01_01,危险，小心——,,,,,
+dialogue_battle_12_01_02,——我的石墨烯外壳！,,,,,
+dialogue_battle_12_02_01,大家！不能倒在这里！,,,,,
+dialogue_battle_12_03_01,各位，打起精神！,,,,,
+Other_All_Common_V3_BounceBackzone_001,诶诶，那边是车行道，直接走过去很危险哦。,,,,,Other_All_Common_V3_BounceBackzone_001
+Other_All_Common_V3_BounceBackzone_002,如果要去其他地方，还是要坐车才行。,,,,,Other_All_Common_V3_BounceBackzone_002
+Other_All_Common_Yan_BounceBackzone_001,这条路看不到尽头，你打算徒步过去吗？,There's no end to this road. Are you going to walk all the way there?,このどこまで続いているかわからない道を、歩いて行くつもりか？,끝도 보이지 않는 도로를 걸어가겠다고?,這條路看不到盡頭，你打算徒步過去嗎？,Other_All_Common_Yan_BounceBackzone_001
+Other_All_Common_Yan_BounceBackzone_002,要走的话，就去坐车吧。,Better get a ride if we're heading that way.,向かうなら車に乗って行こう。,가려면 차를 타고 가자.,要走的話，就去坐車吧。,Other_All_Common_Yan_BounceBackzone_002
+dialogue_bouncebackzone_quest_2001006_01,[Temp]等一等！别忘了把爆炸矿石带回房车！,,,,,
+dialogue_battle_13_01,等一等！如果正确地招架掉它的这样的攻击的话……就可以成功地击碎它的扇叶。,,,,,
+dialogue_battle_13_02,那就再来两次！,,,,,
+dialogue_battle_14_01,成功了！击碎了它的所有扇叶。,,,,,
+dialogue_battle_14_02,现在它好像很虚弱。趁现在，一起终结掉它！,,,,,
+dialogue_battle_15_01,小心那一只不一样的石眼。,,,,,
+dialogue_battle_15_02,不就大了一些吗？,,,,,
+dialogue_battle_15_03,这一类的石眼，好像会一点特别厉害的东西。,,,,,
+dialogue_battle_15_04,噢？难不成还能放个激光？,,,,,
+dialogue_battle_16_01,啊。这种怪物，光靠普通的攻击很难击破它的防御啊。,,,,,
+dialogue_battle_16_02,"我认真分析了""结构""的运用环境。",,,,,
+dialogue_battle_16_03,“结构”应该会对这种防御特化的生物有着独特的效果。,,,,,
+dialogue_battle_16_04,那就测试一下吧。,,,,,
+Other_C02_Common_Explode_V3_001,“嘣啪”——碎星触手放置完毕，快跑！,BABOOM! We've placed the Blasting Tentacle! Let's run for it!,「ドカン！」……星砕きの触手、設置完了。早く離れよう！,"""펑펑""─ 블라스팅 텐타클 설치 완료, 어서 뛰어!",「嘣啪」——碎星觸手放置完畢，快跑！,Other_C02_Common_Explode_V3_001
+Other_C02_Common_Explode_V3_002,凭我们可不行哦？快跟上锰吧，看样子它有办法。,I don't think we can handle this. Let's follow Manganese. I think it's figured something out.,私達だけじゃ無理だよ。マンガンに考えがあるみたい！　ついていこう,우리로는 안될 거 같은데? 빨리 망가니즈를 따라가자. 뭔가 방법이 있는 것 같아.,憑我們可不行哦！快跟上錳吧，看樣子牠有辦法。,Other_C02_Common_Explode_V3_002
+Other_C02_Common_Explode_V3_003,等等！别忘了把碎星触手带回去。,Wait! Don't forget to take the Blasting Tentacle back to the coach.,待って！　星砕きの触手も車に連れて行こう,잠깐만! 블라스팅 텐타클을 잊지 말고 차로 가지고 돌아가야 해.,等等！別忘了把碎星觸手帶回車裡。,Other_C02_Common_Explode_V3_003
+Other_C02_Common_Explode_V3_004,碎星触手很危险，不宜携带太多哦。,The Blasting Tentacles can be really dangerous. Let's not take too much of them.,星砕きの触手は危ないから、あまり多く持ち歩かないほうがいいよ,"블라스팅 텐타클은 위험하니까, 너무 많이 들고 다니면 안 돼.",碎星觸手很危險，不宜攜帶太多哦。,Other_C02_Common_Explode_V3_004
+Other_C02_Common_Explode_V3_005,碎星触手内聚集了大量原质，力量足以爆开巨石。,The Blasting Tentacle contains a lot of Astrom. It has enough power to blast boulders apart.,中に原質がたくさんつまっているから、巨大な石を爆破できるエネルギーを蓄えてるんだよ,블라스팅 텐타클에 모여있는 대량의 아스트롬은 큰 바위도 부숴버릴 만큼 위력이 강해.,碎星觸手內聚集了大量原質，力量足以爆開巨石。,Other_C02_Common_Explode_V3_005
+Other_C02_Common_Explode_V3_006,碎星触手已经放置，赶紧远离它吧。,Blasting Tentacle placed. Let's keep a safe distance.,星砕きの触手、設置完了。ここから離れよう,블라스팅 텐타클을 설치했어. 빨리 멀리 떨어져야 해.,碎星觸手已經放置，趕快遠離它吧。,Other_C02_Common_Explode_V3_006
+Other_C02_Common_Explode_V3_007,碎星触手非常危险，尽量别带上车哦。,Blasting Tentacles are really dangerous. Try not to bring them into the coach.,星砕きの触手は危ないから、できるだけ車に入れないでね,블라스팅 텐타클을 위험하니까 웬만하면 차에 갖고 타지 않는 게 좋아.,碎星觸手非常危險，儘量別帶上車哦。,Other_C02_Common_Explode_V3_007
+Other_C02_Common_Explode_V3_008,这块巨石看起来需要用碎星触手炸开。,We probably need Blasting Tentacles to blast this huge boulder to pieces.,この石、星砕きの触手で壊した方がよさそう,이 큰 바위는 블라스팅 텐타클을 사용해서 폭파시켜야 할 거 같아.,這塊巨石看起來需要用碎星觸手炸開。,Other_C02_Common_Explode_V3_008
+Other_C02_Common_Explode_Yan_001,碎星触手放置完毕，赶紧远离。,Blasting Tentacle deployed. Get away from it now.,星砕きの触手、設置完了。ここから離れるんだ,"블라스팅 텐타클 설치 완료, 멀리 떨어져.",碎星觸手放置完畢，趕快遠離。,Other_C02_Common_Explode_Yan_001
+Other_C02_Common_Explode_Yan_002,我们可解决不了这玩意儿，快跟上锰，它有办法。,We can't deal with this. Let's follow Manganese. It may have a solution.,私達にはどうすることもできない。マンガンについていこう,"우리로는 저걸 해결할 수가 없을 것 같은데, 빨리 망가니즈를 따라가자. 방법이 있는 것 같아.",我們可解決不了這玩意兒，快跟上錳，牠有辦法。,Other_C02_Common_Explode_Yan_002
+Other_C02_Common_Explode_Yan_003,等等，记得把碎星触手带上车。,Wait. Don't forget to load the Blasting Tentacles on to the coach.,待って。星砕きの触手も車に連れて行こう,"잠깐, 블라스팅 텐타클을 잊지 말고 차로 가져가야 해.",等等，記得把碎星觸手帶上車。,Other_C02_Common_Explode_Yan_003
+Other_C02_Common_Explode_Yan_004,一点就够了，别带太多。,Just a bit would do. Don't take too many with us.,少しだけでいい、あまり持ち込むな,"조금이면 돼, 너무 많이 챙기지 마.",一點就夠了，別帶太多。,Other_C02_Common_Explode_Yan_004
+Other_C02_Common_Explode_Yan_005,能感到大量的原质涌动，力量足够用以爆破。,Strong Astrom pulses detected. This should have enough power to blast things to pieces.,大量の原質の流れを感じる。爆破作業の役に立ちそうだ,"대량의 아스트롬의 흐름이 느껴져, 폭파에 사용하기에 충분한 것 같아.",能感受到大量的原質湧動，力量足夠用以爆破。,Other_C02_Common_Explode_Yan_005
+Other_C02_Common_Explode_Yan_006,碎星触手已经放置，立即远离。,Blasting Tentacle placed. Maintain a safe distance now.,星砕きの触手、設置完了。ここから離れろ,블라스팅 텐타클을 설치했어. 어서 멀리 떨어져.,碎星觸手已經放置，立即遠離。,Other_C02_Common_Explode_Yan_006
+Other_C02_Common_Explode_Yan_007,碎星触手有危险性，最好别带上车。,Blasting Tentacles are extremely hazardous. Don't load the coach with it.,星砕きの触手の危険性を考慮して、車にはあまり入れない方がいい,블라스팅 텐타클을 위험성이 있으니 가장 좋은 건 차에 갖고 타지 않는 게 좋아.,碎星觸手有危險性，最好別帶上車。,Other_C02_Common_Explode_Yan_007
+Other_C02_Common_Explode_Yan_008,需要用碎星触手炸开这块石头。,We'll need Blasting Tentacles to blast apart this rock.,星砕きの触手で石を壊そう,블라스팅 텐타클을 사용해서 이 바위를 폭파시켜야 해.,需要用碎星觸手炸開這塊石頭。,Other_C02_Common_Explode_Yan_008
+Other_All_Common_NozzleFlower_V3_001,运气不错，快闻一下星垂花。,We got lucky. Take a whiff of this Astroplume.,ラッキー！　アストロプルームを嗅いでみて,"운이 좋은 걸, 아스트로 플룸의 향기를 맡아봐.",運氣不錯，快聞一下星垂花。,Other_All_Common_NozzleFlower_V3_001
+Other_All_Common_NozzleFlower_V3_002,可以帮助我们恢复体力呢。,It can help restore our stamina.,体力を回復してくれるんだよ,체력을 회복시키는 데 도움을 줘.,可以幫助我們恢復體力呢。,Other_All_Common_NozzleFlower_V3_002
+Other_All_Common_NozzleFlower_Yan_001,这是星垂花，它的花头上有聚集的原质团。,An Astroplume. The plant is tipped with a mass of Astrom clusters.,アストロプルームだ。原質団が花に集まっている,"이건 아스트로 플룸이야, 꽃 머리에 클러스터즈 오브 아스트롬이 모여있어.",這是星垂花，它的花頭上有聚集的原質團。,Other_All_Common_NozzleFlower_Yan_001
+Other_All_Common_NozzleFlower_Yan_002,闻起来不错，体力恢复了不少。,Smells good. Offers decent stamina recovery.,いい香りだ。体力が回復したみたいだな,향기가 괜찮은데? 체력이 많이 회복된 것 같아.,聞起來不錯，體力恢復了不少。,Other_All_Common_NozzleFlower_Yan_002
+Other_All_Common_CoordinateBox_V3_001,坐标箱里记录了不少东西，赶紧查看一下。,The Obscura has recorded plenty of things. Let's take a look.,オプスキューラに記録が結構残ってるみたい。見てみよう,"옵스큐라 안에 기록이 많아, 어서 확인해 보자.",座標箱裡記錄了不少東西，趕緊查看一下。,Other_All_Common_CoordinateBox_V3_001
+Other_All_Common_CoordinateBox_V3_002,凿刻的时候一定可以把这些事情记下来。,I can definitely inscribe these things when I perform the Recording.,銘刻を執り行うときに、全部記録してみるね,각인을 할 때 이런 일들을 기록할 수 있어.,鑿刻的時候一定可以把這些事情記下來。,Other_All_Common_CoordinateBox_V3_002
+Other_All_Common_CoordinateBox_V3_003,这次又记了什么内容呢？,I wonder what this one has recorded.,今回はなんの記録が入ってるのかな？,이번에 또 무슨 내용을 기록했어?,這次又記了什麼內容呢？,Other_All_Common_CoordinateBox_V3_003
+Other_All_Common_CoordinateBox_Yan_001,这是……阿尔林铎的坐标箱。,This... An Allindish Obscura.,これは……アリンドのオプスキューラだ,이건... 알린도의 옵스큐라야.,這是……阿爾林鐸的座標箱。,Other_All_Common_CoordinateBox_Yan_001
+Other_All_Common_CoordinateBox_Yan_002,需要把新内容记录到笔记本里。,These new findings must be recorded in the Notes.,新しい内容があればノートに記録する,새로운 내용을 노트에 기록해야 해.,需要把新內容記錄到筆記裡。,Other_All_Common_CoordinateBox_Yan_002
+Other_All_Common_CoordinateBox_Yan_003,赶紧查看一下坐标箱里记录的信息。,Let's take a quick look at the data recorded in the Obscura.,早くオプスキューラを確認しよう,어서 옵스큐라에 어떤 기록들이 있는지 확인해 봐.,趕快查看一下座標箱裡記錄的訊息。,Other_All_Common_CoordinateBox_Yan_003
+Other_All_Common_Key_V3_001,我们又拿到了新的莱拉键，查看下用途吧。,Once again we have acquired a new Laylah-Key. Let's see what it does.,新しいライラキーを手に入れたね。使い道を確認してみよう,또 새로운 라일라 키를 얻었어. 사용 용도를 확인해 보자.,我們又拿到了新的萊拉鍵，查看下用途吧。,Other_All_Common_Key_V3_001
+Other_All_Common_Key_V3_002,是新的莱拉键，我们以后肯定用得上！,A new Laylah-Key! We can definitely put it to use afterwards!,新しいライラキーだね。これから使えそう！,새로운 라일라 키야. 나중에 꼭 필요할 때가 있을 거야!,是新的萊拉鍵，我們以後肯定用得上！,Other_All_Common_Key_V3_002
+Other_All_Common_Key_Yan_001,获得新的莱拉键，可以调查下用途。,New Laylah-Key acquired. We can take a look at how it's used.,新しいライラキーだ。使い道を調べてみよう,새로운 라일라 키를 얻었어. 어디에 쓰는지 조사해 봐.,獲得新的萊拉鍵，可以調查下用途。,Other_All_Common_Key_Yan_001
+Other_All_Common_Key_Yan_002,阿尔林铎的莱拉键有多种功能，注意记录。,Allindish Laylah-Keys have a wide range of functions. Record this well.,アリンドのライラキーには使い道がたくさんあるみたいだ。記録を怠らないようにしないとな,알린도의 라일라 키는 여러 기능들이 있으니까 잘 기록해놔.,阿爾林鐸的萊拉鍵有多種功能，注意記錄。,Other_All_Common_Key_Yan_002
+Other_All_Common_ControlPanel_V3_001,是新的操作台，看看有没有合适的莱拉键用来启动它吧。,A new control panel. Let's see if we have a suitable Laylah-Key to activate this.,新しい操作盤だね。使えそうなライラキーを持ってないかな？,"새로운 조작판이야, 알맞은 라일라 키가 있는지 확인해 보고 작동시켜봐.",是新的操作台，看看有沒有合適的萊拉鍵用來啟動它吧。,Other_All_Common_ControlPanel_V3_001
+Other_All_Common_ControlPanel_V3_002,那里有一座新的操作台，看看有没有启动它的莱拉键吧。,There's a new control panel over there. Let's see if we have a Laylah-Key to activate it.,新しい操作盤があるよ！使えそうなライラキーを持ってないかな？,"저기 새로운 조작판이야, 작동시킬만한 라일라 키가 있는지 확인해 봐.",那裡有一座新的操作台，看看有沒有啟動它的萊拉鍵吧。,Other_All_Common_ControlPanel_V3_002
+Other_All_Common_ControlPanel_V3_003,操作台启动了，赶紧走吧。,The control panel has been activated. Let's hurry up.,起動できたね。先を急ごう！,"조작판을 작동시켰어, 어서 가자.",操作台啟動了，趕快走吧。,Other_All_Common_ControlPanel_V3_003
+Other_All_Common_ControlPanel_V3_004,成功启动，我们走吧。,Activation success. Let's go.,起動成功。行きましょう,"작동 성공, 어서 가자.",成功啟動，我們走吧。,Other_All_Common_ControlPanel_V3_004
+Other_All_Common_ControlPanel_Yan_001,发现新的操作台，找到合适的莱拉键启动它。,New control panel found. Find the right Laylah-Key and activate it.,新しい操作盤だ。それに合うライラキーで起動しよう,"새로운 조작판 발견, 알맞은 라일라 키를 찾아서 작동시켜야 해.",發現新的操作台，找到合適的萊拉鍵啟動它。,Other_All_Common_ControlPanel_Yan_001
+Other_All_Common_ControlPanel_Yan_002,看，那里有一座操作台。,Look. There's a control panel.,あそこに操作盤がある,"저기 봐봐, 새로운 조작판이 있어.",看，那裡有一座操作台。,Other_All_Common_ControlPanel_Yan_002
+Other_All_Common_ControlPanel_Yan_003,操作台启动，前往下一个地点。,Control panel activated. Time to head to the next location.,起動成功。次に行こう,"조작판 작동, 다음 장소로 이동하자.",操作台啟動，前往下一個地點。,Other_All_Common_ControlPanel_Yan_003
+Other_All_Common_ControlPanel_Yan_004,它启动了，我们走。,It's been activated. Move out.,起動成功。さあ、行こうか,"작동됐어, 가자.",它啟動了，我們走。,Other_All_Common_ControlPanel_Yan_004
+Other_All_Common_Minerals_V3_001,这是阿尔林铎的矿物，用途很多哦。,"This Allindish ore has many uses, you know.",アリンドの鉱物だ。使い道がたくさんあるよ,"이건 알린도의 광물이야, 다양한 용도로 이용할 수 있어.",這是阿爾林鐸的礦物，用途很多哦。,Other_All_Common_Minerals_V3_001
+Other_All_Common_Minerals_V3_002,又找到矿物啦！,More mineral ore found!,鉱物を見つけたよ！,또 광물을 찾았어!,又找到礦物啦！,Other_All_Common_Minerals_V3_002
+Other_All_Common_Minerals_Yan_001,获得阿尔林铎的矿物。,Allindish mineral acquired.,アリンドの鉱物を手に入れた,알린도의 광물을 얻었어.,獲得阿爾林鐸的礦物。,Other_All_Common_Minerals_Yan_001
+Other_All_Common_Minerals_Yan_002,发现阿尔林铎的矿物，值得调查。,Allindish mineral identified. Should investigate further.,アリンドの鉱物を見つけた。調べてみよう,알린도의 광물을 발견했어. 조사할 가치가 있겠어.,發現阿爾林鐸的礦物，值得調查。,Other_All_Common_Minerals_Yan_002
+Other_All_Common_Plant_V3_001,这是阿尔林铎的植物，有些很好吃哦。,This is an Allindish plant. Some can be very yummy.,アリンドの植物ね。中には美味しい品種もあるんだよ,이건 알린도의 식물이야. 맛있는 식물도 있어.,這是阿爾林鐸的植物，有些很好吃哦。,Other_All_Common_Plant_V3_001
+Other_All_Common_Plant_V3_002,发现植物了，带走它们吧。,Found some plants. Let's gather them.,植物を見つけたね。持っていこう,식물을 발견했어. 채집하자.,發現植物了，帶走它們吧。,Other_All_Common_Plant_V3_002
+Other_All_Common_Plant_Yan_001,获得阿尔林铎的植物。,Allindish flora acquired.,アリンドの植物を手に入れた,알린도의 식물을 채집했어.,獲得阿爾林鐸的植物。,Other_All_Common_Plant_Yan_001
+Other_All_Common_Plant_Yan_002,是阿尔林铎的植物，采点，用于调查。,This is an Allindish plant. Acquire a sample for investigation.,アリンドの植物だ。調査用に少し採取しよう,"알린도의 식물이야, 조사를 위해서 채집하자.",是阿爾林鐸的植物，採點，用於調查。,Other_All_Common_Plant_Yan_002
+Other_All_Common_Ladder_V3_001,发现折叠梯，攀爬就靠它啦。,Found some ladders. We can now use them to climb to places.,ハシゴだ！　崖とかを登るときに使えそう,"래더스를 발견했어, 사용해서 오르내릴 수 있어.",發現折疊梯，攀爬就靠它啦。,Other_All_Common_Ladder_V3_001
+Other_All_Common_Ladder_V3_002,这是阿尔林铎的藤曼，可以用来爬上爬下哦。,This is an Allindish vine. You can use it to climb up and down.,アリンドのつる植物ね。登ったり降りたりしてもへっちゃらだよ！,이건 알린도의 바인즈야. 이걸 사용해서 오르내릴 수 있어.,這是阿爾林鐸的藤蔓，可以用來爬上爬下哦。,Other_All_Common_Ladder_V3_002
+Other_All_Common_Ladder_Yan_001,可以利用折叠梯在垂直平面攀爬。,These ladders can be used to climb on vertical surfaces.,ハシゴなら急な斜面や崖にも登れるだろう,래더스를 사용해서 수직으로 오르내릴 수 있어.,可以利用折疊梯在垂直平面攀爬。,Other_All_Common_Ladder_Yan_001
+Other_All_Common_Ladder_Yan_002,可以利用藤曼在垂直平面攀爬。,Use these vines to climb on vertical surfaces.,つる植物があれば険しい崖を登ることも問題ないだろう,바인즈를 사용해서 수직으로 오르내릴 수 있어.,可以利用藤蔓在垂直平面攀爬。,Other_All_Common_Ladder_Yan_002
+Other_All_Common_Escalator_V3_001,阿尔林铎的升降梯，是靠原质的运动来驱动的哦。,An Allindish elevator. This powered with Astrom motion.,アリンドのエレベーターは、原質の運動で動かしているんだよ,알린도의 승강기야. 아스트롬의 흐름으로 가동되지.,阿爾林鐸的升降梯，是靠原質的運動來驅動的哦。,Other_All_Common_Escalator_V3_001
+Other_All_Common_Escalator_V3_002,是升降梯，可以用它前往新的地点！,An elevator! We can use it to head to a new location!,エレベーターだ。これで新しいところにいけるね,"승강기야, 새로운 장소로 이동할 수 있어!",是升降梯，可以用它前往新的地點！,Other_All_Common_Escalator_V3_002
+Other_All_Common_Escalator_Yan_001,阿尔林铎的升降梯依靠星尘原质运行。,Allindish elevators rely on the Astrom to operate.,アリンドのエレベーターは、アストリスの原質で運行しているようだ,알린도의 승강기는 아스트롬의 작용으로 가동돼.,阿爾林鐸的升降梯依靠星塵原質運行。,Other_All_Common_Escalator_Yan_001
+Other_All_Common_Escalator_Yan_002,可以利用升降梯，到其它地方去。,We can use the elevator to reach other places.,エレベーターを使えば他の場所に移動可能だ,승강기를 이용해서 다른 장소로 이동할 수 있어!,可以利用升降梯，到其他地方去。,Other_All_Common_Escalator_Yan_002
+Other_All_Common_PushBox_V3_001,发现新的箱型键，赶紧把它解决掉吧。,A new set of Box Switches. Let's solve it quickly.,新しいブロックキーを見つけたわ。早く解いてみましょう,새로운 박스 스위치야. 어서 해결하자.,發現新的箱型鍵，趕快把它解決掉吧。,Other_All_Common_PushBox_V3_001
+Other_All_Common_PushBox_V3_002,是箱型键，启动它试试！,A Box Switch! Let's try activating it!,ブロックキーだ！　起動してみて！,박스 스위치야. 작동시켜봐!,是箱型鍵，啟動它試試！,Other_All_Common_PushBox_V3_002
+Other_All_Common_PushBox_V3_003,嘿嘿，解决了，快走吧。,Hehe. We solved it. Let's go.,ふふ、解けた。行きましょう,"헤헤, 해결했어, 가자.",嘿嘿，解決了，快走吧。,Other_All_Common_PushBox_V3_003
+Other_All_Common_PushBox_V3_004,箱型键启动成功！,Box Switch activation success!,ブロックキー、起動成功！,박스 스위치 작동 성공!,箱型鍵啟動成功！,Other_All_Common_PushBox_V3_004
+Other_All_Common_PushBox_Yan_001,又是箱子……赶紧把它搞定。,Another set of boxes... Let's get this over with ASAP.,また箱だ……早く終わらせよう,또 박스야... 빨리 처리해버리자.,又是箱子……趕緊把它搞定。,Other_All_Common_PushBox_Yan_001
+Other_All_Common_PushBox_Yan_002,还是箱子……到底有多少箱子……,More boxes... How many boxes are there...?,箱か……どれだけあるんだ……,아직도 박스가... 도대체 박스가 얼마나 있는 거야…,還是箱子……到底有多少箱子……,Other_All_Common_PushBox_Yan_002
+Other_All_Common_PushBox_Yan_003,推完了，走。,Done pushing. Let's go.,解けた。行こう,다 밀었어. 가자.,推完了，走。,Other_All_Common_PushBox_Yan_003
+Other_All_Common_PushBox_Yan_004,解决。,Job done.,起動成功だ,해결.,解決。,Other_All_Common_PushBox_Yan_004
+Other_All_Common_Upset_V3_001,砰，砰，砰，打碎，打碎，打碎。,"Bam, bam, bam. Smash, smash, smah.",バーン、バーン、砕いて、砕いて,"깡, 깡, 깡, 깨부수자, 깨부수자, 깨부수자.",砰，砰，砰，打碎，打碎，打碎。,Other_All_Common_Upset_V3_001
+Other_All_Common_Upset_V3_002,嘿嘿，看我的厉害！,Hehe! Watch this!,へへっ、どうよ！,"헤헤, 내 실력을 보여주지!",嘿嘿，看我的厲害！,Other_All_Common_Upset_V3_002
+Other_All_Common_Upset_Yan_001,击碎。,Smash this.,潰す,부숴버려.,擊碎。,Other_All_Common_Upset_Yan_001
+Other_All_Common_Upset_Yan_002,打碎。,Break this.,砕く,깨부수자.,打碎。,Other_All_Common_Upset_Yan_002
+Other_All_Common_TreasureBox_V3_001,哇，看看这里有什么好东西？,Whoa. I wonder what we can get from this.,わあ！　中にいいものが入ってたりして？,"와, 여기 어떤 쓸만한 물건이 있을지 볼까?",哇～看看這裡有什麼好東西？,Other_All_Common_TreasureBox_V3_001
+Other_All_Common_TreasureBox_V3_002,运气不错，看看这里有什么吧。,We got lucky. Take a look inside.,ツイてるね！　中身を確認してみよう,운이 좋은 걸? 여기 봐봐.,運氣不錯，看看這裡有什麼吧。,Other_All_Common_TreasureBox_V3_002
+Other_All_Common_TreasureBox_V3_003,哇，这里一定有很多好东西！,Wow. There's definitely a lot of goodies in it!,わあ！　きっといいものが入ってるよ！,"와, 여기 분명 좋은 물건이 있을 거야!",哇，這裡一定有很多好東西！,Other_All_Common_TreasureBox_V3_003
+Other_All_Common_TreasureBox_V3_004,咱们运气真好，看看这里放了什么好东西！,We got super lucky. Take a look at the wonderful stuff left here!,ツイてるね！　いいものが入ってるといいな,운이 정말 좋은 걸? 여기 좋은 물건이 있는지 봐봐!,我們運氣真好，看看這裡放了什麼好東西！,Other_All_Common_TreasureBox_V3_004
+Other_All_Common_TreasureBox_Yan_001,查看一下，获得补给。,Contents checked. Supplies obtained.,確認して、補給品を手に入れた,"확인해 봐, 보급품이야.",查看一下，獲得補給。,Other_All_Common_TreasureBox_Yan_001
+Other_All_Common_TreasureBox_Yan_002,是阿尔林铎人遗留的补给箱，里面有一些东西。,A supply chest left behind by the Allindish. It contains several objects.,アリンド人が残した補給箱みたいだ。中に何か入ってる,알린도인이 남긴 보급 상자인데 안에 물건이 좀 있어.,是阿爾林鐸人遺留的補給箱，裡面有一些東西。,Other_All_Common_TreasureBox_Yan_002
+Other_All_Common_TreasureBox_Yan_003,查看一下，获得大量补给。,Contents checked. Ample supplies obtained.,大量の補給品を手に入れた。確認してみよう,"확인해 봐, 대량의 보급품이야.",查看一下，獲得大量補給。,Other_All_Common_TreasureBox_Yan_003
+Other_All_Common_TreasureBox_Yan_004,是阿尔林铎人遗留的补给箱，里面有很多东西。,The Allindish left this supply chest behind. It contains plenty of items.,補給箱だ。この量だと確認には時間がかかりそう,알린도인이 남긴 보급 상자인데 안에 물건이 엄청 많아.,是阿爾林鐸人遺留的補給箱，裡面有很多東西。,Other_All_Common_TreasureBox_Yan_004
+Other_All_Common_Door_V3_001,这里有扇门，看看能不能通过吧。,A door. Let's see if we can get through it.,扉があるね。通れるか試してみよう,"여기 문이 있어, 통과할 수 있는지 확인해 보자.",這裡有扇門，看看能不能通過吧。,Other_All_Common_Door_V3_001
+Other_All_Common_Door_V3_002,快看，有扇门，看看能不能过去。,Look. A door. Let's see if we can get through it.,見て、扉よ！　通れるかな？,"빨리 봐봐, 문이 있어. 통과할 수 있는지 확인해 보자.",快看，有扇門，看看能不能過去。,Other_All_Common_Door_V3_002
+Other_All_Common_Door_Yan_001,发现新的门，看看能不能通过。,A new door. Check if we can get through this.,新しい扉だ。通れるか確認してみよう,새로운 문을 발견했어. 통과할 수 있는지 확인해 보자.,發現新的門，看看能不能通過。,Other_All_Common_Door_Yan_001
+Other_All_Common_Door_Yan_002,有扇门，看看能不能过去。,A door. Check if we can get through.,扉がある。通れるか見てみよう,"문이 있어, 통과할 수 있는지 확인해 보자.",有扇門，看看能不能過去。,Other_All_Common_Door_Yan_002
+Other_All_Common_Money_V3_001,哇，拿到铎金了，可以买点东西呢！,Wow. We received some Doron. Let's see if we can buy anything with it.,わーい！　このドロで買い物ができるね,"와, 도로를 얻었어. 물건을 살 수 있겠어!",哇～拿到鐸金了，可以買點東西呢！,Other_All_Common_Money_V3_001
+Other_All_Common_Money_V3_002,又有铎金啦！我们运气不错！,More Doron! We are so lucky!,またドロだ！　なかなかツイてるね,또 도로야! 우리 운이 좋은 걸!,又有鐸金啦！我們運氣不錯！,Other_All_Common_Money_V3_002
+Other_All_Common_Money_Yan_001,获得铎金。,Doron acquired.,ドロを入手,도로 획득.,獲得鐸金。,Other_All_Common_Money_Yan_001
+Other_All_Common_Money_Yan_002,是铎金，阿尔林铎人使用的货币。,Doron. The Allindish use this as currency.,アリンド人の通貨、ドロだ,"도로라고 해, 알린도인이 사용하는 화폐야.",是鐸金，阿爾林鐸人使用的貨幣。,Other_All_Common_Money_Yan_002
+Other_All_Common_Zipline_V3_001,是滑索，可以利用它到对面去！,A rope slide. We can use it to reach the other side!,ロープウェイだ。これを使ったら向こうに行けるみたいね,"로프 슬라이드야, 이걸 사용해서 반대편으로 건너가자!",是滑索，可以利用它到對面去！,Other_All_Common_Zipline_V3_001
+Other_All_Common_Zipline_V3_002,那边有滑索，我们可以过去啦！,There's a rope slide. It'll let us cross this place!,ロープウェイだ！　これで通れるよ！,저기 로프 슬라이드가 있으니까 건너갈 수 있어!,那邊有滑索，我們可以過去啦！,Other_All_Common_Zipline_V3_002
+Other_All_Common_Zipline_Yan_001,发现滑索，用它前往对面。,Rope slide found. Use it to reach the other side.,ロープウェイ発見。対岸に向かおう,로프 슬라이드를 발견했어. 이걸 사용해서 반대편으로 건너가자.,發現滑索，用它前往對面。,Other_All_Common_Zipline_Yan_001
+Other_All_Common_Zipline_Yan_002,用滑索去对面。,Use the rope slide to reach the other side.,ロープウェイで対岸に向かおう,로프 슬라이드를 사용해서 반대편으로 건너가자.,用滑索去對面。,Other_All_Common_Zipline_Yan_002
+Other_All_Common_Jump_V3_001,这段路要跳过去呢，小心别掉下去啦。,We'll have to do some jumping to through this. Watch out and don't fall.,ここはジャンプで通らないと。足元に気をつけてね,여기부터는 점프해야 하니까 안 떨어지게 조심해.,這段路要跳過去呢，小心別掉下去啦。,Other_All_Common_Jump_V3_001
+Other_All_Common_Jump_V3_002,小心哦，我们要跳过去呢！,Careful. We'll have to jump across!,気をつけて、ジャンプで通るよ！,"조심해, 점프해서 가야 해!",小心哦，我們要跳過去呢！,Other_All_Common_Jump_V3_002
+Other_All_Common_Jump_Yan_001,跳跃通行，注意危险。,We have to jump to navigate this section. Be careful.,ジャンプで渡ろう。気をつけて,"점프 구간이야, 조심해.",跳躍通行，注意危險。,Other_All_Common_Jump_Yan_001
+Other_All_Common_Jump_Yan_002,跳过去，小心一点。,Jump across. And be careful.,注意して飛び越えよう,"점프해야 해, 조심해.",跳過去，小心一點。,Other_All_Common_Jump_Yan_002
+Other_All_Common_Notes_Roy_001,您有一条新记录。,You have a new record.,新しい記録があります,새로운 기록이 있습니다.,您有一則新記錄。,Other_All_Common_Notes_Roy_001
+Other_All_Common_Notes_Roy_002,确认一条新记录，可前往查看。,New record entry confirmed. You may peruse it now.,新しい記録があります。確認しますか？,새로운 기록이 있습니다. 확인하기.,確認一則新記錄，可前往查看。,Other_All_Common_Notes_Roy_002
+Other_All_Common_Notes_Roy_003,获得一条新的见闻。,A new finding has been acquired.,新しい見聞を記録しました,새로운 견문을 획득했습니다.,獲得一則新的見聞。,Other_All_Common_Notes_Roy_003
+Other_All_Common_Notes_Roy_004,更新一条新见闻。,A new finding has been updated.,新しい見聞を更新しました,새로운 견문을 갱신했습니다.,更新一則新見聞。,Other_All_Common_Notes_Roy_004
+Other_All_Common_Notes_Roy_005,拿到新的记录，对我们的调查有益。,New record obtained. This will benefit our investigation.,調査に有用な記録を手に入れました,새로운 기록을 획득했습니다. 조사에 큰 도움이 될 것입니다.,拿到新的記錄，對我們的調查有益。,Other_All_Common_Notes_Roy_005
+Other_All_Common_Notes_Roy_006,新记录获取，可随时查看。,New record acquired. View it anytime you wish.,新しい記録があります。随時確認可能です,새로운 기록을 획득했습니다. 언제든지 확인할 수 있습니다.,新記錄獲取，可隨時查看。,Other_All_Common_Notes_Roy_006
+Other_All_Common_Switch_V3_001,这里有个控制装置，操作下试试，看看会发生什么事？,A control device here? Let's try it out and see what happens.,制御装置があるね。操作したらなにが起こるか、試してみない？,여기 제어 장치가 있어. 무슨 일이 일어나는지 작동시켜보자.,這裡有個控制裝置，操作下試試，看看會發生什麼事？,Other_All_Common_Switch_V3_001
+Other_All_Common_Switch_V3_002,快看，那里有个控制装置，操作下看看？,"Look, a control device. Maybe we can try it out?",見て、制御装置だよ。操作してみる？,빨리 봐봐. 여기 제어 장치가 있어. 작동시켜볼까?,快看，那裡有個控制裝置，操作下看看？,Other_All_Common_Switch_V3_002
+Other_All_Common_Switch_Yan_001,发现控制装置，操作下试试。,Control device found. Try to use it.,制御装置だ。操作してみよう,제어 장치를 발견했어. 작동시켜보자.,發現控制裝置，操作下試試。,Other_All_Common_Switch_Yan_001
+Other_All_Common_Switch_Yan_002,那边有个控制装置，快去看看。,Found a control device. We should take a look.,制御装置を発見。確認しよう,저기 제어 장치가 있어. 가서 확인해 보자.,那邊有個控制裝置，快去看看。,Other_All_Common_Switch_Yan_002
+Other_All_Common_GlodBox_V3_001,这个金色的大盒子里又会蹦出什么呢？,I wonder what would come out of this big golden box.,この金色の箱には、なにが入ってるのかな〜？,이 금색 박스에서 또 뭐가 튀어나올까?,這個金色的大盒子裡又會蹦出什麼呢？,Other_All_Common_GlodBox_V3_001
+Other_All_Common_GlodBox_V3_002,是金色的大盒子，要靠近看看吗？,A big golden box. Maybe we should take a closer look.,大きな金色の箱ね。見に行ってみる？,금색 박스야. 가까이 가서 살펴볼까?,是金色的大盒子，要靠近看看嗎？,Other_All_Common_GlodBox_V3_002
+Other_All_Common_GlodBox_Yan_001,发现金色箱体，是否需要靠近查看？,A gold container has been found. Should we attempt closer analysis?,金色の箱を発見。確認してみよう,금색 박스를 발견했어. 가까이 가서 살펴볼까?,發現金色箱體，是否需要靠近查看？,Other_All_Common_GlodBox_Yan_001
+Other_All_Common_GlodBox_Yan_002,那边有金色箱体，过去看看？,There's a gold container. Maybe we should take a look.,向こうに金色の箱を発見。確認しに行くか？,저기 금색 박스가 있어. 가서 확인해 보자.,那邊有金色箱體，過去看看？,Other_All_Common_GlodBox_Yan_002
+Other_All_Common_Cook_V3_001,有个烹饪台，要不要做点吃的呢？,A stove. Should we make something to eat?,調理台だ。なにを作ろうかな？,조리대가 있어. 먹을 걸 만들어볼까?,有個烹飪台，要不要做點吃的呢？,Other_All_Common_Cook_V3_001
+Other_All_Common_Cook_V3_002,好像有点饿了……要不要做点吃的呢？,I'm a little hungry... Maybe we should cook something.,お腹空いた……なにを作ろうかな？,배가 좀 고픈걸... 먹을 걸 만들어볼까?,好像有點餓了……要不要做點吃的呢？,Other_All_Common_Cook_V3_002
+Other_All_Common_Cook_V3_003,烹饪完毕，快尝尝味道吧！,The cooking's done. Come have a bite!,料理の出来上がり！　早く食べてみて！,요리 완성. 어서 먹어보자!,烹飪完畢，快嚐嚐味道吧！,Other_All_Common_Cook_V3_003
+Other_All_Common_Cook_V3_004,好啦，快吃吃看！,TA-DA. It's done. Try it!,できたよ！　食べてみて？,좋아. 어서 먹자!,好啦，快吃吃看！,Other_All_Common_Cook_V3_004
+Other_All_Common_Cook_Yan_001,发现烹饪台，我们是否需要做点吃的，补充下体力？,Found a stove. Perhaps we should make something to eat and regain some strength.,調理台を発見。何か作って体力を回復するか？,조리대를 발견했어. 먹을 걸 만들어서 체력 보충을 하는 게 어때?,發現烹飪台，我們是否需要做點吃的，補充下體力？,Other_All_Common_Cook_Yan_001
+Other_All_Common_Cook_Yan_002,看，有个烹饪台，要做点吃的吗？,"Look, a stove. Maybe we should make some food.",調理台だ。何か作ってみるか？,"봐봐, 조리대가 있어. 먹을 걸 만들어 보는 게 어때?",看，有個烹飪台，要做點吃的嗎？,Other_All_Common_Cook_Yan_002
+Other_All_Common_Cook_Yan_003,做完了，快吃吧。,It's done. Eat it quickly.,完成だ。どうぞ,다 만들었어. 어서 먹자.,做完了，快吃吧。,Other_All_Common_Cook_Yan_003
+Other_All_Common_Cook_Yan_004,烹饪完毕，赶紧补充体力。,Cooking completed. Chow down and get energized.,完成だ。食べて体力を回復するぞ,"요리 완성, 어서 체력 보충을 하자.",烹飪完畢，趕快補充體力。,Other_All_Common_Cook_Yan_004
+Other_All_Common_Sleep_V3_001,哇，有休息的地方，需要休息一下吗？,Wow. A place to rest. Should we take a nap?,休憩所みたいだね。一旦休んでいく？,"와, 휴식할 수 있는 곳이야. 좀 쉬었다 갈까?",哇，有休息的地方，需要休息一下嗎？,Other_All_Common_Sleep_V3_001
+Other_All_Common_Sleep_V3_002,唔……好像有点累了，想休息一下吗？,Uhm... I feel a little tired. Can we take a break?,うーん……なんだか疲れたね。少し休もうか？,"음... 조금 피곤한데, 좀 쉬었다 갈까?",唔……好像有點累了，想休息一下嗎？,Other_All_Common_Sleep_V3_002
+Other_All_Common_Sleep_V3_003,睡醒之后，神清气爽！,I slept really well and feel awesome right now!,よく眠れた！　最高の寝起きだね！,푹 자고 일어나니까 너무 개운해!,睡醒之後，神清氣爽！,Other_All_Common_Sleep_V3_003
+Other_All_Common_Sleep_V3_004,哇，睡一觉真舒服！,Wow. That was a wonderful nap!,たっぷり寝たから、体調ばっちり！,"와, 자고 일어났더니 너무 좋아!",哇，睡一覺真舒服！,Other_All_Common_Sleep_V3_004
+Other_All_Common_Sleep_Yan_001,发现休息区，需要调整一下状态吗？,Resting area found. Maybe we should take a breather.,休憩所だ。休んで調子を整えるか？,휴식 장소를 발견했어. 컨디션 조절을 하는 게 어때?,發現休息區，需要調整一下狀態嗎？,Other_All_Common_Sleep_Yan_001
+Other_All_Common_Sleep_Yan_002,喂，有休息的地方，要去吗？,"Hey, there's a resting place. Should we?",休憩所があるな。休んでいくか？,"이봐, 휴식할 수 있는 곳이야. 갈래?",喂，有休息的地方，要去嗎？,Other_All_Common_Sleep_Yan_002
+Other_All_Common_Sleep_Yan_003,调整完毕。,Fully adjusted.,調整終了,컨디션 조절 완료.,調整完畢。,Other_All_Common_Sleep_Yan_003
+Other_All_Common_Sleep_Yan_004,休息完毕。,Fully rested.,休憩終了,휴식 완료.,休息完畢。,Other_All_Common_Sleep_Yan_004
+Other_All_Common_Product_V3_001,这里有一座制造台，我们需要重新装备一下莱拉键吗？,This is a workbench. Should we re-equip our Laylah-Key?,作業台があるね。ここでライラキーの状況を再確認してみる？,여기 제작대가 있어. 라일라 키를 다시 장착해 볼까?,這裡有一座製造台，我們需要重新裝備一下萊拉鍵嗎？,Other_All_Common_Product_V3_001
+Other_All_Common_Product_V3_002,发现一座制造台，我们需要组装下莱拉键吗？,Found a workbench. Should we assemble our Laylah-Key?,作業台だね。ライラキーを組み直すの？,제작대를 발견했어. 라일라 키를 다시 맞춰볼까?,發現一座製造台，我們需要組裝下萊拉鍵嗎？,Other_All_Common_Product_V3_002
+Other_All_Common_Product_V3_003,装备完成，觉得自己更厉害了呢！,I'm done equipping and feel a lot more powerful already!,装備完了！　なんだか強くなったみたい！,"장착 완료, 더 강해진 거 같아!",裝備完成，覺得自己更厲害了呢！,Other_All_Common_Product_V3_003
+Other_All_Common_Product_V3_004,真不错，能力提升了呢！,Awesome. I just got stronger!,やったね！ステータスが上がったよ！,완벽해. 실력이 늘었어!,真不錯，能力提升了呢！,Other_All_Common_Product_V3_004
+Other_All_Common_Product_Yan_001,那边有一座制造台，需要检查下我们的莱拉键组装情况吗？,There's a workbench. Maybe we should check our Laylah-Key configurations.,あそこに作業台がある。ライラキーの状況を確認するか？,저기 제작대가 있어. 갖고 있는 라일라 키 조립 상태를 점검해 볼까?,那邊有一座製造台，需要檢查下我們的萊拉鍵組裝情況嗎？,Other_All_Common_Product_Yan_001
+Other_All_Common_Product_Yan_002,看，一座制造台，需要过去看看吗？,Look. A workbench. Maybe we should take a closer look.,作業台だ。調べてみるか？,"봐봐, 제작대가 있어. 가서 확인해 볼까?",看，一座製造台，需要過去看看嗎？,Other_All_Common_Product_Yan_002
+Other_All_Common_Product_Yan_003,组装完毕，感受下能力的变化。,Assembly completed. I can sense changes to our powers.,組み立て完了。ステータスの変化を確認しよう,"조립 완성, 실력이 오르는 게 느껴져.",組裝完畢，感受下能力的變化。,Other_All_Common_Product_Yan_003
+Other_All_Common_Product_Yan_004,装备完毕，能力获得提升。,Equipping completed. Skills have been improved.,装備完了。ステータスの上昇を確認,"장착 완료, 실력이 향상됐어.",裝備完畢，能力獲得提升。,Other_All_Common_Product_Yan_004
+Group_All_Common_Man_001,欢迎光临小店！,,,,,
+Group_All_Common_Man_002,您有什么需要吗？,,,,,
+Group_All_Common_Man_003,最棒的货，最低的价！,,,,,
+Group_All_Common_Man_004,走过路过不要错过！,,,,,
+Group_All_Common_Woman_005,走过路过不要错过！,,,,,
+Group_All_Common_Woman_006,旅行疲惫，来点补给吧。,,,,,
+Group_All_Common_Man_007,这位好心人，帮帮我吧！,,,,,
+Group_All_Common_Man_008,这样也不行，那样也不行……,,,,,
+Group_All_Common_Man_009,完了……全完了。,,,,,
+Group_All_Common_Woman_010,旅行者，请听一听我的请求吧。,,,,,
+Group_All_Common_Woman_011,哎，到底求助哪位好呢？,,,,,
+Group_All_Common_Woman_012,唔，这下事情难办了。,,,,,
+Group_All_Common_Woman_013,唔……帮帮我。,,,,,
+Group_All_Common_Woman_014,来玩游戏吧！,,,,,
+Group_All_Common_Man_015,姐姐可以帮我个忙吗？,,,,,
+Group_All_Common_Man_016,呜呜……为什么……,,,,,
+Group_All_Common_Man_017,地球人？真少见啊。,,,,,
+Group_All_Common_Man_018,星铎棋来一局？,,,,,
+Group_All_Common_Man_019,风暴将至，必须做好准备。,,,,,
+Group_All_Common_Man_020,地球人！这里不欢迎你。,,,,,
+Group_All_Common_Woman_021,好想念风利利的味道呀。,,,,,
+Group_All_Common_Woman_022,呣，果然还是不想努力呢。,,,,,
+Group_All_Common_Woman_023,祝你的今天也是美好的一天。,,,,,
+Group_All_Common_Man_024,好可怕的！载货的车厢全都被吹脱轨了!,,,,,
+Group_All_Common_Woman_025,啊，好可怕！,,,,,
+Group_All_Common_Man_026,所幸车上的乘客基本没事。,,,,,
+Group_All_Common_Woman_027,地球来客，请诉说你的来意。,,,,,
+Group_All_Common_Man_028,请进！,,,,,
+Group_All_Common_Woman_029,欢迎~,,,,,
+Group_All_Common_Man_030,准备启航。,,,,,
+Group_All_Common_Woman_031,欢迎来到无畏号。,,,,,
+Group_All_Common_Man_032,莱的意志就是一切！,,,,,
+Group_All_Common_Man_033,滚出这里，地球贼！,,,,,
+Group_All_Common_Man_034,站住！这里不是你们该来的地方。,,,,,
+Group_All_Common_Man_035,我的头脑仍在运转。,,,,,
+Group_All_Common_Woman_036,这里正在进行重要的实验。,,,,,

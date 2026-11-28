@@ -1,0 +1,129 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+CT_C03_HA_Main3002001_GotoShadarra_001,内部结构完好，但地图不显示正确位置了。,"The internal structure is still in working shape, but the map is not displaying the correct position.","内部構造自体には問題ないのですが、
+地図上の位置情報が正しく表示されませんね。","내부 구조는 정상인데, 지도에 정확한 위치가 뜨질 않네요.",內部結構完好，但地圖不顯示正確位置了。,CT_C03_HA_Main3002001_GotoShadarra_001
+CT_C03_HA_Main3002001_GotoShadarra_002,原本应该显示夏塔拉城的，但现在只剩一个不明坐标。,The marker for Shadarra should be displayed here. But right now we're only seeing a set of unknown coordinates.,"本来、ここにはシャダラ城があるはずなのですが……
+今は未確認の座標しかありません。",원래라면 샤다라 성이 표시돼야 하는데 지금은 알 수 없는 좌표 하나만 남았어요.,原本應該顯示夏塔拉城的，但現在只剩一個不明座標。,CT_C03_HA_Main3002001_GotoShadarra_002
+CT_C03_HA_Main3002001_GotoShadarra_003,走吗？,Should we go?,行ける？,가볼까요?,走嗎？,CT_C03_HA_Main3002001_GotoShadarra_003
+CT_C03_HA_Main3002001_GotoShadarra_004,当然要去，我们总会有办法。,Of course we're going. We'll definitely figure out a way.,当然だ。きっと何か道があるはずだからな。,당연히 가야죠. 무슨 방법이 있을 겁니다.,當然要去，我們總會有辦法。,CT_C03_HA_Main3002001_GotoShadarra_004
+CG_C03_HA_Main3002002_LoginShadarra_001,雕像还在！,The statue is still here!,彫像だ！,조각상이 아직 있습니다!,雕像還在！,CG_C03_HA_Main3002002_LoginShadarra_001
+CG_C03_HA_Main3002002_LoginShadarra_002,我们已经到夏塔拉了？,Have we arrived at Shadarra?,もうシャダラに着いたの？,이미 샤다라에 도착한 건가요?,我們已經到夏塔拉了？,CG_C03_HA_Main3002002_LoginShadarra_002
+CG_C03_HA_Main3002002_LoginShadarra_003,没错，薇³小姐，这就是夏塔拉，,"We have, Lady Vi³. This is Shadarra.",ああ、間違いなくシャダラだ……,"틀림없습니다, 이곳은 샤다라입니다...",沒錯，薇³小姐，這就是夏塔拉，,CG_C03_HA_Main3002002_LoginShadarra_003
+CG_C03_HA_Main3002002_LoginShadarra_004,一个人造太阳熊熊燃烧，但大家的手心冰冷的地方。,A place where the False Star blazes yet everyone's hands remain icy cold.,人造太陽はこれほど熱いのに……人々の手は冷たい。,펄스 스타는 활활 타오르지만 모두의 손은 꽁꽁 얼어버릴 듯한 차가운 곳.,一個人造太陽熊熊燃燒，但大家的手心冰冷的地方。,CG_C03_HA_Main3002002_LoginShadarra_004
+CG_C03_HA_Main3002002_LoginShadarra_005,但是，它是夏塔拉——,But this is Shadarra—,だが、シャダラはもう……,"그러나, 샤다라는 이미...",但是，它是夏塔拉——,CG_C03_HA_Main3002002_LoginShadarra_005
+CG_C03_HA_Main3002002_LoginShadarra_006,欸？！大门关上了！,Huh?! The gates are closed!,えっ!?　扉が……！,어?! 대문이 닫히고 있어요.,欸？！大門關上了！,CG_C03_HA_Main3002002_LoginShadarra_006
+CT_C03_HA_Main3002003_GatesClosed_001,大门紧闭，现在该怎么办？,The gates are sealed shut. What should we do now?,まさか、扉が閉じられてしまうなんて。私たちはどうすれば……,"대문이 굳게 잠겨있는데, 이제 어떡해야 하죠?",大門緊閉，現在該怎麼辦？,CT_C03_HA_Main3002003_GatesClosed_001
+CT_C03_HA_Main3002003_GatesClosed_002,小心这些灰体！它们丧失意识，攻击路过的人。,Be careful with these symbionts! They've lost their minds and will attack anyone on sight.,"灰体に気をつけろ！
+やつらは目の前で動くものに、無意識で襲いかかるぞ！",심비온트들을 조심하세요! 그들은 의식이 없어서 지나가는 사람을 공격합니다.,小心這些灰體！它們喪失意識，攻擊路過的人。,CT_C03_HA_Main3002003_GatesClosed_002
+CT_C03_HA_Main3002003_GatesClosed_003,怎么会……,Why...?,そんな……,어떻게 그런...,怎麼會……,CT_C03_HA_Main3002003_GatesClosed_003
+CT_C03_HA_Main3002003_GatesClosed_004,很反常，有人在操纵灰体？,This isn't normal. Perhaps someone is controlling the symbionts?,様子がおかしい……ここの灰体は誰かに操られているのか？,이상합니다. 아무래도 누군가 심비온트들을 조종하는 것 같습니다.,很反常，有人在操縱灰體？,CT_C03_HA_Main3002003_GatesClosed_004
+CT_C03_HA_Main3002004_MeettheBoy_001,这些家伙没完没了，避开它们。,There's no end to these critters. Just avoid them.,ほっときな。いちいち相手してもキリがねぇよ。,얘네들은 끝이 없으니 일단 피해.,這些傢伙沒完沒了，避開它們。,CT_C03_HA_Main3002004_MeettheBoy_001
+CT_C03_HA_Main3002004_MeettheBoy_002,到我这里来。,Come to my place.,こっちだ、こっちまできな！,이쪽으로 와.,到我這裡來。,CT_C03_HA_Main3002004_MeettheBoy_002
+DLG_C03_HA_Main3002004_MeettheBoy_001,您好，请问……,Greetings. I have a question...,ありがとう、助かったよ！,고마워요! 덕분에 살았어요!,您好，請問……,DLG_C03_HA_Main3002004_MeettheBoy_001
+DLG_C03_HA_Main3002004_MeettheBoy_002,日巫女——我等你好久了。,Priestess of the Day—I have spent a long time waiting for you.,待ってたよ、日ノ巫姫。,낮의 무녀─ 난 널 오랫동안 기다려왔어.,日巫女——我等你好久了。,DLG_C03_HA_Main3002004_MeettheBoy_002
+DLG_C03_HA_Main3002004_MeettheBoy_003,您认识我？,You know me?,私を、知ってるの？,절 아세요?,您認識我？,DLG_C03_HA_Main3002004_MeettheBoy_003
+DLG_C03_HA_Main3002004_MeettheBoy_004,除了你，不会有都燃人冒着风险赶来。,You are the only Doranese who would brave all the dangers to come to this place.,わざわざ危険を冒してまで、こんなところにのこのこやってくるドラン人なんて……日ノ巫姫くらいしかいないだろ,너 말고 도란인이 위험을 감수하면서 이곳을 올 리가 없지.,除了你，不會有都燃人冒著風險趕來。,DLG_C03_HA_Main3002004_MeettheBoy_004
+DLG_C03_HA_Main3002004_MeettheBoy_005,你要阻止星毁掉莱拉。,You must stop Astero from destroying the Laylah.,"そんなことより、アステロを止めてくれ！
+アステロは……ライラを壊そうとしているんだ！",너는 아스테로 님이 라일라를 태우는 걸 막아야 해.,你要阻止星毀掉萊拉。,DLG_C03_HA_Main3002004_MeettheBoy_005
+DLG_C03_HA_Main3002004_MeettheBoy_006,什么？！,What?!,そんな……！,뭐라고요?!,什麼？！,DLG_C03_HA_Main3002004_MeettheBoy_006
+DLG_C03_HA_Main3002004_MeettheBoy_007,星在哪儿？！,Where's Astero?!,アステロはどこへいったんだ!?,아스테로 님은 지금 어디 계십니까?!,星在哪？！,DLG_C03_HA_Main3002004_MeettheBoy_007
+DLG_C03_HA_Main3002004_MeettheBoy_008,她在大门后面，准备用太阳最后的光芒灼烧莱拉，不要让这种事发生。,She is behind the gates and is readying the final rays of the Sun to burn the Laylah. Don't let it happen.,"扉の向こう。アステロは、太陽の最後の輝きでライラを焼くつもりだ。
+そんなの、絶対にやっちゃいけない……やらせちゃいけないんだ！","그분은 대문 뒤 편에 계셔, 태양의 마지막 빛으로 라일라를 태우려고 하고 있어, 그런 일이 일어나지 않도록 해줘.",她在大門後面，準備用太陽最後的光芒灼燒萊拉，不要讓這種事發生。,DLG_C03_HA_Main3002004_MeettheBoy_008
+DLG_C03_HA_Main3002004_MeettheBoy_009,我们该怎么做。,What should we do?,……私たちはどうすればいいの？,우리가 어떻게 해야 될까요?,我們該怎麼做？,DLG_C03_HA_Main3002004_MeettheBoy_009
+DLG_C03_HA_Main3002004_MeettheBoy_010,必须要熄灭太阳。,You must extinguish the Sun.,……太陽の火を消滅させるんだ。,반드시 태양을 꺼야 해.,必須要熄滅太陽。,DLG_C03_HA_Main3002004_MeettheBoy_010
+DLG_C03_HA_Main3002004_MeettheBoy_011,熄灭太阳，需要启动夏塔拉的冷凝箱。而启动冷凝箱，需要两个轴承。,"To extinguish the Sun, you must activate the Coolant Box of Shadarra. And to activate the Coolant Box, you'll need two Bearings.","そのために、シャダラの冷却箱を起動させなきゃいけない。
+起動にはまず２つのベアリングを用意しないと……",태양을 끄려면 일단 샤다라의 냉각기를 가동해야 해. 그렇지만 냉각기를 가동하려면 베어링 2개가 필요해.,熄滅太陽，需要啟動夏塔拉的冷凝箱。而啟動冷凝箱，需要兩個軸承。,DLG_C03_HA_Main3002004_MeettheBoy_011
+DLG_C03_HA_Main3002004_MeettheBoy_012,我先给你们一个。,I'm giving one of them to you right now.,とりあえず、先にひとつ渡しておくよ。,일단 너희들에게 1개 줄게.,我先給你們一個。,DLG_C03_HA_Main3002004_MeettheBoy_012
+DLG_C03_HA_Main3002004_MeettheBoy_013,另外一个，需要你们去铁匠之炉锻造。,"As for the other, you must craft it at the Forge of the Smith.",もうひとつは、鍛造炉までいって作ってきてほしい。,나머지 1개는 대장간에서 단조해야 해.,另外一個，需要你們去鐵匠之爐鍛造。,DLG_C03_HA_Main3002004_MeettheBoy_013
+DLG_C03_HA_Main3002004_MeettheBoy_014,找到你们在城镇中能见到最高的建筑，来到最底下。,"Then, find the tallest building you can see in the city and reach its deepest level.","この街で一番高い建物のところにある。
+その建物の一番下まで行って……",건물 중 가장 높은 건물을 찾아서 그 건물의 제일 아래로 가면 돼.,找到你們在城鎮中能見到的最高建築，去到最底下。,DLG_C03_HA_Main3002004_MeettheBoy_014
+DLG_C03_HA_Main3002004_MeettheBoy_015,把两个轴承装在冷凝箱两端，启动轴承，冷凝箱就会运作。,Install the two Bearings on either side of the Coolant Box. Activate them to get the Coolant Box working.,"２つのベアリングを冷却箱の側面に、
+ひとつづつ取り付けることで起動するから。",베어링 2개를 냉각기의 양 끝에 장착하고 베어링을 작동시키면 냉각기가 작동할 거야.,把兩個軸承裝在冷凝箱兩端，啟動軸承，冷凝箱就會運作。,DLG_C03_HA_Main3002004_MeettheBoy_015
+DLG_C03_HA_Main3002004_MeettheBoy_016,冷凝箱压缩后的冷凝剂会从底部流出，注入太阳。,A Coolant compressed by the Coolant Box will emerge from the bottom and flow towards the Sun.,"うまくいけば、圧縮された冷却剤が箱から排出されて、
+太陽に流れていく……",냉각기에서 응축되어 냉각제가 아랫부분으로 흘러나와 태양으로 주입될 거야.,冷凝箱壓縮後的冷凝劑會從底部流出，注入太陽。,DLG_C03_HA_Main3002004_MeettheBoy_016
+DLG_C03_HA_Main3002004_MeettheBoy_017,太阳就能熄灭。,This will extinguish it.,それで太陽の火を消すことができるはずなんだ,그럼 태양을 끌 수 있지.,太陽就能熄滅。,DLG_C03_HA_Main3002004_MeettheBoy_017
+DLG_C03_HA_Main3002004_MeettheBoy_018,锻造轴承有特定的步骤，你还记得吗，大个子？,"There is a specific set of steps for crafting the Bearing. Do you still remember them, big guy?","ベアリングの鍛造には特定の手順があるんだけど、
+……おい、そこのでかいやつ。まだ覚えてるか？","베어링을 단조할 때 특정한 순서들이 있어. 꺽다리, 아직 기억하고 있지?",鍛造軸承有特定的步驟，你還記得嗎，大個子？,DLG_C03_HA_Main3002004_MeettheBoy_018
+DLG_C03_HA_Main3002004_MeettheBoy_019,记得。,I remember.,ああ……,기억합니다.,記得。,DLG_C03_HA_Main3002004_MeettheBoy_019
+DLG_C03_HA_Main3002004_MeettheBoy_020,抱歉，有些忘了……,"Sorry, I don't remember everything...",念のため、教えてもらえるか？,"…… 죄송합니다, 기억이 안 납니다…",抱歉，有些忘了……,DLG_C03_HA_Main3002004_MeettheBoy_020
+DLG_C03_HA_Main3002004_MeettheBoy_021,锻造铁器，需要严格遵守顺序使用粗矿、光矿、削矿三种材料。,"For iron crafting, you must strictly adhere to the sequence of the three materials used, namely Rough Ore, Polished Ore, and Shaved Ore.","鉄器を鍛造するためには、
+粗鉱、光鉱、削鉱という３種類の材料が必要なんだ。","단조하려면 꼭 루프 오어, 폴리쉬드 오어, 셰이브드 오어 순서로 사용해야 해.",鍛造鐵器，需要嚴格遵守順序使用粗礦、光礦、削礦三種材料。,DLG_C03_HA_Main3002004_MeettheBoy_021
+DLG_C03_HA_Main3002004_MeettheBoy_022,三种材料对应三道工序，也必须按顺序执行。,The three materials correspond to the three steps that must also be performed in the right order.,"しかも３種の材料を使うときには、
+正確な手順を踏まなければならない。",세 가지 재료는 세 가지 단계로 진행되며 꼭 순서에 맞춰 진행해야 해.,三種材料對應三道工序，也必須按順序執行。,DLG_C03_HA_Main3002004_MeettheBoy_022
+DLG_C03_HA_Main3002004_MeettheBoy_023,我出身自石匠家，并不熟悉锻铁。,I hail from the Clan of Masons and know little about iron crafting.,だけど、オレは石匠の家で生まれたから、鍛冶には詳しくないんだ。,난 석장 출신이라 단철에 대해서는 그다지 익숙하진 않아.,我出身自石匠家，並不熟悉鍛鐵。,DLG_C03_HA_Main3002004_MeettheBoy_023
+DLG_C03_HA_Main3002004_MeettheBoy_024,相关的提示，你们或许可以在城中找到。,You might find suitable clues within the city.,"鍛冶に関する情報が欲しければ、街を散策してみたらいい。
+運が良ければ、なにか見つかるかもしれないからな。","단철에 관한 정보를 원하는 거라면, 도시에서 좀 돌아다녀 봐.  운이 좋으면 뭔가 발견할 수도 있으니까.",相關的提示，你們或許可以在城中找到。,DLG_C03_HA_Main3002004_MeettheBoy_024
+DLG_C03_HA_Main3002004_MeettheBoy_025,你……,You...,お前……それは……,당신...,你……,DLG_C03_HA_Main3002004_MeettheBoy_025
+DLG_C03_HA_Main3002004_MeettheBoy_026,没事。,It's nothing.,気にすんなよ。,괜찮아.,沒事。,DLG_C03_HA_Main3002004_MeettheBoy_026
+DLG_C03_HA_Main3002004_MeettheBoy_027,我阻止过星，但失败了，这是惩罚。,I tried to stop Astero but failed. This is my punishment.,"オレもアステロを止めようとして…失敗した。
+これはその代償に過ぎないよ。",아스테로 님을 막아보려 했지만 실패했지. 이게 그 결과야.,我阻止過星，但失敗了，這是懲罰。,DLG_C03_HA_Main3002004_MeettheBoy_027
+DLG_C03_HA_Main3002004_MeettheBoy_028,你们务必当心一点，星的守卫还在城中游荡。,You should practice caution. Astero's guards still roam the city.,"ああ、そうだ。アステロの護衛も街をうろついている。
+気は抜かない方がいい。",꼭 조심해야 해. 아스테로 님의 경비병들이 아직 도시 안에 있을 테니까.,你們務必小心一點，星的守衛還在城中遊蕩。,DLG_C03_HA_Main3002004_MeettheBoy_028
+DLG_C03_HA_Main3002004_MeettheBoy_029,谢谢你。,Thank you.,分かった。色々とありがとう！,고마워요.,謝謝你。,DLG_C03_HA_Main3002004_MeettheBoy_029
+DLG_C03_HA_Main3002004_MeettheBoy_030,不需要，这是一场交易。,Don't need that. We have a deal.,"……あんたに感謝される筋合いはない。
+これはただの取引だからな。",고마워할 필요 없어. 이건 거래니까.,不需要，這是一場交易。,DLG_C03_HA_Main3002004_MeettheBoy_030
+DLG_C03_HA_Main3002004_MeettheBoy_031,还有什么要问的？,Any more questions?,それで、他に聞きたいことはあるか？,아직 더 물어볼 게 남았어?,還有什麼要問的？,DLG_C03_HA_Main3002004_MeettheBoy_031
+DLG_C03_HA_Main3002004_MeettheBoy_032,记得,I remember.,覚えている,기억이 납니다.,記得,
+DLG_C03_HA_Main3002004_MeettheBoy_033,不记得,I forgot.,覚えていない,기억이 나지 않습니다.,不記得,
+DLG_C03_HA_Main3002004_MeettheBoy_034,…,...,……,...,……,
+DLG_C03_HA_Main3002004_MeettheBoy_035,了解太阳,Tell me about the Sun.,太陽について,태양에 대해 알아보기,了解太陽,
+DLG_C03_HA_Main3002004_MeettheBoy_036,不用了，谢谢,No more. Thanks.,もう大丈夫、ありがとう,"아니, 괜찮아.",不用了，謝謝,
+DLG_C03_HA_Main3004001_FindtheBoy_001,你们做到了呀。,You did it.,やり遂げたみたいだな。,너희가 해냈구나.,你們做到了呀。,DLG_C03_HA_Main3004001_FindtheBoy_001
+DLG_C03_HA_Main3004001_FindtheBoy_002,你是谁？,Who are you?,ところで…おまえの名前は？,당신은 누구입니까?,你是誰？,DLG_C03_HA_Main3004001_FindtheBoy_002
+DLG_C03_HA_Main3004001_FindtheBoy_003,我是石匠家的克拉特。,I'm Krate from the Clan of Masons.,オレは石匠の家出身のクラタだ。,"반가워, 난 석장 가문의 크레이트야.",我是石匠家的克拉特。,DLG_C03_HA_Main3004001_FindtheBoy_003
+DLG_C03_HA_Main3004001_FindtheBoy_004,我好像没怎么见过你，大个子。,"I don't remember seeing you before, big guy.",見慣れない顔だな……,"꺽다리, 난 널 만난 적이 없는 거 같은데.",我好像沒怎麼見過你，大個子。,DLG_C03_HA_Main3004001_FindtheBoy_004
+DLG_C03_HA_Main3004001_FindtheBoy_005,我想去都燃找到真正的光，并带回来，但好像失败了。,"I traveled to Doran to seek true light and bring it back here, but it seems that I have failed.",俺は鍛冶屋のディタレント。ドランに行って本物の光を持って帰るつもりだったが……うまくいかなかったよ。,전 도란에 가서 진짜 빛을 가지고 오려 했지만 아무래도 실패한 것 같습니다.,我想去都燃找到真正的光，並帶回來，但好像失敗了。,DLG_C03_HA_Main3004001_FindtheBoy_005
+DLG_C03_HA_Main3004001_FindtheBoy_006,你不是把光带回来了吗？,Didn't you return with the light already?,そうか……,그렇구나...,你不是把光帶回來了嗎？,DLG_C03_HA_Main3004001_FindtheBoy_006
+DLG_C03_HA_Main3004001_FindtheBoy_007,对不起，真的……对不起。,I'm so sorry... I really am.,……ごめんなさい。,"죄송해요, 정말... 죄송해요.",對不起，真的……對不起。,DLG_C03_HA_Main3004001_FindtheBoy_007
+DLG_C03_HA_Main3004001_FindtheBoy_008,日巫女，夏塔拉人的痛苦，和都燃没关系。,"Priestess of the Day, Doran has nothing to do with the sufferings of the Shadarrish.",日ノ巫姫。シャダラ人が苦しんでいたからって、ドラン人のお前が負い目を感じる必要はないだろう。,"낮의 무녀. 샤다라인이 고통받고 있다고 해서, 도란인인 당신이 책임을 느낄 필요는 없어.",日巫女，夏塔拉人的痛苦，和都燃沒關係。,DLG_C03_HA_Main3004001_FindtheBoy_008
+DLG_C03_HA_Main3004001_FindtheBoy_009,星总说，我们其实一样。,Astero always said that all of us are the same.,オレたちはみんな同じなんだ……アステロはいつだってそう言ってた。,아스테로 님은 항상 우리는 모두 같다고 말씀하셨지.,星總說，我們其實一樣。,DLG_C03_HA_Main3004001_FindtheBoy_009
+DLG_C03_HA_Main3004001_FindtheBoy_010,你们也不要责怪星，为了支撑太阳，她一直付出最多。,You shouldn't blame Astero for this either. She's the one who sacrificed the most to keep the Sun running.,"アステロを責めないでくれ……太陽を支えるために、
+一番多く代価を払ってきたのは、他の誰でもない、アステロだ。","아스테로 님을 너무 원망하진 마, 태양을 지탱하기 위해 그분께서 가장 많이 헌신하셨으니까.",你們也不要責怪星，為了支撐太陽，她一直付出最多。,DLG_C03_HA_Main3004001_FindtheBoy_010
+DLG_C03_HA_Main3004001_FindtheBoy_011,我唯一请你遵守约定，一定要保护莱拉。,Live up to your promise and protect the Laylah at all costs.,"ひとつだけ、頼みがある。ライラを最後まで守ってくれ。
+何が何でも……必ず。",당신에게 부탁하고 싶은 일이 있어. 꼭 라일라를 지키겠다고 약속해 줘.,我唯一請你遵守約定，一定要保護萊拉。,DLG_C03_HA_Main3004001_FindtheBoy_011
+DLG_C03_HA_Main3004001_FindtheBoy_012,我答应了朋友，重启后一定要比他更强。,I promised a friend that I will become stronger than he is after the Reset.,"友達と約束したんだ……
+リセットのあとは、必ずそいつより強くなるってな。","난 친구와 약속했지, 리셋 후 꼭 그보다 강한 사람이 될 거라고.",我答應了朋友，重啟後一定要比他更強。,DLG_C03_HA_Main3004001_FindtheBoy_012
+DLG_C03_HA_Main3004001_FindtheBoy_013,不管是什么东西都好，但我总想着，还能再见到他。,I don't care how I could best him. I just keep thinking about the time when we'll meet again.,何に生まれ変わろうが、オレは絶対またあいつと再会するんだ。,뭐가 됐든 다 좋아. 그를 다시 만날 수만 있다면.,不管是什麼東西都好，但我總想著，還能再見到他。,DLG_C03_HA_Main3004001_FindtheBoy_013
+DLG_C03_HA_Main3004001_FindtheBoy_014,大门已开，一切都拜托你了。,The gates have been opened. I leave the rest to you.,扉が開いた。頼んだぞ。,"대문은 이미 열렸어, 뒷일은 당신에게 맡길게.",大門已開，一切都拜託你了。,DLG_C03_HA_Main3004001_FindtheBoy_014
+DLG_C03_HA_Main3004001_FindtheBoy_015,好。,Yeah.,うん……任せて！,알겠어요!,好。,DLG_C03_HA_Main3004001_FindtheBoy_015
+CT_C03_HA_Main3004002_ExploreHall_001,星就在大厅底下，我们必须通过这里。,Astero is below the Great Hall. We must pass through this place.,"アステロはホールの下にいる。
+彼女と謁見するためには、まずここを通らなければならない。",아스테로 님은 강당 아래에 있습니다. 반드시 여기를 지나가야 합니다.,星就在大廳底下，我們必須通過這裡。,CT_C03_HA_Main3004002_ExploreHall_001
+CT_C03_HA_Main3004002_ExploreHall_002,这里是夏塔拉人，在特定的时候集会的地方。,This was the place where the Shadarrish would gather for special occasions.,ここはシャダラ人がある時期に集会を行う場所なんだ。,여기는 샤다라인들이 특정한 시기에 모이는 장소이기도 합니다.,這裡是夏塔拉人在特定時候集會的地方。,CT_C03_HA_Main3004002_ExploreHall_002
+CT_C03_HA_Main3004002_ExploreHall_003,你们还记得在城中见过的雕塑吗？,Do you still remember the statues we saw in the city?,街にあった彫像、まだ覚えてるか？,도시 안에서 본 조각품을 기억하십니까?,你們還記得在城中見過的雕塑嗎？,CT_C03_HA_Main3004002_ExploreHall_003
+CT_C03_HA_Main3004002_ExploreHall_004,那些少女。,Statues of young girls.,ええ、あの少女たちの……,그 소녀들 말인가요.,那些少女。,CT_C03_HA_Main3004002_ExploreHall_004
+CT_C03_HA_Main3004002_ExploreHall_005,少女的形象里，有星的影子。,You can see the likeness of Astero within those girls.,あの像には……アステロの面影がある。,소녀의 형상에는 아스테로 님의 모습이 있습니다.,少女的形象裡，有星的影子。,CT_C03_HA_Main3004002_ExploreHall_005
+CT_C03_HA_Main3004002_ExploreHall_006,还记得我说过的，铁匠折断他们的铁，石匠砸掉他们的雕塑。,Remember when I said that the Smiths would break their iron and the Masons would smash their statues?,鍛治屋が鉄を折り、石匠が彫像を砕く。,제가 앞전에 얘기했던 말 기억하십니까? 대장장이는 자신의 철을 부러뜨리고 석장은 자신의 조각품을 부순다.,還記得我說過的，鐵匠折斷他們的鐵，石匠砸掉他們的雕塑。,CT_C03_HA_Main3004002_ExploreHall_006
+CT_C03_HA_Main3004002_ExploreHall_007,星灼烧自己。,Astero would burn herself.,"そして、アステロは自らを火に焚べた……
+俺が言った話を、覚えているか？",아스테로는 자신을 태운다.,星灼燒自己。,CT_C03_HA_Main3004002_ExploreHall_007
+CT_C03_HA_Main3004002_ExploreHall_008,星的家族，一直不断地继承，并承载着“乌特凡”作为他们的第二灰体。,Astero's Clan has never stopped passing on the Utu-Vvan as their second symbiont.,"アステロの一族に「ウートゥバン」は代々受け継がれてきた。
+自分たちの第二の灰体として……","아스테로 님의 가문은 계속 끊임없이 ""우투반""을 그들의 제2의 심비온트로 여겼습니다.",星的家族，一直不斷地繼承，並承載著「烏特凡」作為他們的第二灰體。,CT_C03_HA_Main3004002_ExploreHall_008
+CT_C03_HA_Main3004002_ExploreHall_009,太阳？,The Sun?,太陽が？,태양?,太陽？,CT_C03_HA_Main3004002_ExploreHall_009
+CT_C03_HA_Main3004002_ExploreHall_010,对。,Yes.,……ああ。,맞습니다.,對。,CT_C03_HA_Main3004002_ExploreHall_010
+CT_C03_HA_Main3004002_ExploreHall_011,星支撑着太阳，为夏塔拉照明。,Astero supports the Sun to give light to Shadarra.,シャダラを照らすために、アステロはずっと太陽を支えてきた。,아스테로 님은 샤다라를 밝게 비추기 위해 태양을 지탱하셨습니다.,星支撐著太陽，為夏塔拉照明。,CT_C03_HA_Main3004002_ExploreHall_011
+CT_C03_HA_Main3004002_ExploreHall_012,代价是……太阳一直灼烧着她的身体。,The Sun will keep burning her body... That is the price she has to pay.,焼かれ続ける自分の身も顧みず……ずっと耐え続けてきたんだ。,대가는... 태양에 계속 자신의 몸을 태우셨죠.,代價是……太陽一直灼燒著她的身體。,CT_C03_HA_Main3004002_ExploreHall_012
+CT_C03_HA_Main3004002_ExploreHall_013,这里的灰体更密集……,There are more symbionts here...,これまで以上に灰体が密集していますね……,여기 심비온트가 더 밀집되어 있어요.,這裡的灰體更密集……,CT_C03_HA_Main3004002_ExploreHall_013
+CT_C03_HA_Main3004002_ExploreHall_014,正常，毕竟是最后的防线。,"As expected. After all, this is their final line of defense.",最終防衛線というわけか。やっかいだな。,"당연하죠, 이곳이 마지막 방어선이니까요.",正常，畢竟是最後的防線。,CT_C03_HA_Main3004002_ExploreHall_014
+CT_C03_HA_Main3004002_ExploreHall_015,高层的监管者在操控低层的灰体。,The Monitors at the upper floors are commanding the symbionts down below.,上層の監視者どもがこれらの灰体を操っている。,고층의 감시자가 저층의 심비온트를 조작하고 있습니다.,高層的監管者在操控低層的灰體。,CT_C03_HA_Main3004002_ExploreHall_015
+CT_C03_HA_Main3004002_ExploreHall_016,如果不解决掉监管者，灰体只会接连不断冒出来。,We must get rid of the Monitors or else the symbionts will just keep spawning.,監視者を倒さない限り、ここの灰体をいくら倒しても意味がない……,감시자를 처리하지 않는 이상 계속해서 심비온트가 나올 겁니다.,如果不解決掉監管者，灰體只會接連不斷冒出來。,CT_C03_HA_Main3004002_ExploreHall_016
+CT_C03_HA_Main3004002_ExploreHall_017,我们得想办法，尽快前往上层。,We must find a way to reach the upper floors.,なんとかして上層に行かないと……,최대한 빨리 위층으로 갈 방법을 찾아야 합니다.,我們得想辦法，儘快前往上層。,CT_C03_HA_Main3004002_ExploreHall_017
+CT_C03_HA_Main3004002_ExploreHall_018,没完没了……,Is there any end to this...?,まったく、キリがないな。,끝이 없네...,沒完沒了……,CT_C03_HA_Main3004002_ExploreHall_018
+CT_C03_HA_Main3004002_ExploreHall_019,没办法，我们必须先解决监管者。,We have no choice but to get rid of the Monitors first.,仕方ないな……早く監視者の奴らを片付けるぞ。,어쩔 수 없습니다. 먼저 감시자를 처리해야 합니다.,沒辦法，我們必須先解決監管者。,CT_C03_HA_Main3004002_ExploreHall_019
+CT_C03_HA_Main3004002_ExploreHall_020,还剩一个，我们尽快。,There's one left. We must hurry.,あとひとつだ、急ごう！,아직 하나 남았습니다. 어서 처리하시죠.,還剩一個，我們儘快。,CT_C03_HA_Main3004002_ExploreHall_020
+CT_C03_HA_Main3004003_TowardSeaofFlowers_001,再往下就不能回头了。,There's no turning back if we keep heading downwards.,……これ以上進めば、もう後戻りはできない。,더 아래로 내려가면 다시는 돌아올 수 없습니다.,再往下就不能回頭了。,CT_C03_HA_Main3004003_TowardSeaofFlowers_001
+CT_C03_HA_Main3004003_TowardSeaofFlowers_002,如果我们还遗漏了一些事情，得去尽快完成才好。,"If we have any unfinished business, we should settle them quickly before going any further.",なにか、やり残したことがあるか。戻るなら、今のうちだぞ！,만약 아직 해결 못 한 일이 있다면 어서 해결해야 합니다.,如果我們還遺漏了一些事情，得去儘快完成才好。,CT_C03_HA_Main3004003_TowardSeaofFlowers_002
+CT_C03_HA_Main3004001_FindtheBoy_001,我们又回到了这里。,We have returned to this place again.,また、ここに戻って来てしまったな。,저희는 다시 여기로 돌아왔습니다.,我們又回到了這裡。,CT_C03_HA_Main3004001_FindtheBoy_001
+CT_C03_HA_Main3004001_FindtheBoy_002,终点，就在眼前。,The end is right before us.,終点はすぐ目の前だ。,끝이 바로 눈앞에 있습니다.,終點，就在眼前。,CT_C03_HA_Main3004001_FindtheBoy_002
+CT_C03_HA_Main3002001_TryOpenDoor_001,既然到了，先试试能不能打开大门吧。,"Since we're here, let's try to get the main door to open.",とりあえず、その扉が開くかどうかを試してみよう。,"여기까지 왔으니까, 일단 문을 열어보는 게 어떨까요?",既然到了，先試試能不能打開大門吧。,EM_Hero05_Confirm_01
+DLG_C03_HA_Main3002004_AboutSun_001,夏塔拉的太阳是由生物外壳包裹。,The Sun of Shadarra is encased in a bioshell.,シャダラの太陽は生物の外殻に包まれている。,샤다라의 태양은 바이오쉘로 둘러싸여 있어.,夏塔拉的太陽是由生物外殼包裹。,
+DLG_C03_HA_Main3002004_AboutSun_002,大量自由星尘原质与金属纠缠，原质速度以极快速度循环流动，呈现火焰的巨大球体。,"It is a huge flaming sphere, a tremendous mass of free Astrom intertwined with metal. Its circulating Astrom flows at incredible speeds.",大量のアストリスの原質は金属と絡み合って、ものすごい速さで流れる。それが巨大な炎の玉のように見える……,대량의 자유로운 아스트롬이 메탈과 서로 엉켜 매우 빠른 속도로 순환되어 거대한 불꽃 구체를 만들어냈지.,大量自由星塵原質與金屬糾纏，原質速度以極快速度循環流動，呈現火焰的巨大球體。,
+DLG_C03_HA_Main3002004_AboutSun_003,它在模仿生物智慧的过程中，逐渐学会物化生物头脑中的意识。,"While mimicking the intelligence of other lifeforms, it gradually learned the conscious ideas that preside within their minds.",生物の知恵を模倣しているうちに、生物の意識を実体化させる能力も身に着けた。,그것은 생물의 지능을 모방하면서 생물 두뇌 속 의식을 점점 이해하기 시작했어.,它在模仿生物智慧的過程中，逐漸學會物化生物頭腦中的意識。,
+DLG_C03_HA_Main3002004_AboutSun_004,它的超越性在于——,"It is transcendent, because—",それはすべてを超越し――,그것의 초월성은—,它的超越性在於——,
+DLG_C03_HA_Main3002004_AboutSun_005,学习规律，但不依赖规律；模仿感情，但不具备感情；拥有思想，但随时摆脱思想。,It learns laws and principles without ever relying on them. It adopts emotions without actually having them. It has thought but it can toss it aside at any time.,規則を学ぶが、規則に従わない。感情を模倣するが、感情はもたない。心を持つが、心に囚われない。,"규칙을 배우되 규칙에 의존하지 않고, 감정을 모방하되 감정을 갖지 않고, 생각을 가지되 언제든지 그 생각에서 벗어날 수 있다.",學習規律，但不依賴規律；模仿感情，但不具備感情；擁有思想，但隨時擺脫思想。,
+DLG_C03_HA_Main3002004_AboutSun_006,它是一个超越想象，又符合一切想象，被夏塔拉人视作信仰的东西。,It transcends all imaginations yet fulfills every fantasy. The Shadarrish took it as the object of their faith.,このように、想像を遥かに超越する存在であり――しかし、想像するすべてに当てはまる存在を……シャダラ人は信仰するようになった。,"그것은 상상을 초월하면서도 모든 상상과 일치하며, 샤다라인들에게는 신앙의 대상으로 여겨졌지.",它是一個超越想像，又符合一切想像，被夏塔拉人視作信仰的東西。,
+DLG_C03_HA_Main3002004_AboutSun_007,暂时先这些吧，谢谢。,That will be it for now. Thank you.,それくらいかな、ありがとう。,일단은 여기까지 하죠. 감사합니다.,暫時先這些吧，謝謝。,
+CT_C03_HA_Main3004001_PoemInteract_001,传颂诗歌，是夏塔拉重要的仪式。,The recital of epics is an important Shadarrish ritual.,詩を詠うことは、シャダラでは重要な儀式だ。,대대로 시를 전승하는 것은 샤다라의 중요한 의식입니다.,傳頌詩歌，是夏塔拉重要的儀式。,EM_Hero05_Acknowledge_01
+CT_C03_HA_Main3004001_PoemInteract_002,来自远古的回响，四散在大厅各处。,Echoes from ancient times are scattered about in this Great Hall.,古の音が、ホールに響いている……,멀리서부터 울려 퍼지는 고대의 메아리가 강당 곳곳에 퍼져 있습니다.,來自遠古的迴響，四散在大廳各處。,EM_Hero05_Sad_01_B
+CT_C03_HA_Main3004001_PoemInteract_003,四章残篇，已收集完整。,All four fragments have been collected.,4つの篇章、すべて収集完了しました。,"4장의 단편, 수집 완료.",四章殘篇，已收集完整。,EM_Hero05_Smile_01
+CT_C03_HA_Main3004001_PoemInteract_004,还剩两篇残章。,Two fragments are left.,まだ見つかっていない篇章は2つか。,아직 2장의 단편이 남아 있습니다.,還剩兩篇殘章。,EM_Hero05_Expect_01
+CT_C03_HA_Main3004001_PoemInteract_005,只剩最后一篇了，再找找。,One last fragment. Keep looking.,あと1つだけだ。もう少し探そう。,아직 마지막 1장이 남아 있습니다. 계속 찾아봅시다.,只剩最後一篇了，再找找。,EM_Hero05_Acknowledge_01
+CT_C03_HA_Main3004001_Switch_001,现在操作机关试试。,Now try operating the mechanism again.,この仕掛けを試してみよう。,지금 장치를 조작해 보시죠.,現在操作機關試試。,EM_Hero05_Acknowledge_01
+CT_C03_HA_Main3004001_GateOpen_001,最后的门打开了，前进吧。,The last door is now open. Let's go in.,最後の扉が開いたな。先に進もう。,마지막 문이 열렸습니다. 계속 가 보시죠.,最後的門打開了，前進吧。,EM_Hero05_Smile_01

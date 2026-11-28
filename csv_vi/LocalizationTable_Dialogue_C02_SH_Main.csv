@@ -1,0 +1,259 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+DLG_C02_SH_Main_MeetIronMaiden_001,椋小姐！,Cô Starling!,リョウさん！,료 씨!,椋小姐！,DLG_C02_SH_Main_MeetIronMaiden_001
+DLG_C02_SH_Main_MeetIronMaiden_002,你去哪里。,Ngươi đi đâu thế?,どこへいくつもりだ。,어디로 갈 생각이야?,你去哪裡？,DLG_C02_SH_Main_MeetIronMaiden_002
+DLG_C02_SH_Main_MeetIronMaiden_003,要不要跟我走。,Có đi cùng ta không?,……私と来るか？,나랑 같이 가지 않을래?,要不要跟我走。,DLG_C02_SH_Main_MeetIronMaiden_003
+DLG_C02_SH_Main_MeetIronMaiden_004,不行，我有事做。,"Không được, tôi còn có việc phải làm.",悪いが、そいつは出来ないな。俺には……やるべきことがある。,"안 돼, 아직 해야 할 일이 있어.",不行，我有事做。,DLG_C02_SH_Main_MeetIronMaiden_004
+DLG_C02_SH_Main_MeetIronMaiden_005,都燃的家仆，不过换了个主人。,"Kẻ hầu nhà Doran, chẳng qua cũng chỉ đổi chủ mới thôi.",新しい主を迎えたようだな。所詮はドランの下っ端か……,도란의 노예로 사는구나. 주인은 바뀐 것 같지만.,都燃的家僕，不過換了個主人。,DLG_C02_SH_Main_MeetIronMaiden_005
+CG_C02_SH_Main_PrinceGoDown_001,莱！,LAM!,Λ！,라이!,萊！,CG_C02_SH_Main_PrinceGoDown_001
+CG_C02_SH_Main_PrinceGoDown_002,他在笑……我们该怎么追上他？,Anh ấy đang cười... làm sao chúng ta đuổi theo bây giờ?,Λ、笑ってた……急いで追いかけないと！,웃고 있어... 어떻게 하면 따라잡을 수 있을까?,他在笑……我們該怎麼追上他？,CG_C02_SH_Main_PrinceGoDown_002
+CG_C02_SH_Main_PrinceGoDown_003,跳下去总不现实。,Nhảy xuống dưới thì bất khả thi rồi.,飛び降りて……いや、無理か……,뛰어내릴 수도 없고 말이야.,跳下去總不現實。,CG_C02_SH_Main_PrinceGoDown_003
+CG_C02_SH_Main_PrinceGoDown_004,这是能够前往船底部的唯一通道，他把莱拉键都收走了。,"Đây là lối duy nhất xuống khoang đáy tàu, nhưng anh ta đã lấy sạch Khóa Laylah đi rồi.","全てのライラキーを取られた今、船底に向かう道は
+もはや……","여기가 배 아래까지 갈 수 있는 유일한 통로인데, 그분이 라일라 키를 가지고 있습니다.",這是能夠前往船底部的唯一通道，他把萊拉鍵都收走了。,CG_C02_SH_Main_PrinceGoDown_004
+CG_C02_SH_Main_PrinceGoDown_005,到此为止了吗？,Tới đây là hết cách rồi sao?,ここまで、でしょうか……,여기까진가요?,到此為止了嗎？,CG_C02_SH_Main_PrinceGoDown_005
+CG_C02_SH_Main_PrinceGoDown_006,不会的，总有办法。,"Không đâu, nhất định sẽ có cách.",諦めちゃだめ！　方法はきっとあるはずだから……,"그럴 리 없어요, 분명 방법이 있을 거예요.",不會的，總有辦法。,CG_C02_SH_Main_PrinceGoDown_006
+DLG_C02_SH_Main_RedhoodStartMission_001,无畏号即将启航，需要音乐的时候到了。,"Tàu Dauntless sắp khởi hành, đã tới lúc tấu nhạc rồi.","ドーントレス号は間もなく出航するようだね。
+そろそろ、わたしも音楽を奏でるべきかな。","돈틀리스가 곧 출발합니다, 음악이 필요할 때입니다.",無畏號即將啟航，需要音樂的時候到了。,DLG_C02_SH_Main_RedhoodStartMission_001
+DLG_C02_SH_Main_RedhoodStartMission_002,你到底是谁？,Rốt cuộc cô là ai?,あなたは……いったい、何者なのですか？,당신은 도대체 정체가 뭐죠?,你到底是誰？,DLG_C02_SH_Main_RedhoodStartMission_002
+DLG_C02_SH_Main_RedhoodStartMission_003,你让厄⁶以你为傲，我却没什么拿得出手。,"Cô khiến Ep⁶ vô cùng tự hào, còn tôi thì chẳng có gì đáng khoe cả.","Ep⁶から音楽「しか」伝えられなかった不肖の弟子さ。
+研究者、そして後継者として誇りに思われていたキミと違って、ね――","전 이피⁶ 님에게서 음악밖에 전수받지 못한 못난 제자입니다. 연구자로서, 그리고 후계자로서 기대를 한 몸에 받는 당신과는 다르죠.",你讓厄⁶以你為傲，我卻沒什麼拿得出手。,DLG_C02_SH_Main_RedhoodStartMission_003
+DLG_C02_SH_Main_RedhoodStartMission_004,厄⁶也在船上。,Ep⁶ cũng đang ở trên con tàu này.,……Ep⁶先生も、この船に乗っているんです。,이피⁶ 님께서도 배에 계셔요.,厄⁶也在船上。,DLG_C02_SH_Main_RedhoodStartMission_004
+DLG_C02_SH_Main_RedhoodStartMission_005,很符合他的脾气，不是吗？他说过，风暴来临前，人们不需要科学，而需要唱歌。,"Rất hợp tính khí của ông ấy đúng không? Ông từng bảo, trước khi cơn bão ập tới, người ta không cần khoa học mà cần ca hát.","暴風が来る直前……
+Ep⁶は人々に必要なのは科学ではなく、歌だと言いだしたんだ。実に彼らしい発想だとは思わないか？",그분의 성격과 잘 어울리지 않나요? 그분께서 말씀하시길 스톰이 올 때 사람들은 과학보단 노래를 불러야 한다고 하셨죠.,很符合他的脾氣，不是嗎？他說過，風暴來臨前，人們不需要科學，而需要唱歌。,DLG_C02_SH_Main_RedhoodStartMission_005
+DLG_C02_SH_Main_RedhoodStartMission_006,他随手写下的旋律，是我打算懂得他只言片语的唯一手段，我却只得到一半。,"Giai điệu ông tiện tay viết ra là cách duy nhất để tôi hy vọng hiểu được những lời rời rạc của ông, tiếc là tôi chỉ có một nửa.",そんな彼が気まぐれに書いた旋律……わたしの手元には半分しかない。これが彼を知るための唯一の方法だというのにね。,"그분이 즉석에서 쓴 멜로디는 제가 그분의 말을 이해하는 유일한 수단이었지만, 저에게는 절반밖에 없어요.",他隨手寫下的旋律，是我打算懂得他隻言片語的唯一手段，我卻只得到一半。,DLG_C02_SH_Main_RedhoodStartMission_006
+DLG_C02_SH_Main_RedhoodStartMission_007,我本来不打算上船，因为无畏号和厄⁶都没给我留下好的回忆，但是……,"Vốn dĩ tôi không định lên tàu, vì cả tàu Dauntless lẫn Ep⁶ đều chẳng để lại cho tôi ký ức tốt đẹp gì, nhưng...",実際、わたしはここに来るつもりはなかったさ。ドーントレス号にしろEp⁶にしろ、あいつらにいい思い出がないからね。だけど……,"돈틀리스든 이피⁶ 님이든 다 저한테 별로 좋은 추억은 없어서 원래 선박에 오르려고 생각도 하지 않았어요, 그러나…",我本來不打算上船，因為無畏號和厄⁶都沒給我留下好的回憶，但是……,DLG_C02_SH_Main_RedhoodStartMission_007
+DLG_C02_SH_Main_RedhoodStartMission_008,为了帮助我得到《远风》的下半段曲谱，就必须帮助你们。,"Để lấy được nửa sau bản nhạc phổ <i>Viễn Phong</i>, tôi bắt buộc phải giúp các vị.","『遠い風』の後半部分を手に入れるためには
+キミたちに協力しなければならないようだからね。",『산들바람』의 하반부 악보를 얻으려면 여러분을 도와야만 하죠.,為了幫助我得到《遠風》的下半段曲譜，就必須幫助你們。,DLG_C02_SH_Main_RedhoodStartMission_008
+DLG_C02_SH_Main_RedhoodStartMission_009,¹十小姐，我们该怎么做？,"Cô ¹Ish, chúng tôi phải làm gì?",¹Ishさん……私たち、これからどうしたらいい…？,"¹이쉬 씨, 저희가 어떻게 하면 될까요?",¹十小姐，我們該怎麼做？,DLG_C02_SH_Main_RedhoodStartMission_009
+DLG_C02_SH_Main_RedhoodStartMission_010,先用这个启动引擎环，你们可以到达下层区域。,"Trước tiên dùng thứ này khởi động vòng động cơ, các vị sẽ xuống được tầng dưới.","これを使ってエンジンリングを起動するんだ。
+無事に起動すれば、下層エリアへの道が開くはずだよ。",우선 엔진 링을 이용하면 하층 구역에 도착할 수 있습니다.,先用這個啟動引擎環，你們可以到達下層區域。,DLG_C02_SH_Main_RedhoodStartMission_010
+DLG_C02_SH_Main_RedhoodStartMission_011,然后，进入到莱的房间和厄⁶的研究室，取回两件东西。,"Sau đó vào phòng của Lam và phòng nghiên cứu của Ep⁶, lấy về hai thứ giúp tôi.","そのあと、キミたちにはΛとEp⁶のラボに潜り込んでもらいたい。
+そこで、ある２つの物を取ってきてほしいんだ。",그리고 라이 님의 방과 이피⁶ 님의 연구실에서 총 2개의 물건을 가져다주세요.,然後，進入到萊的房間和厄⁶的研究室，取回兩件東西。,DLG_C02_SH_Main_RedhoodStartMission_011
+DLG_C02_SH_Main_RedhoodStartMission_012,分别是，代表厄⁶的锚、代表莱的舵。,Đó là mỏ neo tượng trưng cho Ep⁶ và bánh lái tượng trưng cho Lam.,ひとつはEp⁶を象徴する錨…もうひとつはΛを象徴する舵……。,"각각 라이 님을 상징하는 키, 이피⁶ 님을 상징하는 닻입니다.",分別是代表厄⁶的錨、代表萊的舵。,DLG_C02_SH_Main_RedhoodStartMission_012
+DLG_C02_SH_Main_RedhoodStartMission_013,你为什么自己不去？,Sao cô không tự đi lấy?,なぜ自分で行かない？,왜 직접 안 가세요?,你為什麼自己不去？,DLG_C02_SH_Main_RedhoodStartMission_013
+DLG_C02_SH_Main_RedhoodStartMission_014,……,......,……,...,……,DLG_C02_SH_Main_RedhoodStartMission_014
+CT_C02_SH_Main_LabPrint_001,雁，船。,"Yan, con tàu.",雁、あそこにある船を見てください。,"옌, 배야.",雁，船。,CT_C02_SH_Main_LabPrint_001
+CT_C02_SH_Main_LabPrint_002,知道。,Biết rồi.,……ああ。,알아.,知道。,CT_C02_SH_Main_LabPrint_002
+CG_C02_SH_Main_LabMusicSheet_001,找到了，是乐谱。,"Tìm thấy rồi, là bản nhạc phổ.",ありました！　楽譜を見つけました！,"찾았어요, 악보예요.",找到了，是樂譜。,CG_C02_SH_Main_LabMusicSheet_001
+CG_C02_SH_Main_LabMusicSheet_002,嘚嘚，嘚嘚嘚，嘚……,"Đà đà, đà đà đà, đà...",フン、フンフフン、フーン……,"라라, 라라라, 라...",嘚嘚，嘚嘚嘚，嘚……,CG_C02_SH_Main_LabMusicSheet_002
+CG_C02_SH_Main_LabMusicSheet_003,雁还记得你第一次开口，是什么情况吗？是笑，还是哼歌。,"Yan có nhớ lần đầu cậu mở miệng nói chuyện là lúc nào không? Cậu đã cười, hay đã ngân nga hát?","あのさ、雁は初めて言葉を話したときのことって覚えてる…？
+笑ってた？　それとも歌を歌ってた？",옌은 처음 말을 할 때 어땠어? 웃고 있었어? 아니면 흥얼거리고 있었어?,雁還記得你第一次開口，是什麼情況嗎？是笑，還是哼歌？,CG_C02_SH_Main_LabMusicSheet_003
+CG_C02_SH_Main_LabMusicSheet_004,不记得了。,Không nhớ.,……覚えていない。,기억 안 나는데.,不記得了。,CG_C02_SH_Main_LabMusicSheet_004
+CG_C02_SH_Main_LabMusicSheet_005,我隐约记得莱在吹笛子，我朝他吹了口气。,"Tôi lờ mờ nhớ hồi đó Lam đang thổi sáo, còn tôi thì thổi một hơi về phía anh ấy.","私ね、少しだけ覚えてるんだ。
+笛を吹いていたΛに……フーって、息を吹きかけたの。",어렴풋이 기억나는 건 라이가 피리를 불고 있을 때 내가 라이한테 입바람을 불었었어.,我隱約記得萊在吹笛子，我朝他吹了口氣。,CG_C02_SH_Main_LabMusicSheet_005
+CG_C02_SH_Main_LabMusicSheet_006,没时间了，走吧。,"Không còn thời gian nữa, đi thôi.",……時間がない、行こう。,"시간이 얼마 안 남았어, 가자.",沒時間了，走吧。,CG_C02_SH_Main_LabMusicSheet_006
+CG_C02_SH_Main_LabMusicSheet_007,无畏号起飞会让我们有大量的时间。,"Chỉ cần tàu Dauntless cất cánh, chúng ta sẽ có vô khối thời gian.",ドーントレス号が行っちゃったらーー,돈틀리스가 이륙하고 나면 시간이 많을 거야.,無畏號起飛會讓我們有大量的時間。,CG_C02_SH_Main_LabMusicSheet_007
+CG_C02_SH_Main_LabMusicSheet_008,我想起很多事情……,Tôi nhớ ra nhiều chuyện lắm...,……昔のこと、いろんなこと……思い出しちゃうな。,수많은 기억들이 떠오르고 있어...,我想起很多事情……,CG_C02_SH_Main_LabMusicSheet_008
+CG_C02_SH_Main_LabMusicSheet_009,比如吃饭和睡觉，还有追着风利利跑……,"Như chuyện ăn cơm, ngủ nghỉ, rồi đuổi bắt lũ Furinrin...",ご飯を食べて、寝て、フリリンのあとを追いかけて……,"예를 들면 밥 먹고 잠자는 기억들, 그리고 푸린린을 쫓아다니는...",比如吃飯和睡覺，還有追著風利利跑……,CG_C02_SH_Main_LabMusicSheet_009
+CG_C02_SH_Main_LabMusicSheet_010,我经常想不起莱这个人。,Tôi thường hay quên mất con người của Lam.,"でもね……私の思い出にいるΛのこと……
+だんだん、思い出せなくなってきているの。",라이라는 사람에 대한 추억이 그다지 떠오르진 않아.,我經常想不起萊這個人。,CG_C02_SH_Main_LabMusicSheet_010
+CG_C02_SH_Main_LabMusicSheet_011,现在，我想起他教我跳过一支舞。,"Nhưng giờ tôi nhớ ra rồi, anh ấy từng dạy tôi nhảy một điệu múa.",Λが私にダンスを教えてくれたことは覚えてるのに……,지금은 그가 나에게 춤을 가르쳐 줬던 게 생각이 나.,現在，我想起他教我跳過一支舞。,CG_C02_SH_Main_LabMusicSheet_011
+CG_C02_SH_Main_LabMusicSheet_012,你不希望无畏号起飞。,Cậu không muốn tàu Dauntless cất cánh.,Vi³は……ドーントレス号の旅立ちを望んでいないはずだ。,넌 돈틀리스가 떠나는 걸 원하지 않아.,你不希望無畏號起飛。,CG_C02_SH_Main_LabMusicSheet_012
+CG_C02_SH_Main_LabMusicSheet_013,你要破坏它，但你在犹豫，我会去帮你做。,"Cậu muốn phá hủy nó nhưng lại do dự, để tôi làm thay cho.","ただ、躊躇いがあるならーー
+私がVi³の代わりに……終わらせよう。","넌 그걸 파괴해야 하지만 지금 망설이고 있어, 원한다면 내가 대신해 줄게.",你要破壞它，但你在猶豫，我會去幫你做。,CG_C02_SH_Main_LabMusicSheet_013
+CG_C02_SH_Main_LabMusicSheet_014,我说了算。,Tôi là người quyết định.,……私が行く。,내 말대로 해.,我說了算。,CG_C02_SH_Main_LabMusicSheet_014
+CT_C02_SH_Main_ElevatorDown_001,喂。,Này.,……Vi³。,이봐.,喂。,CT_C02_SH_Main_ElevatorDown_001
+CT_C02_SH_Main_ElevatorDown_002,嗯？,Ừm?,……なに？,응?,嗯？,CT_C02_SH_Main_ElevatorDown_002
+CT_C02_SH_Main_ElevatorDown_003,你做好准备没有。,Cậu đã chuẩn bị sẵn sàng chưa?,……覚悟は……できたのか。,준비됐어?,你做好準備沒有？,CT_C02_SH_Main_ElevatorDown_003
+CT_C02_SH_Main_ElevatorDown_004,去做你的事。,Đi làm việc của cậu đi.,自分のなすべきことは……忘れるな。,네가 해야 할 일을 해.,去做你的事。,CT_C02_SH_Main_ElevatorDown_004
+CT_C02_SH_Main_BackToRedHood_001,有一件很奇怪的事情，关于乐谱……,Có một chuyện rất kỳ lạ về bản nhạc phổ...,そういえば、この楽譜……,악보랑 관련돼서 한 가지 이상한 일이 있어요...,有一件很奇怪的事情，關於樂譜……,CT_C02_SH_Main_BackToRedHood_001
+CT_C02_SH_Main_BackToRedHood_002,换作任何一个人都会看见的东西，她却视而不见。,"Thứ mà bất cứ ai cũng nhìn thấy ngay, vậy mà cô ta lại hoàn toàn bỏ qua...","彼女はどうして楽譜を見つけられなかったんでしょうか。
+まるで、何も見えていなかったみたいに……",그녀는 어째서 악보를 발견하지 못했을까요? 마치 아무것도 보이지 않는 것처럼...,換作任何一個人都會看見的東西，她卻視而不見。,CT_C02_SH_Main_BackToRedHood_002
+CT_C02_SH_Main_BackToRedHood_003,那面墙故意放在一个比较黑的环境里。,Bức tường đó cố tình được đặt ở chỗ khá tối.,あの壁は……薄暗かったな。,그 벽은... 어두웠어요.,那面牆故意放在一個比較黑的環境裡。,CT_C02_SH_Main_BackToRedHood_003
+CT_C02_SH_Main_BackToRedHood_004,通过反光才能看见。,Phải có ánh sáng phản chiếu mới nhìn thấy được.,反射光を利用しなければ、見つけられなかったのだろう。,반사를 통해서만 볼 수 있어요.,透過反光才能看見。,CT_C02_SH_Main_BackToRedHood_004
+CT_C02_SH_Main_BackToRedHood_005,到时候问问¹十小姐吧。,Lát nữa hỏi cô ¹Ish xem sao.,¹Ishさんに聞いてみようよ。,나중에 ¹이쉬 씨한테 어떻게 된 건지 물어보죠.,到時候問問¹十小姐吧。,CT_C02_SH_Main_BackToRedHood_005
+CT_C02_SH_Main_PrincePoem_001,惠特曼。,Whitman.,これは、ウォルト・ホイットマンですね。,휘트먼.,惠特曼。,CT_C02_SH_Main_PrincePoem_001
+CT_C02_SH_Main_PrincePoem_002,哦——,Ồ—,そうか。,아─,哦——,CT_C02_SH_Main_PrincePoem_002
+CT_C02_SH_Main_PrincePoem_003,你真是对人类的浪漫丝毫不关心。,Cô đúng là chẳng mảy may quan tâm đến sự lãng mạn của nhân loại nhỉ.,あなたは人間のロマンに全く興味がないのですね、雁。,넌 인간의 낭만 같은 것에 전혀 관심이 없구나.,你真是對人類的浪漫絲毫不關心。,CT_C02_SH_Main_PrincePoem_003
+CT_C02_SH_Main_PrincePoem_004,对我来说，没什么浪漫的。,Với tôi thì chẳng có gì lãng mạn cả.,ロマンなど……私とは関係ない。,나한테 낭만 같은 건 없는데.,對我來說，沒什麼浪漫的。,CT_C02_SH_Main_PrincePoem_004
+DLG_C02_SH_Main_RedhoodEnd_001,谢谢你们，我的心愿已经达成。,"Cảm ơn các vị, tâm nguyện của tôi đã hoàn thành.",ありがとう。これで、わたしの目的は達成されたよ。,"고마워요, 제 소원은 이미 이루어졌네요.",謝謝你們，我的心願已經達成。,DLG_C02_SH_Main_RedhoodEnd_001
+DLG_C02_SH_Main_RedhoodEnd_002,我会为你们吹响这首曲子。,Tôi sẽ thổi khúc nhạc này tặng các vị.,どれ……ひとつ、キミたちにこの曲を吹いてあげようじゃないか。,여러분들을 위해서 이 곡을 연주해 드릴게요.,我會為你們吹響這首曲子。,DLG_C02_SH_Main_RedhoodEnd_002
+DLG_C02_SH_Main_RedhoodEnd_003,你好，我还有一个问题。,"Xin lỗi, tôi có một câu hỏi.",……あの、質問があります。,"저기, 뭐 한 가지만 여쭤봐도 될까요?",你好，我還有一個問題。,DLG_C02_SH_Main_RedhoodEnd_003
+DLG_C02_SH_Main_RedhoodEnd_004,乐谱就在厄⁶房间的墙上，你为什么看不见呢？,"Bản nhạc phổ nằm ngay trên tường phòng của Ep⁶, sao cô lại không nhìn thấy?","楽譜はEp⁶先生の部屋の壁に貼ってありました。
+あなたはどうして……それを見つけられなかったのでしょう。","악보는 이피⁶ 님의 방안에 있는 벽 위에 있었는데, 못 보셨나요?",樂譜就在厄⁶房間的牆上，你為什麼看不見呢？,DLG_C02_SH_Main_RedhoodEnd_004
+DLG_C02_SH_Main_RedhoodEnd_005,呃……哈哈，那我知道了，他是故意整我呢。,"Ờ... ha ha, vậy tôi hiểu rồi, ông ấy cố tình trêu tôi đây mà.","なるほど、それで……そういうわけか。
+実は、わたしの目は義眼なんだよ。","역시, 그래서… 그랬던 거군요. 사실 제 눈은 의안이에요.",呃……哈哈，那我知道了，他是故意整我呢。,DLG_C02_SH_Main_RedhoodEnd_005
+DLG_C02_SH_Main_RedhoodEnd_006,我的眼睛，是一双义眼，缺陷是对光线很迟钝。,"Mắt của tôi là mắt giả, khuyết điểm là phản ứng rất chậm với ánh sáng.","少しばかり、光に対して鈍い。
+……だからEp⁶は嫌がらせのためにわざと壁に飾ったのかもしれないね。",빛에 대한 감각이 조금 둔하답니다... 그래서 이피⁶ 님께서 일부러 저를 놀리시려고 벽에 걸어두신 거겠죠.,我的眼睛，是一雙義眼，缺陷是對光線很遲鈍。,DLG_C02_SH_Main_RedhoodEnd_006
+DLG_C02_SH_Main_RedhoodEnd_007,说来，我到现在为止都很难看清你们的长相呢。,Nói ra thì đến tận bây giờ tôi vẫn khó mà nhìn rõ khuôn mặt các vị đấy.,正直に言うと、キミたちの顔もあまりよく見えていないんだよ。,"말 나온 김에 얘기하자면, 전 지금까지도 여러분들의 얼굴을 자세히 알아볼 수 없답니다.",說來，我到現在為止都很難看清你們的長相呢。,DLG_C02_SH_Main_RedhoodEnd_007
+DLG_C02_SH_Main_RedhoodEnd_008,快走吧，引擎已经开始分解。,"Đi mau đi, động cơ đã bắt đầu phân rã rồi.","どうやら……エンジンが分解を始めたみたいだね。
+はやくここを離れることをおすすめするよ。","어서 가시죠, 엔진이 분해되기 시작했어요.",快走吧，引擎已經開始分解。,DLG_C02_SH_Main_RedhoodEnd_008
+DLG_C02_SH_Main_RedhoodEnd_009,无畏号即将升空，留给你们的时间不多。,"Tàu Dauntless sắp cất cánh, thời gian của các vị không còn nhiều đâu.","ドーントレス号の旅立ちは近い……
+キミたちに残された時間はもう少ないようだ。さぁ、はやく行ったほうがいい。","돈틀리스가 곧 하늘로 날아오를 거예요, 시간이 얼마 남지 않았어요.",無畏號即將升空，留給你們的時間不多。,DLG_C02_SH_Main_RedhoodEnd_009
+DLG_C02_SH_Main_RedhoodEnd_010,谢谢你，¹十小姐。,"Cảm ơn cô, cô ¹Ish.",ありがとう、¹Ishさん。,"고마워요, ¹이쉬 씨.",謝謝你，¹十小姐。,DLG_C02_SH_Main_RedhoodEnd_010
+CT_C02_SH_Main_PreAboardingShip_001,吊臂启动了，这应该能直接把沸石号运上飞船。,"Cần cẩu đã khởi động, chắc có thể cẩu thẳng Xe Zeolite lên tàu.",よし、動いた！　これでゼオライト号を船まで運べるはずだ。,지브 크레인이 작동합니다. 제올라이트를 직접 배에 실을 수 있습니다.,吊臂啟動了，這應該能直接把沸石號運上飛船。,CT_C02_SH_Main_PreAboardingShip_001
+CT_C02_SH_Main_PreAboardingShip_002,我们快回沸石号吧！,Mau quay lại Xe Zeolite thôi!,はやくゼオライト号に戻らなきゃ！,어서 제올라이트로 돌아가자!,我們快回沸石號吧！,CT_C02_SH_Main_PreAboardingShip_002
+CT_C02_SH_Main_AmazedBySpaceship_001,那就是……,Kia chính là...,あれが……,저건...,那就是……,CT_C02_SH_Main_AmazedBySpaceship_001
+CT_C02_SH_Main_AmazedBySpaceship_002,无畏号。,Tàu Dauntless.,ドーントレス号だ。,돈틀리스.,無畏號。,CT_C02_SH_Main_AmazedBySpaceship_002
+CT_C02_SH_Main_AmazedBySpaceship_003,真是宏伟。,Hùng vĩ thật.,本当に……立派な船ですね。,정말 웅장하네요.,真是宏偉。,CT_C02_SH_Main_AmazedBySpaceship_003
+CT_C02_SH_Main_ReactToWolfPoem_001,嗯……抱歉，我不太懂。,"Ừm... xin lỗi, tôi không hiểu lắm.",あ、あの……ごめんなさい……よく理解できないのですが……,"음... 죄송해요, 잘 모르겠어요.",嗯……抱歉，我不太懂。,
+CT_C02_SH_Main_ReactToWolfPoem_002,是地球人用坐标箱讲了一个故事，对吧？,Là người Trái Đất dùng Hộp Tọa Độ để kể một câu chuyện đúng không?,地球人がオプスキューラを通して、一つの物語を語った……そうでしょ？,"지구인은 옵스큐라를 통해 이야기를 하는구나, 맞지?",是地球人用座標箱講了一個故事，對吧？,
+CT_C02_SH_Main_ReactToWolfPoem_003,雁，狼是什么？,"Yan, sói là gì thế?",雁、狼ってなに？,"옌, 늑대가 뭐야?",雁，狼是什麼？,EM_Hero01_Questioning_01_B
+CT_C02_SH_Main_ReactToWolfPoem_004,一种地球上的动物。,Một loài động vật trên Trái Đất.,地球上にいる動物だ。,지구에 사는 동물이야.,一種地球上的動物。,EM_Hero02_Confirm_01
+CT_C02_SH_Main_ReactToWolfPoem_005,你觉得小鸟知道它会死吗？,Cậu nghĩ chú chim nhỏ đó có biết mình sắp chết không?,鳥は自分の死を受け入れたと思うか？,새는 자신이 죽는다라는 걸 알까?,你覺得小鳥知道牠會死嗎？,
+CT_C02_SH_Main_ReactToWolfPoem_006,雁，这件事情没有答案，取决于你相信什么。,"Yan, câu hỏi này không có đáp án chuẩn, tùy thuộc vào việc cô tin vào điều gì thôi.",答えがたい質問ですね。雁、それを知りたければ、自分の本心に聞くべきです。,"옌, 이 질문에는 정답이 없어, 단지 네가 무엇을 믿을지가 중요하지.",雁，這件事情沒有答案，取決於你相信什麼。,
+CT_C02_SH_Main_ReactToWolfPoem_007,为什么我到了外星还要忍受别人一直讲自己的事。,Tại sao ra tận hành tinh khác rồi mà tôi vẫn phải nghe người khác lải nhải chuyện đời mình thế này.,なぜここまで来て、地球人の話を聞かなきゃならないんだ。,내가 왜 외계 행성까지 와서 다른 사람의 이야기를 듣고 있어야 돼?,為什麼我到了外星還要忍受別人一直講自己的事。,EM_Hero02_Dislike_01
+CT_C02_SH_Main_ReactToWolfPoem_008,我想知道后面发生的事！,Tôi muốn biết chuyện gì xảy ra tiếp theo!,その後、どうなったの？,난 뒷이야기가 너무 궁금해!,我想知道後面發生的事！,EM_Hero01_Unhappy_01_B
+CT_C02_SH_Main_ReactToWolfPoem_009,再找找看吧。,Cứ tìm tiếp quanh đây xem.,もう少し探してみよう。,더 찾아보자.,再找找看吧。,
+CT_C02_SH_Main_ReactToWolfPoem_010,年轻的狼咬了吗？,Con sói non có cắn không?,若い狼はどのような決断をしたのですか？,젊은 늑대는 어떤 결정을 내렸나요?,年輕的狼咬了嗎？,
+CT_C02_SH_Main_ReactToWolfPoem_011,他没说。,Ông ta không nói.,それについての具体的な描写はありません。,그 말은 없네요.,他沒說。,
+CT_C02_SH_Main_ReactToWolfPoem_012,第11调查团……帕尔.林德……,Đoàn Điều Tra số 11... Bohr Lindor...,第11調査隊……ボア・リンドル……,제11 조사단... 보어 린도...,第11調查團……帕爾‧林德……,
+CT_C02_SH_Main_ReactToWolfPoem_013,我想起来了，我们在风榫古道遇见过罗意先生的前辈，就属于他们。,"Tôi nhớ ra rồi, ở Cổ Đạo Xói Gió chúng ta từng gặp tiền bối của anh Roy, chính là người của đoàn này.",あっ、思い出した！風蝕古道で会ったロイさんの先輩はこの調査隊のメンバーだ。,"생각났어, 스카워드 로드에서 만난 로이의 선배가 이 조사단에 속해.",我想起來了，我們在風榫古道遇見過羅意先生的前輩，就屬於他們。,
+CT_C02_SH_Main_ReactToWolfPoem_014,嗯……,Ừm...,そうだな……,그래...,嗯……,
+CT_C02_SH_Main_ReactToWolfPoem_015,根据帕尔.林德的日记，他带着内疚把雾带回地球。,"Theo nhật ký của Bohr Lindor, ông ấy mang theo nỗi dằn vặt mà đưa Wu về Trái Đất.",ボア・リンドルの日記によると、間違いなく彼は悔いを抱えたまま、ウーを地球へ連れ帰っています。,"보어 린도의 일지에 따르면, 그는 우에게 죄책감을 느끼며 지구로 돌아갔다고 하네요.",根據帕爾‧林德的日記，他帶著內疚把霧帶回地球。,
+CT_C02_SH_Main_ReactToWolfPoem_016,哼，谁知道呢？这就是地球人。,"Hừ, ai mà biết được? Người Trái Đất là thế đấy.",どうだろうか。地球人だからな。,"흥, 누가 알겠어? 이게 바로 지구인이야.",哼，誰知道呢？這就是地球人。,
+CT_C02_SH_Main_ReactToWolfPoem_017,地球人是地球人，雁是雁。,"Người Trái Đất là người Trái Đất, Yan là Yan.",地球人は地球人、雁は雁だよ。,"지구인은 지구인, 옌은 옌.",地球人是地球人，雁是雁。,EM_Hero01_Unhappy_01_B
+CT_C02_SH_Main_ReactToWolfPoem_018,如果有一天，我……,"Nếu một ngày nào đó, tôi...",もしいつか、私が……,만약 어느 날 내가...,如果有一天，我……,
+CT_C02_SH_Main_ReactToWolfPoem_019,不会的，雁，永远不会。,"Không đâu Yan, chuyện đó sẽ chẳng bao giờ xảy ra.",雁、その「いつか」なんて絶対に来ない。,"아니야, 옌, 절대 그럴 일 없어.",不會的，雁，永遠不會。,
+DLG_C02_SH_Main_V3RejoinYan_001,谈判失败了，对吧。,Đàm phán thất bại rồi phải không?,兄弟喧嘩は……決着がつかなかったようだな。,"얘기가 잘 안됐구나, 맞지?",談判失敗了，對吧。,DLG_C02_SH_Main_V3RejoinYan_001
+DLG_C02_SH_Main_V3RejoinYan_002,没有，是吵架的输赢改变不了结果。,"Không, chỉ là thắng thua trong một cuộc cãi vã không thể thay đổi kết cục.","……うん。
+ただ、喧嘩の勝ち負けで結果は変えられないから。","아니, 말싸움으론 결과를 뒤바꿀 수는 없어.",沒有，是吵架的輸贏改變不了結果。,DLG_C02_SH_Main_V3RejoinYan_002
+DLG_C02_SH_Main_TouDuNomad_001,喂。,Này.,おい。,이봐.,喂。,EM_Hero05_Doubt_01
+DLG_C02_SH_Main_TouDuNomad_002,嘘！嘘！小声点哇！,Suỵt! Suỵt! Nhỏ tiếng thôi!,シーっ！デカい声出すなって！,쉿! 쉿! 목소리 좀 낮춰주세요!,噓！噓！小聲點哇！,
+DLG_C02_SH_Main_TouDuNomad_003,你在这里做什么呀？,Anh đang làm gì ở đây thế?,あなた、ここで何をしているの？,여기서 뭐 하세요?,你在這裡做什麼呀？,EM_Hero01_Uncertain_01
+DLG_C02_SH_Main_TouDuNomad_004,我有重要的东西落在那里面了，能帮我取回来吗？,"Tôi đánh rơi một món đồ quan trọng trong kia, các cô giúp tôi lấy ra được không?",大切なものをこの中に落としてしまったんだ。取ってきてくれないか？,저기 안에 중요한 물건을 두고 왔어요. 저 대신 가져다줄 수 있나요?,我有重要的東西落在那裡面了，能幫我取回來嗎？,EM_Mnpc3_Sad_01
+DLG_C02_SH_Main_TouDuNomad_005,请问，您能说详细一点吗？,"Xin lỗi, anh có thể nói rõ hơn chút không?",もっと詳しく説明してくれないかな……,좀 더 자세히 얘기해 줄래요?,請問，您能說詳細一點嗎？,EM_Hero01_Questioning_01_B
+DLG_C02_SH_Main_TouDuNomad_006,你怎么上来的？,Sao ngươi lên tàu được thế?,お前、どうやって上がってきたんだ？,어떻게 올라온 겁니까?,你怎麼上來的？,EM_Hero05_Sigh_01
+DLG_C02_SH_Main_TouDuNomad_007,我说我想登船，他们就让我上来了呀。,"Tôi bảo tôi muốn lên tàu, thế là họ cho tôi lên luôn.",船に乗りたいって言ったら、乗せてくれたんだ。,"배에 타고 싶다고 말했더니, 태워 주던데요.",我說我想登船，他們就讓我上來了呀。,EM_Mnpc3_Confused_01
+DLG_C02_SH_Main_TouDuNomad_008,莱自己说欢迎所有人的！,Chính Lam nói chào đón tất cả mọi người mà!,全ての人を歓迎するって、Λが言ってたからな！,라이 님께서는 모든 사람을 환영한다고 말씀하셨어요!,萊自己說歡迎所有人的！,EM_Mnpc3_Confused_01_b
+DLG_C02_SH_Main_TouDuNomad_009,说正事，现在那边站岗的大个子，不让我去拿我的东西。,"Vào việc chính đi, cái gã to xác gác cửa đằng kia không cho tôi vào lấy đồ của mình.",本題に戻るが、あそこで見張っているデカいやつが、俺にものを取りに行かせてくれないんだ。,"용건을 말하자면, 지금 저쪽에서 경비를 서는 꺽다리 녀석이 제가 물건을 가지러 가는 것을 막고 있거든요.",說正事，現在那邊站崗的大個子，不讓我去拿我的東西。,
+DLG_C02_SH_Main_TouDuNomad_010,如果你们能帮我拿回来，我会报答你们的。,"Nếu các cô lấy lại giúp tôi, tôi nhất định sẽ báo đáp.",俺のものを取り戻してくれたら、必ずお礼をするよ。,"저 대신 찾아 주시면, 꼭 보답할게요.",如果你們能幫我拿回來，我會報答你們的。,EM_Mnpc3_Confirm_01
+DLG_C02_SH_Main_TouDuNomad_011,那个家伙根本不听我解释，特别蛮横！,"Tên đó chẳng thèm nghe tôi giải thích gì cả, hống hách vô cùng!",あいつ、俺の言う事に全く耳を貸さなくて、とにかく横暴なやつでよ！,저 녀석은 제 말을 귓등으로도 안 들어요. 정말 무례하지 않나요!,那個傢伙根本不聽我解釋，特別蠻橫！,EM_Mnpc3_Angry_01
+DLG_C02_SH_Main_TouDuNomad_012,我们很忙。,Chúng tôi đang rất bận.,こっちも暇じゃないんだ。,저희는 바빠서 이만.,我們很忙。,
+DLG_C02_SH_Main_TouDuNomad_013,上啊！上啊！,Lên đi! LÊN ĐI!,よっしゃー！やれ！,가요! 가요!,上啊！上啊！,EM_Mnpc3_Happy_01_b
+DLG_C02_SH_Main_TouDuNomad_014,呲！呲！你们，过来下！,"Xì! Xì! Này các cô, lại đây chút!",おーい！お前ら、こっちこっち！,"치! 치! 여러분, 여기로 와보세요!",呲！呲！你們，過來下！,
+DLG_C02_SH_Main_TouDuNomad_015,姐姐，我来接你了哦。,"Chị ơi, em tới đón chị đây.",姉さん！迎えに来たぞ！,"누나, 데리러 왔어.",姐姐，我來接你了哦。,EM_Mnpc3_Grateful_01
+DLG_C02_SH_Main_TouDuNomad_016,啊，谢谢你们，帮大忙了，收下这个当作回礼吧。,"A, cảm ơn các cô nhiều lắm, đúng là cứu tinh. Xin nhận lấy món này thay lời cảm ơn.",手伝ってくれて……本当にありがとう。これを受け取ってくれ。,"아, 고마워요. 이건 큰 도움을 주신 답례로 드릴게요.",啊，謝謝你們，幫大忙了，收下這個當作回禮吧。,
+DLG_C02_SH_Main_TouDuNomad_017,你手上这块星尘，是……?,Mảnh Tinh Trần trên tay anh là...?,このアストリスは……？,이 아스트리스는...?,這塊星塵，是……？,EM_Hero02_Uncertain_01
+DLG_C02_SH_Main_TouDuNomad_018,这是我姐姐，之前带着我从夏塔拉逃难来都燃。,"Là chị gái tôi, trước đây chị ấy đã dắt tôi từ Shadarra chạy nạn sang Doran.",俺の姉さんだ。俺を連れてシャダラからドランまで逃げてきた俺の姉さんが、残したものだ。,저희 누나예요. 그동안 저를 데리고 샤다라부터 도란까지 도망쳐왔어요.,這是我姐姐，之前帶著我從夏塔拉逃難來都燃。,EM_Mnpc3_Sigh_01
+DLG_C02_SH_Main_TouDuNomad_019,前不久坍缩了，这是她仅剩的一些残余星尘。,"Chị ấy vừa sụp đổ cách đây không lâu, đây là chút Tinh Trần còn sót lại của chị.",この前、崩壊しちまって……ここにあるのが最後だ……,최근에 붕괴되고 얼마 남지 않은 아스트리스죠.,前不久坍縮了，這是她僅剩的一些殘餘星塵。,
+DLG_C02_SH_Main_TouDuNomad_020,姐姐坍缩之前一直说很想家，无畏号是唯一穿越薪格森的机会了。,"Trước khi sụp đổ chị cứ bảo nhớ nhà lắm, tàu Dauntless là cơ hội duy nhất để vượt qua Zin-Gerzen.",崩壊が起きる前、姉さんはずっと家に帰りたいって言ってた……でも家に帰るにはジングゼンを抜ける必要があるから……ドーントレス号が唯一の望みなんだ。,"누나는 붕괴되는 직전까지 계속 집이 그립다며, 돈틀리스만이 유일하게 진 거젠을 통과할 수 있는 기회라고 했어요.",姐姐坍縮之前一直說很想家，無畏號是唯一穿越薪格森的機會了。,EM_Mnpc3_Sad_01
+DLG_C02_SH_Main_TouDuNomad_021,做这件事风险很大，非要这样吗？,"Làm vậy mạo hiểm lắm, nhất thiết phải làm thế sao?",この件に関わるリスクは大きいですよ……本当によろしいのでしょうか？,이 일은 매우 위험한데 꼭 이렇게까지 해야겠어요?,做這件事風險很大，非要這樣嗎？,
+DLG_C02_SH_Main_TouDuNomad_022,姐姐还在这里呢呀。,Chị tôi vẫn còn ở đây mà.,姉さんがまだここにいるんだ。,누나가 아직 여기 있으니까요.,姐姐還在這裡呢。,
+DLG_C02_SH_Main_TouDuNomad_023,啊，跟地球人解释起来真麻烦。,"Chà, giải thích với người Trái Đất phiền phức thật đấy.",ふう。地球人に説明するのはめんどくせなー。,"아, 지구인한테 설명하려면 너무 길어요.",啊，跟地球人解釋起來真麻煩。,EM_Mnpc3_Sigh_01_b
+DLG_C02_SH_Main_TouDuNomad_024,我叫胡安，打算前往夏塔拉。,"Tôi tên là Juan, tôi định quay về Shadarra.",俺はフアンだ。これからシャダラへ向かおうと思ってる。,"제 이름은 후안이고, 전 샤다라에 가려고 해요.",我叫胡安，打算前往夏塔拉。,EM_Mnpc3_Brag_01
+DLG_C02_SH_Main_TouDuNomad_025,咱们有缘再见吧。,Có duyên gặp lại nhé.,縁があったらまた会おう。,인연이 된다면 나중에 또 만나요.,我們有緣再見吧。,EM_Mnpc3_Happy_01
+DLG_C02_SH_Main_TouDuNomad_026,没准儿咱家的房子还立着呢，你说爸爸妈妈还会在家吗？,"Biết đâu nhà mình vẫn còn nguyên vẹn, chị nói xem bố mẹ có còn ở nhà không?",もしかしたら家もまだ残っているかもしれない。父さんと母さんがいたらいいんだが。,"아마 집이 그대로 있을 수도 있고, 그럼 아빠 엄마도 집에 계시지 않을까요?",沒準我們家的房子還立著呢，你說爸爸媽媽還會在家嗎？,EM_Mnpc3_Think_01
+DLG_C02_SH_Main_TouDuNomad_027,嗯？蚤盒居民？在这里？,Ừm? Cư dân Hộp Bọ Chét? Ở đây sao?,あれ、どうしてノミ箱の住民がここに？,응? 플리샤크 주민? 여기에 있다는 겁니까?,嗯？蚤盒居民？在這裡？,EM_Hero05_Questioning_01
+DLG_C02_SH_Main_RedHoodBye_001,心愿已经达成，我将在此见证最终时刻。,"Tâm nguyện đã thành, tôi sẽ ở lại đây chứng kiến khoảnh khắc cuối cùng.","ーーわたしの望みは叶ったよ。
+あとは……最後まで見届けるだけ、かな。","소원도 이미 이뤘으니, 저는 여기서 마지막 순간을 지켜보겠습니다.",心願已經達成，我將在此見證最終時刻。,DLG_C02_SH_Main_RedHoodBye_001
+CT_C02_SH_Main_HaborBottle_001,我们是朋友。,Chúng tôi là bạn.,俺はあいつを、今でも友だと思っているんだがな……,저흰 친구입니다.,我們是朋友。,CT_C02_SH_Main_HaborBottle_001
+CT_C02_SH_Main_HaborBottle_002,我们唯一一次对话，椋小姐也提到她认识您……,"Trong lần trò chuyện duy nhất của chúng tôi, cô Starling cũng nhắc là có quen anh...","リョウさんとは一度だけお話ししたことがあるけど……
+ディタさんのことも話してたよ。","우린 예전에 대화를 딱 한 번 나눈 적이 있었죠, 그때 료 씨가 말하길 당신을 안다고 했어요.",我們唯一一次對話，椋小姐也提到她認識您……,CT_C02_SH_Main_HaborBottle_002
+CT_C02_SH_Main_HaborBottle_003,不过，我想她表达的意思，和你是一样的。,Nhưng tôi nghĩ điều cô ấy muốn nói cũng giống với điều anh đang nói vậy.,"きっと、同じだと思う。
+ディタさんと、リョウさんが考えていることは。",제 생각에는 그녀가 말하고자 하는 뜻이 당신과 같아요.,不過，我想她表達的意思，和你是一樣的。,CT_C02_SH_Main_HaborBottle_003
+CT_C02_SH_Main_HaborBottle_004,我们从夏塔拉来到日风港，穿过极夜，穿过冰原。,"Chúng tôi đã cùng nhau từ Shadarra tới Cảng Nhật Phong, băng qua Cực Dạ, vượt qua Băng Nguyên.","……俺たちは、極夜と氷原を越えて
+死ぬような思いをしながら、シャダラから日風港までやってきた。",저흰 샤다라에서 윈드워드 포트로 오기까지 극야를 넘고 툰드라를 넘어왔습니다.,我們從夏塔拉來到日風港，穿過極夜，穿過冰原。,CT_C02_SH_Main_HaborBottle_004
+CT_C02_SH_Main_HaborBottle_005,她一句话也不说。,Cô ấy chẳng nói lấy một lời.,あいつは何も言わなかったが……,그녀는 단 한마디도 하지 않았죠.,她一句話也不說。,CT_C02_SH_Main_HaborBottle_005
+CT_C02_SH_Main_HaborBottle_006,我问她，你不那么冷了，是吗？,"Tôi từng hỏi cô ấy: ""Cô không còn thấy lạnh như trước nữa, đúng không?""","ーー俺は聞いたよ。
+もう寒くないだろう？　ってな……","그래서 제가 물어봤습니다, 지금은 많이 안 춥지?",我問她，妳不那麼冷了，是嗎？,CT_C02_SH_Main_HaborBottle_006
+CT_C02_SH_Main_HaborBottle_007,我希望你们不要记恨她。,Tôi chỉ mong các cô đừng oán giận cô ấy.,頼む……あいつを、どうか恨まないでやってくれ。,여러분들이 그녀를 너무 미워하지 않았으면 좋겠습니다.,我希望你們不要記恨她。,CT_C02_SH_Main_HaborBottle_007
+CT_C02_SH_Main_HaborBottle_008,她找不到星，浑身的蛮力没处施展，于是朝着光来到日风港。,"Cô ấy không tìm thấy Astero, sức mạnh đầy mình chẳng biết trút vào đâu, nên mới lần theo Ánh Sáng tới Cảng Nhật Phong.","アステロを見つけることもできず、力を発揮できる場所もなく
+それでもあいつは、希望を求めて日風港までたどり着いたんだ。",그녀는 아스테로 님을 찾지 못해 목적을 잃고 정처 없이 이렇게 빛을 따라 윈드워드 포트로 오게 되었습니다.,她找不到星，渾身的蠻力無處施展，於是朝著光來到日風港。,CT_C02_SH_Main_HaborBottle_008
+CT_C02_SH_Main_HaborBottle_009,她讨厌光，讨厌莱，讨厌我跟她说的“航海”故事。,"Cô ấy ghét Ánh Sáng, ghét Lam, ghét cả lúc tôi kể cho cô ấy nghe chuyện về ""chuyến viễn du"".","光も、Λも、俺が話した「航海」の物語も
+あいつにとっては、どれも気にくわなかったらしい。","그 친구는 빛을 싫어했으며 라이 님도 싫어했고, 제가 그녀에게 들려준 ""항해""에 관한 얘기들도 싫어했습니다.",她討厭光，討厭萊，討厭我跟她說的「航海」故事。,CT_C02_SH_Main_HaborBottle_009
+CT_C02_SH_Main_HaborBottle_010,了解孤独并害怕孤独，夏塔拉人总有这样一天。,"Hiểu được nỗi cô độc và sợ hãi sự cô độc, người Shadarra nào rồi cũng sẽ có ngày đó.","孤独を知り、孤独を恐れる……
+それがシャダラ人にとって、避けることのできない宿命なんだよ。",샤다라인은 언젠가는 고독을 깨닫고 그 고독을 두려워하게 됩니다.,了解孤獨並害怕孤獨，夏塔拉人總有這樣一天。,CT_C02_SH_Main_HaborBottle_010
+CT_C02_SH_Main_HaborBottle_011,星到底……怎么了？,Rốt cuộc... Astero đã xảy ra chuyện gì?,"ーーアステロは……
+一体どうしちゃったの……？",아스테로 씨... 대체 무슨 일이 있었던 거죠?,星到底……怎麼了？,CT_C02_SH_Main_HaborBottle_011
+CT_C02_SH_Main_HaborBottle_012,抱歉，我也很想知道。,"Xin lỗi, tôi cũng rất muốn biết điều đó.",……それは俺にもわからない。,"죄송하지만, 저도 알고 싶습니다.",抱歉，我也很想知道。,CT_C02_SH_Main_HaborBottle_012
+DLG_C02_SH_Main_ReachDeck_001,我们已经从日风港底层进入港口，还没进入无畏号。,"Chúng ta mới từ tầng đáy Cảng Nhật Phong tiến vào bến cảng, vẫn chưa lên tàu Dauntless.","日風港の地下を通って港まで来たが……
+まだドーントレス号までは距離がある。","저희는 현재 윈드워드 포트 하층에서 항구에는 진입했지만, 아직 돈틀리스에는 도착한 게 아닙니다.",我們已經從日風港底層進入港口，還沒進入無畏號。,DLG_C02_SH_Main_ReachDeck_001
+DLG_C02_SH_Main_ReachDeck_002,考虑到无畏号的规模和复杂程度。,Xét quy mô và mức độ phức tạp của tàu Dauntless...,ドーントレス号の大きさ、そして構造の複雑さを考えると,돈틀리스의 규모와 복잡한 내부 구조를 고려했을 때,考慮到無畏號的規模和複雜程度。,DLG_C02_SH_Main_ReachDeck_002
+DLG_C02_SH_Main_ReachDeck_003,大部分道路都需要我们自己摸索。,...phần lớn lối đi chúng ta sẽ phải tự mình mò mẫm.,道を探りながら進んでいくしかないだろうな。,대부분의 모든 길들은 저희 스스로 찾아야 합니다.,大部分道路都需要我們自己摸索。,DLG_C02_SH_Main_ReachDeck_003
+DLG_C02_SH_Main_ReachDeck_004,要把它留下吗？,Có phải bỏ lại nó không?,ゼオライト号は……置いていくのか？,이거 두고 갈까요?,要把它留下嗎？,DLG_C02_SH_Main_ReachDeck_004
+DLG_C02_SH_Main_ReachDeck_005,我们答应过站长先生，必须带着车走。,Chúng ta đã hứa với ông Trưởng ga là phải mang theo chiếc xe.,駅長さんと約束したの。必ずゼオライト号と一緒に戻る、って。,"역장님과 약속했어요, 꼭 차를 가지고 돌아가겠다고.",我們答應過站長先生，必須帶著車走。,DLG_C02_SH_Main_ReachDeck_005
+DLG_C02_SH_Main_ReachDeck_006,还有一种办法。,Vẫn còn một cách khác.,方法なら……もうひとつ残っている。,또 다른 방법이 있습니다.,還有一種辦法。,DLG_C02_SH_Main_ReachDeck_006
+DLG_C02_SH_Main_ReachDeck_007,用日风港上的巨型吊臂，把沸石号运过去。,Dùng cần cẩu khổng lồ của Cảng Nhật Phong để cẩu Xe Zeolite qua đó.,"日風港にある巨大ジブを利用して
+ゼオライト号を運ぶんだ。",윈드워드 포트에 있는 대형 지브 크레인으로 제올라이트를 옮기는 겁니다.,用日風港上的巨型吊臂，把沸石號運過去。,DLG_C02_SH_Main_ReachDeck_007
+CT_C02_SH_Main_StartCrane_001,吊臂启动了！我们快回沸石号吧！,Cần cẩu khởi động rồi! Mau quay về Xe Zeolite thôi!,動いたぞ！　早くゼオライト号に戻るんだ！,지브 크레인이 작동됐습니다! 어서 제올라이트로 돌아가시죠!,吊臂啟動了！我們快回沸石號吧！,CT_C02_SH_Main_StartCrane_001
+CG_C02_SH_Main_BeforeDance_001,你听见了？,Anh nghe thấy rồi à?,みんなとの話……聞いていたの？,들었어?,你聽見了？,CG_C02_SH_Main_BeforeDance_001
+CG_C02_SH_Main_BeforeDance_002,这艘船上，我无所不知。,"Trên con tàu này, không gì qua mắt được anh.",ああ。私はこの船の全てを知っているからね。,이 배에서 일어나는 일에 대해 내가 모르는 일은 없단다.,這艘船上，我無所不知。,CG_C02_SH_Main_BeforeDance_002
+DLG_C02_SH_BeforeEngrave_001,为什么不能……,Tại sao không thể...,どうしてーー,어째서 안되는 것인가...,為什麼不能……,DLG_C02_SH_BeforeEngrave_001
+DLG_C02_SH_BeforeEngrave_002,为什么不能呢？阿尔林铎人飞不出去，是吗？,Tại sao lại thất bại? Phải chăng người Allindo vĩnh viễn không thể bay ra khỏi nơi này?,"私たちは、ここから飛び立つことができないんだ……
+これが、アリンドに生まれた宿命なのか……",도대체 왜 안되는 것인가? 알린도인은 저 밖으로 나갈 수 없는 걸까?,為什麼不能呢？阿爾林鐸人飛不出去，是嗎？,DLG_C02_SH_BeforeEngrave_002
+DLG_C02_SH_BeforeEngrave_003,我们可以。,Chúng ta có thể.,……できるよ。,할 수 있어.,我們可以。,DLG_C02_SH_BeforeEngrave_003
+DLG_C02_SH_BeforeEngrave_004,我是说……我们或许不行。,Ý em là... có lẽ không phải chúng ta.,たとえ、今……できなかったとしても。,내 말이... 비록 우리는 안된다 하더라도.,我是說……我們或許不行。,DLG_C02_SH_BeforeEngrave_004
+DLG_C02_SH_BeforeEngrave_005,但只要，这颗星球上，还有生命在延续……,Nhưng chỉ cần trên hành tinh này vẫn còn sự sống tiếp diễn...,この星に、命が続く限り……,만약 이 행성에서 생명이 지속된다면...,但只要，這顆星球上，還有生命在延續……,DLG_C02_SH_BeforeEngrave_005
+DLG_C02_SH_BeforeEngrave_006,在未来一定有办法。,Tương lai nhất định sẽ có cách.,いつか必ず、Λの願いも叶うはずだよ。,미래에는 꼭 방법이 있을 거야.,在未來一定有辦法。,DLG_C02_SH_BeforeEngrave_006
+DLG_C02_SH_BeforeEngrave_007,去做你的事，去吧。,Đi làm việc của em đi.,"……そうか……
+君は……本当に……自分のやりたいように生きるんだよ。",어서 할 일을 하려무나.,去做你的事，去吧。,DLG_C02_SH_BeforeEngrave_007
+CG_C02_SH_Main_DoYourJob_001,雁……,Yan...,雁……,옌...,雁……,CG_C02_SH_Main_DoYourJob_001
+CG_C02_SH_Main_DoYourJob_002,如果在地球，兄妹之间是经常吵架的。,"Ở Trái Đất, anh chị em trong nhà cãi nhau là chuyện cơm bữa.",地球においては……兄妹喧嘩はよくあることだ。,지구에서는 형제자매들끼리 자주 싸우거든.,如果在地球，兄妹之間是經常吵架的。,CG_C02_SH_Main_DoYourJob_002
+CG_C02_SH_Main_DoYourJob_003,他不听你说话，就应该骂他。,Anh ta không chịu nghe lời cậu thì cứ mắng cho một trận.,話を聞いてくれないなら、怒ればいい。,만약 말을 안 들으면 가끔 욕을 하기도 해.,他不聽你說話，就應該罵他。,CG_C02_SH_Main_DoYourJob_003
+CG_C02_SH_Main_DoYourJob_004,但是，吵完了，仍会坐在一起吃饭。,Nhưng cãi xong rồi thì vẫn ngồi ăn cơm chung với nhau thôi.,だが、喧嘩のあとは……同じ食卓を囲んでご飯を食べるんだ。,그렇게 싸우다가도 싸움이 끝나면 다 같이 앉아서 밥을 먹어.,但是，吵完了，仍會坐在一起吃飯。,CG_C02_SH_Main_DoYourJob_004
+CG_C02_SH_Main_DoYourJob_005,地球人就是这么看待亲情的。,Người Trái Đất nhìn nhận tình thân là như thế đấy.,これが地球人にとっての……家族だ。,지구인은 이런 걸 보고 가족이라고 말해.,地球人就是這麼看待親情的。,CG_C02_SH_Main_DoYourJob_005
+CG_C02_SH_Main_DoYourJob_006,现在，去做你的事。,Giờ thì đi làm việc cậu cần làm đi.,"だからーー
+お前は今、ただ自分の思う通りにやればいい。",빨리 네가 해야 할 일을 해.,現在，去做你的事。,CG_C02_SH_Main_DoYourJob_006
+CT_C02_SH_Main_EnterSHbottom_001,这里就是日风港的底层了。,Đây chính là tầng đáy của Cảng Nhật Phong.,ここが日風港の最底層だ。,여기가 바로 윈드워드 포트의 하층부입니다.,這裡就是日風港的底層了。,CT_C02_SH_Main_EnterSHbottom_001
+CT_C02_SH_Main_EnterSHbottom_002,我们现在需要开启位于这个房间的三个机关。,Hiện tại chúng ta cần kích hoạt ba cơ quan trong căn phòng này.,俺たちはこれから、この部屋にある３つの仕掛けを起動しなければいけない。,저희는 지금부터 방안에 있는 세 개의 장치를 작동시켜야 합니다.,我們現在需要開啟位於這個房間的三個機關。,CT_C02_SH_Main_EnterSHbottom_002
+CT_C02_SH_Main_EnterSHbottom_003,这样调动上方的起重台，把我们和沸石号拉到码头渡口。,Như vậy mới điều động được cần cẩu phía trên để kéo chúng ta cùng Xe Zeolite lên bến tàu.,こうやって上のクレーンを動かして、俺たちとゼオライト号を港まで運ぶんだ。,포트 크레인을 움직여서 저희들과 제올라이트를 항구로 옮겨야 합니다.,這樣調動上方的起重台，把我們和沸石號拉到碼頭渡口。,CT_C02_SH_Main_EnterSHbottom_003
+CT_C02_SH_Main_EnterSHbottom_004,没问题，前舵手。,"Rõ rồi, cựu hoa tiêu.",さすがは元・舵取りさん。承知いたしました。,"알겠습니다, 전 조타수님.",沒問題，前舵手。,CT_C02_SH_Main_EnterSHbottom_004
+CT_C02_SH_Main_EnterSHbottom_005,解锁了一个机关了，还剩两个。,"Đã mở khóa một cơ quan, còn lại hai cái.",ひとつめは解除した。あと２つだな。,장치가 열렸습니다. 앞으로 2개 남았습니다.,解鎖了一個機關了，還剩兩個。,CT_C02_SH_Main_EnterSHbottom_005
+CT_C02_SH_Main_EnterSHbottom_006,还剩一个机关了，跟上。,"Còn một cơ quan nữa thôi, đi tiếp nào.",最後のひとつだ、いくぞ。,"마지막 1개 남았습니다, 따라오세요.",還剩一個機關了，跟上。,CT_C02_SH_Main_EnterSHbottom_006
+CT_C02_SH_Main_EnterSHbottom_007,这样机关就全部解锁了，我们回平台上启动起重台吧！,"Mở khóa hết cơ quan rồi, quay lại bệ kích hoạt cần cẩu thôi!",これで全部だな。戻ってクレーンを起動しよう！,장치가 모두 열렸습니다. 다시 돌아가서 포트 크레인을 작동시키세요.,這樣機關就全部解鎖了，我們回平台上啟動起重台吧！,CT_C02_SH_Main_EnterSHbottom_007
+CT_C02_SH_Main_UnlockTritisElevator_001,吊臂的操作台，就在沸石号所在平台的上方。,Bảng điều khiển cần cẩu nằm ngay phía trên bệ đỗ Xe Zeolite.,"ゼオライト号が停泊しているプラットフォームの上には
+ジブの操作盤があるはずだ。",지브 크레인의 조작판은 제올라이트 근처에 있습니다.,吊臂的操作台，就在沸石號所在平台的上方。,CT_C02_SH_Main_UnlockTritisElevator_001
+CT_C02_SH_Main_UnlockTritisElevator_002,去上层的三角升降梯被锁了，我们需要利用这个箱型键来解锁它的门。,"Thang Máy Tam Giác lên tầng trên bị khóa rồi, chúng ta phải dùng Khóa Dạng Hộp này để mở cửa.","上に向かう三角エレベーターがロックされたみたいだな。
+だったら、このブロックキーを使ってロックを解除するまでだ。",상층으로 가는 승강기가 잠겨 있습니다. 여기 박스 스위치를 이용해서 열어야 합니다.,去上層的三角升降梯被鎖了，我們需要利用這個箱型鍵來解鎖它的門。,CT_C02_SH_Main_UnlockTritisElevator_002
+CT_C02_SH_Main_UnlockTritisElevator_003,怎么哪里都有箱子……,Sao đâu đâu cũng có hộp thế này...,箱だらけじゃないか……,박스 같은 게 왜 이렇게 많아...,怎麼哪裡都有箱子……,CT_C02_SH_Main_UnlockTritisElevator_003
+CT_C02_SH_Main_UnlockTritisElevator_004,嘿，物尽其用嘛。,"Này, tận dụng tối đa mọi thứ chứ.",では、これを最大限に活用すべきだということですね。,"헤헤, 저마다의 쓰임새가 다 다르니까.",嘿，物盡其用嘛。,CT_C02_SH_Main_UnlockTritisElevator_004
+CT_C02_SH_Main_UnlockTritisElevator_005,升降梯可以使用了。,Thang máy dùng được rồi.,エレベーターのロックが解除されたようだな。,승강기를 사용할 수 있습니다.,升降梯可以使用了。,CT_C02_SH_Main_UnlockTritisElevator_005
+CT_C02_SH_Main_UnlockTritisElevator_006,那里，用来启动吊臂的莱拉键！,"Đằng kia, chính là Khóa Laylah để khởi động cần cẩu!",あれは……ジブのライラキーだ！！,"저깁니다, 지브 크레인을 작동시키는 라일라 키입니다!",那裡，用來啟動吊臂的萊拉鍵！,CT_C02_SH_Main_UnlockTritisElevator_006
+CT_C02_SH_Main_UnlockTritisElevator_007,您非常熟悉这里。,Anh rành chỗ này thật đấy.,この場所について、よくご存知なんですね。,여기에 대해 매우 잘 알고 있네요.,您非常熟悉這裡。,CT_C02_SH_Main_UnlockTritisElevator_007
+CT_C02_SH_Main_UnlockTritisElevator_008,这里，解锁一下升降梯吧。,"Bên này, mở khóa thang máy thôi.",ここだ。エレベーターのロックを解除しよう。,"여깁니다, 승강기를 작동시켜보세요.",這裡，解鎖一下升降梯吧。,CT_C02_SH_Main_UnlockTritisElevator_008
+CT_C02_SH_Main_UnlockTritisElevator_009,搭乘这里的升降梯下去，就能看到启动吊臂的操作台了。,Đi thang máy này xuống dưới là thấy bảng điều khiển khởi động cần cẩu ngay.,"このエレベーターを使って下に行けば
+ジブの操作盤を見つけられるはずだ。","여기 승강기를 타고 내려가면, 지브 크레인을 작동시키는 조작판을 볼 수 있습니다.",搭乘這裡的升降梯下去，就能看到啟動吊臂的操作台了。,CT_C02_SH_Main_UnlockTritisElevator_009
+CT_C02_SH_Main_GuardStop_001,不会让你们再前进一步！,Đừng hòng bước thêm bước nào nữa!,これ以上、先へは行かせんぞ！,더는 한 발자국도 못 간다!,不會讓你們再前進一步！,CT_C02_SH_Main_GuardStop_001
+CT_C02_SH_Main_HowToWriteV3NameInEarthLan_001,雁。,Yan.,……雁。,옌.,雁。,CT_C02_SH_Main_HowToWriteV3NameInEarthLan_001
+CT_C02_SH_Main_HowToWriteV3NameInEarthLan_002,怎么了？,Sao thế?,……なんだ？,왜?,怎麼了？,CT_C02_SH_Main_HowToWriteV3NameInEarthLan_002
+CT_C02_SH_Main_HowToWriteV3NameInEarthLan_003,我的名字在地球该怎么写？,Tên của tôi viết theo chữ Trái Đất thì trông thế nào?,私の名前って……地球ではどう書くの？,내 이름은 지구에선 어떻게 써?,我的名字在地球該怎麼寫？,CT_C02_SH_Main_HowToWriteV3NameInEarthLan_003
+CT_C02_SH_Main_HowToWriteV3NameInEarthLan_004,我写给你看。,Để tôi viết cho cậu xem.,……こうだ。,써줄게 잘 봐.,我寫給你看。,CT_C02_SH_Main_HowToWriteV3NameInEarthLan_004
+CT_C02_SH_Main_HowToWriteV3NameInEarthLan_005,我的名字好像波浪呢。,Tên của tôi trông giống như làn sóng vậy.,へえ……まるで波みたい。,내 이름이 마치 파도 같아.,我的名字好像波浪呢。,CT_C02_SH_Main_HowToWriteV3NameInEarthLan_005
+CT_C02_SH_Main_DeteIntroduceDeck_001,甲板上堆积这么多货物？,Sao trên boong tàu lại chất nhiều hàng hóa thế này?,甲板にはずいぶん荷物が残っているようだな。,갑판에 화물이 이렇게나 많이 쌓여있다고?,甲板上堆積這麼多貨物？,CT_C02_SH_Main_DeteIntroduceDeck_001
+CT_C02_SH_Main_DeteIntroduceDeck_002,应该是还没装完吧。,Chắc vẫn chưa chất xong.,積み込みがまだ終わっていないのかもしれません。,아직 다 못 실은 거 같은데요.,應該是還沒裝完吧。,CT_C02_SH_Main_DeteIntroduceDeck_002
+CT_C02_SH_Main_DeteIntroduceDeck_003,起飞前这些都会被运到甲板下的货舱里，我们一会儿就能看到。,"Trước khi cất cánh, tất cả sẽ được chuyển xuống khoang hàng dưới boong, lát nữa mình sẽ thấy.","荷物は出発前に、甲板の下にある船倉に運ばれるはずだ。
+まもなく運ばれていくだろう。",이륙 전에 모두 갑판 아래의 화물칸으로 운반됩니다. 곧 있으면 알게 됩니다.,起飛前這些都會被運到甲板下的貨艙裡，我們一會兒就能看到。,CT_C02_SH_Main_DeteIntroduceDeck_003
+CT_C02_SH_Main_DeteIntroduceDeck_004,这难道是？,Đây chẳng lẽ là...?,……つまり、隠された通路があるのか。,"…그 말은, 숨겨진 비밀 통로가 있다는 건가?",這難道是？,CT_C02_SH_Main_DeteIntroduceDeck_004
+CT_C02_SH_Main_DeteIntroduceDeck_005,不，这并不是密道，只是吊臂插栓的插口。,"Không, đây không phải lối đi bí mật, chỉ là khe cắm chốt của cần cẩu thôi.","いや、違うな。
+隠し通路なんて大層なものじゃない、ただのジブの挿入口だ。",아닙니다. 이건 비밀 통로는 아니고 지브 크레인의 작동 장치 입구입니다.,不，這並不是密道，只是吊臂插栓的插口。,CT_C02_SH_Main_DeteIntroduceDeck_005
+CT_C02_SH_Main_DeteIntroduceDeck_006,甲板上被堆得像个小迷宫一样。,Trên boong chất đồ như một mê cung nhỏ vậy.,まるで迷宮ですね……,갑판 위에 쌓인 화물들이 마치 작은 미로 같네요.,甲板上被堆得像個小迷宮一樣。,CT_C02_SH_Main_DeteIntroduceDeck_006
+CT_C02_SH_Main_DeteIntroduceDeck_007,放心，有我在队里。,"Yên tâm, có tôi trong đội rồi.",心配するな。俺がついている。,제가 있으니 걱정하지 마세요.,放心，有我在隊裡。,CT_C02_SH_Main_DeteIntroduceDeck_007
+CT_C02_SH_Main_DeteIntroduceDeck_008,那里就是进入船体的入口。,Đằng kia chính là lối vào bên trong thân tàu.,あそこが船への入り口だ。,저기가 바로 선체로 들어가는 입구입니다.,那裡就是進入船體的入口。,CT_C02_SH_Main_DeteIntroduceDeck_008
+CT_C02_SH_Main_RemindMusicSheet_001,¹十小姐要的乐谱还没找到，再到处看看吧。,"Vẫn chưa tìm thấy bản nhạc phổ cô ¹Ish cần, tìm thêm quanh đây xem sao.","¹Ishさんの言ってた楽譜もまだ見つからないし
+もう少し探してみようよ。","¹이쉬 씨가 원하는 악보를 아직 못 찾았어, 좀 더 살펴보자.",¹十小姐要的樂譜還沒找到，再到處看看吧。,CT_C02_SH_Main_RemindMusicSheet_001
+CG_C02_SH_Main_Dance_001,旅途怎么样？,Hành trình thế nào?,旅はどうだい？,여정은 어땠니?,旅途怎麼樣？,CG_C02_SH_Main_Dance_001
+CG_C02_SH_Main_Dance_002,还算有意思。,Cũng khá thú vị.,すごく楽しい。記録もうまくいってるし。,"나름 즐거웠다고 해야 할까, 난 다 기록하고 있어.",還算有意思。,CG_C02_SH_Main_Dance_002
+CG_C02_SH_Main_Dance_003,是交到了朋友？,Kết thêm được bạn mới à?,友達もできたようだね。,"새로운 친구도 사귀었겠구나, 맞니?",是交到了朋友？,CG_C02_SH_Main_Dance_003
+CG_C02_SH_Main_Dance_004,只是同行的人。,Chỉ là vài người đồng hành thôi.,ううん、旅の仲間。,그냥 같이 동행하는 사람일 뿐이야.,只是同行的人。,CG_C02_SH_Main_Dance_004
+CG_C02_SH_Main_Dance_005,莱，让船停下来。,"Lam, dừng con tàu lại đi.",……Λ、船を停めて。,"라이, 배를 멈춰.",萊，讓船停下來。,CG_C02_SH_Main_Dance_005
+CG_C02_SH_Main_Dance_006,为什么。,Tại sao?,なぜ？,왜 그래야 하지?,為什麼？,CG_C02_SH_Main_Dance_006
+CG_C02_SH_Main_Dance_007,我会结束一切。,Em sẽ kết thúc tất cả.,私が……全てを終わらせる。,너 말고 내가 대신 끝을 낼게.,我會結束一切。,CG_C02_SH_Main_Dance_007
+CG_C02_SH_Main_Dance_008,你听，音乐要结束了。,"Nghe kìa, bản nhạc sắp hết rồi.",音楽が……間もなく終わるようだね。,"들리니, 음악이 곧 끝나는구나.",你聽，音樂要結束了。,CG_C02_SH_Main_Dance_008
+CG_C02_SH_Main_BreakLevel_001,怎么样了？,Tình hình sao rồi?,……状況は？,어떻게 됐어?,怎麼樣了？,CG_C02_SH_Main_BreakLevel_001
+CG_C02_SH_Main_BreakLevel_002,成功了，水平仪在晃动。,"Thành công rồi, bộ cân bằng đang rung lắc.",成功だ！　水平儀が揺らぎ始めた。,"성공입니다, 스태빌라이저가 움직이기 시작했습니다.",成功了，水平儀在晃動。,CG_C02_SH_Main_BreakLevel_002
+CG_C02_SH_Main_BreakLevel_003,快走！去找薇³！,Mau đi tìm Vi³!,早くVi³さんを探しに行きましょう！,서둘러요! 비³ 씨를 찾으러 가요!,快走！去找薇³！,CG_C02_SH_Main_BreakLevel_003
+CG_C02_SH_Main_FinalBattle_001,漫长的等待，痛苦如同痼疾。,"Chờ đợi đằng đẵng, nỗi đau như bệnh mãn tính.","長い旅だった……
+苦痛が私を苦しませてきた。","기나긴 기다림이, 고통은 마치 고질병 같구나.",漫長的等待，痛苦如同痼疾。,CG_C02_SH_Main_FinalBattle_001
+CG_C02_SH_Main_FinalBattle_002,一直在地面上徘徊，难以忍受。,Mãi quanh quẩn trên mặt đất là số phận ta khước từ.,"大地を彷徨い続けることは……
+私にとっては耐え難い苦痛だったんだ。","지상을 쉼 없이 배회하니, 더는 참을 수가 없구나.",一直在地面上徘徊，難以忍受。,CG_C02_SH_Main_FinalBattle_002
+CG_C02_SH_Main_FinalBattle_003,踏风飞起的白色羽翼，你们轻盈的碎片——,"Đôi cánh trắng đạp gió tung bay, hỡi những mảnh Tinh Trần nhẹ bẫng—",白き翼は風に乗り広がる、君たちの軽やかな欠片を――,"바람에 날리는 새하얀 날개가, 그대들의 가벼운 조각들이─",踏風飛起的白色羽翼，你們輕盈的碎片——,CG_C02_SH_Main_FinalBattle_003
+CG_C02_SH_Main_FinalBattle_004,展开在我眼前。,—Hãy dang rộng trước mắt ta.,私に示して見せてくれ。,내 눈앞에서 펼쳐져 있구나.,展開在我眼前。,CG_C02_SH_Main_FinalBattle_004
+CG_C02_SH_Main_FinalBattle_005,正在防御……,Đang phòng thủ...,防御態勢を……！,방어 중이야...,正在防禦……,CG_C02_SH_Main_FinalBattle_005
+CG_C02_SH_Main_FinalBattle_006,进攻是最好的防御。,Tấn công là cách phòng thủ tốt nhất.,いや、ここは攻めるぞ。,공격이 최고의 방어지.,進攻是最好的防禦。,CG_C02_SH_Main_FinalBattle_006
+CG_C02_SH_Main_FinalBattle_007,我曾穿越日夜之隔。,Ta từng vượt qua ranh giới ngày và đêm.,かつて、私は昼と夜の境を越え,난 빛과 어둠 사이를 거닐었지.,我曾穿越日夜之隔。,CG_C02_SH_Main_FinalBattle_007
+CG_C02_SH_Main_FinalBattle_008,驶向远方——,Hướng tới phương xa—,遥か遠くへと向かった――,아주 머나먼 곳을─,駛向遠方——,CG_C02_SH_Main_FinalBattle_008
+CG_C02_SH_Main_FinalBattle_009,我的意志不在纷争。,Ý chí của ta chẳng màng tranh đấu tầm thường.,"私は……
+戦いたいわけではないんだ。",난... 싸우고 싶은 건 아니야.,我的意志不在紛爭。,CG_C02_SH_Main_FinalBattle_009
+CG_C02_SH_Main_FinalBattle_010,循环的厄运又要降临。,Ách vận tuần hoàn lại sắp giáng xuống.,リセットが……破滅が降りかかるかーー,끊임없이 반복되는 역경 속에서.,循環的厄運又要降臨。,CG_C02_SH_Main_FinalBattle_010
+CG_C02_SH_Main_FinalBattle_011,请赐予我勇气。,Xin hãy ban cho ta dũng khí.,私に勇気を……,나에게 용기를 북돋아 주오.,請賜予我勇氣。,CG_C02_SH_Main_FinalBattle_011
+CG_C02_SH_Main_FinalBattle_012,对自由展开双翼，以彩虹为桥，奔赴天空。,"Dang rộng đôi cánh hướng về tự do, lấy cầu vồng làm nhịp cầu, lao vút lên bầu trời.",自由に向けて翼を広げ、虹の橋を渡り、大空を征く。,자유의 날개를 활짝 펴고 무지개다리를 건너 저 드높은 하늘로 향하리라.,對自由展開雙翼，以彩虹為橋，奔赴天空。,CG_C02_SH_Main_FinalBattle_012
+CG_C02_SH_Main_FinalBattle_013,我已尽力。,Ta đã dốc hết sức lực.,私は……最善を尽くした。,나는 모든 것을 쏟아부었네.,我已盡力。,CG_C02_SH_Main_FinalBattle_013
+CG_C02_SH_Main_FinalBattle_014,你不再追逐我的身影，而是站在我的眼前。,"Em không còn đuổi theo bóng lưng anh nữa, mà đã chọn đứng thẳng trước mắt anh.",だが君は私の背中を追わず、立ちはだかる道を選んだ。,내 그림자를 따라다니던 너는 이제 내 눈앞 저 멀리에 있구나.,你不再追逐我的身影，而是站在我的眼前。,CG_C02_SH_Main_FinalBattle_014
+CG_C02_SH_Main_FinalBattle_015,阳光照亮我们，阴影落在我们背后。,"Ánh dương chiếu rọi chúng ta, bóng tối đổ dài sau lưng.",日差しが我らを照らし、我らの後ろに影を成す。,빛은 우리를 비추니 그림자가 우리 뒤로 떨어지네.,陽光照亮我們，陰影落在我們背後。,CG_C02_SH_Main_FinalBattle_015
+CG_C02_SH_Main_FinalBattle_016,我们本来同源。,Chúng ta vốn cùng một cội nguồn.,私たちは同じはずだった……,우리는 같은 곳에서 왔다.,我們本來同源。,CG_C02_SH_Main_FinalBattle_016
+CG_C02_SH_Main_FinalBattle_017,莱——,LAM—,Λ――,라이─,萊——,CG_C02_SH_Main_FinalBattle_017
+CG_C02_SH_Main_FinalBattle_018,去做你的事！,ĐI LÀM VIỆC CỦA EM ĐI!,しっかりしろ！,해야 할 일을 하라고!,去做你的事！,CG_C02_SH_Main_FinalBattle_018
+CG_C02_SH_Main_FinalBattle_019,莱——,LAM—,Λ――,라이─,萊——,CG_C02_SH_Main_FinalBattle_019
+CG_C02_SH_Main_FinalStory_001,DONor VORsun UnoWUdor ni,DONor VORsun UnoWUdor ni,DONor VORsun UnoWUdor ni,DONor VORsun UnoWUdor ni,DONor VORsun UnoWUdor ni,CG_C02_SH_Main_FinalStory_001
+CG_C02_SH_Main_FinalStory_002,你的心脏沉眠永夜。,"""Cầu cho trái tim anh an giấc giữa màn đêm vĩnh hằng.""","私は祈る――無光の海にて
+あなたの心の臓にとこしえの安らぎがあらんことを……",난 기도한다. 빛을 잃은 바다에서 당신의 심장이 평온하게 잠들길.,你的心臟沉眠永夜。,CG_C02_SH_Main_FinalStory_002

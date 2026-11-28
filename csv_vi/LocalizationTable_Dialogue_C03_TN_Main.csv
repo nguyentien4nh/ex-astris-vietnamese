@@ -1,0 +1,191 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+CT_C03_TN_Main3003001_ArriveAtTown_001,这里曾经是夏塔拉的城镇。,Nơi này từng là thị trấn của Shadarra.,ここはかつてシャダラの街だった場所だ。,이곳은 예전에 샤다라의 도시였습니다.,這裡曾經是夏塔拉的城鎮。,CT_C03_TN_Main3003001_ArriveAtTown_001
+CT_C03_TN_Main3003001_ArriveAtTown_002,现在只剩断壁残垣了。,Giờ chỉ còn lại đống đổ nát điêu tàn.,今や廃墟ばかりだがな。,지금은 이렇게 무너져버린 벽들의 잔해들만 남아있습니다.,現在只剩斷垣殘壁了。,CT_C03_TN_Main3003001_ArriveAtTown_002
+CT_C03_TN_Main3003001_ArriveAtTown_003,铁匠之炉在前往冷凝中枢的必经之路上。,Lò Rèn Thợ Sắt nằm trên con đường độc đạo dẫn tới Trung Tâm Ngưng Lạnh.,クラタの実験室は、冷却中枢へ向かう途中で、必ず通る場所にある。,대장간은 냉각 중심부로 가기 위해 꼭 거쳐야 할 곳입니다.,鐵匠之爐在前往冷凝中樞的必經之路上。,CT_C03_TN_Main3003001_ArriveAtTown_003
+CT_C03_TN_Main3003001_ArriveAtTown_004,先想办法定位到冷凝中枢的位置吧。,Trước tiên tìm cách xác định vị trí Trung Tâm Ngưng Lạnh đã.,まずは冷却中枢の場所を探すところからだ。,먼저 냉각 중심부 위치를 찾아야 해.,先想辦法定位到冷凝中樞的位置吧。,CT_C03_TN_Main3003001_ArriveAtTown_004
+CT_C03_TN_Main3003001_FindanotherWay_001,进入城镇的入口有星的卫兵把守。,Lối vào thành phố có cận vệ của Astero canh giữ.,街の入口にはアステロの衛兵がいる。,도시에 들어가는 입구에 아스테로 님의 경비병들이 지키고 있습니다.,進入城鎮的入口有星的衛兵把守。,CT_C03_TN_Main3003001_FindanotherWay_001
+CT_C03_TN_Main3003001_FindanotherWay_002,我们对这里的情况还不够了解，我不建议与他发生正面冲突。,"Chúng ta chưa nắm rõ tình hình ở đây, tôi không khuyến nghị xung đột trực diện với hắn.","俺たちはここに詳しくない。
+正面衝突は避けた方がいいだろうな。",저희는 아직 자세하게 상황 파악이 안 됐으니 그와 정면으로 맞서는 건 아직 무리입니다.,我們對這裡的情況還不夠了解，我不建議與他們發生正面衝突。,CT_C03_TN_Main3003001_FindanotherWay_002
+CT_C03_TN_Main3003001_FindanotherWay_003,再找找其他的路。,Tìm xem còn lối nào khác không.,別の道を探そう。,다른 길이 있는지 찾아보죠.,再找找其他的路。,CT_C03_TN_Main3003001_FindanotherWay_003
+CT_C03_TN_Main3002002_TalktotheGhost_001,呃……能和它讲话吗？,Ờ... có nói chuyện được với nó không?,……話せるのか？,어... 저것과 얘기해 볼 수 있나요?,呃……能和它講話嗎？,CT_C03_TN_Main3002002_TalktotheGhost_001
+CT_C03_TN_Main3002002_TalktotheGhost_002,试试。,Thử xem.,試してみよう。,시도해 보겠습니다.,試試。,CT_C03_TN_Main3002002_TalktotheGhost_002
+CT_C03_TN_Main3002002_TalktotheGhost_003,等等，先试着和刚才人形的灰体沟通一下吧。,"Khoan đã, thử giao tiếp với Thể Xám hình người vừa gặp lúc nãy xem sao.",待ってくれ。さっきの人型灰体と話してみる。,"잠시만, 우선 방금 전에 만난 사람 형체의 심비온트랑 대화를 시도해 보자.",等等，先試著和剛才人形的灰體溝通一下吧。,CT_C03_TN_Main3002002_TalktotheGhost_003
+DLG_C03_TN_Main3003002_TalktotheGhost_001,（陌生的低语）,(Lời thì thầm bằng ngôn ngữ xa lạ),（レイスの呟き）,(낯선 속삭임),（陌生的低語）,
+DLG_C03_TN_Main3003002_TalktotheGhost_002,它在说什么？,Nó đang nói gì thế?,何と言っている？,뭐라고 하던가요?,它在說什麼？,DLG_C03_TN_Main3003002_TalktotheGhost_002
+DLG_C03_TN_Main3003002_TalktotheGhost_003,（陌生的低语）,(Tiếng thì thầm xa lạ),（レイスの呟き）,(낯선 속삭임),（陌生的低語）,DLG_C03_TN_Main3003002_TalktotheGhost_003
+DLG_C03_TN_Main3003002_TalktotheGhost_004,……,......,……,...,……,EM_Hero02_Sigh_01
+DLG_C03_TN_Main3003002_TalktotheGhost_005,白银之乡……白银之乡……白银吹风浪，故人要返乡。,"Xứ Bạch Ngân... Xứ Bạch Ngân... Bạch Ngân nổi sóng gió, cố nhân tìm đường về.","白銀郷……あぁ、白銀郷……
+白銀に吹かれし波、故郷へと帰りゆく人々……",아르젠툼... 아르젠툼... 아르젠트 바람이 불고 죽은 이는 고향으로 돌아간다.,白銀之鄉……白銀之鄉……白銀吹風浪，故人要返鄉。,DLG_C03_TN_Main3003002_TalktotheGhost_005
+DLG_C03_TN_Main3003002_TalktotheGhost_006,（陌生的低语）,(Lời thì thầm bằng ngôn ngữ xa lạ),（レイスの呟き）,(낯선 속삭임),（陌生的低語）,
+DLG_C03_TN_Main3003002_TalktotheGhost_007,你好，我们在找白银的核心，它还在原处吗？,"Xin chào, chúng tôi đang tìm lõi Bạch Ngân, nó vẫn còn ở chỗ cũ chứ?",よ、よう……。俺たちは白銀のコアを探しているんだが……その、お心当たりは……ございますでしょうか？,"안녕하세요, 아르젠트의 핵심을 찾고 있습니다, 아직도 그 자리에 있습니까?",你好，我們在找白銀的核心，它還在原處嗎？,DLG_C03_TN_Main3003002_TalktotheGhost_007
+DLG_C03_TN_Main3003002_TalktotheGhost_008,（陌生的低语）,(Tiếng thì thầm xa lạ),（レイスの呟き）,(낯선 속삭임),（陌生的低語）,DLG_C03_TN_Main3003002_TalktotheGhost_008
+DLG_C03_TN_Main3003002_TalktotheGhost_009,主路被堵住了，我们有什么其他办法能去那里吗？,"Đường chính bị chặn rồi, còn cách nào khác để tới đó không?",この道はダメか……別の道を行く方法はあるか？,"주요 길은 이미 다 막혔습니다, 저희가 갈 수 있는 다른 길은 없습니까?",主路被堵住了，我們有什麼其他辦法能去那裡嗎？,DLG_C03_TN_Main3003002_TalktotheGhost_009
+DLG_C03_TN_Main3003002_TalktotheGhost_010,（陌生的低语）,(Lời thì thầm bằng ngôn ngữ xa lạ),（レイスの呟き）（小道を指す）,(낯선 속삭임),（陌生的低語）,DLG_C03_TN_Main3003002_TalktotheGhost_001
+DLG_C03_TN_Main3003002_TalktotheGhost_011,是让我们走这里的小路吗？,Nó đang bảo chúng ta đi lối nhỏ này à?,こちらの小道を進むということでしょうか？,여기 골목길로 가라는 건가요?,是讓我們走這裡的小路嗎？,DLG_C03_TN_Main3003002_TalktotheGhost_011
+DLG_C03_TN_Main3003002_TalktotheGhost_012,嗯，走吧。,"Ừm, đi thôi.",そうだ。とにかく行ってみよう。,맞습니다. 어서 가시죠.,嗯，走吧。,DLG_C03_TN_Main3003002_TalktotheGhost_012
+CT_C03_TN_Main3003002_WentOut_001,这是……？,Đây là...?,これって……,이건...?,這是……？,CT_C03_TN_Main3003002_WentOut_001
+CT_C03_TN_Main3003002_WentOut_002,夏塔拉人的星尘的一部分，伴随灰体，发着荧荧火光。,"Một phần Tinh Trần của người Shadarra, đi kèm Thể Xám, phát ra ánh lửa ma trơi lập lòe.","シャダラ人のアストリスの一部だ……
+灰体と共に燃えている……","샤다라인의 아스트리스의 일부분입니다, 심비온트랑 같이 반짝이는 불빛을 냅니다.",夏塔拉人的星塵的一部分，伴隨灰體，發著熒熒火光。,CT_C03_TN_Main3003002_WentOut_002
+CT_C03_TN_Main3003002_WentOut_003,他们就像城中的火把，以熄灭为代价，照亮我们前进的路。,"Họ như những ngọn đuốc trong thành, đánh đổi bằng việc tự tắt lịm để soi sáng lối đi phía trước cho chúng ta.","まるで松明のように自身を燃やして……
+私たちの進むべき道を照らしてくれているようですね。","그들은 마치 도시를 밝히는 횃불처럼, 타들어가는 것을 대가로 저희가 나아가야 할 길을 비춰주고 있네요.",他們就像城中的火把，以熄滅為代價，照亮我們前進的路。,CT_C03_TN_Main3003002_WentOut_003
+CT_C03_TN_Main3003003_PresentationShadarra_001,夏塔拉主要由铁匠、石匠两大家族组成。,Shadarra chủ yếu gồm hai gia tộc lớn: Gia Tộc Thợ Sắt và Gia Tộc Thợ Đá.,シャダラは鍛冶屋と石匠を営む２つの家系に支えられてきた。,샤다라는 대장장이와 석장 가문들이 모여 만든 곳입니다.,夏塔拉主要由鐵匠、石匠兩大家族組成。,CT_C03_TN_Main3003003_PresentationShadarra_001
+CT_C03_TN_Main3003003_PresentationShadarra_002,有三句话来描述夏塔拉的生活。,Có ba câu để mô tả cuộc sống ở Shadarra.,シャダラでの人生をあらわす3つの言葉がある。,샤다라의 삶을 설명하는 세 구절이 있습니다.,有三句話來描述夏塔拉的生活。,CT_C03_TN_Main3003003_PresentationShadarra_002
+CT_C03_TN_Main3003003_PresentationShadarra_003,铁匠折断他们的铁，石匠砸掉他们的雕塑。,"Thợ sắt bẻ gãy sắt của họ, thợ đá đập vỡ tượng của họ.",鍛治屋は鉄を折り、石匠は彫像を砕く。,대장장이는 자신의 철을 부러뜨리고 석장은 자신의 조각품을 부순다.,鐵匠折斷他們的鐵，石匠砸掉他們的雕塑。,CT_C03_TN_Main3003003_PresentationShadarra_003
+CT_C03_TN_Main3003003_PresentationShadarra_004,星灼烧自己。,Astero tự thiêu đốt chính mình.,そしてアステロは……自らを火に焚べた。,아스테로는 자신을 태운다.,星灼燒自己。,CT_C03_TN_Main3003003_PresentationShadarra_004
+CT_C03_TN_Main3003003_BlacksmithRoom_001,是铁匠的房间，保存得相对完好。,"Là phòng của Thợ Sắt, được bảo tồn tương đối nguyên vẹn.",鍛治屋の工房だ。きちんと保存されていたみたいだな。,대장장이의 방이 비교적 잘 보존되어 있습니다.,是鐵匠的房間，保存得相對完好。,CT_C03_TN_Main3003003_BlacksmithRoom_001
+CT_C03_TN_Main3003003_AnotherRoad_001,又是星的守卫……,Lại là cận vệ của Astero...,またアステロの護衛が……,또 아스테로 씨의 경비병…,又是星的守衛……,CT_C03_TN_Main3003003_AnotherRoad_001
+CT_C03_TN_Main3003003_AnotherRoad_002,还有其他的路吗？,Còn lối đi nào khác không?,他の道はありませんか？,또 다른 길이 있나요?,還有其他的路嗎？,CT_C03_TN_Main3003003_AnotherRoad_002
+CT_C03_TN_Main3003003_AnotherRoad_003,我想想……应该有，让我们试试。,"Để tôi nghĩ xem... hẳn là có, mình thử xem sao.",たしか……あったような気がするな。試してみるか。,잠시만요... 아마도 있을 겁니다. 한번 가보죠.,我想想……應該有，讓我們試試。,CT_C03_TN_Main3003003_AnotherRoad_003
+DLG_C03_TN_Main3003004_BlacksmithFurnace_001,这里就是铁匠之炉的位置，过去我们在这里锻造铁器。,"Đây chính là vị trí Lò Rèn Thợ Sắt, ngày xưa chúng tôi rèn đồ sắt ở đây.",ここだ！　以前、俺たちが鉄を打っていた場所だ。,여기가 바로 대장간입니다. 예전에는 여기에서 단조를 했었습니다.,這裡就是鐵匠之爐的位置，過去我們在這裡鍛造鐵器。,DLG_C03_TN_Main3003004_BlacksmithFurnace_001
+DLG_C03_TN_Main3003004_BlacksmithFurnace_002,也就是刚才遇到的男孩说的，我们用来制造轴承的地方。,Cũng chính là nơi cậu bé lúc nãy bảo ta tới để chế tạo Trục Quay.,この鍛造炉を使えば、さっき言われたベアリングも作れるはずだ。,방금 만난 소년이 말한 베어링을 만드는 곳입니다.,也就是剛才遇到的男孩說的，我們用來製造軸承的地方。,DLG_C03_TN_Main3003004_BlacksmithFurnace_002
+DLG_C03_TN_Main3003004_BlacksmithFurnace_003,我们在这里搜索一下有没有关于锻铁步骤的提示吧。,Tìm quanh đây xem có gợi ý nào về các bước rèn sắt không.,まずは鍛造の手順についての手掛かりを探そう。,이곳에 단조 순서에 대한 단서가 있는지 찾아보죠.,我們在這裡搜索一下有沒有關於鍛鐵步驟的提示吧。,DLG_C03_TN_Main3003004_BlacksmithFurnace_003
+CT_C03_TN_Main3003004_ForgingIron_001,还挺怀念的……过去我们捡动物皮做出来的东西。,Hoài niệm thật... ngày xưa tụi tôi nhặt da thú để làm ra thứ này.,"ずいぶん懐かしいな……
+以前、俺たちが動物の皮で作ったものだ。",약간 그립네요... 예전에 저희들이 동물 가죽을 주워 만들었던 물건들입니다.,還挺懷念的……過去我們撿動物皮做出來的東西。,CT_C03_TN_Main3003004_ForgingIron_001
+CT_C03_TN_Main3003004_ForgingIron_002,看看上面记了什么事吧。,Xem trên đó ghi gì nào.,どれどれ……これは、なんの記録だ？,무슨 기록들이 있는지 보시죠.,看看上面記了什麼事吧。,CT_C03_TN_Main3003004_ForgingIron_002
+CT_C03_TN_Main3003004_ForgingIron_003,雁，相关内容我已为你转录至笔记中。,"Yan, tôi đã chép lại nội dung liên quan vào Sổ Ghi Chép của cô.",雁。内容をノート端末に転送しました。,"옌, 관련 내용들은 이미 노트에 기록해 놨어.",雁，相關內容我已為你轉錄至筆記中。,CT_C03_TN_Main3003004_ForgingIron_003
+CT_C03_TN_Main3003004_ForgingIron_004,一个坐标箱。,Một Hộp Tọa Độ.,これは……オプスキューラか。,여기 옵스큐라가 있어.,一個座標箱。,CT_C03_TN_Main3003004_ForgingIron_004
+CT_C03_TN_Main3003004_ForgingIron_005,看看里面写了什么。,Xem bên trong viết gì đi.,何が書かれているんだ？,안에 뭐라고 쓰여있는지 보십시오.,看看裡面寫了什麼。,CT_C03_TN_Main3003004_ForgingIron_005
+CT_C03_TN_Main3003004_ForgingIron_006,这里还有个坐标箱。,Ở đây còn một Hộp Tọa Độ nữa.,ここにもオプスキューラがあるね。,여기 또 옵스큐라가 있어.,這裡還有個座標箱。,CT_C03_TN_Main3003004_ForgingIron_006
+CT_C03_TN_Main3003004_ForgingIron_007,赶紧看一下吧。,Mau xem thử đi.,はやく確認してみようよ。,어서 확인해 보자.,趕緊看一下吧。,CT_C03_TN_Main3003004_ForgingIron_007
+CT_C03_TN_Main3003004_ForgingIron_008,这是第三条提示了吧。,Đây là gợi ý thứ ba rồi đúng không?,これで３つ目のヒントだよね？,이게 세 번째 단서인가요?,這是第三條提示了吧。,CT_C03_TN_Main3003004_ForgingIron_008
+CT_C03_TN_Main3003004_ForgingIron_009,没错。,Đúng vậy.,ああ。,맞습니다.,沒錯。,CT_C03_TN_Main3003004_ForgingIron_009
+CT_C03_TN_Main3003004_ForgingIron_010,我们现在按照步骤，把轴承做出来。,Giờ mình làm theo các bước để chế tạo Trục Quay thôi.,ベアリングはしっかり手順を踏まえて作らないとな。,저희는 이제 순서에 따라 베어링을 만들 겁니다.,我們現在按照步驟，把軸承做出來。,CT_C03_TN_Main3003004_ForgingIron_010
+CT_C03_TN_Main3003004_ForgingIron_011,首先是…,Đầu tiên là...,まずは……,첫 번째로...,首先是……,
+CT_C03_TN_Main3003004_ForgingIron_012,然后是…,Tiếp theo là...,そして……,그리고...,然後是？,
+CT_C03_TN_Main3003004_ForgingIron_013,最后是…,Cuối cùng là...,最後は……,마지막으로...,最後是……,
+CT_C03_TN_Main3003004_ForgingIron_014,碾磨什么呢？,Nghiền cái gì nhỉ?,どれを研磨するの？,무엇을 연마할까?,碾磨什麼呢？,
+CT_C03_TN_Main3003004_ForgingIron_015,淬炼什么呢？,Tôi luyện cái gì nhỉ?,どれを精錬する？,무엇을 단련할까?,淬鍊什麼呢？,
+CT_C03_TN_Main3003004_ForgingIron_016,搅拌什么呢？,Khuấy trộn cái gì nhỉ?,どれを混ぜる？,무엇을 섞을까?,攪拌什麼呢？,
+CT_C03_TN_Main3003004_ForgingIron_017,碾磨,Nghiền,研磨,연마,碾磨,
+CT_C03_TN_Main3003004_ForgingIron_018,淬炼,Tôi luyện,精錬,단련,淬鍊,
+CT_C03_TN_Main3003004_ForgingIron_019,搅拌,Khuấy trộn,混ぜる,섞기,攪拌,
+CT_C03_TN_Main3003004_ForgingIron_020,粗矿,Quặng Thô,粗鉱,루프 오어,粗礦,
+CT_C03_TN_Main3003004_ForgingIron_021,光矿,Quặng Bóng,光鉱,폴리쉬드 오어,光礦,
+CT_C03_TN_Main3003004_ForgingIron_022,削矿,Quặng Gọt,削鉱,셰이브드 오어,削礦,
+CT_C03_TN_Main3003004_ForgingIron_023,好像不太对啊。,Hình như sai rồi.,どうもしっくりこないな。,아무래도 아닌 것 같습니다.,好像不太對阿。,EM_Hero05_Regret_01
+CT_C03_TN_Main3003004_ForgingIron_024,再回想一下锻造的提示呢？,Nhớ lại các gợi ý rèn sắt xem sao?,手順をもう一度確認しませんか？,단조에 대한 단서를 다시 생각해 보는 게 어떨까요?,再回想一下鍛造的提示呢？,EM_Hero04_Regret_01
+CT_C03_TN_Main3003004_ForgingIron_025,希望能成功。,Hy vọng lần này thành công.,うまく行くと良いですが。,성공했으면 좋겠어요.,希望能成功。,EM_Hero04_Interesting_01_B
+CT_C03_TN_Main3003004_ForgingIron_026,啊！成功了！,A! Thành công rồi!,やった！　うまくできた！,아! 성공했어!,啊！成功了！,EM_Hero01_Amaze_01
+CT_C03_TN_Main3003005_TotheClockTower_001,这就是……,Đây là...?,これが……,이것이...,這就是……,CT_C03_TN_Main3003005_TotheClockTower_001
+CT_C03_TN_Main3003005_TotheClockTower_002,接下来，我们该去启动冷凝箱了。,"Tiếp theo, chúng ta phải đi khởi động Hộp Ngưng Lạnh.",次は冷却箱の起動、か。,다음으로 냉각기를 가동해야 합니다.,接下來，我們該去啟動冷凝箱了。,CT_C03_TN_Main3003005_TotheClockTower_002
+CT_C03_TN_Main3003005_TotheClockTower_003,它位于夏塔拉的冷凝中枢下方。,Nó nằm bên dưới Trung Tâm Ngưng Lạnh của Shadarra.,シャダラの冷却中枢の下の方にあるようだ。,그건 샤다라의 냉각 중심부 아래에 있습니다.,它位於夏塔拉的冷凝中樞下方。,CT_C03_TN_Main3003005_TotheClockTower_003
+CT_C03_TN_Main3003005_TotheClockTower_004,石匠家与铁匠家恪守规则。,Gia Tộc Thợ Đá và Thợ Sắt luôn tuân thủ quy tắc.,石匠と鍛冶屋はルールに忠実でな。,"석장 가문과 대장장이 가문은 규칙을 엄격히 준수해,",石匠家與鐵匠家恪守規則。,CT_C03_TN_Main3003005_TotheClockTower_004
+CT_C03_TN_Main3003005_TotheClockTower_005,轮流把制造的东西投入冷凝箱中。,Họ luân phiên ném thành phẩm của mình vào Hộp Ngưng Lạnh.,順を追って、冷却箱に作ったものを投入していくんだ。,교대로 물건을 만들어 냉각기에 투입하였죠.,輪流把製造的東西投入冷凝箱中。,CT_C03_TN_Main3003005_TotheClockTower_005
+CT_C03_TN_Main3003005_TotheClockTower_006,请问，冷凝箱是做什么的？,"Xin hỏi, Hộp Ngưng Lạnh dùng để làm gì thế?",あの……冷却箱とは何に使われているものなのでしょうか。,"실례지만, 냉각기의 용도는 무엇인가요?",請問，冷凝箱是做什麼的？,CT_C03_TN_Main3003005_TotheClockTower_006
+CT_C03_TN_Main3003005_TotheClockTower_007,冷凝箱压缩我们的产出，变成夏塔拉的金属——流动的白银。,Hộp Ngưng Lạnh nén thành phẩm của chúng tôi thành kim loại đặc trưng của Shadarra—Bạch Ngân lỏng.,"冷却箱は俺たちが作ったものを圧縮して、
+シャダラの金属――流れる白銀に変えてくれる。","저희가 만든 걸 냉각기에서 응축하여 샤다라의 메탈, 다시 말하면 움직이는 아르젠트를 만듭니다.",冷凝箱壓縮我們的產出，變成夏塔拉的金屬——流動的白銀。,CT_C03_TN_Main3003005_TotheClockTower_007
+CT_C03_TN_Main3003005_TotheClockTower_008,中和一部分流速，防止太阳过热。,"Nó trung hòa bớt tốc độ dòng chảy, ngăn Mặt Trời quá nhiệt.","そうすることによって流速が一部中和して、
+太陽の過熱を防ぐことができるんだ。",유속이 서로 맞물려 태양의 열을 식힙니다.,中和一部分流速，防止太陽過熱。,CT_C03_TN_Main3003005_TotheClockTower_008
+CT_C03_TN_Main3003005_TotheClockTower_009,这就是夏塔拉又被称作白银之乡的理由。,Đó là lý do Shadarra còn được gọi là Xứ Bạch Ngân.,それが「白銀郷」――シャダラの別名の由来だ。,이것이 샤다라가 아르젠툼이라 불리는 이유이기도 합니다.,這就是夏塔拉又被稱作白銀之鄉的理由。,CT_C03_TN_Main3003005_TotheClockTower_009
+CT_C03_TN_Main3003005_TotheClockTower_010,看，冷凝中枢就在眼前。,"Nhìn kìa, Trung Tâm Ngưng Lạnh ở ngay trước mắt rồi.",冷却中枢はすぐ目の前にあるが……,보십시오. 냉각 중심부가 바로 앞입니다.,看，冷凝中樞就在眼前。,CT_C03_TN_Main3003005_TotheClockTower_010
+CT_C03_TN_Main3003005_DefeatingtheRegulators_001,嘿，避不开了是吧……,"Hừ, không né được nữa rồi nhỉ...",これはさすがに避けられないか……,"허, 피할 수 없을 것 같습니다.",嘿，避不開了是吧……,CT_C03_TN_Main3003005_DefeatingtheRegulators_001
+CT_C03_TN_Main3003005_DefeatingtheRegulators_002,来吧！,Lên thôi!,ああ……仕掛けるぞ。,가자!,來吧！,CT_C03_TN_Main3003005_DefeatingtheRegulators_002
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_001,夏塔拉怎么会变成这样……,Sao Shadarra lại biến thành nông nỗi này...,シャダラはどうしてこんなことになっちまったんだ……,샤다라가 어떻게 이렇게 변할 수가...,夏塔拉怎麼會變成這樣……,DLG_C03_TN_Main3003005_DefeatingtheRegulators_001
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_002,你多久没回来了？,Ngươi đã rời đi bao lâu rồi?,いつ帰って来た？,넌 얼마 만에 돌아온 거지?,你多久沒回來了？,DLG_C03_TN_Main3003005_DefeatingtheRegulators_002
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_003,风暴持续摧毁我们的生活，想通过薪格森去都燃的人不断失踪。,"Cơn Bão không ngừng hủy hoại cuộc sống của chúng ta, những người cố vượt Zin-Gerzen sang Doran liên tục mất tích.","暴風は俺たちの生活を徹底的に破壊した。
+ジングゼンを抜けてドランへ向かおうとした連中も例外なく、行方知れずだ。",스톰은 우리의 삶을 계속 파괴하고 진 거젠을 통해 도란으로 가려는 사람은 끊임없이 실종됐지.,風暴持續摧毀我們的生活，想通過薪格森去都燃的人不斷失蹤。,DLG_C03_TN_Main3003005_DefeatingtheRegulators_003
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_004,我们的日子早过不下去了。,Chúng ta vốn đã chẳng sống nổi nữa rồi.,とっくに終わってるんだよ。何もかも。,우린 더 이상 버틸 수가 없었어.,我們的日子早過不下去了。,DLG_C03_TN_Main3003005_DefeatingtheRegulators_004
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_005,那就选择更危险的办法吗？,Nên mới chọn cách nguy hiểm hơn sao?,だからって……どうして、こんな危険な方法を選んだ!?,굳이 이렇게 위험한 방법을 택할 필요가 있습니까?,那就選擇更危險的辦法嗎？,DLG_C03_TN_Main3003005_DefeatingtheRegulators_005
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_006,既然我们为了生存，已经付出了这么多的代价。,Đã phải trả quá nhiều cái giá chỉ để sinh tồn rồi.,俺たちは生きるために数えきれないほどの代価を払ってきた。,우린 생존을 위해서 이미 수많은 희생을 치렀어.,既然我們為了生存，已經付出了這麼多的代價。,DLG_C03_TN_Main3003005_DefeatingtheRegulators_006
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_007,那我们为何不利用这些代价，尝试一次反抗呢？,Vậy sao ta không dùng chính cái giá đó để phản kháng một lần?,ならば……なぜ、払った代価を利用しない？,그럼에도 왜 우린 그 대가를 이용해서 반항 한번 못해보는 거지?,那我們為何不利用這些代價，嘗試一次反抗呢？,DLG_C03_TN_Main3003005_DefeatingtheRegulators_007
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_008,我们利用太阳的时候到了。,Đã đến lúc chúng ta tận dụng Mặt Trời vì bản thân mình.,俺たちが太陽を利用する時が来たんだよ。,드디어 우리가 태양을 이용할 때가 왔어.,我們利用太陽的時候到了。,DLG_C03_TN_Main3003005_DefeatingtheRegulators_008
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_009,星做了什么？,Astero đã làm gì?,アステロは……いったい、何をしたんだ？,아스테로 님이 무슨 일을 벌이신 거죠?,星做了什麼？,DLG_C03_TN_Main3003005_DefeatingtheRegulators_009
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_010,只需要倾其所有，投入太阳中，并且阻隔城中所有的冷凝管。,"Chỉ cần dốc sạch tất cả ném vào Mặt Trời, đồng thời bịt kín mọi ống làm lạnh trong thành phố.",全ての冷却管を遮断し、持てる力のすべてを開放すれば……,"모든 것을 태양에 투입시키고, 게다가 도시의 모든 냉각관을 막아버리는 거지.",只需要傾其所有，投入太陽中，並且阻隔城中所有的冷凝管。,DLG_C03_TN_Main3003005_DefeatingtheRegulators_010
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_011,太阳产生的流速足以托起夏塔拉升空。,Dòng chảy sinh ra từ Mặt Trời đủ sức nâng bổng cả Shadarra lên bầu trời.,太陽の流速は一気に高まり、シャダラという国そのものを浮きあがらせるほどの力を生み出す……,그럼 태양이 만들어내는 유속은 샤다라를 하늘로 끌어올리겠지.,太陽產生的流速足以托起夏塔拉升空。,DLG_C03_TN_Main3003005_DefeatingtheRegulators_011
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_012,但是……,Nhưng...,それは……,하지만...,但是……,DLG_C03_TN_Main3003005_DefeatingtheRegulators_012
+DLG_C03_TN_Main3003005_DefeatingtheRegulators_013,无论怎么选，都不会更糟糕。那我们宁可尝试一次。,Dù chọn thế nào cũng chẳng thể tệ hơn nữa. Vậy thà chúng ta thử một phen.,"どうせ何をしてもこれ以上悪化することはない。
+それならば……俺たちは賭けに出るほうを選んだ。それだけだ。",어떤 선택을 하던 지금보다 더 나빠지진 않겠지. 그렇다면 최소한 시도라도 해봐야지.,無論怎麼選，都不會更糟糕。那我們寧可嘗試一次。,DLG_C03_TN_Main3003005_DefeatingtheRegulators_013
+CT_C03_TN_Main3003006_AccesstoCondensationHub_001,走吧，我们还得对付太阳。,"Đi thôi, chúng ta vẫn phải xử lý Mặt Trời.",いくぞ。太陽をどうにかしなければならないだろう,가죠. 우린 아직 태양을 처리해야 하니까요.,走吧，我們還得對付太陽。,CT_C03_TN_Main3003006_AccesstoCondensationHub_001
+CT_C03_TN_Main3003006_AccesstoCondensationHub_002,这里是冷凝中枢，过去是夏塔拉城镇中最亮的地方。,"Đây là Trung Tâm Ngưng Lạnh, trước kia từng là nơi sáng nhất trong thành phố Shadarra.","ここが冷却中枢。
+かつてのシャダラにおいては最も輝く場所だった。",여기는 냉각 중심부입니다. 예전엔 샤다라 도시 중에 제일 밝은 곳이었습니다.,這裡是冷凝中樞，過去是夏塔拉城鎮中最亮的地方。,CT_C03_TN_Main3003006_AccesstoCondensationHub_002
+CT_C03_TN_Main3003006_AccesstoCondensationHub_003,石匠和铁匠需要轮流来这里。,Thợ Đá và Thợ Sắt phải luân phiên tới đây.,石匠と鍛冶屋は交代でここに来ていたよ。,석장과 대장장이는 이곳을 교대로 와야 했습니다.,石匠和鐵匠需要輪流來這裡。,CT_C03_TN_Main3003006_AccesstoCondensationHub_003
+CT_C03_TN_Main3003006_AccesstoCondensationHub_004,石匠把他们雕好的雕塑、铁匠把他们锻造的铁器，都投到冷凝箱中。,"Thợ Đá ném tượng mình tạc, Thợ Sắt ném đồ mình rèn, tất cả đều đổ vào Hộp Ngưng Lạnh.","石匠は彼らが作った彫像を。
+鍛冶屋は彼らが打った鉄器を。
+――残らず冷却箱のなかへぶち込んだ。",석장은 그들이 만든 조각품과 대장장이는 그들이 단조한 철기를 냉각기에 투입했었습니다.,石匠把他們雕好的雕塑和鐵匠把他們鍛造的鐵器，都投到冷凝箱中。,CT_C03_TN_Main3003006_AccesstoCondensationHub_004
+CT_C03_TN_Main3003006_AccesstoCondensationHub_005,他们必须要这么做么……,Họ bắt buộc phải làm thế sao...,どうして、そんなことを……,꼭 그렇게까지 해야 할까요...,他們必須要這麼做嗎……,CT_C03_TN_Main3003006_AccesstoCondensationHub_005
+CT_C03_TN_Main3003006_AccesstoCondensationHub_006,薇³小姐，夏塔拉的太阳不过是个装置。,"Cô Vi³, Mặt Trời của Shadarra suy cho cùng chỉ là một cỗ máy.",シャダラの太陽はただの装置にすぎない…,"비³ 씨, 샤다라의 태양은 장치에 불과합니다.",薇³小姐，夏塔拉的太陽不過是個裝置。,CT_C03_TN_Main3003006_AccesstoCondensationHub_006
+CT_C03_TN_Main3003006_AccesstoCondensationHub_007,我们需要维持它的燃烧，又不能让它过热。,"Chúng tôi phải duy trì nó cháy sáng, nhưng lại không được để nó quá nhiệt.","それを暴走させずに……
+しかも燃え続ける状態を維持しなければならないんだ。",저희는 지속적으로 타도록 유지는 하지만 또 과열시켜서는 안됩니다.,我們需要維持它的燃燒，又不能讓它過熱。,CT_C03_TN_Main3003006_AccesstoCondensationHub_007
+CT_C03_TN_Main3003006_AccesstoCondensationHub_008,夏塔拉的太阳，不会像都燃那样……无私。,Mặt Trời của Shadarra không hề... vô tư như mặt trời của Doran.,シャダラの太陽は……ドランの太陽とは違う。,샤다라의 태양은 도란의 태양과는... 다릅니다.,夏塔拉的太陽，不會像都燃那樣……無私。,CT_C03_TN_Main3003006_AccesstoCondensationHub_008
+CT_C03_TN_Main3003006_AccesstoCondensationHub_009,不过在整个循环中，白银流动的时候，发出暗淡的光。,"Nhưng suốt vòng tuần hoàn đó, dòng Bạch Ngân chảy trôi vẫn tỏa ra thứ ánh sáng dịu nhẹ.","白銀が循環する過程でうっすらと光を放つだけ……
+太陽ではない、所詮はまがい物だ……",그래도 모든 것이 순환되면서 아르젠트가 움직일 때 희미한 빛을 내뿜습니다.,不過在整個循環中，白銀流動的時候，發出暗淡的光。,CT_C03_TN_Main3003006_AccesstoCondensationHub_009
+CT_C03_TN_Main3003006_AccesstoCondensationHub_010,我们轮流行动的方式，也让我们可以规律地生活。,Nhờ làm việc theo ca luân phiên mà chúng tôi có được nếp sống quy củ.,"でもな、俺たちが規則正しい生活を送れるようになったのも、
+石匠と鍛冶屋…2つの生活があったからだ。",저희들의 교대 방식은 규칙적인 생활을 할 수 있게 해줍니다.,我們輪流行動的方式，也讓我們可以規律地生活。,CT_C03_TN_Main3003006_AccesstoCondensationHub_010
+CT_C03_TN_Main3003006_AccesstoCondensationHub_011,冷凝中枢是我喜欢的地方。,Trung Tâm Ngưng Lạnh là nơi tôi thích.,俺は、ここが気に入ってるよ。,냉각 중심부는 제가 제일 좋아하는 곳입니다.,冷凝中樞是我喜歡的地方。,CT_C03_TN_Main3003006_AccesstoCondensationHub_011
+CT_C03_TN_Main3003006_AccesstoCondensationHub_012,但你去了日风港。,Nhưng anh đã bỏ sang Cảng Nhật Phong.,だが、結果として日風港に行くことになったのは――,그런데 왜 윈드워드 포트로 떠난 거죠?,但你去了日風港。,CT_C03_TN_Main3003006_AccesstoCondensationHub_012
+CT_C03_TN_Main3003006_AccesstoCondensationHub_013,我也喜欢阳光……,Tôi cũng thích ánh nắng mặt trời...,……太陽の光を望んでしまったからだ。,전 햇볕도 좋아합니다...,我也喜歡陽光……,CT_C03_TN_Main3003006_AccesstoCondensationHub_013
+CT_C03_TN_Main3003006_AccesstoCondensationHub_014,我用日风港连通夏塔拉后，夏塔拉也能得到真正的阳光，作为借口。,"Tôi lấy cớ rằng khi Cảng Nhật Phong thông thương với Shadarra, quê hương cũng sẽ có được ánh nắng thực sự.",日風港とシャダラに交流が生まれたら、シャダラにも本物の太陽の光を迎えられるかもしれない……,굳이 변명을 하자면 전 윈드워드 포트와 샤다라를 연결시키면 샤다라도 진짜 햇볕을 쬘 수 있을 거라 생각했습니다.,我用日風港連通夏塔拉後，夏塔拉也能得到真正的陽光，作為藉口。,CT_C03_TN_Main3003006_AccesstoCondensationHub_014
+CT_C03_TN_Main3003006_AccesstoCondensationHub_015,一直留在日风港。,Để rồi cứ ở lại mãi Cảng Nhật Phong.,それを口実に、ずっと日風港へ留まっていた。,그래서 윈드워드 포트에 계속 남아있던 겁니다.,一直留在日風港。,CT_C03_TN_Main3003006_AccesstoCondensationHub_015
+CT_C03_TN_Main3003006_AccesstoCondensationHub_016,我……,Tôi...,しかし俺は……,전...,我……,CT_C03_TN_Main3003006_AccesstoCondensationHub_016
+CT_C03_TN_Main3003006_AccesstoCondensationHub_017,先生，你也认真想去航海，对吗？,"Thưa anh, anh cũng từng thực sự muốn ra khơi viễn du, đúng không?",ディタさんも、航海に出るか――本気で悩んだんでしょう？,당신도 사실은 항해를 하고 싶은 거죠?,先生，你也認真想去航海，對嗎？,CT_C03_TN_Main3003006_AccesstoCondensationHub_017
+CT_C03_TN_Main3003006_AccesstoCondensationHub_018,是的，但是……,"Đúng vậy, nhưng...",ああ……だが……,"그렇습니다, 하지만...",是的，但是……,CT_C03_TN_Main3003006_AccesstoCondensationHub_018
+CT_C03_TN_Main3003006_AccesstoCondensationHub_019,莱说过，无畏号欢迎所有人。,Lam từng nói tàu Dauntless chào đón tất cả mọi người.,Λが言ってたんだ。ドーントレス号は乗客を選ばない、って。,"라이가 말했었죠, 돈틀리스는 모두를 환영한다고.",萊說過，無畏號歡迎所有人。,CT_C03_TN_Main3003006_AccesstoCondensationHub_019
+CT_C03_TN_Main3003007_MountingBearing_001,这就是冷凝箱，我们需要把轴承装上去。,"Đây chính là Hộp Ngưng Lạnh, ta phải lắp Trục Quay lên nó.",これが冷却箱だ。ベアリングを装着しよう。,이것이 냉각기입니다. 베어링을 설치해야 합니다.,這就是冷凝箱，我們需要把軸承裝上去。,CT_C03_TN_Main3003007_MountingBearing_001
+CT_C03_TN_Main3003007_MountingBearing_002,我们已经装好了一个轴承。,Lắp xong một Trục Quay rồi.,ひとつめ、設置終わったよ！,베어링 설치가 1개 완료됐어.,我們已經裝好了一個軸承。,CT_C03_TN_Main3003007_MountingBearing_002
+CT_C03_TN_Main3003007_MountingBearing_003,赶紧下一个。,Nhanh lắp nốt cái tiếp theo.,よし、次に行こう。,어서 다른 것도 해야 해.,趕緊下一個。,CT_C03_TN_Main3003007_MountingBearing_003
+CT_C03_TN_Main3003007_MountingBearing_004,轴承装好了，现在去另一边启动装置。,"Lắp xong Trục Quay rồi, giờ sang đầu bên kia khởi động thiết bị thôi.",ベアリングの設置は完了した。あとは装置を起動するだけだ。,베어링 설치가 모두 끝났습니다. 반대편에 가서 기동장치를 작동시키세요.,軸承裝好了，現在去另一邊啟動裝置。,CT_C03_TN_Main3003007_MountingBearing_004
+DLG_C03_TN_Main3003008_ExtinguishingSun_001,这样就足够熄灭太阳了？,Vậy là đủ để dập tắt Mặt Trời rồi sao?,これで太陽の火を消せるのか？,이걸로 태양을 끌 수 있는 건가요?,這樣就足夠熄滅太陽了？,DLG_C03_TN_Main3003008_ExtinguishingSun_001
+DLG_C03_TN_Main3003008_ExtinguishingSun_002,如果说太阳是夏塔拉原质流速最快的东西，那该用什么去熄灭它。,"Nếu Mặt Trời là thứ có tốc độ Dòng Nguyên Chất nhanh nhất Shadarra, vậy phải dùng gì để dập tắt nó?","太陽がシャダラにおいて、最も速い原質流速の持ち主だとしたら……
+そいつの火を消すには、何が一番効率的だと思う？","샤다라에서 태양의 아스트로 플로우가 제일 빠르다면, 무엇을 사용해야 태양을 끌 수 있을까요?",如果說太陽是夏塔拉原質流速最快的東西，那該用什麼去熄滅它。,DLG_C03_TN_Main3003008_ExtinguishingSun_002
+DLG_C03_TN_Main3003008_ExtinguishingSun_003,嗯……用慢的东西。,Ừm... dùng thứ gì đó chậm chạp?,……最も遅いもの、だろうな。,음... 느린 걸 사용해서요.,嗯……用慢的東西。,DLG_C03_TN_Main3003008_ExtinguishingSun_003
+DLG_C03_TN_Main3003008_ExtinguishingSun_004,对，用慢的，或者静止的。,"Đúng, dùng thứ chậm chạp hoặc tĩnh tại.",そう。あるいは静止しているものを利用するのがベストだ。,맞습니다. 느린 것 혹은 정지된 것입니다.,對，用慢的，或者靜止的。,DLG_C03_TN_Main3003008_ExtinguishingSun_004
+DLG_C03_TN_Main3003008_ExtinguishingSun_005,所谓冷凝剂，是静止的东西，最主要是矿物中的铎金。,"Chất Làm Lạnh là vật chất tĩnh tại, chủ yếu là Doronium trong khoáng sản.","冷却剤というものはつまり、静止させるもの。
+鉱物の中に含まれるドロニウムは冷却剤にとって、もっとも重要な成分なんだ。",냉각제란 정지된 물건으로 광물 중의 도로늄이 주요 성분입니다.,所謂冷凝劑，是靜止的東西，最主要是礦物中的鐸金。,DLG_C03_TN_Main3003008_ExtinguishingSun_005
+DLG_C03_TN_Main3003008_ExtinguishingSun_006,可惜夏塔拉都是贫矿，除此之外……,"Tiếc là Shadarra toàn quặng nghèo, ngoại trừ...",だが、シャダラでは鉱物がほとんど採れない。だから……,안타깝지만 샤다라에는 로우 그레이드 오어밖에 없습니다. 그 이외에는...,可惜夏塔拉都是貧礦，除此之外……,DLG_C03_TN_Main3003008_ExtinguishingSun_006
+DLG_C03_TN_Main3003008_ExtinguishingSun_007,星尘。,Tinh Trần.,……アストリスを使う、ということですか。,아스트리스.,星塵。,DLG_C03_TN_Main3003008_ExtinguishingSun_007
+DLG_C03_TN_Main3003008_ExtinguishingSun_008,没错……而足够熄灭太阳的……,Đúng vậy... và để có đủ lượng dập tắt Mặt Trời...,ああ。太陽の火すら消せるほどの……な。,맞습니다... 태양을 끌 수 있는...,沒錯……而足夠熄滅太陽的……,DLG_C03_TN_Main3003008_ExtinguishingSun_008
+DLG_C03_TN_Main3003008_ExtinguishingSun_009,你们说的星尘，是……等下！不对，不对！,"Tinh Trần mấy người nói là... KHOAN ĐÃ! Không, không thể nào!",アストリス……まさか――,"지금 얘기 중인 아스트리스가, 자... 잠깐! 그럴 리가, 아니죠?",你們說的星塵，是……等下！不對，不對！,DLG_C03_TN_Main3003008_ExtinguishingSun_009
+DLG_C03_TN_Main3003008_ExtinguishingSun_010,你们能不能反驳我一下！,Ít nhất mấy người phủ nhận đi chứ!,ディタ……違うと言ってくれ……,누가 아니라고 말 좀 해봐요!,你們能不能反駁我一下！,DLG_C03_TN_Main3003008_ExtinguishingSun_010
+DLG_C03_TN_Main3003008_ExtinguishingSun_011,就是你想的那样，小姐……,"Đúng như cô nghĩ đấy, Yan...",雁……残念だが、お前の推測は正しいよ。,당신이 생각하는 대로입니다. 옌 씨.,就是你想的那樣，小姐……,DLG_C03_TN_Main3003008_ExtinguishingSun_011
+DLG_C03_TN_Main3003008_ExtinguishingSun_012,物尽其用，夏塔拉人的一生都是这样的。,"Tận dụng đến giọt cuối cùng, cả đời người Shadarra đều là như thế.","限られた「モノ」は最大限に活用する……
+それがシャダラ人の一生なんだ。",모든 물건에는 저마다 쓰임새가 있습니다. 샤다라인의 일생이란 바로 이런 겁니다.,物盡其用，夏塔拉人的一生都是這樣的。,DLG_C03_TN_Main3003008_ExtinguishingSun_012
+CT_C03_TN_Main3003009_BacktoHall_001,走吧，我们得问问接下去该怎么做。,"Đi thôi, chúng ta phải hỏi xem bước tiếp theo cần làm gì.",さて……行くか。これからどうするべきかも考えないとな。,"가시죠, 다음은 어떻게 해야 하는지 물어봐야 합니다.",走吧，我們得問問接下去該怎麼做。,CT_C03_TN_Main3003009_BacktoHall_001
+CT_C03_TN_Main3003009_BacktoHall_002,太阳……是真的熄灭了？,Mặt Trời... thực sự tắt rồi sao?,本当に……太陽の火を消したのか？,태양이... 정말로 꺼졌나요?,太陽……是真的熄滅了？,CT_C03_TN_Main3003009_BacktoHall_002
+CT_C03_TN_Main3003009_BacktoHall_003,雁，虽然被叫做太阳，但那……,"Yan, tuy được gọi là Mặt Trời, nhưng thực chất nó...",雁、太陽と名付けられていますが、あれは……,"옌, 태양이라고 불리지만, 그건...",雁，雖然被叫做太陽，但那……,CT_C03_TN_Main3003009_BacktoHall_003
+CT_C03_TN_Main3003009_BacktoHall_004,不管怎么样，它是我们的太阳。,"Dù thế nào đi nữa, nó vẫn là Mặt Trời của chúng tôi.",あれが俺たちにとっての太陽だ。どんな形であっても、な。,누가 뭐라 해도 저건 저희들의 태양입니다.,不管怎麼樣，它是我們的太陽。,CT_C03_TN_Main3003009_BacktoHall_004
+CT_C03_TN_Main3003009_BacktoHall_005,雁，你将见到阿尔林铎第一次落日。,"Yan, cô sắp chứng kiến cảnh hoàng hôn đầu tiên trên Allindo đấy.","雁……
+間もなく、惑星アリンドにとって初めて太陽が沈むときがくるでしょう。","옌, 곧 알린도에서 첫 석양을 보겠네.",雁，你將見到阿爾林鐸第一次落日。,CT_C03_TN_Main3003009_BacktoHall_005
+CT_C03_TN_Main3003009_BacktoHall_006,不过隔着薪格森而已。,Mà chỉ cách nhau mỗi Zin-Gerzen thôi.,どうして……ジングゼンを挟んでいるだけで……,진 거젠의 건너편에 있었을 뿐인데.,不過隔著薪格森而已。,CT_C03_TN_Main3003009_BacktoHall_006
+CT_C03_TN_Main3003009_BacktoHall_007,我知道你想说什么，雁。,"Tôi biết cô muốn nói gì, Yan.",言いたいことは理解できます。,"옌, 네가 무슨 말을 하고 싶은지 나도 알아.",我知道你想說什麼，雁。,CT_C03_TN_Main3003009_BacktoHall_007
+CT_C03_TN_Main3003009_BacktoHall_008,地球上也有很多不幸的地方，但仍有人生活。,"Trên Trái Đất cũng có rất nhiều nơi bất hạnh, nhưng con người vẫn sống ở đó.","ですが、そのような不条理は地球上にもたくさんあります。
+それでも人々はそこで生き続けなければならないのです。",지구도 마찬가지로 불행한 곳들이 많지만 여전히 사람들이 살아가고 있지.,地球上也有很多不幸的地方，但仍有人生活。,CT_C03_TN_Main3003009_BacktoHall_008
+CT_C03_TN_Main3003009_BacktoHall_009,从没有一种生活答应过，它必须幸福。,Chưa từng có cuộc sống nào hứa hẹn rằng nó nhất định phải hạnh phúc.,生きるということは必ずしも幸せなものだという保証はないのですから。,어떤 삶이든 꼭 행복해야 한다는 법은 없어.,從沒有一種生活答應過，它必須幸福。,CT_C03_TN_Main3003009_BacktoHall_009
+CT_C03_TN_Main3003009_BacktoHall_010,也不完全都是坏的……,Cũng đâu phải toàn chuyện xấu...,悪いことばかりでもないさ……,이 모든 게 나쁘다고만 할 수는 없습니다...,也不完全都是壞的……,CT_C03_TN_Main3003009_BacktoHall_010
+CT_C03_TN_Main3003009_BacktoHall_011,夏塔拉坠落后，才有机会获得密度最大的白银。,Sau khi Shadarra rơi xuống mới có cơ hội thu được Bạch Ngân mật độ cao nhất.,"シャダラが墜ちなければ……
+純度の最も高い白銀を手に入れる機会もなかっただろう。",샤다라가 추락한 뒤에야 가장 밀도가 높은 아르젠트를 얻을 수 있었습니다.,夏塔拉墜落後，才有機會獲得密度最大的白銀。,CT_C03_TN_Main3003009_BacktoHall_011
+CT_C03_TN_Main3003009_BacktoHall_012,每一个夏塔拉人，都亲手熄灭了太阳。,Mỗi một người Shadarra đều đã tự tay dập tắt Mặt Trời.,シャダラ人は自分たちの手で太陽を沈ませたんだ。,모든 샤다라인들이 직접 태양을 껐다고 볼 수 있습니다.,每一個夏塔拉人，都親手熄滅了太陽。,CT_C03_TN_Main3003009_BacktoHall_012
+CT_C03_TN_Main3003009_BacktoHall_013,对不起，对不起。,"Xin lỗi, thật sự xin lỗi.",ごめんなさい……本当にごめんなさい……,"죄송해요, 죄송해요.",對不起，對不起。,CT_C03_TN_Main3003009_BacktoHall_013
+CT_C03_TN_Main3003009_BacktoHall_014,我才是该说对不起的人。,Tôi mới là người phải nói lời xin lỗi.,いや……謝るべきは俺のほうだ。,죄송하다고 말해야 할 사람은 바로 접니다.,我才是該說對不起的人。,CT_C03_TN_Main3003009_BacktoHall_014
+CT_C03_TN_Main3003009_BacktoHall_015,夏塔拉人受苦的时候，我却在都燃晒太阳。,"Trong khi người Shadarra chịu khổ, tôi lại ở Doran sưởi nắng.","シャダラ人が苦しみにあえいでいたときも、
+俺はドランで……太陽の光を浴びていた。",샤다라 사람들이 고통 속에 있을 때 전 도란에서 햇볕을 쬐고 있었습니다.,夏塔拉人受苦的時候，我卻在都燃曬太陽。,CT_C03_TN_Main3003009_BacktoHall_015
+CT_C03_TN_Main3003009_BacktoHall_016,我是真正的逃兵。,Tôi mới là kẻ đào ngũ thực sự.,本当の裏切り者は……俺の方だ……,저야말로 진짜 탈영병입니다.,我是真正的逃兵。,CT_C03_TN_Main3003009_BacktoHall_016
+CT_C03_TN_Main3003009_BacktoHall_017,啧，没完没了的守卫。,"Chậc, lũ cận vệ đánh mãi không hết.",……キリがないな。,"쳇, 막아도 막아도 끝이 없네.",嘖，沒完沒了的守衛。,CT_C03_TN_Main3003009_BacktoHall_017
+CT_C03_TN_Main3003001_ArriveAtTown_005,铁匠之炉在前往冷凝中枢的必经之路上。,Lò Rèn Thợ Sắt nằm trên con đường độc đạo dẫn tới Trung Tâm Ngưng Lạnh.,冷却中枢へ行くためには必ず鍛造炉を通るんだ。,대장간은 냉각 중심부로 가기 위해 꼭 거쳐야 할 곳입니다.,鐵匠之爐在前往冷凝中樞的必經之路上。,CT_C03_TN_Main3003001_ArriveAtTown_005
+DLG_C03_TN_Main3003004_BlacksmithFurnace_005,嗯，材料和工具都很充足，我们只需要按照正确的步骤制作就行。,"Ừm, nguyên liệu và dụng cụ đều đầy đủ cả, ta chỉ cần làm đúng theo quy trình chế tạo là được.","材料も道具も揃ってる。
+正しい手順で製作すれば大丈夫だ。",네. 재료와 도구는 이미 충분하니 저희는 올바른 순서대로 제작하면 됩니다.,嗯，材料和工具都很充足，我們只需要按照正確的步驟製作就行。,DLG_C03_TN_Main3003004_BlacksmithFurnace_005
+CT_C03_TN_Main3003003_AnotherRoad_004,那里的门应该通向铁匠之炉，我们去那里！,"Cánh cửa đằng kia hẳn dẫn tới Lò Rèn Thợ Sắt, đi tới đó thôi!",あそこの扉が鍛造炉に通じているはずだ。行くぞ！,저 문은 아마도 대장간으로 통하는 것 같습니다. 저기로 가시죠!,那裡的門應該通向鐵匠之爐，我們去那裡！,CT_C03_TN_Main3003003_AnotherRoad_004
+CT_C03_TN_Main3003003_AnotherRoad_005,看，那个就是铁匠之炉，我们下去看看怎么过去吧。,"Nhìn kìa, đó chính là Lò Rèn Thợ Sắt, xuống xem tìm lối sang bên đó thế nào.",見ろ、あれが鍛造炉だ。降りて道を探そう。,보십시오. 저기가 바로 대장간입니다. 내려가서 어떻게 넘어가야 할지 보시죠.,看，那個就是鐵匠之爐，我們下去看看怎麼過去吧。,CT_C03_TN_Main3003003_AnotherRoad_005
+CT_C03_TW_Main3003010_GhostGuideRoadtoRV_001,它们……在为我们指路？,Chúng... đang chỉ đường cho chúng ta à?,道を……示しているのか？,저것들... 우리에게 길을 알려주는 건가?,它們……在為我們指路？,CT_C03_TW_Main3003010_GhostGuideRoadtoRV_001
+CT_C03_TW_Main3003010_GhostGuideRoadtoRV_002,暂时也没有别的选择，跟着它们试试吧。,"Tạm thời cũng chẳng còn lựa chọn nào khác, cứ đi theo chúng thử xem.",ついていこう。他に当てもなさそうだしな。,지금은 다른 선택지가 없습니다. 그들을 따라가 보시죠.,暫時也沒有別的選擇，跟著它們試試吧。,CT_C03_TW_Main3003010_GhostGuideRoadtoRV_002
+CT_C03_TW_Main3003010_GhostGuideRoadtoRV_003,雁，我相信他们没有恶意。,"Yan, tôi tin họ không có ác ý đâu.",雁。きっと、悪意はないと思う。,"옌, 난 그들이 나쁜 의도는 없을 거라고 믿어.",雁，我相信它們沒有惡意。,CT_C03_TW_Main3003010_GhostGuideRoadtoRV_003
+CT_C03_TW_Main3003010_GhostGuideRoadtoRV_004,来时的路被封堵上了，我们找找看有没有别的路。,"Lối cũ tới đây bị chặn mất rồi, tìm xem có đường khác không.",来た道は塞がれたか……他を探そう。,왔던 길이 막혔으니 다른 길이 있는지 찾아보시죠.,來時的路被封堵上了，我們找看看有沒有別的路。,CT_C03_TW_Main3003010_GhostGuideRoadtoRV_004
+CT_C03_TW_Main3003010_GhostGuideRoadtoRV_005,那里的路开启了，也许可以通向沸石号。,"Lối đằng kia đã mở, có lẽ thông tới Xe Zeolite đấy.","あそこ、通れるようになったみたいです。
+ゼオライト号まで続いているかもしれません。",저기 길이 열려있으니 제올라이트로 통할지도 모르겠네요.,那裡的路開啟了，也許可以通向沸石號。,CT_C03_TW_Main3003010_GhostGuideRoadtoRV_005
+CT_C03_TW_Main3003010_GhostGuideRoadtoRV_006,谢谢你们，谢谢…,"Cảm ơn mọi người, cảm ơn nhiều lắm...",ありがとう、みんな。本当に、ありがとう……,고마워요 여러분. 고마워요...,謝謝你們，謝謝。,CT_C03_TW_Main3003010_GhostGuideRoadtoRV_006
+CT_C03_TW_Main3003010_GhostGuideRoadtoRV_007,我们走吧。,Đi thôi.,行こう。,가자.,我們走吧。,CT_C03_TW_Main3003010_GhostGuideRoadtoRV_007
+CT_C03_TW_Main3003002_WhatAreTheseGhosts_001,德特，这些人形的灰体到底是……,"Deter, những Thể Xám hình người này rốt cuộc là...",ディタ、こいつらはいったいどんなものなんだ……？,"디터 씨, 이 사람 형체의 심비온트는 대체...",德特，這些人形的灰體到底是……,CT_C03_TW_Main3003002_WhatAreTheseGhosts_001
+CT_C03_TW_Main3003002_WhatAreTheseGhosts_002,我们在薪格森也遇到过，甚至还有都燃人的。,"Ở Zin-Gerzen mình cũng từng gặp vài cái, thậm chí có cả của người Doran.","私たちもジングゼンで見たことがあります。
+ドラン人だった方もいらっしゃるようですね……",전에 저희 진 거젠에서 본 적 있잖아요. 심지어 도란인도 있었죠.,我們在薪格森也遇到過，甚至還有都燃人的。,CT_C03_TW_Main3003002_WhatAreTheseGhosts_002
+CT_C03_TW_Main3003002_WhatAreTheseGhosts_003,人形灰体本质上是星尘的残存，与夏塔拉人的灰体是不同的。,"Bản chất Thể Xám hình người là tàn dư của Tinh Trần, khác với Thể Xám của người Shadarra.","人形灰体はいわばアストリスの名残だ。
+シャダラ人が生まれ持つ灰体とは違ってな。",사람 형체의 심비온트는 이론상으로 아스트리스의 잔재입니다. 샤다라인의 심비온트랑은 다릅니다.,人形灰體本質上是星塵的殘存，與夏塔拉人的灰體是不同的。,CT_C03_TW_Main3003002_WhatAreTheseGhosts_003
+CT_C03_TW_Main3003002_WhatAreTheseGhosts_004,他们的身体化为星尘后，保留原本模样的“灰体”被遗留了下来。,"Sau khi cơ thể hóa thành Tinh Trần, ""Thể Xám"" mang hình dáng ban đầu của họ bị bỏ lại phía sau.",体がアストリスになったあと、灰体が元の肉体の形を保って残されて……ああなったんだ。,"그 사람들의 몸이 아스트리스로 변하면 원래의 모습을 그대로 유지한 ""심비온트""만 남게 됩니다.",他們的身體化為星塵後，保留原本模樣的「灰體」被遺留了下來。,CT_C03_TW_Main3003002_WhatAreTheseGhosts_004
+CT_C03_TW_Main3003002_WhatAreTheseGhosts_005,曾经只有在薪格森见到过“灰体”遗留的情况。,"Trước kia chỉ ở Zin-Gerzen mới từng thấy hiện tượng ""Thể Xám"" lưu lại thế này.",ジングゼンでしか見たことがなかったが……,"예전에는 진 거젠에서만 ""심비온트""가 남겨지는 상황을 목격했습니다.",曾經只有在薪格森見到過「灰體」遺留的情況。,CT_C03_TW_Main3003002_WhatAreTheseGhosts_005
+CT_C03_TW_Main3003002_WhatAreTheseGhosts_006,没想到现在在夏塔拉也是这样了。,Không ngờ giờ ngay tại Shadarra cũng xuất hiện.,まさかシャダラでもこの有り様とはな……,이제 샤다라에서도 보게 될 줄은 상상도 못했습니다.,沒想到現在在夏塔拉也是這樣了。,CT_C03_TW_Main3003002_WhatAreTheseGhosts_006
+CT_C03_TN_Main3003004_FindMinerals_001,找到了，这就是光矿。,"Tìm thấy rồi, đây chính là Quặng Bóng.",あった！　光鉱だよ！,찾았어. 이게 폴리쉬드 오어야.,找到了，這就是光礦。,CT_C03_TN_Main3003004_FindMinerals_001
+CT_C03_TN_Main3003004_FindMinerals_002,找到光矿。,Đã tìm thấy Quặng Bóng.,光鉱を確保――,폴리쉬드 오어를 찾았어.,找到光礦。,CT_C03_TN_Main3003004_FindMinerals_002
+CT_C03_TN_Main3003004_FindMinerals_003,找到了，这就是粗矿。,"Tìm thấy rồi, đây chính là Quặng Thô.",見つけた！　これが粗鉱ね！,찾았어. 이게 루프 오어야.,找到了，這就是粗礦。,CT_C03_TN_Main3003004_FindMinerals_003
+CT_C03_TN_Main3003004_FindMinerals_004,找到粗矿。,Đã tìm thấy Quặng Thô.,粗鉱を確保――,루프 오어를 찾았어.,找到粗礦。,CT_C03_TN_Main3003004_FindMinerals_004
+CT_C03_TN_Main3003004_FindMinerals_005,找到了，这就是削矿。,"Tìm thấy rồi, đây chính là Quặng Gọt.",これが削鉱かぁ……,찾았어. 이게 셰이브드 오어야.,找到了，這就是削礦。,CT_C03_TN_Main3003004_FindMinerals_005
+CT_C03_TN_Main3003004_FindMinerals_006,找到削矿。,Đã tìm thấy Quặng Gọt.,削鉱を確保――,셰이브드 오어를 찾았어.,找到削礦。,CT_C03_TN_Main3003004_FindMinerals_006
+CT_C03_TN_Main3003004_FindMinerals_007,确定找到三种矿物，赶紧用来锻造轴承吧。,"Đủ cả ba loại khoáng sản rồi, mau dùng chúng để rèn Trục Quay thôi.",鉱石も3種類見つけたことだし。早くベアリングを作ろうよ！,세 가지 광물을 다 찾았으니 어서 베어링을 단조하러 가자.,確定找到三種礦物，趕快用來鍛造軸承吧。,CT_C03_TN_Main3003004_FindMinerals_007
+CT_C03_TN_Main3003004_FindMinerals_008,已经获得三种矿物，用于打造轴承。,Đã thu thập đủ ba loại khoáng sản để rèn Trục Quay.,ベアリングを作るための鉱石は３種、全て確保できたな。,베어링을 만들 세 가지 광물을 다 획득했어.,已經獲得三種礦物，用於打造軸承。,CT_C03_TN_Main3003004_FindMinerals_008

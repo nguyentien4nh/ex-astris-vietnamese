@@ -1,0 +1,9 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+buff_7270001,意志,Grit,窮地,의지,意志,
+buffDescription_7270001,活性值即将降低至0时起效：本回合内活性值不会低于1；造成的伤害提升50%，直到下回合结束,"When Vitality approaches zero, triggers these effects: During this turn, Vitality cannot fall below 1 and boosts DMG dealt by 50% until the end of the next turn.",活性値が0になる時に発動する。このターン、活性値は1より低くならない。次のターン終了まで、与ダメージ+50%,"활력이 0에 다다를 때 발동: 턴 내에 활력이 1 미만으로 떨어지지 않습니다. 주는 피해가 50% 증가하며, 다음 턴이 끝날 때까지 지속됩니다.",活性值即將降低至0時起效：本回合內活性值不會低於1；造成的傷害提升50%，直到下回合結束,
+buff_7270003,盛怒,Fury,暴怒,격노,盛怒,
+buffDescription_7270003,造成的伤害提升50%,Boosts DMG dealt by 50%.,与ダメージ+50%,주는 피해가 50% 증가합니다.,造成的傷害提升50%,
+buff_7280001,决绝,Decisive,決然,결연,決絕,
+buffDescription_7280001,发动攻击时，消耗20星尘，造成的伤害提升15%，持续至本技能结束,Performing an attack costs 20 Astrite and the attack enjoys +15% DMG dealt. Lasts till the end of this skill.,攻撃する時、アストリスを20消費し、スキルが終了するまで与ダメージ+15%,"공격을 할 때, 아스트리스 20을 소모하여 주는 피해가 15% 증가하며, 이 스킬이 끝날 때까지 지속됩니다.",發動攻擊時，消耗20星塵，造成的傷害提升15%，持續至本技能結束,
+buff_7290001,弹跳,Bounce,旋風,바운스,彈跳,
+buffDescription_7290001,全体我方成员击坠敌方使其触地时，重新触发击飞使其浮空,"When any ally drops an enemy to the ground, the enemy would be lifted again and become airborne.",すべての味方が敵を地面に打ち落とす時、再度敵を打ち上げて漂空状態にする,"전체 파티원이 적을 추락하여 땅에 닿게 할 때, 적을 다시 공중으로 띄워내어 공중에 떠있게 합니다.",全體我方成員擊墜敵方使其觸地時，重新觸發擊飛使其浮空,

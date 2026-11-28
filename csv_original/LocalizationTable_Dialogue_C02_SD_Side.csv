@@ -1,0 +1,128 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+DLG_C02_SD_Side01_MissionStart_001,这位是都燃最受尊崇的占卜师阁下，传闻中他能通过星河盆瞥见过去与未来的倒影。,The most respected Diviner in the whole of Doran. Rumors say he is capable of seeing reflections of the past and future with the galactic basin.,この人は、ドランで一番尊敬されている占い師さんだよ。噂では星辰盆を通して、過去と未来の倒影をのぞき見ることができるらしいの。,이쪽은 도란에서 가장 추앙받는 점술사이십니다. 소문에 따르면 은하판을 통과할 때 과거와 미래의 그림자를 슬쩍 보셨다고 합니다.,這位是都燃最受尊崇的占卜師閣下，傳聞中他能透過星河盆瞥見過去與未來的倒影。,EM_Hero01_Interesting_01_B
+DLG_C02_SD_Side01_MissionStart_002,……,......,……,...,……,
+DLG_C02_SD_Side01_MissionStart_003,我们带来了友人的星尘残信，想请您解开他们遗留的讯息。,We've brought residual Astrite messages of our friends. Can you please decipher them for us?,私達が持ってきた友人のアストリスの残滓に残されたメッセージを解き明かしてもらえませんか？,이건 저희가 가지고 온 친구들의 아스트리스 편지입니다. 부디 그들이 남긴 메시지 해독을 부탁드립니다.,我們帶來了友人的星塵殘信，想請您解開他們遺留的訊息。,EM_Hero04_Hello_01_B
+DLG_C02_SD_Side01_MissionStart_004,……,......,……,...,……,
+DLG_C02_SD_Side01_MissionStart_005,这老头似乎不会说话。,This old man seems incapable of talking.,この爺さん……喋れないのか？,이 어르신 말을 못 하는 거 같은데.,這老頭似乎不會說話。,EM_Hero02_Deny_01
+DLG_C02_SD_Side01_MissionStart_006,眼泪。,Tears.,涙。,눈물.,眼淚。,
+DLG_C02_SD_Side01_MissionStart_007,眼泪？,Tears?,涙？,눈물?,眼淚？,EM_Hero02_Questioning_01_B
+DLG_C02_SD_Side01_MissionStart_008,感恩蜜晶，通晓生死。,With Grateful Sweet Tears shall we decipher life and death.,恩恵の甘い涙晶……生死の淵源を見ゆ。,그레이프풀 단맛 티어로 생사에 대해 알 수 있다.,感恩蜜晶，通曉生死。,EM_Mnpc4_Think_01_b
+DLG_C02_SD_Side01_MissionStart_009,据说一种叫啾呦呦的生物会根据心情分泌不同形态的眼泪，十分有趣。,The Juyoyo is an organism that sheds different tears according to their emotions. They're very interesting.,ジュヨヨという生物は自分の気分次第でさまざまな形の涙を分泌すると言われています。,"쥬요요라는 생물이 있는데, 재미있는 건 그들은 기분에 따라 여러 가지 형태의 눈물을 흘린다고 해요.",據說一種叫啾呦呦的生物會根據心情分泌不同形態的眼淚，十分有趣。,EM_Hero04_Interesting_01_B
+DLG_C02_SD_Side01_MissionStart_012,它们的眼泪，也被称为“蜜晶”，是占卜用的绝佳材料。,"Their tears, sometimes known as ""Sweet Tears"", are the perfect ingredient for divination.",ジュヨヨの涙は「甘い涙晶」とも呼ばれていて、占いの材料にも使われます。,"그것들의 눈물은 ""단맛 티어""라고도 해요. 점술에 사용되는 훌륭한 재료죠.",牠們的眼淚，也被稱為「蜜晶」，是占卜用的絕佳材料。,
+DLG_C02_SD_Side01_MissionStart_010,红土深窟，友人遇难，生死未卜。,"Deep in the red earth is a friend in distress, though no one knows if there's life or death.",紅土の深窟……遭難せし友人……生死不明。,"붉은 땅으로 가득한 깊은 동굴, 조난 당한 친구, 생사를 알기 힘들다.",紅土深窟，友人遇難，生死未卜。,EM_Mnpc4_Think_01_b
+DLG_C02_SD_Side01_MissionStart_011,看来除了眼泪，还要找到某位失踪的人，我们去啾呦呦巢穴跑一趟吧。,It seems we have to look for the tears and find a missing person. Time to head to the Juyoyo nests.,涙の他に、失踪者も探さないと……早くジュヨヨの洞窟に行こう。,보아하니 눈물하고 실종된 사람도 찾아야겠네요. 어서 쥬요요 소굴로 가요.,看來除了眼淚，還要找到某位失蹤的人，我們去啾呦呦巢穴跑一趟吧。,EM_Hero01_Confirm_01
+DLG_C02_SD_Side01_MissionStart_013,熵核“震弦”，必将相助。,The Entropith of Concussion shall assist you.,「エントロピース・震動」……主らを助く物。,"엔트로피스 ""컨커션""이 반드시 도움이 될 것이니라.",熵核「震弦」，必將相助。,
+CT_C02_SD_Side01_Chat1_001,很奇特，他的原质已经凝固，和阿尔林铎的草木无异。,"Interestingly, his Astrom has already solidified. He should be no different than the vegetation of Allindo.",不思議、占い師さんの原質……すっかり固まってる。アリンドの草木と同じだね。,특이하네요. 그의 아스트롬은 이미 딱딱하게 굳어서 알린도의 나무랑 크게 다를 게 없어요.,很奇特，他的原質已經凝固，和阿爾林鐸的草木無異。,EM_Hero01_Worry_01_B
+CT_C02_SD_Side01_Chat1_002,他的占卜能信吗...不会都是胡诌吧。,Can his divination be trusted...? Maybe he's just making things up.,占いなんて信じられるのか……？　全部でまかせなんじゃないだろうな。,그의 점술을 믿을 수 있나요? 허튼소리는 아니겠죠.,他的占卜能信嗎……不會都是胡扯吧。,EM_Hero04_Sad_01_B
+CT_C02_SD_Side01_Chat1_003,雁，地球上曾经流行过一种赛博占卜程序，我想这位占卜师的原理和那类似。,"Yan, a cyber-divination program used to be quite popular on Earth. I believe this Diviner operates along similar principles.",雁、地球でもかつて人工知能による占いが流行ったでしょう。この占い師さんの原理はそれと似ているんだと思います。,"옌, 지구에서는 이미 사이버 점술 프로그램이 유행했어. 이 점술사님의 원리도 그것과 비슷하다고 생각해.",雁，地球上曾經流行過一種賽博占卜程式，我想這位占卜師的原理和那類似。,EM_Hero01_Sad_02_B
+CT_C02_SD_Side01_Chat1_004,呵，没想到玄学是全宇宙生物共通的爱好。,Hur. Never expected metaphysics to be a universal pastime.,ふん、占いなんていうあやふやなものが宇宙生物みんなに好まれるだなんてな。,"아, 현학이 전 우주 생물의 공통된 취미일 줄은 몰랐네.",呵，沒想到玄學是全宇宙生物共通的愛好。,
+CT_C02_SD_Side01_Chat1_005,他选择了一条与风信和莱都截然不同的道路。,"Unlike Hyacinth and Lam, he chose a wholly different path.",彼は、ヒヤシンスともΛとも違う道を選んだようですね。,그분은 히아신스와 라이 씨의 길과는 전혀 다른 길을 선택하셨네요.,他選擇了一條與風信和萊都截然不同的道路。,
+CT_C02_SD_Side01_Chat2_001,当前位置止风峭壁，空气燥热，请注意防护。,Current location is the Windstill Cliff. The air is extremely hot and dry. Ensure proper protection.,現在位置……静寂絶壁……気象状況、猛暑……要注意です。,"현 위치는 윈드스틸 절벽, 공기가 건조하고 뜨거우니 건강에 주의해.",目前位置止風峭壁，空氣燥熱，請注意防護。,EM_Drone1_Confirm_01
+CT_C02_SD_Side01_Chat2_002,啾呦呦究竟是一种什么样的生物？,Juyoyos. What type of animals are they?,ジュヨヨとは一体どんな生物なんだ？,쥬요요는 대체 어떤 생물이야?,啾呦呦究竟是一種什麼樣的生物？,EM_Hero02_Questioning_01
+CT_C02_SD_Side01_Chat2_003,粉色的，毛茸茸的，会钻地，很可爱哒。,Pink furballs that burrow around in the dirt. They're really cute.,ピンク色で、モフモフしていて、地面に潜ることが出来る、可愛い子だよ。,분홍색에 털이 복슬복슬하고 땅을 파는 엄청 귀여운 생물이야.,粉色的，毛茸茸的，會鑽地，很可愛的！,EM_Hero01_Naive_01_B
+CT_C02_SD_Side01_Chat2_004,早些年啾呦呦曾经遍布都燃，但因为它们的眼泪具有占卜的特殊价值，被大肆捕猎。,"A while ago, the Juyoyos can be found throughout Doran. But they have been heavily poached as their special tears can be used in divination.",昔のドランにはたくさんのジュヨヨがいましたが、ジュヨヨの涙が占いに特別な作用があると判明して、大規模な狩猟が行われたのです。,"예전에는 도란의 곳곳마다 쥬요요가 있었죠, 근데 그들의 눈물은 점술에 아주 특수한 가치를 지녀서 대량으로 사냥 당했어요.",早些年啾呦呦曾經遍布都燃，但因為牠們的眼淚具有占卜的特殊價值，被大肆捕獵。,
+CT_C02_SD_Side01_Chat2_005,根据我侦测，这里有不少人的足迹，小心为妙。,My observations revealed the tracks of multiple individuals. We should be alert.,偵察の結果から、人の痕跡を多数確認しました……警戒を怠らずに進みましょう。,"내 탐색 결과를 보면 여기저기 발자국들이 있어, 위험할 수도 있으니 신중하게 움직여야 해.",根據我偵測，這裡有不少人的足跡，小心為妙。,EM_Drone1_Search_01
+CT_C02_SD_Side01_Chat3_001,哈！我就说，啾呦呦很可爱吧。,Hah! I told you. Juyoyos are very cute.,言った通りでしょ？ジュヨヨは凄く可愛いって！,헤! 내 말 맞지? 쥬요요 엄청 귀엽지 않아?,哈！我就說，啾呦呦很可愛吧。,EM_Hero01_Happy_03
+CT_C02_SD_Side01_Chat3_002,这家伙还能哭？,These things cry?,これが泣くのか？,울기까지 하네?,這傢伙還能哭？,EM_Hero02_Amaze_01
+CT_C02_SD_Side01_Chat3_003,看来传闻是真的，要如何获得感恩蜜晶呢？,Turns out the myths are true. How should we get the Grateful Sweet Tear?,噂は……本当のようですね。問題はやはり、どのように恩恵の甘い涙晶を手に入れるかです。,"보아 하니 소문이 사실이었네요, 문제는 어떻게 하면 그레이프풀 단맛 티어를 얻을 수 있을까요?",看來傳聞是真的，要如何獲得感恩蜜晶呢？,EM_Hero04_Questioning_01
+CT_C02_SD_Side01_Chat3_004,我有个主意，把它们带回沸石号养起来吧！,I got an idea. We should take them back to Zeolite and keep them as pets!,はいはい！私に考えがあるの！この子達をゼオライト号に連れ帰って飼おうよ！,"좋은 생각이 떠올랐어, 얘네들을 제올라이트에 데리고 가서 기르는 게 어때!",我有個主意，把牠們帶回沸石號養起來吧！,EM_Hero01_Happy_02
+CT_C02_SD_Side01_Chat3_005,我拒绝。,I refuse.,断る。,거절할게.,我拒絕。,EM_Hero02_Dislike_01_B
+CT_C02_SD_Side01_Chat4_001,什么动静？石头说话了？,What's happening? Are the stones talking?,なんの物騒ぎだ？石が……喋ったのか？,이게 무슨 소리야? 돌이 말을 한다고?,什麼動靜？石頭說話了？,EM_Hero02_Astonished_01_B
+DLG_C02_SD_Side01_NPCcallForHelp_001,这里！往这边看！,Here! Over here!,こっちです！こっちで～す！,여기! 여기 좀 봐주세요!,這裡！往這邊看！,EM_Mnpc_Hello_01
+DLG_C02_SD_Side01_NPCcallForHelp_002,看到啦！等一等，我们马上过来！,I see you! Hold on! We'll be right there!,見つけた！すぐそっちに行くから、待ってて！,"보여요! 잠시만요, 지금 바로 갈게요!",看到啦！等一等，我們馬上過來！,EM_Hero01_Amaze_01
+CT_C02_SD_Side01_Chat5_001,这就是失踪的那个人？,Is he the missing person?,あの人が例の失踪者なのか？,이 사람이 실종된 그 사람인가?,這就是失蹤的那個人？,EM_Hero02_Questioning_01
+CT_C02_SD_Side01_Chat5_002,不管是谁，都要帮他脱困。,We have to help him out anyways.,誰であろうと、困っている人がいるんだから助けるの！,그게 누구든 일단 도와줘야 해.,不管是誰，都要幫他脫困。,EM_Hero01_Praise_01
+CT_C02_SD_Side01_Chat6_001,它获救了，这是代表感谢的感恩蜜晶。,"It's saved. This is the Sweet Tear, a token of its gratitude.",助けたあの人から頂いた、恩恵の甘い涙晶です。,구해준 답례로 받은 그레이프풀 단맛 티어네요.,牠獲救了，這是代表感謝的感恩蜜晶。,EM_Hero04_Confirm_01
+CT_C02_SD_Side01_Chat6_002,原来这就是获得感恩蜜晶的方法呀。,So that's how you get the Sweet Tears.,これが恩恵の甘い涙晶の入手方法なんだね。,이게 바로 그레이프풀 단맛 티어를 획득하는 방법이구나.,原來這就是獲得感恩蜜晶的方法啊！,EM_Hero01_Happy_01_B
+CT_C02_SD_Side01_Chat7_001,已进入巨型洞穴结构，注意暗藏的敌人。,We have entered a massive cave system. Be wary of hidden enemies.,巨大な洞窟の内部に入りました。周囲に敵が潜伏している可能性があります。ご注意ください。,거대한 동굴 안에 들어왔어. 숨어있는 적을 조심해야 해.,已進入巨型洞穴結構，注意暗藏的敵人。,EM_Drone1_Unhappy_01
+CT_C02_SD_Side01_Chat7_002,哇，没想到止风峭壁藏了这么大的洞！,Wow. I didn't expect the Windstill Cliff to have such huge caves.,うわぁ……静寂絶壁の中にこんなにも大きい穴があるなんて……,"와, 윈드스틸 절벽에 이렇게나 큰 동굴이 있을 줄이야!",哇，沒想到止風峭壁藏了這麼大的洞！,CT_C02_SD_Side01_Chat7_002
+CT_C02_SD_Side01_Chat7_003,这里的地形有些反常，似乎不是天然形成的。,This geological structure seems strange. I don't think it's natural.,変ですね……ここの地形、どう見ても自然形成したものではありません。,여기 지형이 조금 이상해요. 자연적으로 형성된 거 같진 않아요.,這裡的地形有些反常，似乎不是天然形成的。,CT_C02_SD_Side01_Chat7_003
+CT_C02_SD_Side01_Chat8_001,前方出现未知文明遗迹。,Remnants of an unknown civilization detected up ahead.,前方に未知の文明遺跡を発見しました。,앞에 미지의 유적이 나타났어.,前方出現未知文明遺跡。,EM_Drone1_Tip_01
+CT_C02_SD_Side01_Chat8_002,去看看。,We'll take a look.,行ってみよう。,가보자.,去看看。,
+CT_C02_SD_Side01_Chat9_001,这些是……有关啾呦呦的图腾？,Are these ... totems about the Juyoyos?,これらは…ジュヨヨのトーテムなのですかね。,이것들은... 쥬요요와 관련된 토템인가요?,這些是……有關啾呦呦的圖騰？,EM_Hero04_Amaze_01
+CT_C02_SD_Side01_Chat9_002,是谁留下了它们？,Who left them here?,一体誰がここに置いたんだろう？,누가 여기에 남겼을까요?,是誰留下了它們？,EM_Hero01_Uncertain_01
+CT_C02_SD_Side01_Chat10_001,洞穴出口就在前面。,The cave exit is up ahead.,洞窟の出口はこの先です。,동굴의 출구가 바로 앞이야.,洞穴出口就在前面。,EM_Drone1_Confirm_01
+CT_C02_SD_Side01_Chat10_002,终于出来了，呼——,We're finally out. Phewie—,ふぅ～、やっと出られたよ。,"드디어 나왔다, 휴─",終於出來了，呼——,EM_Hero01_Happy_03_B
+CT_C02_SD_Side01_Chat11_001,需要碎星触手清理通路。,We need Blasting Tentacles to clear the way.,星砕きの触手の力を借りて、道路の清掃を行う必要があります。,블라스팅 텐타클을 사용해서 통로를 정리해야 해.,需要碎星觸手清理通路。,EM_Drone1_Sad_01
+CT_C02_SD_Side01_Chat11_002,这边这边，在这儿！,Here! HERE! Over here!,こっちこっち、ここだ！,"여기 여기, 여깁니다!",這邊這邊，在這！,EM_Mnpc_Exaggerate_01_b
+DLG_C02_SD_Side01_FirstMeetNPC_001,感谢啾呦呦之王，总算有人来了。,Thank the lord of the Juyoyos. Someone's finally here.,ジュヨヨの王に感謝を……やっと救援が来てくれた。,"감사합니다, 쥬요요 왕이시여. 드디어 누군가가 오셨네요.",感謝啾呦呦之王，總算有人來了。,EM_Mnpc_Welcome_01
+DLG_C02_SD_Side01_FirstMeetNPC_002,你是？,And you are?,お前は？,당신은 누구죠?,你是？,EM_Hero02_Questioning_01_B
+DLG_C02_SD_Side01_FirstMeetNPC_003,在下啾呦呦研究者拉，很高兴在此遇见盗猎者以外的人。,"Ra, a Juyoyo researcher. I'm very pleased to finally meet someone who's not a poacher.",自分はジュヨヨ研究者のラーという者です……こんなところで密猟者以外の人に会えるなんて本当に嬉しい。,저는 쥬요요를 연구하는 학자 라입니다. 여기서 밀렵꾼 말고 다른 분을 만나다니 참으로 반갑습니다.,在下啾呦呦研究者──拉，很高興在此遇見盜獵者以外的人。,EM_Mnpc_Happy_01
+DLG_C02_SD_Side01_FirstMeetNPC_004,这位先生，您知道如何获得感恩蜜晶吗？,"Dear sir, do you know how anyone could get some Grateful Sweet Tears?",ラーさん、恩恵の甘い涙晶について何か知ってる？今それを探しているの。,"저기, 어떻게 하면 그레이프풀 단맛 티어를 얻을 수 있는지 아세요?",這位先生，您知道如何獲得感恩蜜晶嗎？,EM_Hero01_Doubt_01
+DLG_C02_SD_Side01_FirstMeetNPC_005,当然，但现在事态紧急。,"Of course, but we have an emergency right now.",知っていますが……実は、今はそれどころじゃないんです。,"그럼요, 하지만 지금은 위급한 사태라.",當然，但現在事態緊急。,
+DLG_C02_SD_Side01_FirstMeetNPC_006,可恶的盗猎者正在那里对小啾呦呦下手，救救她吧！,There are despicable poachers over there trying to harm the wee little Juyoyo. Please save her!,密猟者達がジュヨヨを狙っているのです……お願いします！どうかジュヨヨを助けてください！,잔인한 밀렵꾼이 저기서 어린 쥬요요를 잡으려고 합니다. 어서 구해주세요!,可惡的盜獵者正在那裡對小啾呦呦下手，救救牠吧！,EM_Mnpc_Grateful_01
+DLG_C02_SD_Side01_FirstMeetNPC_007,修复断桥用的键也掉在了那个洞里，别忘了哦。,The Key for repairing the broken bridge is also in that cave. Don't forget to take it.,壊れた橋を修復するためのキーがあの穴の中に落ちています。,끊어진 다리를 복구할 수 있는 키도 저기 틈으로 떨어졌으니 잊지 마세요.,修復斷橋用的鍵也掉在了那個洞裡，別忘了哦。,
+DLG_C02_SD_Side01_FirstMeetNPC_008,交给我们！,Leave it to us!,任せて！,저희한테 맡겨주세요!,交給我們！,EM_Hero01_Praise_01
+DLG_C02_SD_Side01_MeetNPC_001,我的判断很精准，你们果然是爱护啾呦呦的好市民！,I knew I'm an excellent judge of character. You are indeed good people who love the Juyoyos.,自分の目に狂いはなかったようです……あなた達はやはりジュヨヨを愛する良い人達だったのですね！,제 판단이 정확했습니다. 역시 당신들은 쥬요요를 보호할 줄 아는 좋은 분들이시군요!,我的判斷很精準，你們果然是愛護啾呦呦的好市民！,EM_Mnpc_Smile_01
+DLG_C02_SD_Side01_MeetNPC_002,……,......,……,...,……,EM_Hero02_Awkward_01
+DLG_C02_SD_Side01_MeetNPC_003,他们可不简单，我的祖先曾与他们同食同寝。啾呦呦也曾拥有自己的文明！,They're really awesome. My ancestors lived with them. The Juyoyos even had their own civilization!,彼らは特別な存在なんです……自分の先祖は彼らと同じ屋根の下で暮らしていました。そしてジュヨヨ達にも独自の文明があったのです。,이 친구들은 평범하지 않답니다. 제 선조님들께서는 이들과 같이 생활하셨다고 합니다. 쥬요요들도 자신들만의 문명이 있었습니다.,他們可不簡單，我的祖先曾與牠們同食同寢。啾呦呦也曾擁有自己的文明！,EM_Mnpc_Confirm_01_B
+DLG_C02_SD_Side01_MeetNPC_004,我们的确看到了一些啾呦呦图腾，但要说它们拥有文明，这未免有些大胆。,We did see quite a few Juyoyo totems. But saying they had a civilization seems like a far stretch.,確か……ここに来る途中、ジュヨヨのトーテムを見ました。でも、それだけでジュヨヨ達にも文明があったという結論が出せるのでしょうか？,"저희도 분명히 쥬요요가 새겨진 토템을 보긴 했지만, 그래도 그들의 문명이 있었다고 하기엔 좀 과장된 것 같아요.",我們的確看到了一些啾呦呦圖騰，但要說牠們擁有文明，這未免有些大膽。,EM_Hero04_Questioning_01
+DLG_C02_SD_Side01_MeetNPC_005,我们来说说啾呦呦眼泪。有没有想过，为什么它可以用来占卜？,"Well, let's look into the Juyoyo tears. Ever wondered why it can be used for divination?",一旦、ジュヨヨの涙の話に戻します。あなた達は考えたことがありますか？なぜ、ジュヨヨの涙が占いに効果があるかを。,그럼 쥬요요의 눈물에 대해 말해봅시다. 왜 그 눈물이 점술에 사용될 수 있었는지 생각해 본 적이 있으십니까?,我們來說說啾呦呦眼淚。有沒有想過，為什麼它可以用來占卜？,EM_Mnpc_Proud_01
+DLG_C02_SD_Side01_MeetNPC_006,……,......,……,...,……,
+DLG_C02_SD_Side01_MeetNPC_007,没错，眼泪被投入星河盆，连通过去和未来的长河。,That's right. The tears have been thrown into the galactic basin that connects the rivers of the past and the future.,彼らの涙は星辰盆に投入されると、過去と未来を繋ぐことができるのです。,맞습니다. 눈물을 은하판에 투입하면 과거와 미래를 담은 강이 연결됩니다.,沒錯，眼淚被投入星河盆，連通過去和未來的長河。,
+DLG_C02_SD_Side01_MeetNPC_008,啾呦呦，曾经和我们一样，拥有智慧和情感，啊，多么伟大的物种！,"The Juyoyos were once like us, intelligent and rich in emotions! Ah, a majestic race indeed!",ジュヨヨ達はかつて、我々と同様に、知恵と感情を持っていたのです！ああ、なんと尊き種族だ！,"쥬요요 역시 한때는 저희와 똑같이 생각을 하고 감정이 있었다는 겁니다. 아아, 이 얼마나 위대한 생물입니까!",啾呦呦，曾經和我們一樣，擁有智慧和情感，啊，多麼偉大的物種！,EM_Mnpc_Smile_01_B
+DLG_C02_SD_Side01_MeetNPC_009,所以，你深入巢穴就是为了研究它们？,So you went deep into their nests just to study them?,ラーさんはジュヨヨ達を研究するためだけに、ここまで来たのですか？,그래서 이들을 연구하려고 이렇게 깊숙한 소굴까지 들어온 건가요?,所以，你深入巢穴就是為了研究牠們？,
+DLG_C02_SD_Side01_MeetNPC_010,不仅如此，其实啾呦呦有一个终极秘密。,I'm doing more than that. There's a super secret about the Juyoyos.,もちろんそれだけではありません……実は、ジュヨヨには秘密があるのです。,"그뿐만이 아니라, 쥬요요에게는 사실 한 가지 특별한 비밀이 있습니다.",不僅如此，其實啾呦呦有一個終極秘密。,EM_Mnpc_Welcome_01
+DLG_C02_SD_Side01_MeetNPC_011,……,......,……,...,……,EM_Hero02_Awkward_01_B
+DLG_C02_SD_Side01_MeetNPC_012,哎呀，告诉你们也无妨，毕竟..还要靠各位帮我。,Fine. I'll go ahead and tell you because ... I'll need your help later on.,お教えしても構いませんが、頼み事を聞いていただけませんでしょうか。,"아아, 여러분들에겐 말해도 상관없습니다. 어차피... 여러분들의 도움이 필요합니다.",哎呀，告訴你們也無妨，畢竟……還要靠各位幫我。,
+DLG_C02_SD_Side01_MeetNPC_013,在这个巢穴最深处，被选中的幸运儿就能觐见传说中的“啾呦呦之王”！,Those favored by fortune will see the legendary King of the Juyoyos in the deepest part of this nest!,実は、この洞窟の一番奥深くに、選ばれし者だけが謁見できる伝説の「ジュヨヨの王」がいるのです！,"이 소굴의 제일 깊은 곳에 가면 선택받은 자만이 전설 속의 ""쥬요요 왕""을 뵐 수 있습니다!",在這個巢穴最深處，被選中的幸運兒就能覲見傳說中的「啾呦呦之王」！,EM_Mnpc_Interesting_01
+DLG_C02_SD_Side01_MeetNPC_014,我的研究得出，啾呦呦之王的眼泪或许就是破解啾呦呦文明的关键！,My research has revealed that the tears of the Juyoyo King may be instrumental in deciphering their civilization!,自分の研究では、その王の涙がジュヨヨ文明を解明する手がかりになる可能性があるんです！,제 연구에 의하면 쥬요요 왕의 눈물이 쥬요요의 문명에 대해 알 수 있는 중대한 열쇠일지도 모른다는 겁니다.,我的研究得出，啾呦呦之王的眼淚或許就是破解啾呦呦文明的關鍵！,EM_Mnpc_Proud_01
+DLG_C02_SD_Side01_MeetNPC_015,冷静——,Calm down—,落ち着いてくれ——,침착해─,冷靜——,EM_Hero02_Dislike_01_B
+DLG_C02_SD_Side01_MeetNPC_016,我倒是觉得，值得一试呢。,But I think we should really give it a try.,やってみる価値はありそうだね。,제 생각엔 시도해 볼 만하네요.,我倒是覺得，值得一試呢。,EM_Hero01_Smile_01
+CT_C02_SD_Side01_Chat18_001,就是这群坏家伙欺负小啾啾！,These are the baddies bullying the little Juyoyos!,この悪党達がジュヨヨちゃんをいじめたんだな！,바로 이놈들이 어린 쥬요요를 괴롭혔구나!,就是這群壞傢伙欺負小啾啾！,EM_Hero01_Angry_01
+DLG_C02_SD_Side01_MeetNPC_017,把莱拉键调整成正确的方向再插入控制台就能修复断桥。,"Turn the Laylah-Key to the right direction, then insert it into the control panel to repair the bridge.",ライラキーを正しい方向に保ったまま制御台に挿入すれば、壊れた橋を修復できます。,라일라 키를 알맞게 조절 후 정확하게 조작판에 꽂으면 끊어진 다리를 복구할 수 있습니다.,把萊拉鍵調整成正確的方向再插入控制台就能修復斷橋。,
+DLG_C02_SD_Side01_MeetNPC_018,行动起来！伟大的发现在等待着你们！,Get moving! A legendary discovery lies in wait!,行動あるのみです！偉大なる発見があなた達を待っています！,움직이세요! 위대한 발견이 당신들을 기다리고 있습니다!,行動起來！偉大的發現在等待著你們！,EM_Mnpc_Welcome_01
+DLG_C02_SD_Side01_MeetNPC_019,先用刚才的莱拉键修复断桥吧。,Use the Laylah-Key we acquired to repair this broken bridge.,まずはさっきのライラキーで壊れた橋を修復しましょう。,일단 방금 그 라일라 키를 이용해서 끊어진 다리부터 복구하죠.,先用剛才的萊拉鍵修復斷橋吧。,
+DLG_C02_SD_Side01_MeetNPC_020,咦，已经拿到了？真是周到啊。,Oh. You already got it? How thoughtful of you.,もう手に入れたのですか？流石です！,"어, 이미 가지고 계셨습니까? 준비성이 참 뛰어나십니다.",咦，已經拿到了？真是周到啊。,
+DLG_C02_SD_Side01_RepairBridge_001,行动十分迅速，你们果然是被啾呦呦之王选中的人！,Such rapid progress! You're indeed the ones chosen by the Juyoyo King!,感心しました……やはりあなた達がジュヨヨの王に選ばれた者達だったんですね！,행동이 매우 날렵하십니다. 역시 쥬요요 왕께서 선택하신 분 답습니다!,行動非常迅速，你們果然是被啾呦呦之王選中的人！,
+DLG_C02_SD_Side01_RepairBridge_002,先回贸易地和占卜师汇合吧，他似乎很担心你。,Return to the Trade Zone and meet the diviner. He seems to care about you.,貿易地域に戻って占い師と合流しよう。ラーさんのことをとても心配していたよ。,우선 무역 지역에 돌아가서 점술사부터 만나세요. 그분이 당신을 많이 걱정하고 있어요.,先回貿易地和占卜師會合吧，他似乎很擔心你。,
+DLG_C02_SD_Side01_RepairBridge_003,那啾呦呦之王的眼泪就拜托你们了。,Please don't forget about the tears of the Juyoyo King.,はい。ではジュヨヨの王の涙は託しました！選ばれし者達よ！,"그럼, 쥬요요 왕의 눈물을 부탁드립니다.",那啾呦呦之王的眼淚就拜託你們了。,
+DLG_C02_SD_Side01_RepairBridge_004,对了，这些碎星触手留给你们清路，再会了！,"Before I forget, these Blasting Tentacles will clear the path for you. Farewell!",そうだ！これらの星砕きの触手は皆さんに差し上げます。きっと役に立つと思うので……それじゃあまた！,"맞다, 여기 있는 블라스팅 텐타클은 통로 정리를 위해 남겨놓겠습니다. 기회가 된다면 또 뵙죠!",對了，這些碎星觸手留給你們清路，再會了！,
+CT_C02_SD_Side01_Chat12_001,障碍物清理完毕，注意前方危险。,Obstacles cleared. Pay attention to threats up ahead.,障害物の除去が完了しました。前方の脅威に警戒しつつ進みましょう。,"장애물 청소 완료, 앞쪽을 조심해.",障礙物清理完畢，注意前方危險。,EM_Drone1_Acknowledge_01
+CT_C02_SD_Side01_Chat13_001,这只有犄角的啾呦呦就是他们的王吗？,Is this Juyoyo with antlers their king?,この角が生えたジュヨヨが例の王なのかな？,저기 뿔 있는 쥬요요가 그들의 왕일까요?,這隻有犄角的啾呦呦就是牠們的王嗎？,CT_C02_SD_Side01_Chat13_001
+CT_C02_SD_Side01_Chat13_002,看来我们走的方向没错。,"It seems we have taken the right path, after all.",方向は間違っていないようです。,보아하니 제대로 찾아온 것 같네요.,看來我們走的方向沒錯。,CT_C02_SD_Side01_Chat13_002
+CT_C02_SD_Side01_Chat14_001,看似错综复杂的洞穴，其实有着精巧的设计。,These complex caves are actually quite intricately designed.,一見複雑そうな洞窟ですが、実は巧妙な仕掛けがあるのです。,"복잡하게 보이지만, 이 동굴은 실제로 정교하게 설계되어 있어요.",看似錯綜複雜的洞穴，其實有著精巧的設計。,EM_Hero04_Amaze_01
+CT_C02_SD_Side01_Chat15_001,哇，她们这是要去哪儿。,Whoah. Where are they going?,うわぁ……この子達、どこに向かっているのかな？,"와, 얘들은 어딜 가는 걸까.",哇，牠們這是要去哪裡？,EM_Hero01_Worship_01
+CT_C02_SD_Side01_Chat15_002,风利利会随着风的流动迁徙，真是难得一见的壮观景象。,The Furinrin would migrate with the wind. Such majestic sights are very rare.,幸運ですね。フリリンが風に乗って移動する光景はそうそう見られませんよ。,푸린린이 바람을 따라 이동하는 풍경은 정말 보기 드문 장관이네요.,風利利會隨著風的流動遷徙，真是難得一見的壯觀景象。,EM_Hero04_Smile_01
+CT_C02_SD_Side01_Chat15_003,已记录在日志中。,And recorded in the video log.,記録完了です。,일지에 기록 중.,已記錄在日誌中。,EM_Drone1_Acknowledge_01
+CG_C02_SD_Side01_Chat16_001,！！！！！,!!!!!,！！！！！,!!!!!,！！！！！,
+CG_C02_SD_Side01_Chat16_002,不好，它发飙了，快跑！,Oh dear. It's going berserk! RUN FOR IT!,やべぇ、ブチ切れたぞ！早く逃げろ！,"큰일이야, 폭주한다. 도망가!",不好，牠發飆了，快跑！,
+CG_C02_SD_Side01_Chat16_003,哈哈哈，找到你了！,Hahahah! Found you!,ハッハッハ、やっと見つけた！,"하하하, 찾았다!",哈哈哈，找到你了！,EM_Hero01_Chuckle_01_B
+CG_C02_SD_Side01_Chat16_004,今天运气不错。,We got pretty lucky today.,運がいいみたいだな。,오늘 운이 좋은 걸.,今天運氣不錯。,
+CG_C02_SD_Side01_Chat16_005,他似乎很生气，准备迎敌。,It seems very angry. Prepare for battle.,激怒しているようです……皆さん、気を付けてください。,"화가 많이 난 거 같은데, 준비하세요.",牠似乎很生氣，準備迎敵。,EM_Hero04_Alert_01
+CT_C02_SD_Side01_Chat17_001,等等！他好像在……求饶？,Wait! He's ... begging for mercy?,待って！なんか変だよ……謝っているような？,잠깐만! 얘가... 살려달라고 하는 거 같은데?,等等！牠好像在……求饒？,EM_Hero01_Alert_01_B
+CT_C02_SD_Side01_Chat17_002,如果继续攻击，只能获得苦涩的眼泪吧。,We might only get bitter tears if we keep attacking.,これ以上攻撃を続けても、苦い涙しか流さないでしょう。,계속 공격하면 쓴 눈물만 획득할 거 같아요.,如果繼續攻擊，只能獲得苦澀的眼淚吧。,
+CT_C02_SD_Side01_Chat17_003,停下试试。,Perhaps we can stop?,一旦止めよう。,일단 공격을 멈춰보죠.,停下試試。,EM_Hero01_Confirm_01
+CT_C02_SD_Side01_Chat19_001,起飞！,Let's fly!,飛ぶよーっ！,신난다!,起飛！,EM_Hero01_Laugh_01
+DLG_C02_SD_Side01_SDKing_001,这些文字带着时光的厚重。,These words bear the weight of the ages.,ここの文字からは、時間の重みが感じられます。,이 문자들은 시간의 무게를 같이 지니고 있네요.,這些文字帶著時光的厚重。,EM_Hero04_Questioning_01_B
+DLG_C02_SD_Side01_SDKing_002,已自动转译。,Auto-translation complete.,自動翻訳が完了しました。,자동 번역 완료.,已自動轉譯。,EM_Drone1_Detect_01
+DLG_C02_SD_Side01_SDKing_003,“吾之挚友，红土领主，冠棘之王布雷啾恩的居所。”,"""The abode of my dear friend Brayjon, Lord of the Red Earth and Prince of the Thorned Crown.""",「我が親友、紅土の支配者、ブレージョンの住処」,"""나의 오랜 벗이자, 붉은 땅의 영주, 가시의 왕 브레이존의 거처""",「吾之摯友，紅土領主，冠棘之王布雷啾恩的居所。」,
+DLG_C02_SD_Side01_SDKing_004,布雷啾恩，就是他的名字吗？,Brayjon? Is that his name?,ブレージョンは彼の名前なのかな？,브레이존은 그의 이름인가?,布雷啾恩，就是牠的名字嗎？,EM_Hero01_Questioning_01
+DLG_C02_SD_Side01_SDKing_005,这块石碑的作者和那些雕塑很可能是同一批人。,The same people must have made this Stela and all those other statues.,この石碑とあそこにある彫像は同じ人物の手によって作られた可能性が高いですね。,여기 스텔라에 글을 새긴 사람과 조각들을 만든 사람이 같은 세대의 인물일 수도 있겠네요.,這塊石碑的作者和那些雕塑很可能是同一批人。,
+DLG_C02_SD_Side01_SDKing_006,看来拉的祖先的确和啾呦呦生活在一起。,It seems Ra's ancestors actually did live together with the Juyoyos.,ラーさんのご先祖は確かにジュヨヨ達と一緒に暮らしていたみたいだね。,보니까 라 씨의 선조들은 확실히 쥬요요와 함께 살았던 것 같아요.,看來拉的祖先的確和啾呦呦生活在一起。,EM_Hero01_Surprise_01
+DLG_C02_SD_Side01_SDKing_007,去占卜师那里揭开最后的讯息吧。,Let's visit the diviner to reveal the final message.,占い師のところに行き最後のメッセージを解き明かしましょう。,점술사를 찾아가 마지막 메시지를 확인해 보죠.,去占卜師那裡揭開最後的訊息吧。,EM_Hero04_Confirm_01
+CT_C02_SD_Side01_Chat20_001,啾呦呦？谁雕了这些东西……,Juyoyo? Who made all these statues...?,ジュヨヨ？一体誰がこんなものを……,쥬요요? 이런 것들을 누가 조각했을까요...,啾呦呦？誰雕了這些東西……,CT_C02_SD_Side01_Chat20_001
+CT_C02_SD_Side01_Chat20_002,一定是神秘的外星来客！,Must be some mysterious visitors from outer space!,きっと謎の宇宙人だよ！,분명히 신비로운 외계 행성에서 온 손님일 거야!,一定是神秘的外星來客！,CT_C02_SD_Side01_Chat20_002
+DLG_C02_SD_Side01_Priest01_001,怎么样，找到啾呦呦之王了吗？,How was it? Did you find the Juyoyo King?,どうでした？ジュヨヨの王は見つかりましたか？,어떻게 됐습니까? 쥬요요 왕을 찾았습니까?,怎麼樣，找到啾呦呦之王了嗎？,EM_Mnpc_Welcome_01
+DLG_C02_SD_Side01_Priest01_002,任务完美完成。,The mission has been accomplished.,任務を完了してきました。,성공적으로 임무를 완료했어.,任務完美完成。,EM_Drone1_Acknowledge_01_B
+DLG_C02_SD_Side01_Priest01_003,说得好像你也战斗了一样。,Said by someone who hardly took part in the battle.,まるで自分も戦ったみたいだな。,마치 너도 같이 싸운 것처럼 얘기하네.,說得好像你也戰鬥了一樣。,EM_Hero02_Mock_01_B
+DLG_C02_SD_Side01_Priest01_004,泪滴入盆，因果就绪，未来若揭。,Place the tears in the basin. The threads of fate are ready to reveal the future.,涙の雫が盆に落ち、定まりし因果のもとに、未来は明かされる。,눈물이 판에 원인과 결과를 이어 미래를 나타내리.,淚滴入盆，因果就緒，未來若揭。,
+DLG_C02_SD_Side01_Priest01_005,终于到这一刻了。,We've finally arrived at this very moment.,ようやくこの時が来たね。,드디어 기다렸던 시간이야.,終於到這一刻了。,EM_Hero01_Confirm_01_B
+DLG_C02_SD_Side01_Tale01_001,昼与夜中诞生的奇迹，生命轮回尽头的旖旎。,Day and night gave birth to a miracle. Eddies churn at the end of life's cycle.,昼と夜の中に生まれし奇跡……生命の輪廻の果てにある風雅。,"낮과 밤 사이에서 탄생한 기적, 윤회의 끝은 온화하고 아름다워.",晝與夜中誕生的奇蹟，生命輪迴盡頭的旖旎。,
+DLG_C02_SD_Side01_Tale01_002,未尝悔恨，未忘誓约。,Never tasted regret nor hate. Never forgot a vow that has been made.,後悔を知らず、誓約を忘れず。,"후회하지 않으리, 약속을 잊지 않으리.",未嘗悔恨，未忘誓約。,
+DLG_C02_SD_Side01_Tale01_003,与我并肩的你，在见证我的结局后，还是否会选择这条道路？,"Loyal travel companion and my dearest friend, will you choose this path despite witnessing my end?",私の結末を見届けた後でも、共にまた同じ道を選ぶだろうか？,나와 함께 나의 마지막을 지켜본 당신은 그래도 이 길을 택할 것인가?,與我並肩的你，在見證我的結局後，還是否會選擇這條道路？,
+DLG_C02_SD_Side01_Tale02_001,站在时间的起点与终点，目送故事的诞生与湮灭。,Stand upon the origin of time and its conclusion. Look upon the birth of this saga and its destruction.,時間の起点と終点に立ち、物語の始まりと終わりを見届ける。,시간의 시작과 끝에 서서 이야기의 탄생과 소멸을 지켜보리라.,站在時間的起點與終點，目送故事的誕生與湮滅。,
+DLG_C02_SD_Side01_Tale02_002,我将守候各位乘客，直至最后一刻。,"I wait for all passengers, till the very last moments of fate.",……では、お客様。いってらっしゃいませ……,마지막 순간까지 승객들의 여정을 지키리.,我將守候各位乘客，直至最後一刻。,
+DLG_C02_SD_Side01_Tale03_001,从亘古中走来的精灵，在平凡中落幕的乐章。,A fairy from the most ancient of days. Music that ends in the most mundane of ways.,古より来たりし精霊、平凡の中で終わりを迎える楽章。,"고대부터 걸어온 정령, 평범함 속에 악장의 막을 내리노라.",從亙古中走來的精靈，在平凡中落幕的樂章。,
+DLG_C02_SD_Side01_Tale03_002,它赋予你智慧的果实、感受的能力。,"It shall grant you the fruit of wisdom, the power of sensation.",それは知恵の実、感じる能力を与え,그대에게 지혜의 열매와 만물의 촉감을 부여하리.,它賦予你智慧的果實、感受的能力。,
+DLG_C02_SD_Side01_Tale03_003,它剥夺你思考的权利、悲喜的情绪。,"It shall deprive you the right to think, your every emotion.",思考の権利と悲喜の感情を奪い去った。,그대에게서 생각의 자유와 희비의 감정을 억압하리.,它剝奪你思考的權利、悲喜的情緒。,
+DLG_C02_SD_Side01_Tale03_004,瀚瀚沙海，终将掩埋，文明幽幽星火。,Vast oceans of sand shall bury the feeble embers of civilization.,果て無き砂の海はやがて、文明の微かな輝きを喰らい尽くすだろう。,광활한 모래 바다에 끝내 잠겨지고 문명의 불씨는 점점 사라지리.,瀚瀚沙海，終將掩埋，文明幽幽星火。,
+DLG_C02_SD_Side01_Tale03_005,莹莹泪滴，终会流尽，生命点点欢愉。,The well of tears will eventually dry with every joy and satisfaction.,一滴一滴の涙の雫はやがて枯れ尽き、生命の喜びだけが残される。,반짝이는 눈물방울이 모두 흘러내리면 삶의 기쁨도 사라지노라.,瑩瑩淚滴，終會流盡，生命點點歡愉。,
+DLG_C02_SD_Side01_Choice_001,聆听风信的残信,Listen to Hyacinth's echo,ヒヤシンスの残滓を聞く,히아신스의 편지 듣기,聆聽風信的殘信,
+DLG_C02_SD_Side01_Choice_002,聆听站长的残信,Listen to the Station Master's echo,駅長の残滓を聞く,역장의 편지 듣기,聆聽站長的殘信,
+DLG_C02_SD_Side01_Choice_003,聆听布雷啾恩的残信,Listen to Brayjon's echo,ブレージョンの残滓を聞く,브레이존의 편지 듣기,聆聽布雷啾恩的殘信,
+DLG_C02_SD_Side01_Finish_001,想不到啾呦呦之声竟然如此悲恸，明明有着这么可爱的外表。,I didn't expect the Juyoyos' songs to be so sad. They look so cute.,あんなに可愛い外見からは想像出来ないほどの悲しい声。,쥬요요가 이렇게 귀엽게 생겼는데 울음소리가 이 정도로 슬플 줄은 상상도 못 했어.,想不到啾呦呦之聲竟然如此悲慟，明明有著這麼可愛的外表。,EM_Hero01_Regret_01_B
+DLG_C02_SD_Side01_Finish_002,（呜咽）,(Sobs),（しくしく）,(오열),（嗚咽）,EM_Mnpc_Sad_01
+DLG_C02_SD_Side01_Finish_003,真是可悲的生命。,Sad little critters.,哀れな命だ。,정말로 가여운 생명이야.,真是可悲的生命。,EM_Hero02_Regret_01_B
+DLG_C02_SD_Side01_Finish_004,众生无异，殊途同归。,All life must meet a similar end.,十方衆生皆同じく、異なる道を歩むもやがては同じ場所に辿り着く。,"모든 만물은 평등하며, 각자의 길이 다를지라도 결국 그 끝은 모두 같으리라.",眾生無異，殊途同歸。,
+DLG_C02_SD_Side01_Finish_005,我们启程吧，谢谢你的箴言。,Let us be off. Thank you for your wisdom.,…ありがとう。私達も行こう。,이제 출발하죠. 좋은 말씀 감사합니다.,我們啟程吧，謝謝你的箴言。,EM_Hero01_Confirm_01_B

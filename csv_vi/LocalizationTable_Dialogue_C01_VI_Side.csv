@@ -1,0 +1,135 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+DLG_C01_VI_Side01_GirlStart_001,你不见了……,Em biến mất rồi...,どこに行っちゃったの……,어디 갔지...,你不見了……,EM_Gnpc_Sad_01_B
+DLG_C01_VI_Side01_GirlStart_002,是谁走丢了? 姐姐可以帮你找回来哦。,Ai bị lạc thế? Chị có thể giúp em tìm về nhé.,誰か探してるの？お姉ちゃんも一緒に探してあげる！,뭘 잃어버렸어? 언니가 찾아줄게.,是誰走丟了？姐姐可以幫你找回來哦。,EM_Hero01_Questioning_01_B
+DLG_C01_VI_Side01_GirlStart_003,妹妹，不要我了。,Em gái không thèm chơi với em nữa rồi.,妹が……あたしのこと嫌いになっちゃったのかな……,여동생이 날 버렸어요.,妹妹，不要我了。,EM_Gnpc_Regret_01
+DLG_C01_VI_Side01_GirlStart_004,最后一次见到是在哪里？,Lần cuối em thấy em gái ở đâu?,最後にどこで会ったか覚えているか？,마지막으로 만난 장소가 어디야?,最後一次見到是在哪裡？,
+DLG_C01_VI_Side01_GirlStart_005,小河边……,Bên bờ suối...,小川の方……,냇가에서...,小河邊……,
+DLG_C01_VI_Side01_GirlStart_006,你在这边等一下，我们马上回来！,"Em đứng đây đợi chút nhé, tụi chị về ngay!",小川の方ね！探してくるから、ここで待っててね！,여기서 잠시만 기다려. 금방 돌아올게!,你在這邊等一下，我們馬上回來！,EM_Hero01_Confirm_01
+DLG_C01_VI_Side01_GirlStart_007,好了，这下要当保姆了。,"Được rồi, giờ lại thành bảo mẫu nữa.",今度は子どもの世話か……,"좋네, 이젠 하다 하다 애까지 돌봐주네.",好了，這下要當保姆了。,EM_Hero02_Awkward_01
+CT_C01_VI_Side01_Search_001,沿着河道搜索效率更高。,Tìm dọc theo con suối sẽ hiệu quả hơn.,小川に沿って探した方が効率がいいですよ。,냇물을 따라 수색하면 더 효율적으로 찾을 수 있어.,沿著河道搜索效率更高。,EM_Drone1_Confirm_01
+CT_C01_VI_Side01_Search_002,没在这里，去下游看看吧。,"Không có ở đây, xuống hạ lưu xem thử đi.",ここにはいないみたい。もう少し先を探してみよう。,"여긴 없어, 아래쪽으로 내려가 보자.",沒在這裡，去下游看看吧。,
+DLG_C01_VI_Side01_NPCTalk_001,请问您在河边见过一个小女孩吗？,Xin hỏi cô có thấy một bé gái nào bên bờ suối không ạ?,あの、すみません。川の近くで女の子を見かけませんでしたか？,혹시 냇가에서 어린 소녀를 본 적이 있으신가요?,請問您在河邊見過一個小女孩嗎？,EM_Hero01_Hello_01_B
+DLG_C01_VI_Side01_NPCTalk_002,女孩？没有……倒是有个奇怪的玩意。,Bé gái à? Không thấy... nhưng tôi có thấy một món đồ kỳ lạ.,女の子？　見ていないが。近くで妙なものなら見つけたよ。,소녀요? 못 봤어요... 다른 이상한 건 봤어요.,女孩？沒有……倒是有個奇怪的玩意。,EM_Fnpc3_Confused_01_b
+DLG_C01_VI_Side01_NPCTalk_003,是食物？还是工具？从来没见过……,Là đồ ăn hay dụng cụ nhỉ? Chưa thấy bao giờ...,食べ物…いや、何かの道具？　見たことのないもので……,음식인가? 아니면 공구인가? 처음 보는 물건이라서...,是食物？還是工具？從來沒見過……,
+DLG_C01_VI_Side01_NPCTalk_004,就在那儿，你们看。,"Ở ngay đằng kia, hai cô xem kìa.",すぐそこにあるから探してみるといい。,저쪽에 있어요. 가보세요.,就在那，你們看。,EM_Fnpc3_Brag_01
+CT_C01_VI_Side01_FindDoll_001,这是……她的妹妹？,Đây là... em gái của con bé à?,これが…あの子の妹なのか？,이게... 그녀의 여동생일까?,這是……她的妹妹？,EM_Hero02_Doubt_01_B
+CT_C01_VI_Side01_FindDoll_002,回去问问吧，附近好像没有别的东西了。,"Quay về hỏi thử đi, quanh đây hình như chẳng còn gì khác đâu.",他に手がかりもないし、戻って聞いてみよう。,돌아가서 물어보자. 근처에는 다른 건 더 없는 거 같아.,回去問問吧，附近好像沒有別的東西了。,
+DLG_C01_VI_Side01_GirlGiveDoll_001,回来了？,Mấy chị về rồi à?,見つかったの？,찾았어요?,回來了？,EM_Gnpc_Confused_01_B
+DLG_C01_VI_Side01_GirlGiveDoll_002,不是她。,Không phải em ấy.,この子じゃない。,그녀가 아니에요.,不是她。,
+DLG_C01_VI_Side01_GirlGiveDoll_003,是你吗？……不是？是！,Có phải em không?... Không phải? Đúng rồi!,あなた？　…そうなの？　そう…じゃない！,너야? ... 아닌데? 맞아!,是你嗎？……不是？是！,EM_Gnpc_Worry_01
+DLG_C01_VI_Side01_GirlGiveDoll_004,不对，还是不对。,"Không đúng, vẫn không đúng.",そうじゃない…やっぱり違う！,"아니야, 아니라고.",不對，還是不對。,EM_Gnpc_Angry_01
+DLG_C01_VI_Side01_GirlGiveDoll_005,弄错了？,Tìm nhầm rồi à?,違うのか？,잘못 찾았나?,弄錯了？,EM_Hero02_Questioning_01
+DLG_C01_VI_Side01_GirlGiveDoll_006,你还是不愿意见我！,Em vẫn không chịu gặp chị!,やっぱりあたしに会いたくないんだ！,넌 날 보고 싶지 않은 거지!,妳還是不願意見我！,EM_Gnpc_Angry_01_B
+DLG_C01_VI_Side01_GirlGiveDoll_007,……,......,……,...,……,EM_Hero02_Awkward_01
+DLG_C01_VI_Side01_GirlGiveDoll_008,别急，慢慢说吧。,"Đừng vội, từ từ kể chị nghe nào.",落ち着いて、ゆっくりお話できる？,"흥분하지 말고, 천천히 말해봐.",別急，慢慢說吧。,
+DLG_C01_VI_Side01_GirlGiveDoll_009,我们，在后山遇到怪物。好害怕……跑啊跑，一直逃跑。,"Bọn em gặp quái vật ở núi sau. Sợ lắm... cứ chạy mãi, chạy mãi không ngừng.",裏山で怪物に襲われて……すごく怖くて……それで、一生懸命逃げたの。,우리는 뒷산에서 몬스터를 만났어요. 너무 무서워서... 달렸어요. 계속 도망갔어요.,我們，在後山遇到怪物。好害怕……跑啊跑，一直逃跑。,
+DLG_C01_VI_Side01_GirlGiveDoll_010,后来啊……你就不见了。,Rồi sau đó... em biến mất tiêu luôn.,そしたら……いつの間にかいなくなっちゃって。,그리고... 네가 없어졌어.,後來啊……你就不見了。,EM_Gnpc_Sigh_01
+DLG_C01_VI_Side01_GirlGiveDoll_011,什么……？,Gì cơ...?,……つまり？,뭐라고?,什麼……？,EM_Hero02_Uncertain_01
+DLG_C01_VI_Side01_GirlGiveDoll_012,原来是这样，妹妹肯定被怪物叼走了。我们快去后山调查一下！,"Ra là thế, chắc em gái bị quái vật tha đi rồi. Mau lên núi sau điều tra thôi!",そういうことね！　この子の妹は怪物に襲われたのかもしれない。雁、裏山に行くよ！,"그랬구나, 분명 여동생이 몬스터한테 잡혀 간 거야. 어서 뒷산을 조사해 보자.",原來是這樣，妹妹肯定被怪物叼走了。我們快去後山調查一下！,EM_Hero01_Realize_01
+DLG_C01_VI_Side01_GirlGiveDoll_013,将“妹妹”交给女孩,"Trao ""em gái"" cho cô bé",「妹」を女の子に渡す,"소녀에게 ""여동생""을 건네주기",將「妹妹」交給女孩,
+DLG_C01_VI_Side01_GirlGiveDoll_014,原来是这样！雁，你还记得后山的库奇吗？,"Ra là vậy! Yan, cậu còn nhớ con Koúke ở núi sau không?",そういうことね！　雁、裏山のクキのこと覚えてる？,"그랬던 거구나! 옌, 전에 뒷산에 있던 쿠키 기억해?",原來是這樣！雁，你還記得後山的庫奇嗎？,EM_Hero01_Realize_01
+DLG_C01_VI_Side01_GirlGiveDoll_015,它掉落的机械核心，看上去和这个娃娃一样都是地球的东西呢。,"Lõi cơ khí nó làm rơi trông giống hệt con búp bê này, đều là đồ từ Trái Đất đấy.",クキが落とした機械コアは、このぬいぐるみと同じで地球の物みたいだね。,"걔가 떨어뜨린 메카트로닉 코어 말이야, 이 인형이랑 같은 지구의 물건처럼 보여.",它掉落的機械核心，看上去和這個娃娃一樣都是地球的東西呢。,
+DLG_C01_VI_Side01_GirlGiveDoll_016,将机械核心交给女孩,Trao Lõi Cơ Khí cho cô bé,機械コアを女の子に渡す,소녀에게 메카트로닉 코어를 건네주기,將機械核心交給女孩,
+CT_C01_VI_Side01_GoValley_001,说真的，这些都是她编出来的吧。,"Nói thật nhé, mấy chuyện này chắc con bé tự bịa ra thôi.",全部、この子の作り話ということか……,솔직히 말하면 이거 전부 꾸며낸 얘기 같은데.,說真的，這些都是她編出來的吧。,EM_Hero02_Mock_01_B
+CT_C01_VI_Side01_GoValley_002,雁，这样无端的揣测是不礼貌的。,"Yan, suy đoán vô căn cứ như thế là rất bất lịch sự đấy.",雁、証拠もないのに他人を疑うのは失礼ですよ。,"옌, 그런 말도 안 되는 추측은 예의가 아니야.",雁，這樣無端的揣測是不禮貌的。,EM_Drone1_Unhappy_01
+CT_C01_VI_Side01_GoValley_003,无论真假，都不能让后山的怪物继续游荡。,"Dù thật hay giả, cũng không thể để quái vật lảng vảng ở núi sau được.",たとえ嘘だとしても、このまま裏山の怪物を放っておくわけにはいかないよ。,"그 말이 사실이든 아니든, 뒷산에 있는 몬스터를 그냥 내버려 둘 수만은 없어.",無論真假，都不能讓後山的怪物繼續遊蕩。,
+BK_C01_VI_Side01_SeeMonster_001,果然有怪物，是库奇！,"Quả nhiên có quái vật, là Koúke!",怪物って、クキのことだったんだ！,역시 몬스터이었어. 쿠키다!,果然有怪物，是庫奇！,EM_Hero01_Surprise_02
+BK_C01_VI_Side01_SeeMonster_002,合体了？……真恶心。,Hợp thể rồi à?... Nhìn gớm thật.,合体？　……気味が悪い。,합체한다고?... 징그러워.,合體了？……真噁心。,EM_Hero02_Dislike_01
+BK_C01_VI_Side01_SeeMonster_003,这让我想起了电子娱乐中的一种经典怪物。,Làm tôi nhớ đến một con quái kinh điển trong trò chơi điện tử.,電子ゲームの中でよく出てくる怪物を思いだしますね。,마치 오락 게임에서 자주 보던 일반 몬스터이 떠오르네.,這讓我想起了電子娛樂中的一種經典怪物。,EM_Drone1_Surprise_01
+CT_C01_VI_Side01_GetCore_001,这是什么？,Cái gì đây?,これは一体？,이건 뭐지?,這是什麼？,EM_Hero02_Doubt_01
+CT_C01_VI_Side01_GetCore_002,电子陪伴型玩偶的机核，十几年前流行的款式。,"Lõi cơ khí của búp bê bầu bạn điện tử, mẫu thịnh hành hơn chục năm trước.",十数年前に流行ったコンパニオンロボットのようですね。,로봇 인형의 메카트로닉 코어야. 십여 년 전에 유행했던 디자인이네.,電子陪伴型玩偶的機核，十幾年前流行的款式。,EM_Drone1_Confirm_01
+CT_C01_VI_Side01_GetCore_003,地球的东西？有意思。,Đồ từ Trái Đất à? Thú vị đấy.,地球のものか？面白い。,지구의 물건이라고? 재밌네.,地球的東西？有意思。,EM_Hero02_Interesting_01_B
+DLG_C01_VI_Side01_GirlEnd_001,你们来啦。,Mấy chị tới rồi.,おかえり。,돌아왔네요.,你們來啦。,EM_Gnpc_Happy_01
+DLG_C01_VI_Side01_GirlEnd_002,滴——滴滴——,Bíp—bíp bíp—,ザ……ザァ……,디... 디디...,滴——滴滴——,
+DLG_C01_VI_Side01_GirlEnd_003,你终于肯见我啦！,Cuối cùng em cũng chịu gặp chị rồi!,やっと会えたね！,드디어 날 보러 왔어!,妳終於肯見我啦！,EM_Gnpc_Suprise_01
+DLG_C01_VI_Side01_GirlEnd_004,姐姐，你是个胆小鬼。,"Chị ơi, chị đúng là đồ nhát gan.",もう！お姉ちゃんの臆病者！,언니는 겁쟁이야.,姐姐，你是個膽小鬼。,
+DLG_C01_VI_Side01_GirlEnd_005,对不起，我不会再丢下妹妹……真的对不起……,"Chị xin lỗi, chị sẽ không bỏ rơi em gái nữa đâu... thật sự xin lỗi...",ごめんね。もうずっと手を離さないからね……本当にごめんね……,"미안해, 다시는 떠나지 않을게... 정말 미안해...",對不起，我不會再丟下妹妹……真的對不起……,EM_Gnpc_Worry_01_B
+DLG_C01_VI_Side01_GirlEnd_006,……,......,……,...,……,EM_Hero02_Awkward_01_B
+DLG_C01_VI_Side01_GirlEnd_007,姐姐，我们要永远在一起哦。,"Chị ơi, tụi mình phải ở bên nhau mãi mãi nhé.",ずっと一緒だよ。お姉ちゃん。,"언니, 우리 영원히 함께 하자.",姐姐，我們要永遠在一起哦。,
+DLG_C01_VI_Side01_GirlEnd_008,嗯呐！,Ừm!,うん！,응!,嗯呐！,EM_Gnpc_Confirm_01
+DLG_C01_VI_Side01_GirlEnd_009,呀，我们也会一直在一起吗？,"Này, tụi mình cũng sẽ ở bên nhau mãi mãi chứ?",私達もずっと一緒にいられるかな？,"저기, 우리도 계속 같이 있을 수 있을까?",呀，我們也會一直在一起嗎？,EM_Hero01_Happy_01
+DLG_C01_VI_Side01_GirlEnd_010,请注意，我是太空探索辅助仪，不是陪伴型玩偶……,"Xin lưu ý, tôi là thiết bị hỗ trợ thám hiểm không gian, không phải búp bê bầu bạn...",先に言っておきますが、私は宇宙探索補助機で、コンパニオンロボットではありませんよ。,주의해 주시죠. 저는 우주 탐색 보조기지 로봇 인형이 아니에요.,請注意，我是太空探索輔助儀，不是陪伴型玩偶……,EM_Drone1_Unhappy_01_B
+DLG_C01_VI_Side02_Start_001,去研究所找零²，我什么也不知道。,"Qua Viện Nghiên Cứu mà tìm ZERO², tôi chẳng biết gì hết.",用があるなら0²さんに聞いてください。僕は何も知りません。,연구소에 가셔서 레이² 님을 찾으세요. 전 아무것도 모릅니다.,去研究所找零²，我什麼也不知道。,EM_Mnpc_Sad_01
+DLG_C01_VI_Side02_Start_002,又是你们？说了别来找我……,Lại là hai cô à? Đã bảo đừng tìm tôi rồi mà...,またキミ達ですか？僕は何も知らないって言ったはずです……,또 당신들인가요? 말했다시피 절 찾지 말라고요.,又是你們？說了別來找我……,EM_Mnpc_Worry_01
+DLG_C01_VI_Side02_Start_003,我们已经见过零²小姐啦。,Chúng tôi đã gặp cô ZERO² rồi.,0²さんに会ってきたよ。,저희는 이미 레이² 씨를 만났는데요.,我們已經見過零²小姐啦。,EM_Hero01_Praise_01
+DLG_C01_VI_Side02_Start_004,啊？她怎么说？等等……你们没告诉她见过我吧。,Hả? Cô ấy nói gì? Khoan đã... hai cô không kể với cô ấy là đã gặp tôi đấy chứ?,え？彼女は何か言ってましたか？それより……僕に会ったことは彼女に話していませんよね？,에? 그분이 뭐라고 하시던가요? 잠깐만요... 설마 저를 만났다고 하시진 않으셨겠죠?,啊？她怎麼說？等等……你們沒告訴她見過我吧。,
+DLG_C01_VI_Side02_Start_005,守口如瓶。,Kín như bưng.,何も言っていない。,아무 말도 안 했어요.,守口如瓶。,EM_Hero02_Confirm_01
+DLG_C01_VI_Side02_Start_006,我们正要帮零²小姐解决研究所的麻烦，也许你的事情也能一并解决。,"Chúng tôi sắp giúp cô ZERO² xử lý rắc rối ở Viện Nghiên Cứu, biết đâu tiện thể giải quyết luôn việc của anh.",これから0²さんに頼まれたことをしに行くところなの。あなたも困っていることがあれば一緒に解決してあげられるかもしれない。,"저희는 지금 레이² 씨가 연구소 쪽의 문제를 해결해달라고 하셔서 가는 길인데, 어쩌면 당신 문제도 같이 해결이 가능할지도 모르겠네요.",我們正要幫零²小姐解決研究所的麻煩，也許你的事情也能一併解決。,
+DLG_C01_VI_Side02_Start_007,她这么相信你们？嗯……好吧。,Cô ấy tin tưởng hai cô đến vậy sao? Ừm... được rồi.,キミ達、そんなに信頼されているのか？……うん、そういうことなら。,그분이 그렇게까지 당신들을 신뢰하는 겁니까? 음... 좋습니다.,她這麼相信你們？嗯……好吧。,EM_Mnpc_Suprise_01
+DLG_C01_VI_Side02_Start_008,零²一直警告我们，满汐奇点现在极度危险。,ZERO² cứ cảnh báo Kỳ Điểm Mãn Tịch giờ cực kỳ nguy hiểm.,0²さんには何度も言われました……今の満汐特異点はすごく危険だと。,레이² 님은 저희들에게 계속 풀타이드 싱귤래리티는 위험하다고 경고하셨습니다.,零²一直警告我們，滿汐奇點現在極度危險。,
+DLG_C01_VI_Side02_Start_009,但那些研究资料……我们那么多天没合眼……,Nhưng đống tài liệu nghiên cứu đó... chúng tôi đã thức trắng bao nhiêu ngày trời...,しかし……あれ程苦労して作り上げた研究資料のことを考えると、悔しくて……,하지만 그 연구 자료들은... 저희가 며칠 동안 밤낮없이 연구하던...,但那些研究資料……我們那麼多天沒闔眼……,EM_Mnpc_Sigh_01_B
+DLG_C01_VI_Side02_Start_010,你想去实验室旧址，把资料带出来？,Anh muốn vào phòng thí nghiệm cũ lấy tài liệu ra?,研究所にある研究資料を取り戻したいということか？,당신은 예전 실험실에서 연구하던 자료를 가져오고 싶은 건가요?,你想去實驗室舊址，把資料帶出來？,
+DLG_C01_VI_Side02_Start_011,正是！啊，嘘……别让零²听到了。,"Chính xác! Á, suỵt... đừng để ZERO² nghe thấy.",はい！あぁ、ちがっ……！　しーっ、0²さんに聞かれないように。,"맞습니다! 아, 쉿... 레이² 님한테는 비밀입니다.",正是！啊，噓……別讓零²聽到了。,EM_Mnpc_Please_01_B
+DLG_C01_VI_Side02_Start_012,哈！满汐奇点也是我们要去的地方，交给我们吧！,"Hả! Kỳ Điểm Mãn Tịch cũng là nơi chúng tôi định tới, cứ giao cho tụi tôi!",任せてよ！私たちもこれから満汐特異点に行くところだから。,하! 저희도 풀타이드 싱귤래리티로 가려던 참이에요. 맡겨주세요.,哈！滿汐奇點也是我們要去的地方，交給我們吧！,EM_Hero01_Confirm_01
+DLG_C01_VI_Side02_Start_013,啊，真的可以吗？既然零²也信任你们……那么，拜托了！,"Ôi, thật sao? Đã đến mức ZERO² cũng tin tưởng hai cô thì... làm phiền hai cô vậy!",本当にいいのですか？0²さんもキミ達を信頼していることですし……どうかお願いします！,"아, 정말 괜찮으십니까? 레이² 님이 신뢰하는 분들이라면... 그럼 부탁 좀 드리겠습니다.",啊，真的可以嗎？既然零²也信任你們……那麼，拜託了！,EM_Mnpc_Grateful_01
+DLG_C01_VI_Side02_Start_014,资料共有五份，请务必都带出来。,"Tài liệu có tất cả năm bộ, xin nhớ mang đủ về giúp tôi.",資料は全部で5つあります。全ての資料の回収をお願いします。,자료는 전부 5부입니다. 꼭 전부 찾아주시길 바랍니다.,資料共有五份，請務必都帶出來。,EM_Mnpc_Grateful_01_B
+CT_C01_VI_Side02_LabEnter_001,那位研究员想要的资料，应该就在附近了。,Tài liệu mà nghiên cứu viên kia cần chắc ở quanh đây thôi.,あの研究員さんの資料、この近くにあるはずだよ。,그 연구원분이 필요하다던 자료 말이야. 이 근처에 있는 거 같아.,那位研究員想要的資料，應該就在附近了。,
+CT_C01_VI_Side02_LabEnter_002,侦测到若干坐标箱。,Phát hiện nhiều Hộp Tọa Độ.,オプスキューラをいくつか感知しました。,여러 개의 옵스큐라를 발견했습니다.,偵測到若干座標箱。,EM_Drone1_Confirm_01
+CT_C01_VI_Side02_LabEnter_003,已将研究资料存入日志，还剩四份。,"Đã lưu dữ liệu nghiên cứu vào nhật ký, còn bốn bộ nữa.",研究資料を日誌に記録しました。残りはあと4つです。,연구 자료를 일지에 저장하였습니다. 남은 자료 4부.,已將研究資料存入日誌，還剩四份。,
+CT_C01_VI_Side02_LabBrokenBox_001,他说资料共有五份，现在却多了一个损坏的坐标箱……,"Anh ta chỉ nói có năm bộ tài liệu, sao giờ lại dư ra một chiếc Hộp Tọa Độ hỏng thế này...?",資料は全部で5つあると言っていたが、この壊れたオプスキューラはどうする？,"자료는 전부 5부라고 했는데, 고장 난 옵스큐라까지...",他說資料共有五份，現在卻多了一個損壞的座標箱……,EM_Hero02_Doubt_01_B
+CT_C01_VI_Side02_LabBrokenBox_002,回去问问那位研究员吧。,Quay về hỏi nghiên cứu viên kia xem sao.,戻って研究員さんに聞いてみよう。,돌아가서 연구원분한테 물어보자.,回去問問那位研究員吧。,
+CT_C01_VI_Side02_LabBrokenBox_003,也许是哪位偷偷藏起来的！,Biết đâu có ai đó lén giấu ở đây!,誰かがこっそり隠したものかもしれないし。,혹시 누군가 몰래 숨겨놓았을 수도 있어!,也許是哪位偷偷藏起來的！,EM_Hero01_Smile_01
+CT_C01_VI_Side02_LabBrokenBox_004,等等，我侦测到还有一个坐标箱。,"Khoan đã, tôi phát hiện vẫn còn một Hộp Tọa Độ nữa.",お待ちを！もう1つのオプスキューラの存在を感知しました。,"잠깐만, 여기 옵스큐라가 1개 더 있어.",等等，我偵測到還有一個座標箱。,EM_Drone1_Questioning_01
+DLG_C01_VI_Side02_End_001,怎么样朋友们？找齐了吗？,Sao rồi hai người bạn? Tìm đủ hết chưa?,どうでしたか？資料は全部見つかりましたか？,여러분 어떻게 됐습니까? 다 찾았습니까?,怎麼樣朋友們？找齊了嗎？,
+DLG_C01_VI_Side02_End_002,都在这里啦，还多出一个呢！,"Đủ cả đây rồi, còn dư thêm một cái nữa cơ!",全部見つけたよ！というか、1つ多く見つかったよ。,말한 대로 다 찾아왔어요. 그리고 하나 더 찾았어요!,都在這裡啦，還多出一個呢！,EM_Hero01_Confirm_01
+DLG_C01_VI_Side02_End_003,什么？……我看看。,Gì cơ?... Để tôi xem.,そんなはずは……どれどれ。,뭐라고요? ... 제가 좀 살펴보겠습니다.,什麼？……我看看。,EM_Mnpc_Confused_01_B
+DLG_C01_VI_Side02_End_004,嗯，修好了，原来如此。,"Ừm, sửa xong rồi. Hóa ra là thế.",うん、なるほど。修復されているみたいですね。,"음, 복구했습니다. 그렇게 된 거군요.",嗯，修好了，原來如此。,EM_Mnpc_Grateful_01_B
+DLG_C01_VI_Side02_End_005,这是瞬的个人日记，怪不得我都没见过。,"Đây là nhật ký cá nhân của Shun, thảo nào tôi chưa từng thấy bao giờ.",これはシュンさんの日記です。どおりで記憶にないわけです。,이건 슌 님의 개인 일지입니다. 어쩐지 저도 본 적이 없던 거였습니다.,這是瞬的個人日記，怪不得我都沒見過。,
+DLG_C01_VI_Side02_End_006,瞬？这个名字在研究所的资料里经常出现，到底是谁？,"Shun? Cái tên này xuất hiện liên tục trong tài liệu của viện, rốt cuộc là ai?",シュン？確かこの名前……研究所の資料で何度か見かけた気がするが。,"슌? 연구소에 있던 자료 중에도 자주 등장하던 이름이던데, 도대체 누군가요?",瞬？這個名字在研究所的資料裡經常出現，到底是誰？,EM_Hero02_Questioning_01
+DLG_C01_VI_Side02_End_007,曾是与智者厄⁶齐名的学者，不惜一切穿越薪格森，却再也没有回来。,"Từng là học giả nổi danh ngang hàng hiền triết Ep⁶, bất chấp tất cả vượt qua Zin-Gerzen rồi không bao giờ quay về nữa.",あの賢者Ep⁶に匹敵するほどの学者でした。彼女は全てを賭けてジングゼンを抜けようとして……二度と戻ってきませんでした。,한때 현자 이피⁶ 님과 어깨를 나란히 할 정도로 명성이 자자한 학자이셨습니다. 그러나 그분께서는 모든 것을 걸고 진 거젠을 건너가신 후 다시는 돌아오시지 않으셨습니다.,曾是與智者厄⁶齊名的學者，不惜一切穿越薪格森，卻再也沒有回來。,
+DLG_C01_VI_Side02_End_008,她的一切都充满谜团，也许日记能解答一些疑问。,"Mọi thứ về cô ấy đều đầy bí ẩn, có lẽ cuốn nhật ký này sẽ giải đáp được vài thắc mắc.",彼女の全てが謎だったのです。この日記を読めば、少しは謎が解けるかもしれない。,그분에 관한 모든 것들이 수수께끼입니다. 아마 이 일지가 어느 정도 궁금증을 풀어줄지도 모릅니다.,她的一切都充滿謎團，也許日記能解答一些疑問。,
+DLG_C01_VI_Side02_End_009,我们会珍藏这篇日记的。,Chúng tôi sẽ trân trọng cuốn nhật ký này.,この日記は大切なものだね。,일지는 저희가 잘 보관하도록 할게요.,我們會珍藏這篇日記的。,EM_Hero01_Happy_01_B
+DLG_C01_VI_Side02_End_010,哈哈，你们可帮了大忙。,"Haha, hai cô giúp tôi một việc lớn quá.",手伝ってくれてありがとうございます。おかげで助かりました。,"하하, 정말 큰 도움을 받았습니다.",哈哈，你們可幫了大忙。,EM_Mnpc_Happy_01
+DLG_C01_VI_Side02_End_011,这是研究所最新的成果，希望对你们的旅行有些帮助。,"Đây là thành quả nghiên cứu mới nhất của viện, mong sẽ giúp ích cho chuyến đi của hai cô.",これが僕達の最新の研究成果です。これからのキミ達の旅に少しでも役に立つと良いのですが,이건 연구소의 최신 연구 결과입니다. 여러분들의 여정에 조금이나마 도움이 된다면 좋겠습니다.,這是研究所最新的成果，希望對你們的旅行有些幫助。,
+DLG_C01_VI_Side03_PreStart_001,你们看，风利利就快要成熟了。,"Nhìn kìa, Furinrin sắp chín rồi đấy.",どうぞ〜。フリリンがもうすぐ成熟するよ。,"저거 봐, 푸린린이 거의 무르익었어.",你們看，風利利就快要成熟了。,EM_Mnpc2_Interesting_01
+DLG_C01_VI_Side03_Start_001,哎……再不送过去，这批风利利都不新鲜了。,Chà... không mang qua sớm là mẻ Furinrin này hết tươi mất.,はあ……フリリンの鮮度が落ちる一方だ……早く配達しないと……,어휴... 더 지체하고 못 보내면 푸린린들의 신선도가 떨어질 텐데.,哎……再不送過去，這批風利利都不新鮮了。,EM_Mnpc2_Sigh_01
+DLG_C01_VI_Side03_Start_002,要不要冒险去车站一趟呢？,Hay mình liều một phen tới nhà ga nhỉ?,やはり無理してでも駅の方に行ってみるか……,위험하더라도 역에 가야 하나?,要不要冒險去車站一趟呢？,
+DLG_C01_VI_Side03_Start_003,这位先生，您似乎很苦恼。,"Thưa anh, trông anh có vẻ đang phiền lòng.",こんにちは！　何かお困りごとですか？,안녕하세요. 혹시 무슨 고민 있으세요?,這位先生，您似乎很苦惱。,EM_Hero01_Hello_01_B
+DLG_C01_VI_Side03_Start_004,啊，是薇小姐，站长经常向我提起你。,"À, là cô Vi³. Ông Trưởng ga hay nhắc tới cô lắm.",あ、Vi³さん、こんにちは。キミのことは駅長からよく聞いているよ。,"아, 비³ 씨군요, 역장님한테 얘기 많이 들었어요.",啊，是薇³小姐，站長經常向我提起你。,EM_Mnpc2_Worship_01_b
+DLG_C01_VI_Side03_Start_005,我确实遇到了一个难题。,Tôi đúng là đang gặp một chuyện khó xử.,ちょうどいいところに来てくれた。,고민이 있긴 하죠.,我確實遇到了一個難題。,
+DLG_C01_VI_Side03_Start_006,如你所见，我会定期给站长送去最新鲜的风利利。,"Như cô thấy đấy, tôi định kỳ gửi những mẻ Furinrin tươi nhất cho ông Trưởng ga.",ご覧の通り……定期的に新鮮なフリリンを駅長の元に配達しているんだが,보시다시피 저는 역장님에게 정기적으로 신선한 푸린린을 보내드리거든요.,如你所見，我會定期給站長送去最新鮮的風利利。,
+DLG_C01_VI_Side03_Start_007,可现在车站被发狂的野生动物占据，实在是有点不敢去呀。,"Nhưng giờ nhà ga bị thú hoang phát cuồng chiếm đóng, tôi thật sự không dám bén mảng tới.",でも駅は今、凶暴化した野生生物に占拠されていて、配達ができない状況になってしまって。,그런데 지금 역은 광폭한 야생 동물들로 가득해서 도저히 갈 엄두가 안 나네요.,可現在車站被發狂的野生動物佔據，實在是有點不敢去呀。,EM_Mnpc2_Sad_01_b
+DLG_C01_VI_Side03_Start_008,很简单，交给我们去送就好啦。,"Dễ ợt, cứ giao cho tụi tôi mang qua là được.",私たちが届けてくるよ！,식은 죽 먹기네요. 저희가 대신 전달해 드릴게요.,很簡單，交給我們去送就好啦。,EM_Hero01_Confirm_01
+DLG_C01_VI_Side03_Start_009,薇小姐，站长那边就拜托您了。,"Cảm ơn cô Vi³, chuyện giao hàng cho ông Trưởng ga đành nhờ cô vậy.",助かるよ！Vi³さん、駅長のことをよろしく頼むよ。,"비³ 씨, 역장님 쪽은 부탁 좀 드릴게요.",薇³小姐，站長那邊就拜託您了。,EM_Mnpc2_Confirm_01
+CT_C01_VI_Side03_Station_001,哇，想不到站长先生也是风利利爱好者。,"Oa, không ngờ ông Trưởng ga cũng là fan cứng của Furinrin đấy.",まさか駅長さんもフリリン派だとはね。,"와, 역장님도 푸린린을 좋아하실 줄은 미처 몰랐어.",哇，想不到站長先生也是風利利愛好者。,EM_Hero01_Smile_01
+CT_C01_VI_Side03_Station_002,地球人类也有许多自发性爱好。,Con người Trái Đất cũng có đủ loại sở thích cá nhân tương tự.,地球人にも色々な嗜好の方がいますね。,지구인들도 자신만의 취미가 많아요.,地球人類也有許多自發性的愛好。,
+CT_C01_VI_Side03_Station_003,沉迷于物质享乐很危险。,Đắm chìm vào hưởng thụ vật chất nguy hiểm lắm.,いずれにせよ、快楽に身を任せるのはよくないということだ。,물질적인 쾌락에 빠져들면 위험해.,沉迷於物質享樂很危險。,
+CT_C01_VI_Side03_Station_004,据探测，这里再度被野生动物占领了。,Cảm biến cho thấy nơi này lại bị sinh vật hoang dã chiếm đóng rồi.,探索結果によると、駅は再び野生動物達に占拠されているようです。,"탐색 결과, 이 주변은 전부 야생 동물들에게 점령당했어요.",據探測，這裡再度被野生動物佔領了。,EM_Drone1_Surprise_01
+CT_C01_VI_Side03_Station_005,站长先生？站长先生！,Trưởng ga ơi? TRƯỞNG GA!,駅長さん？駅長さん！,역장님? 역장님!,站長先生？站長先生！,EM_Hero01_Expecting_01_B
+CT_C01_VI_Side03_Station_006,不见了？,Không thấy đâu à?,いないのか？,안 계셔?,不見了？,EM_Hero02_Uncertain_01
+CT_C01_VI_Side03_Station_007,这是？,Cái gì đây?,これは？,이건?,這是？,
+CT_C01_VI_Side03_Station_008,站长先生……回归了。,Ông Trưởng ga... đã Quy Về rồi.,駅長さんが……アストリスに還った。,역장님은... 리턴하셨어.,站長先生……回歸了。,EM_Hero01_Worry_01_B
+CT_C01_VI_Side03_Station_009,站住！,ĐỨNG LẠI!,待て！,거기 서!,站住！,EM_Hero02_Angry_02
+CT_C01_VI_Side03_Station_010,这里不大，它逃不掉。,"Chỗ này nhỏ thôi, nó không thoát được đâu.",焦るな。ここはそんなに広くない。逃げ場はないはずだ。,이곳은 좁아서 어디 도망갈 곳도 없어.,這裡不大，牠逃不掉。,
+CT_C01_VI_Side03_MasterDie_001,现在怎么办？站长已经……,Giờ làm sao đây? Ông Trưởng ga đã...,どうする？駅長さんは、もう……,이제 어떻게 해야 해? 역장님은 이미...,現在怎麼辦？站長已經……,
+CT_C01_VI_Side03_MasterDie_002,那位风利利养殖员是站长的老朋友，把消息带给他吧。,"Người nuôi Furinrin kia là bạn cũ của Trưởng ga, mình mang tin về báo cho anh ấy đi.",あのフリリンの養殖員さんは駅長さんの古くからの知り合いみたいだね。この事を知らせないと。,푸린린 양식원분은 역장님과는 오래된 친구 사이니까 이 소식을 전달해 드리자.,那位風利利養殖員是站長的老朋友，把消息帶給他吧。,EM_Hero01_Confirm_01_B
+DLG_C01_VI_Side03_End_001,你们回来啦！风利利可还新鲜？,Hai cô về rồi à! Furinrin giao tới vẫn còn tươi chứ?,おかえり～フリリンの鮮度はまだまだ……,돌아오셨네요! 푸린린은 신선하던가요?,你們回來啦！風利利可還新鮮？,EM_Mnpc2_Expecting_01
+DLG_C01_VI_Side03_End_002,抱歉，站长……按你们的话说，“回归了”。,"Xin lỗi anh, ông Trưởng ga... nói theo cách của mọi người, đã ""Quy Về"" rồi.",すまないが……駅長は、アリンドで言うところのーー「アストリスに還ってしまった」。,"죄송해요, 역장님은... 이곳 사람들 말로 ""리턴하셨어요.""",抱歉，站長……按你們的話說，「回歸了」。,EM_Hero02_Regret_01
+DLG_C01_VI_Side03_End_003,哦，这样吗。,"Ồ, vậy sao.",そ、そうですか……,"흑, 그렇게 됐군요.",哦，這樣嗎。,EM_Mnpc2_Worry_01
+DLG_C01_VI_Side03_End_004,有些可惜，没有最后一次品尝这些美味。,"Tiếc thật, ông ấy lỡ mất lần cuối thưởng thức món ngon này.",ちょっと残念だな。最後に、おいしいフリリンを食べさせてあげることができなくて。,유감스럽네요. 이렇게 맛있는 걸 더 이상 맛볼 수 없다니.,有些可惜，沒有最後一次品嚐這些美味。,EM_Mnpc2_Sad_01
+DLG_C01_VI_Side03_End_005,这是站长先生的星尘，交给您吧。,"Đây là Tinh Trần của ông Trưởng ga, xin giao lại cho anh.",それからこれ、駅長さんのアストリス。受け取って。,이건 역장님의 아스트리스예요. 여기 받으세요.,這是站長先生的星塵，交給您吧。,
+DLG_C01_VI_Side03_End_006,不用啦，薇小姐，您知道贸易地的那位智者厄⁶吗？,Không cần đâu cô Vi³. Cô có biết hiền triết Ep⁶ ở Khu Giao Thương không?,大丈夫だよ、Vi³さん。……そうだ、貿易地域の賢者Ep⁶を知っているかい？,"아니에요, 비³ 씨. 혹시 무역 지역의 현자 이피⁶ 님을 알고 계시나요?",不用啦，薇小姐，您知道貿易地的那位智者厄⁶嗎？,EM_Mnpc2_Confirm_01_b
+DLG_C01_VI_Side03_End_007,找到他，或许就能得知站长最后的讯息。,"Tìm ông ấy, biết đâu cô sẽ nhận được lời nhắn cuối cùng của Trưởng ga.",彼なら、駅長が残した最後のメッセージも解読できるかもしれないよ。,그분을 찾으시면 역장님이 마지막으로 남긴 메시지를 알 수 있을 거예요.,找到他，或許就能得知站長最後的訊息。,
+DLG_C01_VI_Side03_End_008,贸易地，是我们的必经之地呢。,Khu Giao Thương chắc chắn là nơi chúng tôi sẽ ghé qua.,貿易地域……ちょうど私達もそこを目指していたの。,"무역 지역, 저희가 거처야 할 곳이에요.",貿易地，是我們的必經之地呢。,EM_Hero01_Confirm_01_B
+DLG_C01_VI_Side03_End_009,站长说，守车站是他的职责，去旅行是他的夙愿。,"Trưởng ga từng nói, giữ nhà ga là trách nhiệm, còn đi du hành mới là ước nguyện cả đời của ông ấy.",駅長が言ってたんだ……駅をずっと守ることが駅長の仕事だけど、いつか叶うなら、旅に出てみたいって。,"역장님은 늘 말씀하시길 역을 지키는 것은 나의 사명이지만, 여행을 가는 것은 나의 소원이라고 하셨어요.",站長說，守車站是他的職責，去旅行是他的夙願。,
+DLG_C01_VI_Side03_End_010,带他去看看世界吧。,Hãy mang ông ấy đi ngắm nhìn thế giới nhé.,その世界を彼に見させてあげてくれよ。,그분을 모시고 세상을 보여드리세요.,帶他去看看世界吧。,EM_Mnpc2_Confirm_01
+DLG_C01_VI_Side03_End_011,我们也该启程了。,Chúng tôi cũng đến lúc lên đường rồi.,うん。私たちもそろそろ出発するよ。,저희도 떠날 때가 됐어요.,我們也該啟程了。,
+DLG_C01_VI_Side03_End_012,谢谢你们为他做的一切，祝旅途顺遂。,Cảm ơn hai cô vì tất cả những gì đã làm cho ông ấy. Chúc thượng lộ bình an.,彼のために頑張ってくれてありがとう。気をつけて行ってくるんだよ。,그분을 위해 해주신 일들에 감사하다는 말씀을 드리고 싶네요. 부디 편안하고 순조로운 여행이 되시길.,謝謝你們為他做的一切，祝旅途順遂。,EM_Mnpc2_Grateful_01_b
+CT_C01_VI_Side03_AboutDeath_001,我有些疑问。,Tôi có chút thắc mắc.,聞きたいことがある。,나 궁금한 게 있는데.,我有些疑問。,EM_Hero02_Doubt_01
+CT_C01_VI_Side03_AboutDeath_002,嗯？,Hửm?,なあに？,응?,嗯？,
+CT_C01_VI_Side03_AboutDeath_003,你们对“回归”这件事好像不太在意？,"Mọi người có vẻ không bận tâm lắm đến chuyện ""Quy Về"" nhỉ?",Vi³は……アリンドの人々は「アストリスに還る」ことに対して、それほど気にしていないようだが……,"너네는 ""리턴""이라는 것에 크게 신경을 안 쓰는 것 같네?",你們對「回歸」這件事好像不太在意？,
+CT_C01_VI_Side03_AboutDeath_004,就像吃饭和睡觉，每个人都要做的事。,"Cũng như ăn cơm với đi ngủ thôi, chuyện ai rồi cũng phải làm mà.",食事や睡眠と同じくらい、当たり前のことだから。,"그냥 밥 먹고, 잠자고 하는 거랑 마찬가지로 다들 해야 할 일이니까.",就像吃飯和睡覺，每個人都要做的事。,EM_Hero01_Confirm_01_B
+DLG_C01_VI_Side02_FindPaska_001,你好，请问您见过一位精通机械的年轻人吗？,"Xin chào, cho hỏi anh có thấy một thanh niên rất giỏi máy móc không?",こんにちは。機械に詳しい人について知りませんか？,안녕하세요. 혹시 기계를 잘 다룬다는 젊은 사람에 대해서 아시나요?,您好，請問您見過一位精通機械的年輕人嗎？,EM_Hero01_Hello_01
+DLG_C01_VI_Side02_FindPaska_002,帕斯卡啊，旅馆那边找找。,Pascal ấy à? Qua bên nhà trọ mà tìm.,パスカルか。パスカルならホテルの方にいるだろう。,파스칼 씨를 말씀하시는 것 같네요. 호텔 쪽에 가서 찾아보세요.,帕斯卡啊，旅館那邊找找。,EM_Mnpc2_Think_01
+DLG_C01_VI_Side02_FindPaska_003,谢谢你，先生。,Cảm ơn anh.,ホテルの方ね、ありがとう。,고마워요.,謝謝你，先生。,
+DLG_C01_VI_Side02_BeforeMission_001,你好，请问……,"Xin chào, cho hỏi...",あの、すみません……,안녕하세요. 실례지만...,你好，請問……,EM_Hero01_Hello_01_B
+DLG_C01_VI_Side02_BeforeMission_002,有一切需要就去找零²，她在广场后面的研究所里，我什么也不知道。,"Có việc gì cứ ra Viện Nghiên Cứu sau quảng trường mà tìm ZERO², tôi chẳng biết gì hết.",僕は何も知らないです。用があるなら0²さんに聞いてください。広場の後ろにある研究所にいるはずです。,필요하신 게 무엇이든 레이² 님을 찾아가주세요. 그분은 광장 뒤에 있는 연구소에 계십니다. 전 아무것도 모릅니다.,有一切需要就去找零²，她在廣場後面的研究所裡，我什麼也不知道。,EM_Mnpc_Sad_01
+DLG_C01_VI_Side02_BeforeMission_003,听起来你更需要帮助。,Nghe có vẻ anh mới là người đang cần giúp đấy.,聞いた感じ、あなたの方が助けを必要としているみたいだが。,당신이 더 도움이 필요해 보이는 것처럼 들리네요.,聽起來你更需要幫助。,
+DLG_C01_VI_Side02_BeforeMission_004,算了，谁也帮不上忙。我只有一个要求，别告诉她，你们见过我。,"Thôi bỏ đi, chẳng ai giúp được đâu. Tôi chỉ nhờ một việc: đừng nói với cô ấy là hai cô đã gặp tôi.",放っといてください。どうしようもないことなんです。ただ……一つだけ約束してほしい……ここで僕に会ったことだけは彼女に言わないでください。,괜찮습니다. 아무도 저를 도울 수가 없습니다. 한 가지 부탁을 좀 드리자면 그분에게 저를 봤다는 말씀은 하지 말아 주세요.,算了，誰也幫不上忙。我只有一個要求，別告訴她，你們見過我。,EM_Mnpc_Sigh_01
+DLG_C01_VI_Side02_BeforeMission_005,好吧，谢谢你，先生。,"Được rồi, cảm ơn anh nhiều.",うん、わかったよ。ありがとう。,알겠어요. 감사합니다.,好吧，謝謝你，先生。,
+CT_C01_VI_Side02_LabBrokenBox_005,资料已受损，无法读取。,"Dữ liệu đã hư hại, không thể đọc được.",資料が破損していて、ロードできませんね。,자료가 손상되어 읽을 수 없습니다.,資料已受損，無法讀取。,EM_Drone1_Unhappy_01
+CT_C01_VI_Side02_AfterMission_001,所以瞬...真的是赫的妻子，风信的母亲。,Vậy Shun... thật sự là vợ của Hearth và mẹ của Hyacinth.,ってことはシュンさんは……ほんとにハースさんの奥さんで、ヒヤシンスさんのお母さんなんだ。,"그러니깐 슌은... 진짜 하스의 아내이자, 히아신스의 어머니였네.",所以瞬……真的是赫的妻子，風信的母親。,EM_Hero01_Realize_01_B
+CT_C01_VI_Side02_AfterMission_002,怪不得风信和瞬的想法一脉相承。,Thảo nào suy nghĩ của Hyacinth và Shun giống hệt nhau.,なるほど、ヒヤシンスとシュンの発想が同じだったのは親子だからか。,어쩐지 히아신스와 슌의 생각이 비슷하더라.,怪不得風信和瞬的想法一脈相承。,EM_Hero02_Confirm_01
+CT_C01_VI_Side02_AfterMission_003,那位研究员说瞬再也没能回到都燃，她去哪儿了呢？,"Nghiên cứu viên kia nói Shun chưa từng quay lại Doran, vậy cô ấy đã đi đâu?",あの研究員さんは、シュンさんはもうドランに戻れないって言ってたけど、どこへ行っちゃうのかな？,"그 연구원은 슌이 다시는 도란으로 돌아오지 못했다고 말했는데, 그럼 그녀는 어디로 갔을까요?",那位研究員說瞬再也沒能回到都燃，她去哪裡了呢？,
+CT_C01_VI_Side02_AfterMission_004,看赫的态度，恐怕凶多吉少。,"Nhìn thái độ của Hearth, e là lành ít dữ nhiều rồi.",ハースの態度を見ると、不幸があったようだな。,하스의 태도를 보니 불길하네.,看赫的態度，恐怕凶多吉少。,EM_Hero02_Regret_01_B
+CT_C01_VI_Side02_AfterMission_005,唔，在这趟旅途中，也许我们还有机会遇到。,"Ừm, biết đâu trên chuyến hành trình này tụi mình sẽ có dịp gặp cô ấy.",うーん、旅の途中でまた会えるかも知れないね。,"음, 이번 여정에서 어쩌면 만날 기회가 있을지도.",唔，在這趟旅途中，也許我們還有機會遇到。,EM_Hero01_Confirm_01_B

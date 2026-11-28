@@ -1,0 +1,171 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+story_c02_jbtd_chatter_001,道路被石头堵住了。欸？快跟上，锰好像有办法了。,Rocks have blocked this road. Huh? Let's follow! Manganese probably figured something out.,"道が石に塞がれちゃった……どうしようか……
+あ、マンガンが何か考えがあるみたい！","바위에 길이 막혔어. 어? 따라가자, 망가니즈에게 무슨 방법이 있는 것 같아.",道路被石頭堵住了。欸？快跟上，錳好像有辦法了。,
+CT_C02_YD_Side01_FollowMn_001,等等，锰——快跟上它。,"Wait, Manganese—! Quick, let's catch up to it!",あ！　マンガン――待って！,"기다려, 망가니즈─ 빨리 따라가자.",等等，錳——快跟上牠。,CT_C02_YD_Side01_FollowMn_001
+story_c02_jbtd_chatter_003,当前位置风榫古道。,We are currently at the Scoured Road.,現在地は風蝕古道。,현 위치는 스카워드 로드,目前位置風榫古道,
+CT_C02_YD_Side01_FollowMn_002,风榫古道？这个名字十分耳熟。,Scoured Road? That sounds like a familiar name.,風蝕古道？　どこかで聞いたような……,스카워드 로드? 어디서 들어본 이름 같은데.,風榫古道？這個名字非常耳熟。,
+story_c02_jbtd_chatter_005,,,,,,
+story_c02_jbtd_chatter_006,,,,,,
+CT_C02_YD_Side01_FollowMn_003,啊，什么什么？,"Oh, what was that?",え……？,"아, 뭔데 뭔데?",啊，什麼什麼？,CT_C02_YD_Side01_FollowMn_003
+CT_C02_YD_Side01_FollowMn_004,别人的句子。,A line that someone else once said.,誰かが残した言葉だ。,그냥 다른 사람이 한 말이야.,別人的句子。,CT_C02_YD_Side01_FollowMn_004
+CT_C02_YD_Side01_FollowMn_005,我记得，这里是地球人首次登陆的地点。,I remember this place. It's where people from Earth first landed.,"ここは……
+ 確か、地球人が初めてこの星に着陸した場所……",내 기억으로는 아마 이곳이 지구인이 처음으로 착륙한 곳일 거야.,我記得，這裡是地球人首次登陸的地點。,CT_C02_YD_Side01_FollowMn_005
+CT_C02_YD_Side01_FollowMn_006,“我曾去过血色构筑的海洋，那里没有一滴水，但有生命的未来”。,"""I've been to a blood-red ocean. Though not a single drop of water was there, it carried the potential of life.""",「私はかつて血色の海を見た事がある――そこに水は一滴もなく、生命の行く末がはっきりと見えていた」か……,"""난 핏빛으로 물든 바다에 가보았다. 거기엔 물 한 방울조차 없었지만 생명의 미래가 있었다.""",「我曾去過血色構築的海洋，那裡沒有一滴水，但有生命的未來」。,CT_C02_YD_Side01_FollowMn_006
+story_c02_jbtd_chatter_009,哇，看来这个风榫古道不简单呢，往前走吧！,Wow. This Scoured Road really sounds special. Let's keep going!,"この風蝕古道はちょっと一筋縄じゃいかなそうだね……
+とにかく、先に進もう！","와, 스카워드 로드가 만만해 보이진 않네. 자 가볼까?",哇，看來這個風榫古道不簡單呢，往前走吧！,
+story_c02_jbtd_blockedRoad_chatter_001,不明障碍物阻挡道路。,Unknown obstacles have blocked the road.,謎の障害物によって道路が塞がれています。,정체불명의 장애물이 길을 가로막고 있어.,不明障礙物阻擋道路。,
+story_c02_jbtd_blockedRoad_chatter_002,好像没法搬走呢。,I don't think we can carry these away.,動かせなさそうだね。,못 옮길 것 같은데.,好像沒辦法搬走呢。,
+story_c02_jbtd_blockedRoad_chatter_003,锰走远了，也许是找到了其它的办法。,Manganese seems to have gone far ahead of us. Probably figured out another way.,"……マンガンがどこかに行ったみたいだ。
+何か方法を見つけたのかもしれない。","망가니즈가 저 멀리 가고 있어, 아마도 다른 방법을 찾은 것 같아.",錳走遠了，也許是找到了其他的辦法。,
+CT_C02_YD_Side01_BarkFromNomad_001,谁？谁在那里！？,Who? WHO GOES THERE!?,……誰だ！　そこにいるのは……,누구냐? 거기 누구야!?,誰？誰在那裡！？,CT_C02_YD_Side01_BarkFromNomad_001
+CT_C02_YD_Side01_YanInvestigateSite_001,这些似乎都不是阿尔林铎的东西。,These items don't look Allindish.,どれも、この星のものではないようですね。,이 물건들은 알린도 물건이 아닌 것 같아요.,這些似乎都不是阿爾林鐸的東西。,CT_C02_YD_Side01_YanInvestigateSite_001
+CT_C02_YD_Side01_YanInvestigateSite_002,红地2000挖掘之星。,Red Earth 2000 Stellar Digger.,RESD2000、か……,레드 어스 2000 스텔라 디거네.,紅地2000挖掘之星。,CT_C02_YD_Side01_YanInvestigateSite_002
+CT_C02_YD_Side01_YanInvestigateSite_003,调查团十几年前的老设备，早退出了。,Equipment used by the Investigation Team more than a decade ago. Long obsolete.,これは地球の調査団が十数年前に使っていた時代遅れの機械ですね。,"십여 년 전에 조사단에서 쓰던 구식 설비야, 지금은 안 써.",調查團十幾年前的老設備，早退出了。,CT_C02_YD_Side01_YanInvestigateSite_003
+CT_C02_YD_Side01_YanInvestigateSite_004,家里是有几台。,We have several units back at home.,そういえば、家に数台残っていたな……,아마 집에도 몇 대 있을걸.,家裡是有幾台。,CT_C02_YD_Side01_YanInvestigateSite_004
+CT_C02_YD_Side01_LongChatAbouHistory_001,喂……,Hey...,……Vi³、0²……,저기...,喂……,CT_C02_YD_Side01_LongChatAbouHistory_001
+CT_C02_YD_Side01_LongChatAbouHistory_002,嗯？,Hmm?,どうしたの？,응?,嗯？,CT_C02_YD_Side01_LongChatAbouHistory_002
+CT_C02_YD_Side01_LongChatAbouHistory_003,你们的科技启发我们造了许多新奇的东西。,Your technology has inspired many new marvels of ours.,あなたたちの技術のおかげで、私たちは革新的なものをたくさん作ることができました。,당신들의 기술 덕분에 저희는 신기한 것들을 많이 만들 수 있었습니다.,你們的科技啟發我們造了許多新奇的東西。,CT_C02_YD_Side01_LongChatAbouHistory_003
+CT_C02_YD_Side01_LongChatAbouHistory_004,地球技术依赖能源，阿尔林铎恰好能源充沛。,Technologies from Earth is reliant on energy. Allindo happens to be an energy-rich world.,地球の技術は資源に頼ったものです。そして、アリンドには資源が豊富にあります。,"지구의 기술은 에너지에 의존하는 반면, 알린도는 우연히도 에너지가 풍부하지.",地球技術依賴能源，阿爾林鐸恰好能源充沛。,
+CT_C02_YD_Side01_LongChatAbouHistory_005,后来呢？,What happened next?,……それで？,그리고?,後來呢？,CT_C02_YD_Side01_LongChatAbouHistory_005
+CT_C02_YD_Side01_LongChatAbouHistory_006,十九年前，地球人突然全部撤离。,Everyone from Earth suddenly left this place nineteen years ago.,"……19年前。
+突然、すべての地球人がこの星を出て行ってしまいました。","19년 전, 갑자기 지구인들이 전부 떠나버렸죠.",十九年前，地球人突然全部撤離。,CT_C02_YD_Side01_LongChatAbouHistory_006
+CT_C02_YD_Side01_LongChatAbouHistory_007,嗯？,Hmm?,……なんだって？,응?,嗯？,
+CT_C02_YD_Side01_LongChatAbouHistory_008,是啊，从那时起，大家对地球人产生了矛盾态度...,"Yes. And after that, our attitudes towards people from Earth became quite conflicted...",そのころから、アリンド人の中でも地球の人を嫌って、悪く言う人が出てきて……,"맞아, 그때부터 지구인들을 안 좋게 보는 사람들이 생겨나기 시작했지.",是啊，從那時起，大家對地球人產生了矛盾態度……,CT_C02_YD_Side01_LongChatAbouHistory_008
+CT_C02_YD_Side01_LongChatAbouHistory_009,哦，比如刚才遇到的，看来挺恨我的。,Oh. The one we just met seemed to ... hate me a lot.,"……理解した。
+私に敵意を向けてきたのは、そういうことだったのか……","오호, 예를 들어 방금 만난 나를 극도로 증오하는 사람처럼 말이지.",哦，比如剛才遇到的，看來挺恨我的。,CT_C02_YD_Side01_LongChatAbouHistory_009
+CT_C02_YD_Side01_LongChatAbouHistory_010,就……你们怎么看地球人的。,So ... how do you regard people from Earth?,……ここでは……地球人はどう思われているのだろうか。,그냥... 너희들은 지구인을 어떻게 생각해?,就……你們怎麼看地球人的。,CT_C02_YD_Side01_LongChatAbouHistory_010
+CT_C02_YD_Side01_LongChatAbouHistory_011,刚开始时……两边关系非常好。,In the beginning ... both sides were friendly to each other.,"……そうだね。
+最初は、お互いにうまくやっていたと思うけど……",처음에는... 서로 사이좋게 지냈지.,剛開始時……兩邊關係非常好。,CT_C02_YD_Side01_LongChatAbouHistory_011
+CT_C02_YD_Side01_RoyDetection_001,前方建筑内检测到太空探索辅助仪，疑似人类登录前哨站。,Space exploration support probe detected in the building up ahead. It may be a human outpost.,"前方建造物内部に宇宙探索補助機らしき反応あり。
+地球人着陸時の前哨基地だと思われます。","전방 건물에서 우주 탐색 보조기로 확인되는 물체 발견, 아마 인류가 만들어 낸 전초 기지 같아.",前方建築內檢測到太空探索輔助儀，疑似人類登錄前哨站。,CT_C02_YD_Side01_RoyDetection_001
+CT_C02_YD_Side01_RoyDetection_002,是您的朋友吗？,Is that probe your friend?,もしかして、ロイの仲間？,친구야?,是您的朋友嗎？,CT_C02_YD_Side01_RoyDetection_002
+CT_C02_YD_Side01_RoyDetection_003,在那里！,Over there!,あちらです！,저기야!,在那裡！,
+CT_C02_YD_Side01_RoyDetection_004,编号0005号，比我早得多。,ID number 0005. A far earlier model than me.,シリアル番号0005番。私よりもずっと先輩ですね。,"No.0005, 저보다 먼저 만들어졌네요.",編號0005號，比我早得多。,CT_C02_YD_Side01_RoyDetection_004
+CT_C02_YD_Side01_O3WakeUpConvo_001,滋……滋……A0005号太空探索辅助仪为您服务，您可以称呼我为玲雾。,Brzzz... brzzzp... A0005 space exploration support probe is now online. You may call me Rin-Wu.,"……ザザ……宇宙探索補助機A0005、只今起動しました。
+リンウとお呼びください。",치... 직... No.A0005 우주 탐색 보조기가 작동되었습니다. 저를 린우라고 부르시면 됩니다.,滋……滋……A0005號太空探索輔助儀為您服務，您可以稱呼我為玲霧。,
+CT_C02_YD_Side01_O3WakeUpConvo_002,玲雾小姐，请问这里发生了什么？,"What happened here, Lady Rin-Wu?",リンウ、ここで何かあったのか？,"린우, 이곳에서 무슨 일이 있었던 거야?",玲霧小姐，請問這裡發生了什麼？,
+CT_C02_YD_Side01_O3WakeUpConvo_003,玲雾隶属于欧西里斯计划第十一调查团，直属长官为团长帕尔·林德。,"Rin-Wu is a member of Investigation Team 11 of the Osiris Project, and is under the direct command of Captain Bohr Lindor.",リンウはプロジェクト・オシリス第11調査隊に属していて、直属の長官はボア・リンドル隊長です。,"린우는 오시리스 프로젝트 제11조사단 소속이며, 직속 상관은 보어 린도 단장입니다.",玲霧隸屬於歐西里斯計劃第十一調查團，直屬長官為團長帕爾‧林德。,
+CT_C02_YD_Side01_O3WakeUpConvo_004,滋……滋……第十一调查团紧急撤离阿尔林铎，滋...存档损坏，资料已丢失。,Bzzt ... bzzt... Investigation Team 11 underwent emergency withdrawal from Allindo... brzzt... Storage damaged. Data lost.,"……ザザ……第11調査隊はアリンドから緊急撤退し……
+ザー……データは破損、情報は失われました。","치... 직... 제11조사단은 알린도에서 긴급 철수 중이며, 츠... 저장 파일 손상. 데이터가 손실되었습니다.",滋……滋……第十一調查團緊急撤離阿爾林鐸，滋……存檔損壞，資料已丟失。,
+CT_C02_YD_Side01_O3WakeUpConvo_005,果然。,Turned out to be true.,やっぱりな。,역시.,果然。,
+CT_C02_YD_Side01_O3WakeUpConvo_006,地球有句谚语——不入虎穴……,There is a saying on Earth. One must brave the tiger's lair...,地球にはこういうことわざがありますね。「虎穴に入らずんば……」,지구에는 이런 속담이 있지 ─ 호랑이 굴에 들어가지 않고...,地球有句諺語——不入虎穴……,
+CT_C02_YD_Side01_O3WakeUpConvo_007,四处看看吧。,Let's look around.,周りを見てみよう。,주위를 잘 봐.,四處看看吧。,
+CT_C02_YD_Side01_O3WakeUpConvo_008,抱歉，玲雾的部件已经损坏，无法移动，找到内存芯片可以带回来由我解析。,"Apologies. Rin-Wu is immobile due to damaged parts. If you find any memory chips, bring them back to me so I can decrypt them.",申し訳ございません、リンウのパーツが壊れているので、移動できません。メモリチップを見つけたら、リンウのところに持って来てください。解析してあげます。,죄송합니다. 린우의 부품이 손상되어 움직일 수 없습니다. 메모리 칩을 찾아주시면 해석해 드리겠습니다.,抱歉，玲霧的部件已經損壞，無法移動，找到記憶體晶片可以帶回來由我解析。,
+CT_C02_YD_Side01_FindFirstChip_001,哇，这个白色椅子真别致！,Wow! This white chair is so exquisite!,あれ、この白い椅子……面白い形してる！,"와, 이 하얀색 의자 엄청 신기하다!",哇，這個白色椅子真別緻！,CT_C02_YD_Side01_FindFirstChip_001
+CT_C02_YD_Side01_FindFirstChip_002,薇³小姐，这是人类排除身体废物用的。,"Lady Vi³, humans use this particular seat to excrete waste materials from their systems.",これは地球人が体の老廃物を排出する為の装置です。,"비³ 씨, 이건 인류가 신체의 배설물을 배출하기 위해서 만든 거예요.",薇³小姐，這是人類排除身體廢物用的。,CT_C02_YD_Side01_FindFirstChip_002
+CT_C02_YD_Side01_FindFirstChip_003,有趣，阿尔林铎人可以自主燃烧满溢的能量，并不需要白椅子。,"Interestingly, we Allindish can choose to burn away excess energy. We won't need this white chair.",そうなんだ！　アリンド人は余ったエネルギーを自分で燃やせるから、必要ないけど……面白いなあ……,흥미롭네요. 알린도인은 자동으로 에너지로 연소되니 굳이 하얀 의자가 필요 없죠.,有趣，阿爾林鐸人可以自主燃燒滿溢的能量，並不需要白椅子。,CT_C02_YD_Side01_FindFirstChip_003
+CT_C02_YD_Side01_FindFirstChip_004,停一停……,Just stop already...,……そんなにじっくり見るな……,이 얘긴 그만하죠...,停一停……,CT_C02_YD_Side01_FindFirstChip_004
+CT_C02_YD_Side01_FindFirstChip_005,滋……滋……任务简介：任命帕尔·林德为第十一调查团团长，不惜一切代价得到星尘原质和白石碑。,"Brzz ... pzzt... Mission summary: Appoint Bohr Lindor as Captain of Investigation Team 11, and acquire Astrom and Stela Albus at all costs.","ザザ……任務説明。
+「ボア・リンドルを第11調査隊隊長に任命し、何としてもアストリスの原質と白石碑を手に入れること」",치... 직... 임무 소개: 보어 린도를 제11조사단 단장으로 임명한다. 아스트롬과 스텔라 알버스를 얻기 위해 모든 대가를 감수하라.,滋……滋……任務簡介：任命帕爾‧林德為第十一調查團團長，不惜一切代價得到星塵原質和白石碑。,
+CT_C02_YD_Side01_FindFirstChip_006,他就是……那个小偷。,He is ... that thief.,彼が……あの泥棒だったのか。,그는... 도둑에 불과해.,他就是……那個小偷。,
+CT_C02_YD_Side01_FindFirstChip_007,团长是一位优秀的领导者和基因编码学家，请您对他保持尊重。,The Captain is an excellent leader and geneticist. Please give the Captain his due respect.,隊長は優秀なリーダーかつ遺伝学の学者です。敬意を払ってください。,단장은 뛰어난 리더이자 유전자 조합 전문가입니다. 실례되는 말은 삼가 주시길 바랍니다.,團長是一位優秀的領導者和基因編碼學家，請您對他保持尊重。,
+CT_C02_YD_Side01_FindFirstChip_008,休息站内还有三枚内存芯片。,There are still three memory chips in the resupply station.,休憩所にはまだメモリチップが3枚あります。,휴식실 안에는 3개의 메모리 칩이 있습니다.,休息站內還有三枚記憶體晶片。,
+CT_C02_YD_Side01_FindFirstChip_009,我们先继续吧。,Let's keep going.,引き続き探しましょう。,일단 계속 하죠.,我們先繼續吧。,
+CT_C02_YD_Side01_GiveChip_001,请玲雾解析记忆芯片,Ask Rin-Wu to decipher the memory chips,メモリチップを渡す,"린우, 메모리 칩을 해석해 줘.",請玲霧解析記憶晶片,
+CT_C02_YD_Side01_GiveChip_002,滋……滋……,Bzzt ... bzzt...,ザザ……ザァ……,치... 직...,滋……滋……,
+CT_C02_YD_Side01_FindSecondChip_001,这里似乎需要利用那边的箱子。,We might need that crate over there.,ここで、あの箱を使わなきゃいけないみたいだね。,여기는 저기 있는 박스를 이용해야 할 것 같아.,這裡似乎需要利用那邊的箱子。,
+CT_C02_YD_Side01_FindSecondChip_002,少年、椋……我有种预感，命运的丝线即将交汇。,The youth and Starling... I have a feeling that the strands of fate are about to intertwine.,少年、リョウさん……運命の糸が交わる……そんな気がするんだ。,"소년, 료... 나는 운명의 실이 곧 교차할 거라는 예감이 들어.",少年、椋……我有種預感，命運的絲線即將交會。,
+CT_C02_YD_Side01_FindSecondChip_003,这就是最初的蜜月期吗。,Is this talking the first honeymoon?,それは最初の蜜月期ということでしょうか。,이게 바로 최초의 밀월기인가요?,這就是最初的蜜月期嗎。,
+CT_C02_YD_Side01_FindSecondChip_004,我更想得知接下来的事情。,I'm not interested about what happened next.,その後に起きたことのほうが気になるが。,나는 다음 일이 더 신경 쓰여요.,我更想得知接下來的事情。,
+CT_C02_YD_Side01_FindSecondChip_005,搜索到第三个芯片的大概位置了。,We found the approximate location of the third chip.,3つ目のチップのおおよその位置を探しています。,3번째 칩의 대략적인 위치를 찾았어.,搜索到第三個晶片的大概位置了。,
+CT_C02_YD_Side01_FindThirdChip_001,在这里！,It's here!,ここだよ！,여기야!,在這裡！,
+CT_C02_YD_Side01_FindThirdChip_002,他动摇了，但最终还是带走了石碑残片。,"He wavered, and brought the Stela fragment along with him.",彼はためらってはいたが、最終的に石碑の欠片を持ち帰ることを選んだ。,그는 흔들렸지만 결국엔 스텔라 조각을 가져갔구나.,他動搖了，但最終還是帶走了石碑殘片。,
+CT_C02_YD_Side01_FindThirdChip_003,团长一定是有什么苦衷吧。,The Captain must have his own reasons.,きっと隊長には何か他の人には言えない苦しみがあったのでしょう。,단장님은 분명 말 못 할 사정이 있었을 거야.,團長一定是有什麼苦衷吧。,
+CT_C02_YD_Side01_FindThirdChip_004,搜索到最后一枚芯片的大概位置了。,We found the approximate location of the final chip.,最後のチップの位置を探しています。,마지막 칩의 대략적인 위치를 찾았어.,搜索到最後一枚晶片的大概位置了。,
+CT_C02_YD_Side01_FindForthChip_001,所以他真的偷走了石碑。,So he really stole the Stela.,結果的には、彼が石碑を盗んだということになるのか……,그래서 그가 진짜로 스텔라를 훔쳐 간 거였네.,所以他真的偷走了石碑。,
+CT_C02_YD_Side01_FindForthChip_002,我倒是觉得，这位团长只是做出了一个符合他立场的选择。,I believe that this particular Captain only made a choice that best fits his position.,むしろ隊長は自分の立場にふさわしい選択をしたということなのでしょうね。,내가 보기엔 단장님은 자신의 입장에서 할 수 있는 최선의 선택을 했다고 생각해.,我倒是覺得，這位團長只是做出了一個符合他立場的選擇。,
+CT_C02_YD_Side01_FindForthChip_003,没错。第十二调查团调查员雁请注意您的用词，玲雾认为，处在相同的境遇下，您的决策有80%的概率比团长更糟。,"Indeed. Investigator Yan of Investigation Team 12 is advised to improve her choice of words. Rin-Wu believes that under similar circumstances, there is an 80% chance that your decision will be worse than that of the Captain.",その通りです。第12調査隊の調査員、雁。言葉遣いには注意してください。リンウは、同じ状況の場合、80％の確率であなたが隊長より賢明な判断を出せないと判断しました。,"맞습니다. 제12조사단 조사원 옌 님, 단어 선택에 주의해 주시기 바랍니다. 린우는 동일한 상황에서 당신의 결정이 단장님보다 80% 확률로 안 좋은 결과를 초래할 것으로 판단됩니다.",沒錯。第十二調查團調查員雁請注意您的用詞，玲霧認為，處在相同的境遇下，您的決策有80%的機率比團長更糟。,
+CT_C02_YD_Side01_FindForthChip_004,你知道我的身份。,You know my identity.,私のことを知っているのか？,내 신분을 알고 있다니.,你知道我的身份。,
+CT_C02_YD_Side01_FindForthChip_005,不仅如此，玲雾经过分析得出，您与帕尔·林德团长来自同一空间站，肌体存在高密度基因编码痕迹，您…,And much more. Rin-Wu's analyses revealed that you and Captain Bohr Lindor came from the same space station. Your tissue contains concentrated traces of genetic engineering. You...,それだけでなく、リンウの分析によるとあなたはボア・リンドル隊長と同じ高密度の遺伝子コードの痕跡があり、同じ宇宙ステーションから来ていることもわかりました。あなたは……,"그뿐만이 아닙니다. 린우의 분석 결과, 당신은 보어 린도 단장님과 같은 우주 정류장에서 왔으며 신체에는 고밀도 유전자 코딩 흔적이 확인되었습니다. 당신은…",不僅如此，玲霧經過分析得出，您與帕爾‧林德團長來自同一空間站，肌體存在高密度基因編碼痕跡，您……,
+CT_C02_YD_Side01_FindForthChip_006,你知道的够多的。,You know a lot.,随分と詳しく知っているんだな。,아는 게 참 많네.,你知道的夠多的。,
+CT_C02_YD_Side01_FindForthChip_007,玲雾学姐，既然第十一调查团不在了，你跟我们一起离开吧，雁可以成为你的新长官。,"Senior unit Rin-Wu, given the absence of Investigation Team 11, I advise that you can leave with us. Yan can be your new superior officer.",リンウ先輩、第11調査隊はもう存在していません。私たちと一緒にここを離れませんか。雁が先輩の新しい長官になりますから。,"린우 선배, 제11조사단은 없어졌으니, 저희와 함께 떠나는 게 어때요? 옌이 당신의 새로운 상관이 될 수 있어요.",玲霧學姐，既然第十一調查團不在了，你跟我們一起離開吧，雁可以成為你的新長官。,
+CT_C02_YD_Side01_FindForthChip_008,请允许玲雾拒绝这个提议，通过刚才的日志得知，团长会回到阿尔林铎，玲雾必须为了那天的到来做好准备。,Please allow Rin-Wu to reject this proposal. The logs acquired revealed that the Captain will return to Allindo. Rin-Wu must be prepared for that day.,断ります。先ほどの日誌から、隊長はいずれアリンドに戻ってくることが判明しました。リンウはその日のために用意しなければいけません。,"린우에게 이 제안을 거절할 수 있도록 허용해 주십시오. 방금 확인된 일지에 따르면 단장님은 알린도로 돌아오실 예정이며, 린우는 그날을 대비해야 합니다.",請允許玲霧拒絕這個提議，透過剛才的日誌得知，團長會回到阿爾林鐸，玲霧必須為了那天的到來做好準備。,
+CT_C02_YD_Side01_FindForthChip_009,……他不会回来了。,...He's not coming back.,……あの人はもう戻らないよ。,...그는 돌아오지 않을 거야.,……他不會回來了。,
+CT_C02_YD_Side01_FindForthChip_010,请问您的判断依据？,Please provide the basis of your conclusion.,あなたの判断基準を教えてください。,어떤 사유로 그런 판단을 내린 것입니까?,請問您的判斷依據？,
+CT_C02_YD_Side01_FindForthChip_011,罢了，那我们就此告别吧。,Forget it. Let's just part our ways here.,そうか……それではここで別れよう。,"됐다, 우린 이만 가보도록 할게.",罷了，那我們就此告別吧。,
+CT_C02_YD_Side01_FindForthChip_012,调查员雁，这里还有一份团长的私人影像资料，我已将其传送至您的日志。,"Investigator Yan, I have a personal photographic image file belonging to the Captain. I have uploaded it to your Notes.",調査員雁、ここには隊長の個人的な映像資料があります。あなたの日誌にアップロードしました。,"조사원 옌 님, 여기에 단장님의 개인 영상 자료도 있습니다. 이미 당신의 일지로 전송했습니다.",調查員雁，這裡還有一份團長的私人影像資料，我已將其傳送至您的日誌。,
+CT_C02_YD_Side01_FindForthChip_013,谢谢你，玲雾，再见了。,"Thank you, Rin-Wu. Farewell.",ありがとう、リンウ。またどこかで。,"고마워, 린우, 그럼 안녕.",謝謝你，玲霧，再見了。,
+CT_C02_YD_Side01_FindForthChip_014,谢谢你们，帮助玲雾找回内存芯片。,And thank you for helping Rin-Wu retrieve her memory chips.,皆、リンウのメモリチップを探してくれてありがとうございます。,린우의 내장 메모리 칩을 찾을 수 있도록 도움을 주셔서 감사합니다.,謝謝你們，幫助玲霧找回記憶體晶片。,
+CT_C02_YD_Side01_FindForthChip_015,雁，你在想什么? 是找到那位重要之人的线索了吗？,"What are you thinking, Yan? Did you find clues to find that important person?",雁、何考えてるの？　あの人を探す手がかりが見つかった？,"옌, 무슨 생각 해? 그 중요한 사람에 대한 무슨 단서라도 찾았어?",雁，你在想什麼？是找到那位重要之人的線索了嗎？,
+CT_C02_YD_Side01_FindForthChip_016,是，我们走吧。,Yes. Let's go.,ああ、行こう。,"맞아, 가자.",是，我們走吧。,
+CT_C02_YD_Side01_GiveChip_003,找到内存芯片可以带回来由我解析。,"If you find any memory chips, bring them back to me so I can decrypt them.",メモリチップを見つけたら、リンウのところに持ってきてください。解析します。,메모리 칩을 찾아와.  그럼 내가 해석해 주도록 하지.,找到記憶體晶片可以帶回來由我解析。,
+CT_C02_YD_Side01_FindFirstChip_010,看，这就是记忆芯片吧？,"Look. This is a memory chip, right?",これがメモリチップだな。,"봐, 이게 바로 메모리 칩이지?",看，這就是記憶晶片吧？,
+CT_C02_YD_Side01_BarkFromNomad_002,玛卡，我们上！,Maka! Let's do this!,マカ、やれ！,"마카, 가자!",瑪卡，我們上！,
+CT_C02_YD_Side01_BarkFromNomad_003,滚……回去……,Go back ... to where you're from...,う……せろ……,저... 리가...,滾……回去……,
+CT_C02_YD_Side01_BarkFromNomad_004,为什么？,Why?,なぜだ？,왜 그러시죠?,為什麼？,
+CT_C02_YD_Side01_BarkFromNomad_005,看来这里埋藏了不少故事，我们到处看看吧。,This place seems to have plenty offer. Let's look around.,なんだかここでいろいろあったみたいだね……見てみようよ。,"여기에는 많은 이야기들이 숨겨져 있는 것 같아, 먼저 주변을 둘러보자.",看來這裡埋藏了不少故事，我們到處看看吧。,
+CT_C02_YD_Side01_BarkFromNomad_006,见鬼！是地球贼！,CURSES! A friggin' Earther scarb!,くそっ、地球のコソ泥め！,젠장! 어서 스카브다!,見鬼！是地球賊！,CT_C02_YD_Side01_BarkFromNomad_006
+CT_C02_YD_Side01_BarkFromNomad_007,居然还敢回到这里，今天就把命留下来赔罪吧！,Can't believe you have the guts to return to this place. Time to pay with your life!,"よくも、ノコノコと戻ってきやがったな。
+死をもって償え！",감히 여기가 어디라고 다시 돌아와? 오늘 네놈들 목숨으로 죗값을 치르게 해주마!,居然還敢回到這裡，今天就把命留下來賠罪吧！,CT_C02_YD_Side01_BarkFromNomad_007
+CT_C02_YD_Side01_BarkFromNomad_008,可恶……好强啊……呜呜……,Darn it... they're so strong... hngh...,くそ…強すぎる…くぅ……,젠장... 너무 강해... 흑흑...,可惡……好強啊……嗚嗚……,
+DLG_C02_YD_Side01_MissingOblisk_001,欸？,Huh?,あれ……？,에?,欸？,DLG_C02_YD_Side01_MissingOblisk_001
+DLG_C02_YD_Side01_MissingOblisk_002,石碑呢？,Where is the Stela?,石碑はどちらでしょうか？,스텔라는요?,石碑呢？,DLG_C02_YD_Side01_MissingOblisk_002
+DLG_C02_YD_Side01_MissingOblisk_003,是不是有人把它整块给搬走了,Did someone take the whole thing away?,誰かがまるごと運んで行ったのだろうか？,누군가가 그것을 통째로 가져간 걸까요?,是不是有人把它整塊給搬走了？,
+DLG_C02_YD_Side01_MissingOblisk_004,……,......,……,...,……,
+DLG_C02_YD_Side01_MissingOblisk_005,在……贸易地的方向  应该,"It's ... somewhere in the Trade Zone, I think.",えっと、貿易地域の方向……のはずなんだけど。,무역 지역 쪽에... 아마도 있을 거예요.,在……貿易地的方向，應該。,DLG_C02_YD_Side01_MissingOblisk_005
+DLG_C02_YD_Side01_MissingOblisk_006,你能感觉到  怎么不早说  我们白跑一趟,You can sense it? Why didn't you tell us? This is one wasted trip.,……感知できるなら先に言えばいいだろう。無駄足だ。,느낄 수 있으면서 왜 여태 말을 안 했어? 괜히 헛걸음만 했잖아.,你能感覺到，怎麼不早說，我們白跑一趟。,DLG_C02_YD_Side01_MissingOblisk_006
+DLG_C02_YD_Side01_MissingOblisk_007,感觉会出错  必须亲眼确认石碑在不在原地  这非常重要,"Senses can make mistakes, so I had to see that the Stela really went missing with my own eyes. It's very important.","むう……感知も毎回当たるとは限らないんだから。
+実際確かめてみないとだめなの！","느낌이 다 맞진 않아, 스텔라가 없는 걸 눈으로 직접 확인해야 해. 이건 매우 중요하다고.",感覺會出錯，必須親眼確認石碑在不在原地，這非常重要。,DLG_C02_YD_Side01_MissingOblisk_007
+DLG_C02_YD_Side01_MissingOblisk_008,而且  我喜欢这里的白色湖泊,"Also, I really like the milky white lake at this place.",それにさ、私…ここの白い湖が好きなんだ…！,게다가 난 이곳의 하얀 호수가 좋아.,而且，我喜歡這裡的白色湖泊。,DLG_C02_YD_Side01_MissingOblisk_008
+DLG_C02_YD_Side01_MissingOblisk_009,嗯？,Hmm?,なんだ？,응?,嗯？,
+DLG_C02_YD_Side01_MissingOblisk_010,欸？那个是……,Oh? What is that...?,ん？　あれは……,어? 저건...,欸？那個是……,DLG_C02_YD_Side01_MissingOblisk_010
+DLG_C02_YD_Side01_MissingOblisk_011,是锰！,It's Manganese!,……マンガン？,망가니즈다!,是錳！,DLG_C02_YD_Side01_MissingOblisk_011
+DLG_C02_YD_Side01_MissingOblisk_012,欸？我们快过去吧,Oh? We should hurry over.,ほんとだ！　マンガンのところに行こう！,어? 어서 따라가자!,欸？我們快過去吧。,DLG_C02_YD_Side01_MissingOblisk_012
+DLG_C02_YD_Side01_MissingOblisk_013,云雾,It's fog.,湖……雲海のことか……,운무.,雲霧。,DLG_C02_YD_Side01_MissingOblisk_013
+DLG_C02_YD_Side01_MissingOblisk_014,原来在地球这么叫,Is that what you call it on Earth?,へえ……地球だと雲海っていうんだね！,지구에서 그렇게 부르는구나.,原來在地球這麼叫。,DLG_C02_YD_Side01_MissingOblisk_014
+CT_C02_YD_Side01_DefeatNomad_001,他掉了什么东西？,What did he drop?,なにかを落としたようだな。,뭘 떨어트렸는데?,他掉了什麼東西？,CT_C02_YD_Side01_DefeatNomad_001
+CT_C02_YD_Side01_DefeatNomad_002,我必须找到真相，前进吧。,I must know the truth. Let's go in.,必ず真実を突き止める。行こう。,"나는 반드시 진실을 찾아야 해, 가자.",我必須找到真相，前進吧。,
+CT_C02_YD_Side01_OptionalInvestigate_001,啊，是我们的闯入冒犯了他们吗？,Oh. Perhaps our intrusion made them really upset.,さっきさ、勝手に入っちゃったから怒ってたのかな。,"어쩌지, 우리가 저 사람들을 심기를 건드린 걸까?",啊，是我們的闖入冒犯了他們嗎？,CT_C02_YD_Side01_OptionalInvestigate_001
+CT_C02_YD_Side01_OptionalInvestigate_003,又一处挖掘站，他们在找什么？,Another excavation site. What were they looking for?,"それにしても、また採掘場……ですか。
+一体何を探していたんでしょうね……","또 다른 채굴지예요, 그들은 대체 뭘 찾고 있던 걸까요?",又一處挖掘站，他們在找什麼？,CT_C02_YD_Side01_OptionalInvestigate_003
+CT_C02_YD_Side01_OptionalInvestigate_004,地球人什么都好奇。,People from Earth are curious about everything.,地球人は……知りたいことが多いから……,지구인은 뭐든지 다 궁금해하네.,地球人什麼都好奇。,CT_C02_YD_Side01_OptionalInvestigate_004
+CT_C02_YD_Side01_OptionalInvestigate_005,杂乱的现场，设备都来不及搬走。,The site is a mess. They didn't even take the equipment with them.,かなり散らかっています。道具も置きっぱなしですね。,어수선한 현장을 보니 설비를 옮길 시간도 없었나 보네요.,雜亂的現場，設備都來不及搬走。,CT_C02_YD_Side01_OptionalInvestigate_005
+CT_C02_YD_Side01_OptionalInvestigate_006,可能没有找到想要的东西。,Perhaps they didn't find what they were looking for.,目当てのものがなかったか……,원하는 걸 못 찾은 거 같네.,可能沒有找到想要的東西。,CT_C02_YD_Side01_OptionalInvestigate_006
+CT_C02_YD_Side01_OptionalInvestigate_007,风榫古道不适合居住，他们在这里做什么？,The Scoured Road is barely habitable. What are they doing here?,"風蝕古道は人が住めるような場所ではありません。
+あの人たちの目的……少し、気になります。","스카워드 로드는 살기엔 좋은 곳이 아닌데, 여기서 대체 뭘 하고 있던 걸까요?",風榫古道不適合居住，他們在這裡做什麼？,CT_C02_YD_Side01_OptionalInvestigate_007
+CT_C02_YD_Side01_OptionalInvestigate_008,他们对地球人的敌意，值得探索。,Their hostility towards Earth personnel is something that should be investigated.,"彼らは地球人に強い敵意を持っていたようですね。
+原因を探る価値は十分にあると考えられます。",지구인에 대한 그들의 적대감은 알아본 가치가 있겠어.,他們對地球人的敵意，值得探索。,CT_C02_YD_Side01_OptionalInvestigate_008
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_001,滋……滋……A0005号太空探索辅助仪已上线。,Brzzz... brzzzp... A0005 space exploration support probe is now online.,ザザ……ザ……宇宙探索補助機A0005、只今起動しました。,치... 직... No.A0005 우주 탐색 보조기가 작동되었습니다.,滋……滋……A0005號太空探索輔助儀已上線。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_002,都燃人、地球人类、机器人...有意思。,"Doranese, humans from Earth, robots... Interesting.",ドラン人に、地球人、そしてロボット……面白いメンツですね。,"도란인, 지구인, 로봇이라... 참 재밌는 상황이네.",都燃人、地球人類、機器人……有意思。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_003,A0005，这里发生了什么？,"What happened here, A0005?",A0005、ここで何かあったのか？,"No.A0005, 여기에 무슨 일이 있던 거지?",A0005，這裡發生了什麼？,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_004,无礼的后辈，我可不是你身边那个没有名字的工具，请叫我玲雾。,"Show some respect, youngling. I am not a nameless unit like the one you have besides you. Call me Rin-Wu.",礼儀のなっていない後輩ですね。リンウにはリンウって名前があります。そこら辺にある名のない道具とは違います。,예의가 없는 후임이네. 난 네 옆에 이름도 없는 고철 덩어리랑은 달라. 린우라고 불러줄래.,無禮的後輩，我可不是你身邊那個沒有名字的工具，請叫我玲霧。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_005,我的名字是罗意。,I have a name. It is Roy.,私はロイと申します。,제 이름은 로이입니다.,我的名字是羅意。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_006,好了，说正事吧。,Fine. Let's get down to business.,自己紹介はそこまでだ、本題に戻ろう。,본론부터 얘기하지.,好了，說正事吧。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_007,这里是第十一调查团的前哨站，而我，是团长帕尔·林德的直属部下。,This is the outpost of Investigation Team 11. I am a subordinate officer of Captain Bohr Lindor.,ここは第11調査隊の前哨基地です。そして、リンウはボア・リンドル隊長直属の部下。,"여긴 제11조사단의 전초 기지이고, 난 보어 린도 단장님의 직속 부하야.",這裡是第十一調查團的前哨站，而我，是團長帕爾‧林德的直屬部下。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_008,帕尔·林德？！,Bohr Lindor?!,ボア・リンドルだって……！？,보어 린도?!,帕爾‧林德？！,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_009,资料显示是那是十九年前的调查团。,Data querying reveals that the team was active nineteen years ago.,資料によると、あれは19年前の調査隊のようです。,자료에 의하면 19년 전에 있었던 조사단.,資料顯示是那是十九年前的調查團。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_010,十九年了……,Nineteen years...,19年前……,19년 전...,十九年了……,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_011,看来计划成功了一半。,It seems our project is half complete.,計画は半分進んだみたいですね。,계획의 반은 성공한 거 같네.,看來計劃成功了一半。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_012,纵身迁跃至数百光年外的未知世界，只为带回救赎的火种...,We jumped to an unknown world hundreds of light years away with the sole purpose of bringing back the embers of salvation...,何百光年も離れた未知の世界へ、希望の小さな火を手に入れるために……,수백 광년이나 떨어진 미지의 세계에서 구원의 불씨를 가져오기 위해서...,縱身遷躍至數百光年外的未知世界，只為帶回救贖的火種……,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_013,普罗米修斯。,Prometheus.,プロメテウスです。,프로메테우스.,普羅米修斯。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_014,不错，有些进步。萤火计划就是要将“星尘原质”带回地球。,Yes. You are showing signs of improvement. Project Firefly aims to bring Astrom to the Earth.,やりますね。少し見直しました。そう、プロジェクト蛍火の目的は「アストリスの原質」を地球へ持って帰ることです。,"맞아, 제법이네. 파이어플라이 프로젝트는 ""아스트롬""을 지구에 가지고 돌아가는 게 계획이었어.",不錯，有些進步。螢火計劃就是要將「星塵原質」帶回地球。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_015,我将第一篇日志传了过来，它会回答一些问题。,I have sent the first datalog. It will answer several questions.,最初の日記を転送しました。これを見れば分かるはずです。,첫 번째 일지를 전송했으니 거기에서 해답을 찾을 수 있을 거야.,我將第一篇日誌傳了過來，它會回答一些問題。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_016,这位团长可是地球科学界的领军人物。,The team captain was a leading scientist from Earth.,この隊長は地球の科学界においてもすごく有名な方です。,단장님은 지구 과학계의 선구자였어.,這位團長可是地球科學界的領軍人物。,EM_Drone1_Surprise_01
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_017,但在第十一调查团返航时却离奇失踪。,But he disappeared under mysterious circumstances during the return trip of Investigation Team 11.,しかし、第11調査隊が帰還した後、行方不明になってしまいました。,그러나 제11조사단이 돌아올 때 돌연히 사라져버렸어.,但在第十一調查團返航時卻離奇失蹤。,EM_Drone1_Questioning_01
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_018,记得雁的长辈也是这个名字，想不到他这么传奇！,I remember that name. Isn't he a senior to Yan? I never expected him to be such a legend.,雁が前に話してた先輩の名前だね。そんなにすごい人なんだ！,"옌과 연관된 분으로 이름을 들은 적이 있지만, 이렇게 대단하신 분일 줄은 몰랐어.",記得雁的長輩也是這個名字，想不到他這麼傳奇！,EM_Hero01_Happy_01
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_019,不，我熟知的帕尔.林德是个足不出户、从来不笑的人。,No. The Bohr Lindor I knew should be someone who hates the outdoors and never smiles.,いや、私が知るボア・リンドルは家に引きこもりっぱなしの、仏頂面な人間だ。,"아닐 거야, 내가 알고 있는 보어 린도는 외출도 안 하고 평소에 웃지도 않는 사람이야.",不，我熟知的帕爾‧林德是個足不出戶、從來不笑的人。,EM_Hero02_Doubt_01
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_020,带领整个队伍前往异星这种事，他做不到也不敢做。,He won't lead an expedition to an alien planet. He lacks the skills and the courage to do so.,チームを連れて異星に行くなんて……そんな度胸があるとは思えない。,"팀 전체를 이끌고 다른 행성을 간다는 건, 내가 아는 그 사람은 절대 할 수도 그럴 배짱도 없는 사람이야.",帶領整個隊伍前往異星這種事，他做不到也不敢做。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_021,这篇日志是我仅剩的记录，剩下的也许就在附近。,These datalogs are the only remaining records I have. The rest should be nearby.,この日記はリンウが持っている唯一の記録です。残りの記録はこの近くに散らばってるかもしれないし、探してみるのもいいかもしれません。,"이 일지는 나에게 유일하게 남은 기록이야, 나머지 일지는 아마도 근처에 있을 거야.",這篇日誌是我僅剩的記錄，剩下的也許就在附近。,EM_Drone1_Tip_02
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone_022,为宕机的机器人充能,Charging a robot that has shut down,エネルギーを与える,멈춰버린 로봇에 에너지를 충전하기,為當機的機器人充能,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_001,滋……滋……日志已传输至调查员雁的记录仪。,Brzzz... brzz... Datalog transferred to Investigator Yan's records.,ザザ……日記データの転送が完了しました。,치... 직... 일지는 조사원 옌의 기록 장치로 전송하였습니다.,滋……滋……日誌已傳輸至調查員雁的記錄儀。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_002,看雁的表情，好像知道了。,Look at Yan. I think she has learned the truth.,雁の顔……わかったみたいだね。,"옌 표정을 보아하니, 뭔가 알아낸 것 같은데.",看雁的表情，好像知道了。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_003,帕尔·林德，从来不曾回到地球，因为他的判断错了。,Bohr Lindor never returned to Earth because he made the wrong decision.,ボア・リンドル……彼が地球に戻る日は永遠に来ないだろう。なぜなら、彼は選択を間違えた……,보어 린도는 애초에 지구로 돌아가지 않았어. 왜냐면 그의 판단이 틀렸기 때문이야.,帕爾‧林德，從來不曾回到地球，因為他的判斷錯了。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_004,“我成功将星尘原质带出了阿尔林铎，以她生命的代价。”,"""I left Allindo with the Astrom. Her life was the price to pay.""",「アストリスの原質をアリンドから持ち出すことに成功した……彼女の命と引き換えに」,"""나는 성공적으로 알린도에서 아스트롬을 갖고 나왔어, 하지만 그 성공의 대가는 그녀의 생명이었지.""",「我成功將星塵原質帶出了阿爾林鐸，以她生命的代價。」,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_005,他在最后时刻留下了这段话。,He left this message at his final moments.,これが彼が残した最後のメッセージだ。,그는 마지막에 이렇게 말을 했어.,他在最後時刻留下了這段話。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_006,所以调查团带回了惊世的发现，团长却不愿接受那些殊荣。,"The Investigation Team has made some remarkable discoveries, but the guilt-ridden leader refused the accolades.",調査隊がとんでもない発見をしたのにも関わらず、隊長はその栄誉を受け取ることがありませんでした。,"그래서 조사단이 놀랄만한 발견을 가지고 돌아왔어도, 단장님은 그 영광들을 전혀 받아들이지 않으셨던 거구나.",所以調查團帶回了驚世的發現，團長卻不願接受那些殊榮。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_007,甚至自我放逐到一个蛮荒之地进行漫无目的的研究。,He even exiled himself to a barren wasteland where he would carry out aimless research projects.,自身を辺境の地に追放してまで、目的のない研究を続けてきました。,심지어 자기 자신을 세상과 격리시켜 목적 없이 연구만 진행하셨네.,甚至自我放逐到一個蠻荒之地進行漫無目的的研究。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_008,人类的价值观和情感并无逻辑支撑。,Human values and emotions are devoid of logical support.,人間の価値観と感情は、ロジックによって成り立つものではありません。,인간의 가치관이나 감정은 논리적인 설명이 불가한 것 같아.,人類的價值觀和情感並無邏輯支撐。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_009,遵循既有设定行事的叫机器。,Those that perform actions compliant with pre-determined configurations are known as robots.,設定通りにしか動けないからロボットなのです。,정해진 설정에만 따라 움직이는 것을 기계라 하지.,遵循既有設定行事的叫機器。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_010,我的设定是帮助雁完成太空探测。,I am designed to help Yan complete her task of space exploration.,私の設定は雁の宇宙探索任務に協力することです。,저에게 설정된 내용은 옌이 우주탐사를 완료할 수 있도록 보조하는 겁니다.,我的設定是幫助雁完成太空探測。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_011,我只为自己想做的事而行动，希望你也是，罗意。,"And I only perform actions that I willingly choose to engage in. I hope you do the same, Roy.",リンウはただ、自分の好きなように生きたいだけです。ロイ、あなたもきっとそうですよね。,"난 내가 하고 싶은 일만 해. 너도 그랬으면 좋겠어, 로이.",我只為自己想做的事而行動，希望你也是，羅意。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_012,还有最后一件事。,One more thing.,そうですね、最後に1つだけ。,마지막으로 한 가지 더.,還有最後一件事。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_013,他匆忙离去时落下了一张很有意思的照片。,The man left an interesting photograph before he rushed off in a hurry.,彼は慌てて立ち去ろうとして、面白い写真を1枚残していきました。,그분은 이곳을 황급히 벗어날 때 아주 재미있는 사진 한 장을 떨어뜨렸지.,他匆忙離去時落下了一張很有意思的照片。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_014,我想新任调查员会感兴趣的。,I believe the novice Investigator will be interested in this.,新人調査員さんなら興味があるんじゃないですか。,내가 보기엔 신입 조사원은 관심이 있을 거 같은데.,我想新任調查員會感興趣的。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_015,有什么新线索吗？,Found any new clues?,何か新しい手がかりはあるの？,무슨 새로운 단서 있어?,有什麼新線索嗎？,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_017,旅途会回答一切疑问，我们走吧。,The journey shall answer the questions. Let's go.,旅の先に全ての答えがあるはずだ。行こう。,"여행을 하다 보면 해결되겠지, 그만 가자.",旅途會回答一切疑問，我們走吧。,
+CT_C02_YD_Side01_NewYanPoem_001,别人的句子，很像这里的风景罢了。,A line that someone else once said. Feels like the local scenery.,誰かの言葉は、ここの景色に似ている。,그냥 다른 사람이 했던 말이야. 여기 풍경과 매우 닮아서 생각에 떠올랐어.,別人的句子，很像這裡的風景罷了。,
+DLG_C02_YD_Side01_NewDialogueWithFemaleDrone2_016,你的设定不是这样吗？,Isn't that exactly how you were designed?,それはあなたの設定ではないのですか？,다른 설정이 있는 거야?,你的設定不是這樣嗎？,
+CT_C02_YD_Side01_Ziplining_001,……双向滑索。,Rope slide that goes both ways...,このロープウェイは……,...양방향 로프 슬라이드.,……雙向滑索。,CT_C02_YD_Side01_Ziplining_001
+CT_C02_YD_Side01_Ziplining_002,在外星，先把地球的力学忘掉。,Forget about classical mechanics from Earth when traveling in an alien world.,"ここは地球ではありません。
+地球で学んだ力学は一旦忘れたほうがいいということでしょうね。",이 행성에서 지구의 역학은 잊어버리는 게 좋아.,在外星，先把地球的力學忘掉。,CT_C02_YD_Side01_Ziplining_002
+DLG_C02_YD_Side01_AfterQuestO5Dialogue_001,祝你好运，新任调查员。,"Fortune be with you, novice Investigator.",幸運を祈ります。新人調査員さん。,행운을 빌게. 신입 조사원.,祝你好運，新任調查員。,

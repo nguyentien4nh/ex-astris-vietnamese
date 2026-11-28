@@ -1,0 +1,48 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+user_Login_ResultStatus_2_ServerOff,服务器未开放,Server closed,サーバー未開放,아직 서버가 오픈되지 않았습니다.,伺服器未開放,
+user_Login_ResultStatus_3_UserBanned,用户已封禁。封禁期限{0}到{1}。,User is suspended from {0}to {1}.,アカウントは凍結されています。凍結期間は{0}から{1}までとなります。,계정 이용이 제한된 상태입니다. 이용 제한 기간은 {0}부터 {1}까지입니다.,用戶已封禁。封禁期限{0}到{1}。,
+user_Login_ResultStatus_4_UserTempBanned,用户因特殊情况在临时管制中，登陆失败。,Login failed. User is temporarily restricted for special reasons.,ログインに失敗しました。アカウントが一時的にロックされています。,계정이 특별한 상황으로 인해 임시 관리 중입니다. 로그인에 실패했습니다.,用戶因特殊情況在臨時管制中，登入失敗。,
+user_Login_ResultStatus_5_SDKInitFail,用户模块初始化异常，建议重新启动游戏。,User module initialization error. Please restart the game.,ユーザーモジュールの初期化に失敗しました。ゲームを再起動してください。,사용자 모듈 초기화 중에 오류가 발생했으니 게임을 재시작해 주세요.,用戶模組初始化異常，建議重新啟動遊戲。,
+user_Login_ResultStatus_6_ChannelSDKLogInFail,用户登陆失败，渠道错误 {0},User login failed. Channel error{0},ログインに失敗しました。チャンネルエラー{0},"계정 로그인 실패, 로그인 방식에 오류가 생겼습니다. {0}",用戶登入失敗，管道錯誤 {0},
+user_Login_ResultStatus_7_U8NetFail,用户模块遭遇网络请求失败 {0},User module has encountered network request error {0}.,リクエストにエラーが発生したため、ユーザーモジュールの読み込みに失敗しました {0},사용자 모듈이 네트워크 요청에 실패했습니다. {0},用戶模組遭遇網路請求失敗 {0},
+user_SKlandBind_ResultStatus_1_LogInInvalid,登录凭据失效，需要重新登录,Invalid login certificate. You must log in again.,ログイン情報の有効期限が切れました。もう一度ログインしてください。,로그인에 실패했습니다. 다시 시도해 주세요.,登入憑證失效，需要重新登入,
+user_SKlandBind_ResultStatus_2_NeedLogIn,需要登陆账号,Login account required.,ログインが必要です。,계정 로그인이 필요합니다.,需要登入帳號,
+user_SKlandBind_ResultStatus_3_InvalidBindCode,该账号并未发起绑定申请或上一次申请的绑定码已失效,The account has not requested to link or the link code has expired.,このアカウントは連携申請されていないか、前回申請したコードの有効期限が切れています。,해당 계정은 연동 신청을 하지 않았거나 마지막으로 신청한 연동 코드가 유효하지 않습니다.,該帳號並未發起綁定申請或上一次申請的綁定碼已失效,
+user_SKlandBind_ResultStatus_100_NetworkError,网络异常/超时,Network error/timed out,ネットワーク異常/タイムアウト,네트워크 오류/시간 초과,網路異常/超時,
+user_SKlandBind_BindCodeGet,"获取到绑定码： {0}
+请勿告知他人","Link code acquired: {0}
+Do not share this code with anyone.","連携コード： {0}
+このコードは絶対に他の人に教えないでください","연동 코드: {0}
+타인과 공유하지 마십시오.","獲取到綁定碼： {0}
+請勿告知他人",
+ui_system_settings_help_SKLandBind,获取绑定码,Get link code:,連携コードの送信,연동 코드 획득,獲取綁定碼,
+ui_system_settings_help_Get,获取,Get,送信,획득,獲取,
+user_MinorPlayer_1_Kicked,今日的游戏时间已到，请合理规划时间，健康游戏,今日的游戏时间已到，请合理规划时间，健康游戏,今日的游戏时间已到，请合理规划时间，健康游戏,今日的游戏时间已到，请合理规划时间，健康游戏,今日的游戏时间已到，请合理规划时间，健康游戏,
+user_MinorPlayer_1_CantLogIn,今日的游戏时间已到，请合理规划时间，健康游戏,今日的游戏时间已到，请合理规划时间，健康游戏,今日的游戏时间已到，请合理规划时间，健康游戏,今日的游戏时间已到，请合理规划时间，健康游戏,今日的游戏时间已到，请合理规划时间，健康游戏,
+user_GetProductList_ResultStatus_1_UserNonInit,用户模块未初始化，建议重新启动游戏,"User module is not initialized, please restart the game.",ユーザーモジュールが初期化されていません。ゲームを再起動してください。,사용자 모듈 초기화 실패! 게임을 재시작하시기 바랍니다.,用戶模組未初始化，建議重新啟動遊戲,
+user_GetProductList_ResultStatus_2_ChannelSearchError,渠道查询错误 {0},Search channel error {0}.,検索エラー {0},채널 조회 중 오류가 발생했습니다. {0},管道查詢錯誤 {0},
+user_GetProductList_ResultStatus_3_NetworkRequestError,网络请求失败 {0},Network request failed {0}.,リクエストに失敗しました {0},네트워크 요청에 실패했습니다. {0},網路請求失敗 {0},
+ui_system_eula_title,用户协议和游戏隐私政策提示,Terms of Service and Privacy Policy Notice,利用規約とプライバシーポリシー,서비스 이용약관 및 개인정보 처리 방침 안내,服務條款和隱私政策提示,
+ui_system_eula_content,感谢您使用本游戏，您使用本游戏前应当阅读并同意《游戏使用许可》、《个人信息保护政策》、《儿童个人信息保护政策》、《第三方信息共享清单》。当您点击同意并开始使用产品服务时，即表示您已理解并同意该条款内容，该条款将对您产生法律约束力。如您拒绝，将无法进入游戏。,感谢您使用本游戏，您使用本游戏前应当阅读并同意《游戏使用许可》、《个人信息保护政策》、《儿童个人信息保护政策》、《第三方信息共享清单》。当您点击同意并开始使用产品服务时，即表示您已理解并同意该条款内容，该条款将对您产生法律约束力。如您拒绝，将无法进入游戏。,感谢您使用本游戏，您使用本游戏前应当阅读并同意《游戏使用许可》、《个人信息保护政策》、《儿童个人信息保护政策》、《第三方信息共享清单》。当您点击同意并开始使用产品服务时，即表示您已理解并同意该条款内容，该条款将对您产生法律约束力。如您拒绝，将无法进入游戏。,感谢您使用本游戏，您使用本游戏前应当阅读并同意《游戏使用许可》、《个人信息保护政策》、《儿童个人信息保护政策》、《第三方信息共享清单》。当您点击同意并开始使用产品服务时，即表示您已理解并同意该条款内容，该条款将对您产生法律约束力。如您拒绝，将无法进入游戏。,感谢您使用本游戏，您使用本游戏前应当阅读并同意《游戏使用许可》、《个人信息保护政策》、《儿童个人信息保护政策》、《第三方信息共享清单》。当您点击同意并开始使用产品服务时，即表示您已理解并同意该条款内容，该条款将对您产生法律约束力。如您拒绝，将无法进入游戏。,
+ui_system_eula_content_reject,请您阅读并同意游戏使用许可协议与隐私条款后，再开始使用游戏；如您拒绝将直接退出游戏客户端,请您阅读并同意游戏使用许可协议与隐私条款后，再开始使用游戏；如您拒绝将直接退出游戏客户端,请您阅读并同意游戏使用许可协议与隐私条款后，再开始使用游戏；如您拒绝将直接退出游戏客户端,请您阅读并同意游戏使用许可协议与隐私条款后，再开始使用游戏；如您拒绝将直接退出游戏客户端,请您阅读并同意游戏使用许可协议与隐私条款后，再开始使用游戏；如您拒绝将直接退出游戏客户端,
+ui_system_eula_button_approve,接受,Agree,同意,동의,接受,
+ui_system_eula_button_reject,拒绝,Disagree,拒否,거부,拒絕,
+ui_system_eula_button_reread,重新阅读,Read Again,もう一度読む,돌아가기,重新閱讀,
+ui_system_eula_button_quit,退出,Exit,閉じる,종료,退出,
+ui_system_button_view,查看,View,確認,보기,查看,
+user_generic_unknowerror_1param,未知错误 {0},Unknown error {0}.,不明なエラー {0},알 수 없는 오류가 생겼습니다. {0},未知錯誤 {0},
+user_generic_deleteacc_success,注销成功,Delete account success,削除に成功しました,계정 탈퇴 완료,刪除成功,
+user_generic_deleteacc_fail,注销失败,Delete account failed,削除に失敗しました,계정 탈퇴 실패,刪除失敗,
+user_generic_ExcessiveAction,操作过于频繁，请稍后再尝试,"Too many actions performed, please try again later.",操作回数が上限に達しました。しばらくしてからもう一度お試しください。,조작 횟수가 너무 잦습니다. 잠시 후 다시 시도해 주세요.,操作過於頻繁，請稍後再嘗試,
+ui_announcement_title,《来自星尘》游戏公告,Ex Astris Notice,『エクスアストリス』ゲーム内お知らせ,「엑스 아스트리스」 공지사항,《來自星塵》遊戲公告,
+ui_announcement_button,公告,NOTICE,お知らせ,공지,公告,
+ui_system_options_button_retryBattle_text,此操作可能会导致当前游戏进度丢失，是否确认重新战斗？,You may lose your current game progress. Restart combat?,この操作を行うと、現在の進行データが失われる可能性があります。最初からやり直しますか？,현재 진행하고 있는 게임 데이터가 사라집니다. 그래도 새로 전투하시겠습니까?,此操作可能會導致目前遊戲進度丟失，是否確認重新戰鬥？,
+ui_system_eula_content_overseas,感谢您使用本游戏，您使用本游戏前应当阅读并同意《服务条款》、《隐私政策》。当您点击同意并开始使用产品服务时，即表示您已理解并同意该条款内容，该条款将对您产生法律约束力。如您拒绝，将无法进入游戏。,Thank you for downloading the game. Please read and agree to <i>Terms of Service</i> and <i>Privacy Policy</i> before starting the game. Checking agree and using the application and services indicate that you understand and agree to comply with the said Terms and Policy. You cannot enter the game if you disagree with the said Terms and Policy.,いつも『エクスアストリス』をご利用いただきありがとうございます。ゲームを開始する前に『利用規約』『プライバシーポリシー』をご確認ください。「同意」をクリックし、本サービスの利用を開始すると、お客様は『利用規約』と『プライバシーポリシー』を理解し、同意したものとみなされます。拒否した場合はゲームをプレイすることができません。,"본 게임을 이용해 주셔서 감사합니다. 게임 이용 전에 <서비스 이용약관> 및 <개인정보 처리 방침>을 반드시 읽고 동의하셔야 합니다. 동의를 클릭하고 제품 서비스를 시작함으로써, 귀하께서는 해당 약관의 내용을 이해하고 동의한 것으로 간주되며, 이 약관은 귀하에게 법적 구속력이 생깁니다. 만약 귀하께서 거부할 경우 게임에 접속할 수 없습니다.",感謝您使用本遊戲，您使用本遊戲前應當閱讀並同意《服務條款》、《隱私政策》。當您點擊同意並開始使用產品服務時，即表示您已理解並同意該條款內容，該條款將對您產生法律約束力。如您拒絕，將無法進入遊戲。,
+ui_system_eula_content_reject_overseas,请您阅读并同意服务条款和隐私协议后，再开始使用游戏；如您拒绝将直接退出游戏客户端,Please read and agree to the <i>Terms of Service</i> and <i>Privacy Policy</i> before starting the game. You will exit the game if you disagree with the said Terms and Policy.,ゲームプレイの前に『利用規約』、『プライバシーポリシー』をご確認のうえ、同意してください。拒否した場合はゲームを終了します。,게임 이용 전에 서비스 이용약관 및 개인정보 처리 방침을 읽고 동의해 주시기 바랍니다. 거부할 경우 게임 클라이언트가 자동으로 종료됩니다.,請您閱讀並同意服務條款和隱私政策後，再開始使用遊戲；如您拒絕將直接退出遊戲用戶端。,
+user_Login_enterofflinemode_title,离线模式,Offline mode,オフラインモード,오프라인 모드,離線模式,
+user_Login_enterofflinemode_content,"网络连接失败，将进入离线模式。
+离线模式下无法使用用户中心，无法使用云存档，也无法启用额外内容。","Failed to connect to network. Entering offline mode.
+You cannot access User Center, cloud saves, or extra content in offline mode.","インターネットの接続に失敗しました。オフラインモードに切り替わります。
+オフラインモード中は、アカウントセンターやオンラインデータなど一部の機能を利用できません。","네트워크 연결 실패, 오프라인 모드로 전환됩니다.
+오프라인 모드에서는 계정 센터 이용을 할 수 없으며, 클라우드 저장 및 추가 콘텐츠 이용을 할 수 없습니다.","網路連接失敗，將進入離線模式。
+離線模式下無法使用用戶中心，無法使用雲端存檔，也無法啟用額外內容。",

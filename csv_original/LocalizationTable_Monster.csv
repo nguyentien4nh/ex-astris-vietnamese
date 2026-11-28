@@ -1,0 +1,456 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+monster_StardustFiend,薪格森幽魂,Zin-Gerzen Wraith,ジングゼンのレイス,진 거젠 유령,薪格森幽魂,
+monster_StardustFiendDescription,"迷失在薪格森的阿尔林铎人，在风暴作用下变成了一种特殊怪物。薪格森幽魂介于生物和非生物之间。
+薪格森幽魂具有漂浮特性，较强的气流可以破坏它的攻势。","The Allindish who lost their way in Zin-Gerzen would be warped into a special type of monster by the Storm. They exist in a state between the living and non-living. 
+
+Zin-Gerzen Wraiths have the Floating trait. Disrupt them with strong turbulence.","ジングゼンで彷徨うアリンド人が暴風の影響で変化してしまった特殊な怪物。ジングゼンのレイスは生物でも非生物でもない。
+浮遊特性を持っており、強い気流にあたると、倒しやすくなる。","진 거젠에서 미아가 된 알린도인들은 스톰의 영향으로 특이한 몬스터로 변했다. 진 거젠 유령은 생물과 비생물 사이에 속한다.
+진 거젠 유령은 공중에 떠다니는 특성을 갖고 있어 강한 기류를 사용하여 그들의 공격을 무력화할 수 있다.","迷失在薪格森的阿爾林鐸人，在風暴作用下變成了一種特殊怪物。薪格森幽魂介於生物和非生物之間。
+薪格森幽魂具有漂浮特性，較強的氣流可以破壞它的攻勢。",
+monster_StardustFiendWithRoot,幽魂.同调,Binding Wraith,バインドレイス,구속하는 유령,幽魂‧同調,
+monster_StardustFiendWithRootDescription,"迷失在薪格森的阿尔林铎人，在风暴作用下变成了一种特殊怪物。这类幽魂能够与攻击它的星尘生物产生原质连接。在受到伤害的情况下，该种幽魂会启动同步伤害机制，使自身和连接对象同时受伤。在战斗中，需要小心与它的连接关系。
+幽魂.同调具有稳固特性，采取冲击可以破坏它的攻势。","The Allindish who lost their way in Zin-Gerzen would be warped into a special type of monster by the Storm. These wraiths can form Astrom bindings with Astramorphs that attack them. When the wraith takes damage, it will synchronize the said damage to the Astramorph bound with it, injuring both at the same time. When fighting a Binding Wraith, care must be taken to avoid its bindings. 
+
+Binding Wraiths have the Stable trait. Disrupt them with impact attacks.","ジングゼンで彷徨うアリンド人が暴風の影響で変化してしまった特殊な怪物。攻撃を与えるアストラモーフと原質リンクができる。自身がダメージを受けると、リンクした相手とそのダメージを共有し、両方ともダメージを受けることになる。戦闘の際はそのリンクに要注意。
+堅固特性を持っており、衝突の攻撃すると倒しやすくなる。","진 거젠에서 미아가 된 알린도인들은 스톰의 영향으로 특이한 몬스터로 변했다. 이런 종류의 유령은 자신을 공격하는 아스트라몰프와 아스트롬을 연결시킨다. 피해를 입을 시, 피해를 같이 받는 기능을 활성화하여 자신과 연결된 대상에게 동시에 피해를 입게 한다. 전투 중 그들과의 연결을 조심해야 한다. 
+구속하는 유령은 스테이블 특성을 갖고 있어 충격을 사용하여 공격을 무력화할 수 있다.","迷失在薪格森的阿爾林鐸人，在風暴作用下變成了一種特殊怪物。這類幽魂能夠與攻擊它的星塵生物產生原質連接。在受到傷害的情況下，該幽魂會啟動同步傷害機制，使自身和連接對象同時受傷。在戰鬥中，需要小心與它的連接關係。
+幽魂‧同調具有穩固特性，採取衝擊可以破壞它的攻勢。",
+monster_StardustFiendLightHead,幽魂.吸食,Siphoning Wraith,サイフォンレイス,흡수하는 유령,幽魂‧吸食,
+monster_StardustFiendLightHeadDescription,"迷失在薪格森的阿尔林铎人，在风暴作用下变成了一种特殊怪物。这类幽魂头部发光，能在受损的情况下吸食环境中的原质，达到恢复效果。
+幽魂.吸食具有漂浮特性，较强的气流可以破坏它的攻势。","The Allindish who lost their way in Zin-Gerzen would be warped into a special type of monster by the Storm. This wraith variant has a glowing head and can heal its wounds by siphoning ambient Astrom. 
+
+Siphoning Wraiths have the Floating trait. Disrupt them with strong turbulence.","ジングゼンで彷徨うアリンド人が暴風の影響で変化してしまった特殊な怪物。頭部から光を放ち、ダメージを受けると環境中の原質を摂取し自身を回復する。
+浮遊特性を持っており、強い気流にあたると、倒しやすくなる。","진 거젠에서 미아가 된 알린도인들은 스톰의 영향으로 특이한 몬스터로 변했다. 이런 종류의 유령은 머리에서 빛을 내며, 피해를 입을 때 주변 환경에 있는 아스트롬을 흡수하여 회복 효과를 얻는다.
+흡수하는 유령은 공중에 떠다니는 특성을 갖고 있어 강한 기류를 사용하여 그들의 공격을 무력화할 수 있다.","迷失在薪格森的阿爾林鐸人，在風暴作用下變成了一種特殊怪物。這類幽魂頭部發光，能在受損的情況下吸食環境中的原質，達到恢復效果。
+幽魂‧吸食具有漂浮特性，較強的氣流可以破壞它的攻勢。",
+monster_earthbutterfly,特赫莱特.蓝,Blue Trygonyte,ブルーテヘレット,파란 테켈레트,特赫萊特‧藍,
+monster_earthbutterflyDescription,"漂浮在空中，拥有反重力飞行能力的一种生物，通过吸食环境中的零散原质生存，一般生活在满汐湖一带的丘陵地区。特赫莱特身体底部会发出蓝色幽光，喜好待在水里，在水中时身体呈透明状态。
+特赫莱特.蓝具有漂浮特性，较强的气流能够破坏它们的攻势。","An organism capable of levitation thanks to its anti-gravity mode of flight. They feed on ambient Astrom residue and usually reside in the hills around Fulltide Lake. Trygonytes have undersides that emit bluish glows, and prefer being submerged in water where they would turn invisible. 
+
+Blue Trygonytes have the Floating trait. Disrupt them with strong turbulence.","空に浮く反重力飛行ができる生物。周囲に漂う原質を糧にし、通常は満汐湖付近の丘陵地帯で生息している。下半身が蒼色に光るテヘレットは水中を好み、水の中にいると全身が透明になる。
+浮遊特性を持っており、強い気流にあたると、倒しやすくなる。","공중을 떠다니며 반중력 비행 능력을 갖춘 생물. 주로 주위에 흩어져 있는 아스트롬을 흡수하여 생존하며, 풀타이드 호수 근처의 언덕에서 생활하고 있다. 테켈레트의 몸통 아래는 은은한 푸른빛을 내며, 물을 좋아하고 물 안에 있을 때는 몸이 투명해진다.
+파란 테켈레트는 공중에 떠다니는 특성을 갖고 있어 강한 기류를 사용하여 그들의 공격을 무력화할 수 있다.","漂浮在空中，擁有反重力飛行能力的一種生物，透過吸食環境中的零散原質生存，一般生活在滿汐湖一帶的丘陵地區。特赫萊特身體底部會發出藍色幽光，喜好待在水裡，在水中時身體呈透明狀態。
+特赫萊特‧藍具有漂浮特性，較強的氣流能夠破壞牠們的攻勢。",
+monster_earthbutterfly_Angry,特赫莱特.红,Red Trygonyte,レッドテヘレット,붉은 테켈레트,特赫萊特‧紅,
+monster_earthbutterfly_AngryDescription,"特赫莱特在吸食过量原质的情况下，翅膀会从蓝色变成红色，它们更暴躁，攻击性更强。
+特赫莱特.红具有漂浮特性，较强的气流能够破坏它们的攻势。","Absorbing excessive amounts of Astrom irritates the Trygonytes and makes them more aggressive. Their formerly blue wings also take on a reddish hue. 
+
+Red Trygonytes have the Floating trait. Disrupt them with strong turbulence.","テヘレットは原質を過剰摂取すると翼が青色から赤色に変わる。赤い翼は凶暴的で攻撃力も強い証。
+浮遊特性を持っており、強い気流にあたると、倒しやすくなる。","테켈레트는 아스트롬을 과도하게 흡수하면 날개가 푸른색에서 붉은색으로 변하며, 그들은 더 난폭해지고 공격적으로 변한다.
+붉은 테켈레트는 공중에 떠다니는 특성을 갖고 있어 강한 기류를 사용하여 그들의 공격을 무력화할 수 있다.","特赫萊特在吸食過量原質的情況下，翅膀會從藍色變成紅色，牠們更暴躁，攻擊性更強。
+特赫萊特‧紅具有漂浮特性，較強的氣流能夠破壞牠們的攻勢。",
+monster_earthbutterfly_Summoned,特赫莱特.诱导,Vex Trygonyte,ベックステヘレット,유도 테켈레트,特赫萊特‧誘導,
+monster_earthbutterfly_SummonedDescription,一种首次发现的特殊特赫莱特。它们具备一定的攻击性，又能直接吸食其他星尘生物的原质。被吸食原质的星尘生物容易进入狂暴状态，从温顺的生物转变成危险的生物。猜测是一些外部因素诱发了特赫莱特的变异。,"A newly discovered mutant variant of the Trygonyte. The Vex Trygonyte is somewhat aggressive and can directly drain Astrom from other Astramorphs. The drained Astramorphs would become vexed, transforming even the most docile creatures into aggressive beasts. This Trygonyte mutation is possibly a result of an external force.",初めて発見された特殊なテヘレット。攻撃性があり、他のアストラモーフの原質を摂取する。原質を摂取されてしまったアストラモーフは狂暴化しやすく、おとなしい生物であっても危険な生物になる可能性がある。外的要因でテヘレットが変異したと推測されている。,처음 발견된 특별한 테켈레트 종. 직접적인 공격성도 있고 다른 아스트라몰프의 아스트롬을 흡수할 수 있다. 아스트롬을 흡수 당한 아스트라몰프들은 쉽게 광분 상태에 빠져 온순한 생물에서 위협적인 생물로 변하게 된다. 테켈레트의 변이는 일부 외부 원인에 의해 유발된 것으로 추측된다.,一種首次發現的特殊特赫萊特。牠們具備一定的攻擊性，又能直接吸食其他星塵生物的原質。被吸食原質的星塵生物容易進入狂暴狀態，從溫順的生物轉變成危險的生物。猜測是一些外部因素誘發了特赫萊特的變異。,
+monster_shieldcrab,娜杰拉,Najara,ナジェラ,나자라,娜杰拉,
+monster_shieldcrabDescription,"一种生活在满汐湖丘陵地带的生物，以原质塑造出身体硬壳而具有较高的防御能力。娜杰拉喜欢注视周围，这一特征让它们成为阿尔林铎人的家养宠物。娜杰拉遇到危险时，会利用坚硬的外壳进行攻击与防御。
+娜杰拉具有稳固特性，与它们战斗时，使用冲击突破它们的外壳以攻击身体的柔软部分是战斗的重点。","An organism that inhabits the hills around Fulltide Lake. Najaras are quite resilient as their bodies are protected by shells made out of Astrom. Their penchant for staring at their surroundings makes them a popular pet in Allindish households. When in danger, they attack and defend using their hard shells. 
+
+Najaras have the Stable trait. The trick to fighting them is to use impacts to penetrate their shells before attacking their soft body parts.","満汐湖付近の丘陵地帯に生息している生物。原質から非常に硬度の高い殻を造り出し、高い防御能力を有する。周囲を観察し、警戒する習性を持っているため、アリンドではペットとして飼われることが多い。危険に遭遇した時、その硬い殻で攻撃と防御を行う。
+堅固特性を持っており、ナジェラと戦う際には、衝突で外側の硬い殻を破り、柔らかい胴体を攻撃することが重要。","풀타이드 호수 근처에 있는 언덕에서 생활하는 생물. 아스트롬으로 몸에 단단한 껍데기를 만들어 높은 방어력을 가지고 있다. 나자라는 평소에 주위를 관찰하는 것을 좋아하며 이런 특징으로 인해 알린도인들이 그들을 애완동물로 기르기도 한다. 나자라는 위험에 처하면 단단한 껍데기를 이용하여 공격하거나 방어한다.
+나자라는 스테이블 특성을 갖고 있다. 그들과의 전투에서는 충격을 사용하여 단단한 껍데기를 뚫고 몸의 연약한 부분을 공격하는 것이 전투의 핵심이다.","一種生活在滿汐湖丘陵地帶的生物，以原質塑造出身體硬殼而具有較高的防禦能力。娜杰拉喜歡注視周圍，這一特徵讓牠們成為阿爾林鐸人的家養寵物。娜杰拉遇到危險時，會利用堅硬的外殼進行攻擊與防禦。
+娜杰拉具有穩固特性，與牠們戰鬥時，使用衝擊突破牠們的外殼以攻擊身體的柔軟部分是戰鬥的重點。",
+monster_shieldcrabiron,娜杰拉.铎金,Doro Najara,ドロナジェラ,도로 나자라,娜杰拉‧鐸金,
+monster_shieldcrabironDescription,"这类娜杰拉的硬壳中含有铎金，硬度比一般娜杰拉更高，也会造成更高的伤害。
+娜杰拉.铎金具有稳固和导体双重特性，相较于一般的应对方法，电击更能突破它们的攻势。","These Najaras have shells that contain Doronium, making them tougher and more dangerous than regular Najaras. 
+
+Doro Najaras have 2 traits: Stable and Conductive. Shock attacks are especially effective in disrupting them.","殻にドロニウムを含むため、普通のナジェラよりも硬度が高く、より高いダメージを敵に与える。
+堅固と導体特性を併せ持ち、電撃による攻撃すると倒しやすくなる。","이런 종류의 나자라는 껍데기 속에 도로늄이 함유되어 있어 일반적인 나자라 보다 더 단단하며 더 많은 피해를 준다.
+도로 나자라는 스테이블과 도체 두 가지 특성을 갖고 있어 일반적인 공격보다는 쇼크를 사용하여 그들의 공격을 무력화할 수 있다.","這類娜杰拉的硬殼中含有鐸金，硬度比一般娜杰拉更高，也會造成更高的傷害。
+娜杰拉‧鐸金具有穩固和導體雙重特性，相較於一般的應對方法，電擊更能突破牠們的攻勢。",
+monster_shieldcrabgem,娜杰拉.宝矿,Auro Najara,アウロナジェラ,아우로 나자라,娜杰拉‧寶礦,
+monster_shieldcrabgemDescription,"这类娜杰拉的硬壳中含有高浓度原质团，在攻击时，能够释放高浓度原质束。
+娜杰拉.宝矿具有稳固特性，与它们战斗时，使用冲击突破它们的外壳以攻击身体的柔软部分是战斗的重点。
+另外，要注意躲避它们释放的原质束。","These Najaras have shells with highly concentrated Astrom clusters, and can unleash highly concentrated Astrospects with their attacks. 
+
+Auro Najaras have the Stable trait. The trick to fighting them is to use impacts to penetrate their shells before attacking their soft body parts. 
+
+Care must be taken to avoid the Astrospect beams they unleash.","殻に高濃度の原質団を含み、攻撃時に高濃度の原質線を放つ。
+堅固特性を持っており、アウロナジェラと戦う際には、衝突で外側の硬い殻を破り、柔らかい胴体を攻撃することが重要。
+原質線には注意が必要。","이런 종류의 나자라는 껍데기 속에 짙은 농도의 클러스터즈 오브 아스트롬이 함유되어 있어 공격 시 짙은 농도의 아스트로스펙트를 방출할 수 있다.
+아우로 나자라는 스테이블 특성을 갖고 있다. 그들과의 전투에서는 충격을 사용하여 단단한 껍데기를 뚫고 몸의 연약한 부분을 공격하는 것이 전투의 핵심이다.
+또한 그들의 아스트로스펙트 공격을 피하도록 주의해야 한다.","這類娜杰拉的硬殼中含有高濃度原質團，在攻擊時，能夠釋放高濃度原質束。
+娜杰拉‧寶礦具有穩固特性，與牠們戰鬥時，使用衝擊突破牠們的外殼以攻擊身體的柔軟部分是戰鬥的重點。
+另外，要注意躲避牠們釋放的原質束。",
+monster_shieldcrabground,娜杰拉.锈斑,Rustspot Najara,マダラナジェラ,녹슨 나자라,娜杰拉‧鏽斑,
+monster_shieldcrabgroundDescription,"一种生活在日风港地区，适应缺水环境的娜杰拉。它们的外壳上有斑驳的痕迹，比普通娜杰拉更强韧。
+娜杰拉.锈斑具有稳固特性，使用强力的冲击可以突破它们的攻势。","This Najara variant inhabits the Port Windward region and has adapted to its arid environment. Their shells often appear rusty and weathered, though they are much tougher than ordinary Najaras. 
+
+Rustspot Najaras have the Stable trait. Disrupt them with impact attacks.","日風港に生息している干ばつに強い生物。殻には斑点があり、普通のナジェラより硬度が高くて強い。
+堅固特性を持っており、強力な衝突の攻撃すると倒しやすくなる。","윈드워드 포트 지역에 서식하며 물이 부족한 환경에 적응한 나자라. 그들의 껍데기에는 얼룩덜룩한 자국이 있고 보통 나자라보다 더 단단하다.
+녹슨 나자라는 스테이블 특성을 갖고 있다. 강력한 충격을 사용하여 그들의 공격을 무력화할 수 있다.","一種生活在日風港地區，適應缺水環境的娜杰拉。牠們的外殼上有斑駁的痕跡，比普通娜杰拉更強韌。
+娜杰拉‧鏽斑具有穩固特性，使用強力的衝擊可以突破牠們的攻勢。",
+monster_CrystalPhage,斯卡列普,Scarb,スカープ,스카브,斯卡列普,
+monster_CrystalPhageDescription,"斯卡列普是一种喜欢收集各种玩意儿的生物。阿尔林铎人相信它们有一个共同的藏宝地，里面存放着无尽的财宝。
+斯卡列普头部为坚硬的梭状甲壳，具有稳固特性，建议使用冲击，攻击它们的头部。
+斯卡列普攻击性较弱，在活性受损的情况下擅长逃跑，要注意击败它们的时机和速度。","Scarbs are fond of gathering things. The Allindish believe that they share a secret treasure hoard with an infinite amount of wealth. 
+
+Scarb heads are protected by hard polygonal shells, giving them the Stable trait. The best way to fight them is to target their heads with impact attacks. 
+
+Scarbs are not very aggressive but are good at escaping when their vitality is low. Plan your moves and deliver the killing blow before they run away.","様々なものを集めるのが趣味の生物。見つけた者には無尽蔵の富が与えられるというスカープの伝説がある。
+堅固特性を持っており、頭部は非常に硬い多面体甲殻に守られているため、衝突で頭部を攻撃するのがおすすめ。
+あまり攻撃性はないが、ダメージを受けたあとの逃げ足が速いため、倒すタイミングとスピードが重要。","스카브는 다양한 물품을 수집하길 좋아하는 생물이다. 알린도인들은 스카브들에게 공동소유의 보물창고가 있으며 그 안에는 수많은 보물이 숨겨져 있다고 생각한다.
+스카브의 머리에는 방추형 껍데기와 스테이블 특성까지 갖고 있어, 충격으로 머리 부분을 공격하는 것이 좋다.
+스카브의 공격성은 상대적으로 약하지만 상태가 나빠지면 도주 능력이 뛰어나니 그들을 처치하려면 타이밍과 속도에 주의해야 한다.","斯卡列普是一種喜歡收集各種玩意兒的生物。阿爾林鐸人相信牠們有一個共同的藏寶地，裡面存放著無盡的財寶。
+斯卡列普頭部為堅硬的梭狀甲殼，具有穩固特性，建議使用衝擊，攻擊牠們的頭部。
+斯卡列普攻擊性較弱，在活性受損的情況下擅長逃跑，要注意打敗牠們的時機和速度。",
+monster_jenga,库奇奇奇,Koúkekeke,クキキキ,쿠키키키,庫奇奇奇,
+monster_jengaDescription,"库奇奇奇是由戴着怪异面具、喜欢群集的一种圆球型生物组成的共同行动体。单个球为库奇，群体出现时被统称为库奇奇奇。它们的每个小球具有独立思想，但共用感官。
+库奇奇奇会通过面具发射原质束进行攻击，具有导体特性，电击能突破它们的攻势。
+切记，打散它们只会让它们更难对付，将它们聚拢起来才是正确的战斗方式。","The Koúkekeke is a collective colony of spherical mask-wearing creatures that move about as one. An individual sphere is called Koúke but a group of them is referred to as the Koúkekeke. Each Koúke sphere has its own mind, though they do share a single set of sensory organs. 
+
+Koúkekekes can shoot Astrospects through their masks. They have the Conductive trait, so disrupt them with shock attacks. 
+
+Remember, scattering the Koúkekeke into individual Koúke spheres only makes them harder to fight. Always keep them together and deal with them as a whole.","奇妙なマスクを被り、いつも集団行動をする球型生物。単独行動の時は「クキ」と呼ばれ、複数のクキが集まると「クキキキ」になる。それぞれが独自の思考を持っているが、感覚は共通している。
+マスクから原質線を放って攻撃する。導体特性を持っており、電撃による攻撃すると倒しやすくなる。
+散らばってしまうと面倒なので、集めてから攻撃するのが最も効果的。","쿠키키키는 이상한 가면을 쓰고 집단행동을 하는 둥근 모양의 생물들이 합체한 공동체다. 둥근 모양의 생물 한 마리를 쿠키라고 부르고 집단행동을 할 때 쿠키키키라고 한다. 각각의 개체는 독립적인 사고를 가지고 있지만 공통된 감각을 공유한다.
+쿠키키키는 가면을 통해 아스트로스펙트를 발사하여 공격하며, 도체의 특성을 갖고 있어 쇼크를 사용하여 그들의 공격을 무력화할 수 있다.
+이들을 분산시키는 것보다 한곳에 모아 전투하는 것이 더 올바른 전투 방식이다.","庫奇奇奇是由戴著怪異面具、喜歡群集的一種圓球形生物組成的共同行動體。單個球為庫奇，群體出現時被統稱為庫奇奇奇。牠們的每個小球具有獨立思想，但共用感官。
+庫奇奇奇會透過面具發射原質束進行攻擊，具有導體特性，電擊能突破牠們的攻勢。
+切記，打散牠們只會讓牠們更難對付，將牠們聚集起來才是正確的戰鬥方式。",
+monster_JengaKing_Small,库奇.异化,Prisma Koúke,プリズムクキ,프리즈마 쿠키,庫奇‧異化,
+monster_JengaKing_SmallDescription,"满汐奇点研究所的研究员利用普通的库奇奇奇做生物实验，制造出来的一种变异的库奇。它们通体透明，身体上长着铎金尖角，看起来诡异而危险。
+库奇.异化具有导体特性，能通过电击削弱它们。","Fulltide Singularity Research Lab scientists experimented on regular Koúkes and created this new Koúke variant. These transparent creatures with Doronium horns look weird and dangerous. 
+
+Prisma Koúkes have the Conductive trait. Weaken them with shock attacks.","満汐特異点研究所の研究員が普通のクキキキで生物実験を行い創り出した変異種のクキ。全身が透明で、ドロニウムの角が生えており、不気味で危険な雰囲気を持つ。
+導体特性を持っており、電撃による攻撃すると倒しやすくなる。","풀타이드 싱귤래리티 연구소의 연구원들이 일반 쿠키키키를 이용하여 생물 실험을 통해 돌연변이 쿠키를 만들었다. 이들은 몸 전체가 투명하고 도로늄 뿔이 자라 매우 기이하고 위험해 보인다.
+프리즈마 쿠키는 도체 특성을 갖고 있어 쇼크를 사용하여 그들을 허약하게 만들 수 있다.","滿汐奇點研究所的研究員利用普通的庫奇奇奇做生物實驗，製造出來的一種變異的庫奇。他們通體透明，身體上長著鐸金尖角，看起來詭異而危險。
+庫奇‧異化具有導體特性，能透過電擊削弱牠們。",
+monster_JengaKing_Big,库奇.巨变,Fusion Koúke,ジャイアントクキ,거대 변이 쿠키,庫奇‧巨變,
+monster_JengaKing_BigDescription,"库奇.异化在感受到危机的情况下，会进行合并，成为库奇.巨变。库奇.巨变的铎金尖角非常危险，注意避开。
+库奇.巨变具有导体特性，通过电击能对它们造成更高的伤害。","When sensing danger, Prisma Koúkes will merge with each other to become Fusion Koúke. Such Koúkes have extremely sharp and dangerous Doronium horns. Avoid them. 
+
+Fusion Koúkes have the Conductive trait. Shock attacks can deal more damage to them.","プリズムクキは危険を感じると、合体し巨大化する。ジャイアントクキのドロニウムの角は非常に危険なので要注意。
+導体特性を持っており、電撃による攻撃すると倒しやすくなる。","위협을 느끼면 프리즈마 쿠키는 합체하여 거대 변이 쿠키로 변한다. 거대 변이 쿠키의 도로늄 뿔은 매우 위험하므로 조심해야 한다.
+거대 변이 쿠키는 도체 특성을 갖고 있어 쇼크를 사용하여 그들에게 더 높은 피해를 줄 수 있다.","庫奇‧異化在感受到危機的情況下，會進行合併，成為庫奇‧巨變。庫奇‧巨變的鐸金尖角非常危險，注意避開。
+庫奇‧巨變具有導體特性，透過電擊能對牠們造成更高的傷害。",
+monster_JengaKing_Weak,库奇.虚弱,Feeble Koúke,ウィークンクキ,허약한 쿠키,庫奇‧虛弱,
+monster_JengaKing_WeakDescription,"满汐奇点研究所的研究员利用普通的库奇奇奇做生物实验，制造出来的一种变异的库奇。它们通体透明，身体柔软，和地球的软体动物类似。在应对它们时，使用过强的攻击或许会适得其反。
+库奇.虚弱体内含有铎金，具有导体特性，通过电击能对它们造成更高的伤害。","Fulltide Singularity Research Lab scientists experimented on regular Koúkes and created this new Koúke variant. These transparent creatures are soft and resemble certain invertebrates from Earth. However, be wary when fighting these Koúkes, as striking them with powerful hits may backfire. 
+
+The bodies of Feeble Koúkes contain Doronium, giving them the Conductive trait. Shock attacks can deal more damage to them.","満汐特異点研究所の研究員が普通のクキキキで生物実験を行い創り出した変異種のクキ。全身が柔らかく透明で、地球の軟体動物に似ており、強力な攻撃を与えると逆効果になる可能性も。
+ウィークンクキの体にドロニウムを含むため、導体特性を持っていて、電撃で攻撃すると倒しやすくなる。","풀타이드 싱귤래리티 연구소의 연구원들이 일반 쿠키키키를 이용하여 생물 실험을 통해 돌연변이 쿠키를 만들었다. 그들은 몸 전체가 투명하고 부드러워 지구의 연체동물과 유사하다. 그들을 상대할 때, 지나치게 강한 공격을 사용하면 오히려 역효과를 낼 수 있다.
+허약한 쿠키 체내에는 도로늄이 있어 도체 특성을 갖고 있으며 쇼크를 사용하여 그들에게 더 높은 피해를 줄 수 있다.","滿汐奇點研究所的研究員利用普通的庫奇奇奇做生物實驗，製造出來的一種變異的庫奇。牠們通體透明，身體柔軟，和地球的軟體動物類似。在應對牠們時，使用過強的攻擊或許會適得其反。
+庫奇‧虛弱體內含有鐸金，具有導體特性，通過電擊能對牠們造成更高的傷害。",
+monster_FanMonster,卡普普帕,Kapupupa,カププパ,카푸푸파,卡普普帕,
+monster_FanMonsterDescription,"卡普普帕是一种外形如同巨大花朵的危险生物，从足部延伸至扇叶的经络可以吸收地面原质。它们发动攻击时，红色扇叶会发出巨大的声响，具有威慑作用。
+卡普普帕具有稳固和导体双重特性，使用冲击或电击可以高效击败它们。","Kapupupas are enormous and dangerous creatures that resemble flowers. Tentacles extending from their feet to the fan blades let them absorb Astrom from the ground. When Kapupupas attack, their red blades spin extremely loudly as a deterrent to their opponents. 
+
+Kapupupas have the Stable and Conductive traits. Take them out quickly with impact and shock attacks.","巨大な花のような外形を持つ、極めて危険な生物。足から羽根までに延びている神経は、地面から原質を吸い取ることができる。攻撃を仕掛ける際、赤い羽根が大きな音を発し、相手を威嚇する。
+堅固と導体特性を併せ持ち、衝撃や電撃で攻撃すると倒しやすくなる。","카푸푸파는 거대한 빨간 꽃처럼 생긴 매우 위험한 생물이다. 다리 쪽부터 날개까지 이어지는 줄기가 지면의 아스트롬을 흡수한다. 카푸푸파는 공격 시 빨간 날개가 큰 소리를 내며 위협적인 효과를 낸다.
+카푸푸파는 스테이블과 도체 특성을 갖고 있어 충격 혹은 쇼크를 사용하여 그들을 효과적으로 제압할 수 있다.","卡普普帕是一種外形如同巨大花朵的危險生物，從足部延伸至扇葉的經絡可以吸收地面原質。牠們發動攻擊時，紅色扇葉會發出巨大的聲響，具有威懾作用。
+卡普普帕具有穩固和導體雙重特性，使用衝擊或電擊可以高效擊敗牠們。",
+monster_DrillWolf,伊利斯.白,White Iris,ホワイトイリス,하얀 이리스,伊利斯‧白,
+monster_DrillWolfDescription,"伊利斯是一种通体披着白色毛发的生物，它们的头顶有坚硬的角，能够发出彩虹色的光芒。阿尔林铎人相信，它们每更换一次头顶的角，天空中就会出现彩虹。尾巴是伊利斯进食和产生感知的部位。伊利斯的破坏力很强，一头一尾是它们最重要的武器。采用一般措施很难对它们造成损伤。
+伊利斯.白具有导体特性，使用电击能够高效击败它们。","Irises are wholly covered by a white, furry hide. The sturdy horns on their heads emit vibrant iridescent lights. The Allindish believe that rainbows appear in the sky whenever an Iris replaces its horns. Also, Irises feed and sense the world using their tails. These creatures are extremely powerful, wielding both their horned heads and powerful tails as weapons. Conventional combat strategies would not work against them. 
+
+White Irises have the Conductive trait. Take them out quickly with shock attacks.","体に白い毛に覆われ、頭の上に虹色の光を放つ頑丈な角がある生物。その角が生え変わる時、空に虹が現れるとアリンド人は信じている。尻尾は食事に用いる部位であり、感覚器官でもある。ホワイトイリスは攻撃力が強く、頭と尻尾が最強の武器。通常、ダメージを与えにくい。
+導体特性を持っており、電撃で攻撃すると倒しやすくなる。","이리스는 온몸에 하얀 털을 두른 생물이다. 그들의 머리에는 단단하고 무지갯빛이 도는 뿔이 있다. 알린도인들은 그들이 뿔을 바꿀 때마다 하늘에 무지개가 나타난다고 믿는다.  꼬리는 이리스가 먹이를 섭취하고 감각을 생성하는 부위이다. 이리스는 파괴력이 매우 강력하며, 머리와 꼬리는 그들의 주요 무기이다. 일반 공격으로는 피해를 주기에 어렵다.
+하얀 이리스는 도체 특성을 갖고 있어 쇼크를 사용하여 그들을 효과적으로 제압할 수 있다.","伊利斯是一種全身披著白色毛髮的生物，牠們的頭頂有堅硬的角，能夠發出彩虹色的光芒。阿爾林鐸人相信，牠們每更換一次頭頂的角，天空中就會出現彩虹。尾巴是伊利斯進食和產生感知的部位。伊利斯的破壞力很強，一頭一尾是牠們最重要的武器。採用一般措施很難對牠們造成損傷。
+伊利斯‧白具有導體特性，使用電擊能夠高效擊敗牠們。",
+monster_DrillWolf_Black,伊利斯.黑,Black Iris,ブラックイリス,검은 이리스,伊利斯‧黑,
+monster_DrillWolf_BlackDescription,"伊利斯在吸食过量原质的情况下，身体会从白色变成黑色。黑色的伊利斯比普通伊利斯更暴躁，攻击性更强。
+伊利斯.黑具有导体特性，使用电击能够高效击败它们。","An Iris absorbing too much Astrom would turn from white to black. The black variant appears more irritable and aggressive than the regular white variant. 
+
+Black Irises have the Conductive trait. Take them out quickly with shock attacks.","イリスは原質を過剰摂取すると体が白から黒になる。ブラックイリスは普通のイリスよりも凶暴で攻撃的になる。
+導体特性を持っており、電撃で攻撃すると倒しやすくなる。","이리스는 아스트롬을 과도하게 흡수하면 몸이 하얀색에서 검은색으로 변한다. 검은 이리스는 일반적인 이리스 보다 더 난폭해지고 공격적으로 변한다.
+검은 이리스는 도체 특성을 갖고 있어 쇼크를 사용하여 그들을 효과적으로 제압할 수 있다.","伊利斯在吸食過量原質的情況下，身體會從白色變成黑色。黑色的伊利斯比普通伊利斯更暴躁，攻擊性更強。
+伊利斯‧黑具有導體特性，使用電擊能夠高效擊敗牠們。",
+monster_fishman,赫,Hearth,ハース,하스,赫,
+monster_fishmanDescription,赫是一个没有灰体的夏塔拉男人，能够役使其他星尘生物发动攻击。,"A Shadarrish man with no Symbiont, Hearth can compel other Astramorphs to attack.",灰体を持たないシャダラの男。他のアストラモーフを操り、攻撃を発動させることができる。,하스는 심비온트가 없는 샤다라 남자. 다른 아스트라몰프을 조종하여 공격한다.,赫是一個沒有灰體的夏塔拉男人，能夠役使其他星塵生物發動攻擊。,
+monster_FirstValkyrie,夏塔拉女人,Shadarrish Woman,シャダラの女性,샤다라 여자,夏塔拉女人,
+monster_FirstValkyrieDescription,战斗力强悍、意图不明的夏塔拉女人。,A strong Shadarrish woman whose agenda is unknown.,戦闘力が高く、意図が読めないシャダラの女。,강력한 전투능력과 의도를 알 수 없는 샤다라 여자.,戰鬥力強悍、意圖不明的夏塔拉女人。,
+monster_Valkyrie,椋,Starling,リョウ,료,椋,
+monster_ValkyrieeDescription,"椋的进攻依旧强悍，直接与她交手毫无胜算。
+为了化解她利用红眼灰体制造的大面积伤害，在战斗前，必须装备熵核.光屏。","Starling's attacks remain formidable and defeating her in direct battle would be impossible. 
+
+To deflect the massive damage unleashed by her red-eyed Symbiont, you must equip Entropith: Barrier before battle.","攻撃力が極めて高く、直接敵対すると勝算がない。
+赤眼による広範囲ダメージを避けるために、事前にエントロピース・守護を装備する必要がある。","료의 공격은 여전히 강력하며 그녀와 직접 맞서 싸우는 것은 승산이 없다.
+그녀의 레드 아이 심비온트로 발동하는 광범위 공격의 피해를 대처하기 위해서는 전투 전에 배리어를 장착해야 한다.","椋的進攻依舊強悍，直接與她交手毫無勝算。
+為了化解她利用紅眼灰體製造的大面積傷害，在戰鬥前，必須裝備熵核‧光屏。",
+monster_DesertDolphin,啾呦呦,Juyoyo,ジュヨヨ,쥬요요,啾呦呦,
+monster_DesertDolphinDescription,"一种常见于风榫古道和止风峭壁的海豚型生物，因它们特殊的叫声而被称作啾呦呦。啾呦呦习惯生活在土质松软的地区，喜好潜沙，会从沙土中蹿出发动突袭。
+啾呦呦身上的粉色皮毛易燃，不耐火焰。
+另外，啾呦呦的眼泪极具价值，由此它们经常遭遇日风港地区流民的盗猎，数量正在减少。","A dolphin-like creature commonly seen at the Scoured Road and Windstill Cliff. The name Juyoyo is based on the distinct noises they make. The creatures typically inhabit areas with loose soils. They like to burrow in sand and would burst out of the ground to ambush their targets. 
+
+Their pink pelts are flammable. 
+
+Juyoyo tears are also considered quite valuable. For this reason, they are poached by Port Windward Reavers and this has led to a decline of their population.","イルカ型の生物で、その特徴的な鳴き声からジュヨヨと名付けられた。風蝕古道や静寂絶壁でその姿を見ることができる。普段から軟弱地盤の荒原地区に生息しているジュヨヨは、潜伏が得意で、砂から突撃を発動する。
+ジュヨヨのピンクの毛並みは可燃のため、火焔に弱い。
+また、ジュヨヨの涙は非常に価値が高いため、よく日風港の流浪者に密猟され、数がどんどん減っている。","스카워드 로드와 윈드스틸 절벽에서 흔히 볼 수 있는 돌고래 형태의 생물로, 특유한 울음소리 때문에 쥬요요라고 불린다. 쥬요요는 토양이 부드러운 지역에서 서식하고, 모래 속에 매복하는 것을 좋아하며 모래 속에서 튀어나와 목표를 기습하기도 한다.
+쥬요요의 분홍색 털은 가연성이 있어 불에 약하다.
+또한, 쥬요요의 눈물은 매우 귀중하여, 윈드워드 포트 지역의 유랑민들의 밀렵으로 인해 그 수가 점차 줄어들고 있다.","一種常見於風榫古道和止風峭壁的海豚型生物，因牠們特殊的叫聲而被稱作啾呦呦。啾呦呦習慣生活在土質鬆軟的地區，喜好潛沙，會從沙土中躥出發動突襲。
+啾呦呦身上的粉色皮毛易燃，不耐火焰。
+另外，啾呦呦的眼淚極具價值，由此牠們經常遭遇日風港地區流民的盜獵，數量正在減少。",
+monster_SharpDesertDolphin,尖刺啾呦呦,Thorny Juyoyo,トゲジュヨヨ,뾰족한 쥬요요,尖刺啾呦呦,
+monster_SharpDesertDolphinDescription,"头部长有尖刺的啾呦呦是啾呦呦的亚种，它们性格凶暴，埋伏在地下，随时准备攻击路过的生物。
+尖刺啾呦呦的皮毛松软且易燃，不耐火焰。","A Juyoyo subspecies with a thorny head. Thorny Juyoyos are ferocious, and would hide underground, biding their time to ambush creatures that come near.
+
+Their pelts are soft and flammable.","ジュヨヨの亜種で、頭部にトゲが生えている。凶暴な性格で、いつも地下に潜り、近付いてくる生物を待ち伏せしている。
+トゲジュヨヨの毛並みは柔らかくて可燃のため、火焔に弱い。","머리에 가시가 돋친 쥬요요의 아종. 성격이 사납고, 땅속에 매복하여 지나가는 생물을 언제든지 공격을 할 준비가 되어 있다. 
+뾰족한 쥬요요의 털은 가연성으로 불에 취약하다.","頭部長有尖刺的啾呦呦是啾呦呦的亞種，牠們性格兇暴，埋伏在地下，隨時準備攻擊路過的生物。
+尖刺啾呦呦的皮毛鬆軟且易燃，不耐火焰。",
+monster_LarvaeDesertDolphin,幼体啾呦呦,Juvenile Juyoyo,ヨウタイジュヨヨ,어린 쥬요요,幼體啾呦呦,
+monster_LarvaeDesertDolphinDescription,"一般啾呦呦的年幼状态，性格胆小，一丁点陌生动静就会引起它们的骚动。幼体啾呦呦一般不会主动发起攻击，在受惊情况下会产生一些攻击行为。如果它们感到威胁，则会通过叫声召唤同类。
+幼体啾呦呦的皮毛易燃，不耐火焰。","A young Juyoyo. These timid creatures would panic at the slightest sign of trouble. Juvenile Juyoyos usually try to stay out of battle, and would only attack when panicked. When threatened, they would call to their kin for help. 
+
+Their pelts are flammable.","幼少期のジュヨヨ。とても臆病で、些細な音でも大騒ぎする。ヨウタイジュヨヨは、普段は自ら攻撃しないが、驚かされた時だけ攻撃を発動する。危険な目に遭うと、鳴いて仲間に呼びかける。
+ヨウタイジュヨヨの毛並みは可燃のため、火焔に弱い。","보통 쥬요요의 어린 생명체. 겁이 많아 조금만 소리가 나도 소동을 일으킨다. 어린 쥬요요는 보통 선제공격을 하지 않으나, 놀랐을 때는 공격적인 행동을 보일 수 있다. 그들은 위협을 느낄 경우, 울음소리로 동료를 부른다.
+어린 주유유의 털은 가연성으로 불에 취약하다.","一般啾呦呦的年幼狀態，性格膽小，一丁點陌生動靜就會引起牠們的騷動。幼體啾呦呦一般不會主動發起攻擊，在受到驚擾情況下會產生一些攻擊行為。如果牠們感到威脅，則會透過叫聲召喚同類。
+幼體啾呦呦的皮毛易燃，不耐火焰。",
+monster_BljnDesertDolphin,布雷啾恩,Brayjon,ブレージョン,브레이존,布雷啾恩,
+monster_BljnDesertDolphinDescription,"布雷啾恩是传说中所有啾呦呦的首领，止风峭壁的王者。
+布雷啾恩通体银白，色如霰雪，十分漂亮。然而，它性情凶暴，极端强韧，遇到时需要非常小心地应对。
+布雷啾恩在生命受到威胁的情况下，会使用名为“共语鲸啼”的技能，召唤同类作为它的护卫，让同类承受攻击，达到保护自身的效果。
+受限于啾呦呦的族群特性，布雷啾恩的皮毛易燃，与之战斗时应及时使用火焰，逐步击破它的攻势。","Brayjon is the legendary Lord of all Juyoyos and the King of Windstill Cliff. 
+
+Brayjon is a large, beautiful Juyoyo with a silvery coat as white as hoar frost. However, it is also a ferocious and incredibly resilient creature. One must practice extreme caution to fight Brayjon. 
+
+When its vitality is threatened, Brayjon would use its Harmonic Chorus ability to summon fellow Juyoyos as protective guards that absorb damage in its stead. 
+
+However, Brayjon remains a Juyoyo and has highly flammable pelts. Hit it with well-timed fire attacks to disrupt the creature.","ブレージョンはジュヨヨたちの頭領で、静寂絶壁の王者という伝説がある。
+ブレージョンの全身は雪のように真っ白で、とても綺麗だが、凶暴で非常に強靭である。ブレージョンと遭遇した場合は気を付けながら対応することが必要。
+危険な目に遭うと、ブレージョンは「鳴音召喚」というスキルを発動し、仲間を召喚して、代わりにダメージを受けさせることで自身を守る。
+ブレージョンもジュヨヨの種族共通の特性を持っているため、毛並みは可燃である。戦う際、火焔を活用して攻撃すると倒しやすい。","브레이존은 전설 속 모든 쥬요요의 리더이자, 윈드스틸 절벽의 왕이다.
+브레이존은 은빛으로 반짝이며 마치 새하얀 눈처럼 아주 아름답다. 하지만 성격이 매우 사납고 극도로 단단하여 만날 때는 매우 조심스럽게 대처해야 한다.
+브레이존은 생명이 위협을 받을 때 ""하모닉 코러스""라는 스킬을 사용해 동료를 소환하여 공격을 대신 받게 하는 효과를 얻어 자신을 보호한다. 
+쥬요요의 종족 특성으로 인해, 브레이존의 털은 가연성으로 그와 전투에서 타이밍에 맞게 불을 사용하여 그의 공격을 단계적으로 무력화 시켜야 한다.","布雷啾恩是傳說中所有啾呦呦的首領，止風峭壁的王者。
+布雷啾恩通體銀白，色如霰雪，十分漂亮。然而，牠性情兇暴，極端強韌，遇到時需要非常小心地應對。
+布雷啾恩在生命受到威脅的情況下，會使用名為「共語鯨啼」的技能，召喚同類作為牠的護衛，讓同類承受攻擊，達到保護自身的效果。
+受限於啾呦呦的族群特性，布雷啾恩的皮毛易燃，與之戰鬥時應及時使用火焰，逐步擊破牠的攻勢。",
+monster_CompanionDesertDolphin,伴生啾呦呦,Symbiotic Juyoyo,キョウセイジュヨヨ,공생하는 쥬요요,伴生啾呦呦,
+monster_CompanionDesertDolphinDescription,"布雷啾恩通过“共语鲸啼”召唤出来的伴生啾呦呦，能够为布雷啾恩提供原质，让它得到恢复。同时，伴生啾呦呦能够替布雷啾恩承受伤害。
+当伴生啾呦呦出现时，需要将它们选为首要攻击目标，将它们击败后再攻击布雷啾恩。","Juyoyos summoned by Brayjon with its Harmonic Chorus ability. They provide Astrom to heal Brayjon and also suffer damage in Brayjon's stead. 
+
+If Symbiotic Juyoyos do appear, focus on defeating all of them first before redirecting your attacks against Brayjon.","ブレージョンは「鳴音召喚」でキョウセイジュヨヨを召喚できる。キョウセイジュヨヨはブレージョンに原質補給をさせ、受けたダメージを分担する。
+キョウセイジュヨヨが現れると、それらを倒してからブレージョンを攻撃するのが最も効果的。","브레이존이 ""하모닉 코러스""로 소환된 공생하는 쥬요요는 브레이존에게 아스트롬을 제공하여 그의 활력을 회복해 준다. 동시에, 공생하는 쥬요요는 브레이존 대신 공격을 받는다.
+공생하는 쥬요요가 나타날 때, 우선 그들을 처치한 후 브레이존을 공격해야 한다.","布雷啾恩透過「共語鯨啼」召喚出來的伴生啾呦呦，能夠為布雷啾恩提供原質，讓牠得到恢復。同時，伴生啾呦呦能夠替布雷啾恩承受傷害。
+當伴生啾呦呦出現時，需要將牠們選為首要攻擊目標，將牠們擊敗後再攻擊布雷啾恩。",
+monster_RidingDesertDolphin,骑乘啾呦呦,Mount Juyoyo,マウントジュヨヨ,마운트 쥬요요,騎乘啾呦呦,
+monster_RidingDesertDolphinDescription,"啾呦呦经过人工圈养，不仅可以作为短途的交通工具，还因具有一定攻击性，可以成为阿尔林铎人的战斗助手。它们的攻击手段与普通啾呦呦近似，并且极具耐力。
+骑乘啾呦呦的皮毛易燃，不耐火焰。","These domesticated Juyoyos can be rode for short trips. Given the innate aggression of these creatures, some Allindish also use them as combat mounts. Mount Juyoyos have excellent endurance and attack just like their regular counterparts. 
+
+Their pelts are flammable.","飼い馴らしたジュヨヨは短距離用の乗り物として使われると同時に、一定の攻撃性を持っているため、戦闘時にアリンド人に協力できる。マウントジュヨヨは根性強く、攻撃方法も普通のジュヨヨとよく似ている。
+毛並みは可燃のため、火焔に弱い。","쥬요요는 인공 사육을 통해 단거리 이동 수단으로 활용되는 동시에 어느 정도의 공격 능력을 갖추고 있어 알린도인의 전투 도우미로도 활용될 수 있다. 그들의 공격 방식은 일반적인 쥬요요와 유사하며 매우 강인한 인내력도 가지고 있다.
+마운트 쥬요요의 털은 가연성으로 불에 취약하다.","啾呦呦經過人工圈養，不僅可以作為短途的交通工具，還因具有一定攻擊性，可以成為阿爾林鐸人的戰鬥助手。牠們的攻擊手段與普通啾呦呦近似，並且極具耐力。
+騎乘啾呦呦的皮毛易燃，不耐火焰。",
+monster_Dog_Red,马斯噶拉.红,Red Mascarar,レッドマスカ,붉은 마스케이라,馬斯噶拉‧紅,
+monster_Dog_RedDescription,"马斯噶拉是日风港地区的特殊生物，头部戴有硬壳面具。面具分为红、黄、蓝三色，以此将马斯噶拉区分成三种类型。
+马斯噶拉.红在生命受到威胁的情况下，头部会自爆，尝试与敌人同归于尽。
+马斯噶拉.红具有蓬松、易燃的皮毛，惧怕火焰。","A species characterized by their bony masks and is unique to the Port Windward region. Mascarar masks come in 3 distinct colors: red, yellow, blue, and the creatures are differentiated by this property. 
+
+When a Red Mascarar is at low vitality, its head would explode in an attempt to take the enemy with it. 
+
+Red Mascarars have fluffy, flammable pelts and are afraid of fire.","日風港地域に生息している特殊生物。頭部に頑丈なマスクを被り、マスクは赤色、黄色、青色の三色があるため、それでマスカは三種類に分けられている。
+レッドマスカは危険な目に遭うと、頭が爆発し、敵と共に滅びようとする。
+毛並みはふさふさで可燃のため、火焔に弱い。","마스케이라는 윈드워드 포트의 특별한 생물로 머리에 딱딱한 껍데기로 이루어진 가면을 쓰고 있다. 가면은 붉은색, 노란색, 파란색이 있으며 마스케이라를 세 가지 유형으로 구분한다.
+붉은 마스케이라는 생명이 위협을 받을 때 적과 함께 머리를 자폭시킨다.
+붉은 마스케이라는 부드럽고 가연성의 털을 가지고 있어 불을 매우 두려워한다.","馬斯噶拉是日風港地區的特殊生物，頭部戴有硬殼面具。面具分為紅、黃、藍三色，以此將馬斯噶拉區分成三種類型。
+馬斯噶拉‧紅在生命受到威脅的情況下，頭部會自爆，嘗試與敵人同歸於盡。
+馬斯噶拉‧紅具有蓬鬆、易燃的皮毛，懼怕火焰。",
+monster_Dog_Blue,马斯噶拉.蓝,Blue Mascarar,ブルーマスカ,파란 마스케이라,馬斯噶拉‧藍,
+monster_Dog_BlueDescription,"马斯噶拉是日风港地区的特殊生物，头部戴有硬壳面具。面具分为红、黄、蓝三色，以此将马斯噶拉区分成三种类型。
+马斯噶拉.蓝的头骨边缘锐利异常，行动敏捷，攻击速度相当快，需要谨慎防范。
+马斯噶拉.蓝具有蓬松、易燃的皮毛，惧怕火焰。","A species characterized by their bony masks and is unique to the Port Windward region. Mascarar masks come in 3 distinct colors: red, yellow, blue, and the creatures are differentiated by this property. 
+
+Blue Mascarars have masks with sharp ridges. They move and strike at great speeds, making them a true challenge to fight. 
+
+Blue Mascarars have fluffy, flammable pelts and are afraid of fire.","日風港地域に生息している特殊生物。頭部に頑丈なマスクを被り、マスクは赤色、黄色、青色の三色があるため、それでマスカは三種類に分けられている。
+ブルーマスカは頭の骨の縁が異常に鋭く、行動も攻撃も素早いため要注意。
+毛並みはふさふさで可燃のため、火焔に弱い。","마스케이라는 윈드워드 포트의 특별한 생물로, 머리에 딱딱한 껍데기로 이루어진 가면을 쓰고 있다. 가면은 붉은색, 노란색, 파란색이 있으며 마스케이라를 세 가지 유형으로 구분한다.
+파란 마스케이라는 두개골 가장자리가 매우 날카롭고, 민첩한 움직임과 상당히 빠른 공격 속도를 가지고 있어 주의가 필요하다.
+파란 마스케이라는 부드럽고 가연성의 털을 가지고 있어 불을 매우 두려워한다.","馬斯噶拉是日風港地區的特殊生物，頭部戴有硬殼面具。面具分為紅、黃、藍三色，以此將馬斯噶拉區分成三種類型。
+馬斯噶拉‧藍的頭骨邊緣異常銳利，行動敏捷，攻擊速度相當快，需要謹慎防範。
+馬斯噶拉‧藍具有蓬鬆、易燃的皮毛，懼怕火焰。",
+monster_Dog_Yellow,马斯噶拉.黄,Yellow Mascarar,イエローマスカ,노란 마스케이라,馬斯噶拉‧黃,
+monster_Dog_YellowDescription,"马斯噶拉是日风港地区的特殊生物，头部戴有硬壳面具。面具分为红、黄、蓝三色，以此将马斯噶拉区分成三种类型。
+马斯噶拉.黄的脑袋无比坚硬，更善于用头槌攻击敌人。
+马斯噶拉.黄具有蓬松、易燃的皮毛，惧怕火焰。另外，它们具有稳固特性，使用冲击应对效果良好。","A species characterized by their bony masks and is unique to the Port Windward region. Mascarar masks come in 3 distinct colors: red, yellow, blue, and the creatures are differentiated by this property. 
+
+Yellow Mascarars have extremely tough heads and excel at headbutting the enemy. 
+
+Yellow Mascarars are wrapped in fluffy, flammable pelts and afraid of fire. They are also vulnerable to impact attacks.","日風港地域に生息している特殊生物。頭部に頑丈なマスクを被り、マスクは赤色、黄色、青色の三色があるため、それでマスカは三種類に分けられている。
+イエローマスカの頭はとても頑丈で、頭突き攻撃が得意。
+毛並みはふさふさで可燃のため、火焔に弱い。堅固特性を持っており、衝突で攻撃することが効果的。","마스케이라는 윈드워드 포트의 특별한 생물로, 머리에 딱딱한 껍데기로 이루어진 가면을 쓰고 있다. 가면은 붉은색, 노란색, 파란색이 있으며 마스케이라를 세 가지 유형으로 구분한다.
+노란 마스케이라의 머리는 매우 단단하며, 머리로 적을 공격하는 데 능숙하다.
+노란 마스케이라는 부드럽고 가연성의 털을 가지고 있어 불을 매우 두려워한다. 또한, 그들은 스테이블 특성을 갖고 있어 충격을 사용하면 좋은 효과를 볼 수 있다.","馬斯噶拉是日風港地區的特殊生物，頭部戴有硬殼面具。面具分為紅、黃、藍三色，以此將馬斯噶拉區分成三種類型。
+馬斯噶拉‧黃的腦袋無比堅硬，更善於用頭槌攻擊敵人。
+馬斯噶拉‧黃具有蓬鬆、易燃的皮毛，懼怕火焰。另外，牠們具有穩固特性，使用衝擊應對效果良好。",
+monster_BoatMan_BlackTramp,流民战士.黑衣,Darkrobe Reaver,黒装備の戦士,검은 옷의 유랑민 전사,流民戰士‧黑衣,
+monster_BoatMan_BlackTrampDescription,"流民战士.黑衣是穿越薪格森来到日风港的夏塔拉人，他们与日风港原住居民的生活格格不入。多次爆发冲突后，这些夏塔拉人从群体剥离，自立门户，大部分聚集在蚤盒，少数在止风峭壁、风榫古道活动。流民战士.黑衣使用灰体，具备一定的战斗能力，只要有人支付货币、提供食物，他们就能成为雇佣兵。
+流民战士.黑衣身上的服饰易燃，不耐火焰。","Darkrobe Reavers are Shadarrish who crossed Zin-Gerzen to reach Port Windward. However, they failed to adapt to local lifestyles in Port Windward. After multiple clashes, these Shadarrish left the larger community and created their own settlements. Most of them reside in Fleashack, while smaller groups remain active in Windstill Cliff and the Scoured Road. Darkrobe Reavers are decent fighters and attack with their symbionts. They can be hired as mercenaries for anyone willing to pay and feed them. 
+
+Darkrobe Reavers wear flammable clothes.","ジングゼンを突き抜け、日風港まで辿り着いたシャダラ人。日風港の原住民たちと相容れず、何回も衝突を起こした結果、原住民から離れて一派を立てた。ほとんどの人はノミ箱にいて、ごく一部は静寂絶壁や風蝕古道にいる。灰体を使えるので、一定の戦闘能力を持ち、お金を払い、食料を渡せば傭兵として雇用される。
+着ている服は可燃のため、火焔に弱い。","검은 옷의 유랑민 전사는 진 거젠을 거쳐 윈드워드 포트에 도착한 샤다라인이며, 그들은 윈드워드 포트의 사람들과의 생활에 적응하지 못했다. 여러 차례의 충돌 끝에, 이 샤다라인들은 집단에서 분리되어 독립적인 단체로 성장했으며, 대부분은 플리샤크로 모이고 소수는 윈드스틸 절벽과 스카워드 로드에서 활동하고 있다. 검은 옷의 유랑민 전사는 심비온트를 사용하여 어느 정도의 전투 능력을 갖추고 있고 누구든지 돈이나 음식을 제공한다면 용병으로 고용할 수 있다.
+검은 옷의 유랑민 전사의 옷은 가연성으로 불에 취약하다.","流民戰士‧黑衣是穿越薪格森來到日風港的夏塔拉人，他們與日風港原住居民的生活格格不入。多次爆發衝突後，這些夏塔拉人從群體剝離，自立門戶，大部分聚集在蚤盒，少數在止風峭壁、風榫古道活動。流民戰士‧黑衣使用灰體，具備一定的戰鬥能力，只要有人支付貨幣、提供食物，他們就能成為僱傭兵。
+流民戰士‧黑衣身上的服飾易燃，不耐火焰。",
+monster_BoatMan_WhiteTramp,流民战士.白衣,Palerobe Reaver,白装備の戦士,하얀 옷의 유랑민 전사,流民戰士‧白衣,
+monster_BoatMan_WhiteTrampDescription,"流民战士.白衣是脱离了王子莱船队的都燃船员，对地球人怀有一些敌意，不认同莱开通星际贸易的理想，因此主动来到蚤盒。他们与身着黑衣的流民有类似的活动轨迹，只要有人支付货币、提供食物，他们就能成为雇佣兵。
+流民战士.白衣身上的服饰易燃，不耐火焰。另外，他们使用铎金武器，具有导体特性，可以通过电击削弱。","Palerobe Reavers were former Doranese who served as Prince Lam's crew. Due to their hatred of Earthers and opposition to Lam's dream of interstellar trading, they chose to leave Lam and settled down in Fleashack. They share a similar lifestyle with the Darkrobe Reavers, and can be hired as mercenaries for anyone willing to pay and feed them. 
+
+Palerobe Reavers wear flammable clothes. Due to the conductive Doronium weapons they wield, they can be weakened with shock attacks.","王子Λの船隊を離脱した元ドランの船員。地球人に多少敵意を持ち、Λが主張する宇宙貿易の計画を認めず、自らノミ箱に来た。黒装備の戦士とほぼ同じ地域で生活していて、お金を払い、食料を渡せば傭兵として雇用される。
+着ている服は可燃のため、火焔に弱い。ドロニウムの武器を使用している。導体特性を持っており、電撃で攻撃すると倒しやすくなる。","하얀 옷의 유랑민 전사는 왕자 라이의 선단을 떠난 도란 선원들로 지구인들에게 적대감을 가지고 있으며 라이가 행성 무역을 개척하자는 생각에 반대하여 자발적으로 플리샤크로 왔다. 그들은 검은 옷의 유랑민 전사와 비슷한 구역에서 활동하고 있으며 누구든지 돈이나 음식을 제공한다면 용병으로 고용할 수 있다.
+하얀 옷의 유랑민 전사의 옷은 가연성으로 불에 취약하다. 또한, 그들은 도로늄 무기를 사용하기에 도체 특성을 갖고 있어 쇼크를 사용하여 허약하게 만들 수 있다.","流民戰士‧白衣是脫離了王子萊船隊的都燃船員，對地球人懷有一些敵意，不認同萊開通星際貿易的理想，因此主動來到蚤盒。他們與身著黑衣的流民有類似的活動軌跡，只要有人支付貨幣、提供食物，他們就能成為僱傭兵。
+流民戰士‧白衣身上的服飾易燃，不耐火焰。另外，他們使用鐸金武器，具有導體特性，可以透過電擊削弱。",
+monster_BoatMan_BlackStrap,水手.黑衣,Darkrobe Sailor,黒装備の船員,검은 옷의 선원,水手‧黑衣,
+monster_BoatMan_BlackStrapDescription,"水手.黑衣是一些经过作战训练的夏塔拉人，使用灰体作为长鞭进行灵活攻击，范围较大。
+水手.黑衣惧怕光线，身穿厚实的防护服。他们的衣服性能优良但易燃，不耐火焰。","These Shadarrish are trained in combat and can quickly strike from great ranges with their whip-shaped symbionts. 
+
+Darkrobe Sailors fear light. Their thick protective suits are excellent but also flammable.","作戦訓練を受けたことのあるシャダラ人。長い鞭のような灰体を使い、敏活で広範囲の攻撃を行う。
+光に弱いので、いつも厚い防護服を着ている。その服の性能は良さそうだが、可燃のため、火焔に弱い。","검은 옷의 선원은 전투 훈련을 받은 샤다라인들로 심비온트를 채찍으로 사용하여 공격하며 공격 범위가 넓다.
+검은 옷의 선원은 빛을 두려워하며 두꺼운 방호복을 입고 있다. 그들의 옷은 성능이 뛰어나지만 가연성으로 불에 취약하다.","水手‧黑衣是一些經過作戰訓練的夏塔拉人，使用灰體作為長鞭進行靈活攻擊，範圍較大。
+水手‧黑衣懼怕光線，身穿厚實的防護服。他們的衣服性能優良但易燃，不耐火焰。",
+monster_BoatMan_White,水手.白衣,Palerobe Sailor,白装備の船員,하얀 옷의 선원,水手‧白衣,
+monster_BoatMan_WhiteeDescription,"水手.白衣是一些追随莱、立志登上无畏号的都燃人，他们主动成为莱的水手、随行者或护卫。
+水手.白衣身穿厚重的制式服装，不耐火焰。他们使用铎金武器进行攻击，具有导体特性，可以通过电击削弱。","These Doranese are followers of Lam who dreamed of boarding <i>Dauntless</i>. They volunteered to serve in the Prince's crew, entourage, or guards. 
+
+Palerobe Sailors wear thick uniforms that are flammable. Due to the conductive Doronium weapons they wield, they can be weakened with shock attacks.","ドラン人、Λの追従者。ドーントレス号に乗るのが彼らの夢で、自分の意志でΛの船員、従者、護衛などを務めている。
+厚い服を着ていて、火焔に弱い。ドロニウムの武器を使用している。導体特性を持っており、電撃で攻撃すると倒しやすくなる。","하얀 옷의 선원은 라이를 따라 돈틀리스에 오르겠다고 결심한 도란인들로 그들은 스스로 라이의 선원, 동행자, 또는 호위를 자처했다.
+하얀 옷의 선원의 두꺼운 유니폼은 가연성으로 불에 취약하다. 그들은 도로늄 무기를 사용하기에 도체 특성을 갖고 있어 쇼크를 사용하여 허약하게 만들 수 있다.","水手‧白衣是一些追隨萊，立志登上無畏號的都燃人，他們主動成為萊的水手、隨行者或護衛。
+水手‧白衣身穿厚重的制式服裝，不耐火焰。他們使用鐸金武器進行攻擊，具有導體特性，可以透過電擊削弱。",
+monster_BoatMan_BlackStrap_Valkyrie,夏塔拉战士,Shadarrish Warrior,シャダラの戦士,샤다라 전사,夏塔拉戰士,
+monster_BoatMan_BlackStrap_ValkyrieDescription,"从薪格森来到贸易地的夏塔拉战士，对路过的人表现出威胁性。目前，仍不知道他们来到日风港地区的目的。他们利用灰体进行攻击，而灰体上微睁的红眼有些眼熟……
+他们身上穿的厚重服装易燃，不耐火焰。","These Shadarrish Warriors crossed Zin-Gerzen to reach the Trade Zone and their presence intimidates everyone nearby. The true purpose of their trip remains unknown, even to this day. Shadarrish Warriors attack with symbionts, and each of these symbionts have a barely open red eye that seems oddly familiar... 
+
+They wear thick and flammable clothing.","ジングゼンから貿易地域に来たシャダラの戦士。通りすがりの人にとっては少し危険な存在。日風港地域に来た目的は未だ不明。いつも灰体で攻撃を発動するが、その灰体にある少し開いた赤眼はどこかで見たことがあるような……
+身にまとっている厚い服は可燃のため、火焔に弱い。","진 거젠에서 무역 지역으로 온 샤다라 전사들은 지나가는 사람들에게 위협적인 태도를 보인다. 현재까지 그들이 윈드워드 포트 지역에 온 목적은 아직 알려지지 않았다. 그들은 심비온트를 이용해 상대를 공격하며, 심비온트에 작게 뜬 레드 아이는 어딘가 익숙해 보인다...
+그들이 입고 있는 두꺼운 옷은 가연성으로 불에 취약하다.","從薪格森來到貿易地的夏塔拉戰士，對路過的人表現出威脅性。目前，仍不知道他們來到日風港地區的目的。他們利用灰體進行攻擊，而灰體上微睜的紅眼有些眼熟……
+他們身上穿的厚重服裝易燃，不耐火焰。",
+monster_BoatMan_BlackLookOut,召唤师,Summoner,召喚士,소환사,召喚師,
+monster_BoatMan_BlackLookOutDescription,"召唤师是夏塔拉精英作战人员，擅长侦察工作，能召唤黑色的鸟为他们服务。他们使用灰体进行灵活战斗，攻击范围较大，因其擅长从远处针对目标发起攻击，需要格外小心。
+召唤师惧怕光线，身穿厚实的防护服。他们的衣服性能优良但易燃，不耐火焰。","Summoners are elite Shadarrish combatants who specialize in reconnaissance and can summon black birds for support. They have many attack options with their symbionts, and often strike at their targets from range. Exercise caution when fighting the Summoner. 
+
+Summoners fear light. Their thick protective suits are excellent but also flammable.","シャダラの精鋭戦力。偵察が得意で、黒い鳥を召喚して駆使できる。灰体を使い、敏活で広範囲の攻撃を行い、その上、遠距離の対象を攻撃することも得意なため注意が必要。
+光に弱いので、いつも厚い防護服を着ている。性能は良さそうだが、可燃のため、火焔に弱い。","소환사는 샤다라의 정예 전투원으로 정찰에 능숙하며 검은 새를 소환해 자신을 도울 수 있다. 그들은 심비온트를 사용하여 다양한 전투를 펼치며 공격 범위가 넓다. 먼 거리에서 공격하는데 뛰어나기 때문에 특히 조심해야 한다.
+소환사는 빛을 두려워하며 두꺼운 방호복을 입고 있다. 그들의 옷은 성능이 뛰어나지만 가연성으로 불에 취약하다.","召喚師是夏塔拉精英作戰人員，擅長偵察工作，能召喚黑色的鳥為他們服務。他們使用灰體進行靈活戰鬥，攻擊範圍較大，因其擅長從遠處針對目標發起攻擊，需要格外小心。
+召喚師懼怕光線，身穿厚實的防護服。他們的衣服性能優良但易燃，不耐火焰。",
+monster_BoatMan_WhiteLancer,精英舵手,Coxswain,精鋭舵手,숙련된 조타수,精英舵手,
+monster_BoatMan_WhiteLancerDescription,"精英舵手是都燃的精英作战人员，他们追随莱，成为无畏号上保驾护航的舵手。他们身材健硕，使用铎金长戈作为武器。在战斗中，切记不要被他们的长戈直接击中。
+精英舵手穿着厚重的铎金材质的衣物作为身份的象征，具有导体特性，使用电击能够麻痹他们。另外，他们具有稳固特性，能通过冲击伤害到他们。","Elite Doranese combatants and followers of Lam. Coxswains are sworn to defend <i>Dauntless</i>. These imposing warriors wield Doronium halberds as weapons. Avoid getting hit by their halberd during combat. 
+
+Coxswains wear heavy Doronium-laced clothing that reflects their esteemed status. However, this outfit has the Conductive trait and the wearer can be paralyzed with shock attacks. Coxswains also have the Stable trait and can be damaged with shock attacks.","ドランの精鋭戦力。Λに追従し、ドーントレス号の舵手になった。屈強な体を持ち、ドロニウムの鉾を武器として使用している。戦闘時はその戈に刺されないように気を付けてください。
+ドロニウム製の厚い服は彼らの身分の象徴。導体特性のため、電撃で麻痺させることができる。また堅固特性も持っているので、衝突で攻撃することも効果的。","숙련된 조타수는 도란의 정예 전투원으로 라이를 따라 돈틀리스를 보호하는 조타수가 되었다. 그들은 건장한 체격을 가지고 있으며 무기는 도로늄 할버드를 사용한다. 전투 중에 그들의 할버드에 직접 맞지 않도록 주의해야 한다.
+숙련된 조타수는 도로늄으로 제작한 두꺼운 옷을 착용하여 그들의 신분을 상징하며, 도체 특성을 갖고 있어 쇼크를 사용하여 그들을 마비시킬 수 있다. 또한, 그들은 스테이블 특성을 갖고 있어 충격을 사용하여 그들에게 피해를 줄 수 있다.","精英舵手是都燃的精英作戰人員，他們追隨萊，成為無畏號上保駕護航的舵手。他們身材健碩，使用鐸金長戈作為武器。在戰鬥中，切記不要被他們的長戈直接擊中。
+精英舵手穿著厚重的鐸金材質的衣物作為身份的象徵，具有導體特性，使用電擊能夠麻痹他們。另外，他們具有穩固特性，能透過衝擊傷害到他們。",
+monster_BoatMan_WhiteLancer_redeye,精英舵手.赤眼,Bloodgaze Helm,赤い目の精鋭舵手,붉은 눈의 숙련된 조타수,精英舵手‧赤眼,
+monster_BoatMan_WhiteLancer_redeyeDescription,"精英舵手.赤眼是都燃的精英作战人员，他们追随莱，是无畏号上保驾护航的舵手。他们比起普通的精英舵手更强韧，称得上坚不可摧，同时爆发力更强，缺陷是稳定性较差。
+精英舵手.赤眼穿着厚重的铎金材质的衣物作为身份的象征，具有导体特性，使用电击能够麻痹他们。另外，他们具有稳固特性，能通过冲击伤害到他们。","Elite Doranese combatants and followers of Lam. Bloodgaze Helms are sworn to defend <i>Dauntless</i>. Far tougher than their ordinary Coxswain counterparts, Bloodgaze Helms are almost invincible. They strike with greater bursts of power, but this came at a cost of reduced balance. 
+
+Bloodgaze Helms wear heavy Doronium-laced clothing that reflects their esteemed status. However, this outfit has the Conductive trait and the wearer can be paralyzed with shock attacks. Bloodgaze Helms also have the Stable trait and can be damaged with shock attacks.","ドランの精鋭戦力。Λに追従し、ドーントレス号の舵手になった。「金剛不壊」と言えるほど、一般的な精鋭舵手より屈強である。爆発力も優れているが、体勢が崩れやすい。
+ドロニウム製の厚い服は彼らの身分の象徴。導体特性のため、電撃で麻痺させることができる。また堅固特性も持っているので、衝突で攻撃することも効果的。","붉은 눈의 숙련된 조타수는 도란의 정예 전투원으로 라이를 따라 돈틀리스를 보호하는 조타수가 되었다. 그들은 보통 숙련된 조타수보다 더 단단하고 거의 파괴되지 않는 수준이며, 동시에 순발력도 뛰어나지만 균형은 다소 떨어진다.
+붉은 눈의 숙련된 조타수는 도로늄으로 제작한 두꺼운 옷을 착용하여 그들의 신분을 상징하며, 도체 특성을 갖고 있어 쇼크를 사용하여 그들을 마비시킬 수 있다. 또한, 그들은 스테이블 특성을 갖고 있어 충격을 사용하여 그들에게 피해를 줄 수 있다.","精英舵手‧赤眼是都燃的精英作戰人員，他們追隨萊，是無畏號上保駕護航的舵手。他們比起普通的精英舵手更強韌，稱得上堅不可摧，同時爆發力更強，缺陷是穩定性較差。
+精英舵手‧赤眼穿著厚重的鐸金材質的衣物作為身份的象徵，具有導體特性，使用電擊能夠麻痹他們。另外，他們具有穩固特性，能透過衝擊傷害到他們。",
+monster_Prince,莱,Lam,Λ,라이,萊,
+monster_PrinceDescription,"日风港地区的领袖，无畏号的船长，薇³的兄长，一个极度理想主义的人。
+莱的作战方式与薇³非常相似，事实上薇³的战斗风格沿袭自莱。莱并不喜欢战斗，但必要时，他会展现出绝对的实力。","Ruler of Port Windward, Captain of Dauntless, elder sibling of Vi³, and an extreme idealist. 
+
+Lam's fighting style closely resembles that of Vi³. In fact, Vi³ actually adopted her fighting style from Lam. Though averse to fighting, Lam will demonstrate overwhelming power when necessary.","日風港地域のリーダー、ドーントレス号の船長、Vi³の兄、理想主義者。
+Λの戦い方がVi³に似ているのではなく、実はVi³の戦闘スタイルはΛから教わったものである。Λは戦闘が嫌いだが、必要な時はその絶対的な実力を示す。","윈드워드 포트 지역의 리더이자 돈틀리스의 선장. 비³의 오라버니인 그는 극도의 이상주의자다.
+라이의 전투 방식은 비³와 매우 비슷하며, 사실 비³의 전투 스타일은 라이에게서 배운 것이다. 라이는 싸움을 좋아하지 않지만, 필요할 때는 절대적인 실력을 발휘한다.","日風港地區的領袖，無畏號的船長，薇³的兄長，一個極度理想主義的人。
+萊的作戰方式與薇³非常相似，事實上薇³的戰鬥風格沿襲自萊。萊並不喜歡戰鬥，但必要時，他會展現出絕對的實力。",
+monster_NightBeast,灰体,Symbiont,灰体,심비온트,灰體,
+monster_NightBeastDescription,"夏塔拉坠落后，大部分夏塔拉人回归，他们残碎的灰体在风暴作用下凝结成灰体怪。灰体通体呈现为黑红色的火焰，发出轻微的呜咽声。它们性情凶暴，不分敌我，在遇到时，最好小心避过。如果难免一战，则需要提振气势，避免被它们的怪叫影响。
+灰体的头部及躯干里含有矿物，具有导体特性，使用电击可以对它们造成有效伤害。","Most Shadarrish returned after Shadarra fell. Under the effects of the Storm, the broken remains of their symbionts converged into these monstrosities. Monstrous Symbionts appear like masses of dark red fire that emit the sounds of gentle weeping. Nevertheless, they are aggressive and would attack anyone they meet. It is best to avoid them, but if a battle must be fought, keep party morale high and resist the influences of their moaning. 
+
+Symbionts have mineral growths in their heads and bodies that give them the Conductive trait. Shock attacks can effectively damage them.","シャダラが墜ちた後、多数のシャダラ人はアストリスに還って、砕けた灰体は暴風により化け物に凝結した。灰体は全身暗紅色の炎を纏い、いつも微かな鳴声を上げている。凶暴で、敵も味方も区別しないため、できるだけ避ける必要がある。やむを得ず戦う際は、士気を高め奇妙な鳴声に影響されないようにしよう。
+灰体は頭部と胴部に鉱物を含むため、導体特性を持ち、電撃で攻撃するのが最も有効。","샤다라가 추락한 후, 대부분 리턴된 샤다라인의 조각난 심비온트는 스톰의 영향으로 결합되어 심비온트 몬스터로 변해 버렸다. 심비온트의 몸은 검붉은 불꽃이 전신을 감싸고 가벼운 흐느낌 소리를 낸다. 성격이 매우 사납고 적과 아군을 가리지 않으니, 만나게 된다면 조심스럽게 피하는 것이 좋다. 전투를 피할 수 없다면 마음을 단단히 먹고 그들이 지르는 괴성에 영향을 받지 않도록 조심해야 한다.
+그들의 머리와 몸통에는 광물이 함유되어 있어 도체 특성을 갖고 있으며 쇼크를 사용하여 그들에게 피해를 줄 수 있다.","夏塔拉墜落後，大部分夏塔拉人回歸，他們殘碎的灰體在風暴作用下凝結成灰體怪。灰體通體呈現為黑紅色的火焰，發出輕微的嗚咽聲。它們性情凶暴，不分敵我，在遇到時，最好小心避開。如果難免一戰，則需要提振氣勢，避免被它們的怪叫影響。
+灰體的頭部及軀幹裡含有礦物，具有導體特性，使用電擊可以對它們造成有效傷害。",
+monster_NightBeast_Soldier,灰体.监管,Monitor Symbiont,灰体・監視,감시하는 심비온트,灰體‧監管,
+monster_NightBeast_SoldierDescription,"夏塔拉坠落后，原属于夏塔拉战斗精英的士兵回归，他们残碎的灰体在风暴作用下凝结成特殊的灰体怪。灰体.监管通体呈现为黑红色的火焰，发出轻微的呜咽声。它们性情凶暴，不分敌我，在遇到时，最好小心避过。如果难免一战，则需要提振气势，避免被它们的怪叫影响。
+灰体.监管的头部及躯干里含有矿物，具有导体特性，使用电击可以对它们造成有效伤害。","Many elite Shadarrish warriors returned after Shadarra fell. Under the effects of the Storm, the broken remains of their symbionts converged into these aberrant monstrosities. Monitor Symbionts appear like masses of dark red fire that emit the sounds of gentle weeping. Nevertheless, they are aggressive and would attack anyone they meet. It is best to avoid them, but if a battle must be fought, keep party morale high and resist the influences of their moaning. 
+
+Monitor Symbionts have mineral growths in their heads and bodies that give them the Conductive trait. Shock attacks can effectively damage them.","シャダラが墜ちた後、元シャダラの精鋭兵士はアストリスに還って、砕けた灰体は暴風により特殊の化け物に凝結した。灰体・監視は全身暗紅色の炎を纏い、いつも微かな鳴声を上げている。凶暴で、敵も味方も区別しないため、できるだけ避ける必要がある。やむを得ず戦う際は、士気を高め奇妙な鳴声に影響されないようにしよう。
+灰体・監視は頭部と胴部に鉱物を含むため、導体特性を持ち、電撃で攻撃するのが最も有効。","샤다라가 추락한 후, 리턴된 샤다라 정예 전투원에 속하는 병사들의 조각난 심비온트는 스톰의 영향으로 결합되어 특수한 심비온트 몬스터로 변해 버렸다. 감시하는 심비온트의 몸은 검붉은 불꽃이 전신을 감싸고 가벼운 흐느낌 소리를 낸다. 성격이 매우 사납고 적과 아군을 가리지 않으니, 만나게 된다면 조심스럽게 피하는 것이 좋다. 전투를 피할 수 없다면 마음을 단단히 먹고 그들이 지르는 괴성에 영향을 받지 않도록 조심해야 한다. 
+감시하는 심비온트의 머리와 몸통에는 광물이 함유되어 있어 도체 특성을 갖고 있으며 쇼크를 사용하여 그들에게 피해를 줄 수 있다.","夏塔拉墜落後，原屬於夏塔拉戰鬥精英的士兵回歸，他們殘碎的灰體在風暴作用下凝結成特殊的灰體怪。灰體‧監管通體呈現為黑紅色的火焰，發出輕微的嗚咽聲。它們性情凶暴，不分敵我，在遇到時，最好小心避開。如果難免一戰，則需要提振氣勢，避免被它們的怪叫影響。
+灰體‧監管的頭部及軀幹裡含有礦物，具有導體特性，使用電擊可以對它們造成有效傷害。",
+monster_NightBeast_Bomber,灰体.爆破,Blast Symbiont,灰体・爆炎,폭파하는 심비온트,灰體‧爆破,
+monster_NightBeast_BomberDescription,"夏塔拉坠落后，部分夏塔拉人回归，他们残碎的灰体在风暴作用下凝结成一种怒气极重的灰体怪。灰体.爆破通体呈现为黑红色的火焰，发出轻微的呜咽声。它们性情凶暴，在活性受损而产生极大怒气的情况下，头部会爆炸，造成极大伤害。
+灰体.爆破的头部及躯干里含有矿物，具有导体特性，使用电击可以对它们造成有效伤害。","A few Shadarrish returned after Shadarra fell. Under the effects of the Storm, the broken remains of their symbionts converged into these furious monstrosities. Blast Symbionts appear like masses of dark red fire that emit the sounds of gentle weeping. Nevertheless, they are aggressive. Loss of vitality and buildup of extreme fury will cause their heads to explode and inflict massive damage. 
+
+Blast Symbionts have mineral growths in their heads and bodies that give them the Conductive trait. Shock attacks can effectively damage them.","シャダラが墜ちた後、一部のシャダラ人はアストリスに還って、砕けた灰体は暴風により怒気をはらんだ化け物として凝結した。灰体・爆炎は全身暗紅色の炎を纏い、いつも微かな鳴声を上げている。凶暴で、ダメージを受けて大量の怒気が蓄積されると、頭部が爆発し、敵に大ダメージを与える。
+灰体・爆炎は頭部と胴部に鉱物を含むため、導体特性を持ち、電撃で攻撃するのが最も有効。","샤다라가 추락한 후, 일부 리턴된 샤다라인의 조각난 심비온트는 스톰의 영향으로 결합되어 분노에 가득 찬 심비온트 몬스터로 변해 버렸다. 폭파하는 심비온트의 몸은 검붉은 불꽃이 전신을 감싸고 가벼운 흐느낌 소리를 낸다. 성격이 매우 사납고 피해를 받아 극도의 분노를 느낄 때 머리가 폭발하여 엄청난 피해를 입힌다.
+폭파하는 심비온트의 머리와 몸통에는 광물이 함유되어 있어 도체 특성을 갖고 있으며 쇼크를 사용하여 그들에게 피해를 줄 수 있다.","夏塔拉墜落後，部分夏塔拉人回歸，他們殘碎的灰體在風暴作用下凝結成一種怒氣極重的灰體怪。灰體‧爆破通體呈現為黑紅色的火焰，發出輕微的嗚咽聲。它們性情凶暴，在活性受損而產生極大怒氣的情況下，頭部會爆炸，造成極大傷害。
+灰體‧爆破的頭部及軀幹裡含有礦物，具有導體特性，使用電擊可以對它們造成有效傷害。",
+monster_NightBeast_Elite,灰体.重械,Armor Symbiont,灰体・覆面,단단한 심비온트,灰體‧重械,
+monster_NightBeast_EliteDescription,"夏塔拉坠落后，部分夏塔拉人回归，他们残碎的灰体在风暴作用下凝结成一种头戴印有少女头像的矿物头盔的灰体怪。灰体.重械通体呈现为黑红色的火焰，发出轻微的呜咽声。它们性格凶暴，韧性很强，在应对时需要仔细防范。
+灰体.重械的头部及躯干里含有矿物，具有导体特性，使用电击可以对它们造成有效伤害。","A few Shadarrish returned after Shadarra fell. Under the effects of the Storm, the broken remains of their symbionts converged into these aberrant symbionts wearing a mineral helm engraved with a motif of a young girl. Armor Symbionts appear like masses of dark red fire that emit the sounds of gentle weeping. They are aggressive and extremely resilient. One must be very cautious when fighting one. 
+
+Armor Symbionts have mineral growths in their heads and bodies that give them the Conductive trait. Shock attacks can effectively damage them.","シャダラが墜ちた後、一部のシャダラ人はアストリスに還って、砕けた灰体は暴風により少女の形をした鉱物の被り面を被る化け物に凝結した。
+灰体・覆面は全身暗紅色の炎を纏って、いつも微かな鳴声を上げている。凶暴で非常に屈強なので、戦闘時は要注意。灰体・覆面は頭部と胴部に鉱物を含むため、導体特性を持ち、電撃で攻撃するのが最も有効。","샤다라가 추락한 후, 일부 리턴된 샤다라인의 조각난 심비온트는 스톰의 영향으로 결합되어 소녀의 얼굴이 그려진 광물 헬멧을 쓴 심비온트 몬스터로 변해 버렸다. 단단한 심비온트의 몸은 검붉은 불꽃이 전신을 감싸고 가벼운 흐느낌 소리를 낸다. 성격이 매우 사납고 몸도 단단하여 상대할 때 주의하는 것이 좋다.
+단단한 심비온트의 머리와 몸통에는 광물이 함유되어 있어 도체 특성을 갖고 있으며 쇼크를 사용하여 그들에게 피해를 줄 수 있다.","夏塔拉墜落後，部分夏塔拉人回歸，他們殘碎的灰體在風暴作用下凝結成一種頭戴印有少女頭像的礦物頭盔的灰體怪。灰體‧重械通體呈現為黑紅色的火焰，發出輕微的嗚咽聲。它們性格凶暴，韌性很強，在應對時需要仔細防範。
+灰體‧重械的頭部及軀幹裡含有礦物，具有導體特性，使用電擊可以對它們造成有效傷害。",
+monster_NightBeast_BigSoldier,灰体.巨物,Colossal Symbiont,灰体・巨躯,거대한 심비온트,灰體‧巨物,
+monster_NightBeast_BigSoldierDescription,"原属于夏塔拉骑士团的骑士，曾经为了夏塔拉的三原光计划奉献自身。计划失败后，他们的不甘与怒意尚存，伴随风暴，凝聚残留灰体，成为一种更强大、更危险的灰体怪。灰体.巨物极端凶暴，韧性很强，稳定性很强，如铜墙铁壁般继续护卫夏塔拉未竟的事业。
+灰体.巨物的头部及躯干里含有矿物，具有导体特性，使用电击可以对它们造成有效伤害。","This was once members of a Shadarrish order of knights who sacrificed themselves for Project Trinity Prime. Although the Project failed, their anguish and fury persisted. The Storm merged the broken remains of their symbionts and created an even more powerful and dangerous symbiont monstrosity. The Colossal Symbiont is savage, resilient, and possesses great balance. It stands like an iron bulwark to safeguard the incomplete enterprise of Shadarra. 
+
+The minerals in the head and body of the Colossal Symbiont give it the Conductive trait. Shock attacks can effectively damage it.","元シャダラ騎士団の騎士。シャダラのプロジェクト・三原光に身を尽くしたが、計画が失敗した後、彼らの悔しさと怒りと散落した灰体が暴風により集まり、より強く危険な化け物として凝結した。灰体・巨躯は非常に凶暴かつ屈強であり、体勢も崩れにくく、鉄壁の如くシャダラの未達成の願望を守り続けている。
+灰体・巨躯は頭部と胴部に鉱物を含むため、導体特性を持ち、電撃で攻撃するのが最も有効。","원래 샤다라 기사단에 속했던 기사들은 샤다라의 트리니티 프라임 프로젝트를 위해 자신을 희생했다. 프로젝트가 실패한 후에도 그들의 안타까움과 분노는 여전히 남아 있으며, 스톰과 함께 남겨진 심비온트가 결합되어 더욱 강력하고 위험한 심비온트 몬스터로 변해 버렸다. 거대한 심비온트는 매우 사납고 단단한 몸집과 강한 균형을 가지고 있으며 그들은 마치 철벽처럼 샤다라의 미완성 사업을 지키고 이어나간다.
+거대한 심비온트의 머리와 몸통에는 광물이 함유되어 있어 도체 특성을 갖고 있으며 쇼크를 사용하여 그들에게 피해를 줄 수 있다.","原屬於夏塔拉騎士團的騎士，曾經為了夏塔拉的三原光計劃奉獻自身。計劃失敗後，他們的不甘與怒意尚存，伴隨風暴，凝聚殘留灰體，成為一種更強大、更危險的灰體怪。灰體‧巨物極端凶暴，韌性很強，穩定性也很強，如銅牆鐵壁般繼續護衛夏塔拉未竟的事業。
+灰體‧巨物的頭部及軀幹裡含有礦物，具有導體特性，使用電擊可以對它們造成有效傷害。",
+monster_NightBeast_BigSoldier_backdrop,灰体.巨幕,Curtain Symbiont,灰体・巨体,대형 심비온트,灰體‧巨幕,
+monster_NightBeast_BigSoldier_backdropDescription,"原属于夏塔拉骑士团的骑士，曾经为了夏塔拉的三原光计划奉献自身。计划失败后，他们的不甘与怒意尚存，伴随风暴，凝聚残留灰体，成为一种更强大、更危险的灰体怪。灰体.巨幕与灰体.巨物大体相似，仅在外观和个别战斗方式上有些差别。
+灰体.巨幕的头部及躯干里含有矿物，具有导体特性，使用电击可以对它们造成有效伤害。","This was once members of a Shadarrish order of knights who sacrificed themselves for Project Trinity Prime. Although the Project failed, their anguish and fury persisted. The Storm merged the broken remains of their symbionts and created an even more powerful and dangerous symbiont monstrosity. The Curtain Symbiont closely resembles the Colossal Symbiont, with only slight differences in appearance and combat techniques. 
+
+The minerals in the head and body of the Curtain Symbiont give it the Conductive trait. Shock attacks can effectively damage it.","元シャダラ騎士団の騎士。シャダラのプロジェクト・三原光に身を尽くしたが、計画が失敗した後、彼らの悔しさと怒りと散落した灰体が暴風により集まり、より強く危険な化け物として凝結した。灰体・巨体は灰体・巨躯に似ていて、外見と戦い方に少し違いがある。
+灰体・巨体は頭部と胴部に鉱物を含むため、導体特性を持ち、電撃で攻撃するのが最も有効。","원래 샤다라 기사단에 속했던 기사들은 샤다라의 트리니티 프라임 프로젝트를 위해 자신을 희생했다. 프로젝트가 실패한 후에도 그들의 안타까움과 분노는 여전히 남아 있으며, 스톰과 함께 남겨진 심비온트가 결합되어 더욱 강력하고 위험한 심비온트 몬스터로 변해 버렸다. 대형 심비온트와 거대한 심비온트는 외관과 일부 전투 방식에서 약간의 차이가 있는 것만 빼고 거의 비슷하다.
+대형 심비온트의 머리와 몸통에는 광물이 함유되어 있어 도체 특성을 갖고 있으며 쇼크를 사용하여 그들에게 피해를 줄 수 있다.","原屬於夏塔拉騎士團的騎士，曾經為了夏塔拉的三原光計劃奉獻自身。計劃失敗後，他們的不甘與怒意尚存，伴隨風暴，凝聚殘留灰體，成為一種更強大、更危險的灰體怪。灰體‧巨幕與灰體‧巨物大體相似，僅在外觀和個別戰鬥方式上有些差別。
+灰體‧巨幕的頭部及軀幹裡含有礦物，具有導體特性，使用電擊可以對它們造成有效傷害。",
+monster_NightBeast_BigSoldier_wall,灰体.巨墙,Bulwark Symbiont,灰体・巨壁,불워크 심비온트,灰體‧巨牆,
+monster_NightBeast_BigSoldier_wallDescription,"原属于夏塔拉骑士团的骑士，曾经为了夏塔拉的三原光计划奉献自身。计划失败后，他们的不甘与怒意尚存，伴随风暴，凝聚残留灰体，成为一种更强大、更危险的灰体怪。灰体.巨墙头部戴着印有少女头像的矿物头盔，它们性格凶暴，韧性很强，稳定性很强。
+灰体.巨墙的头部及躯干里含有矿物，具有导体特性，使用电击可以对它们造成有效伤害。","This was once members of a Shadarrish order of knights who sacrificed themselves for Project Trinity Prime. Although the Project failed, their anguish and fury persisted. The Storm merged the broken remains of their symbionts and created an even more powerful and dangerous symbiont monstrosity. The Bulwark Symbiont wears a mineral helmet engraved with the motifs of a young girl. It is savage, resilient, and possesses great balance. 
+
+The minerals in the head and body of the Bulwark Symbiont give it the Conductive trait. Shock attacks can effectively damage it.","元シャダラ騎士団の騎士。シャダラのプロジェクト・三原光に身を尽くしたが、計画が失敗した後、彼らの悔しさと怒りと散落した灰体が暴風により集まり、より強く危険な化け物として凝結した。灰体・巨壁は少女の形をした鉱物の被り面を被っていて、凶暴かつ屈強であり、体勢も崩れにくい。
+灰体・巨壁は頭部と胴部に鉱物を含むため、導体特性を持ち、電撃で攻撃するのが最も有効。","원래 샤다라 기사단에 속했던 기사들은 샤다라의 트리니티 프라임 프로젝트를 위해 자신을 희생했다. 프로젝트가 실패한 후에도 그들의 안타까움과 분노는 여전히 남아 있으며, 스톰과 함께 남겨진 심비온트가 결합되어 더욱 강력하고 위험한 심비온트 몬스터로 변해 버렸다. 불워크 심비온트는 소녀의 얼굴이 그려진 광물 헬멧을 쓰고 있으며, 성격이 매우 사납고 단단한 몸집과 강한 균형을 가지고 있다.
+불워크 심비온트의 머리와 몸통에는 광물이 함유되어 있어 도체 특성을 갖고 있으며 쇼크를 사용하여 그들에게 피해를 줄 수 있다.","原屬於夏塔拉騎士團的騎士，曾經為了夏塔拉的三原光計劃奉獻自身。計劃失敗後，他們的不甘與怒意尚存，伴隨風暴，凝聚殘留灰體，成為一種更強大、更危險的灰體怪。灰體‧巨牆頭部戴著印有少女頭像的礦物頭盔，它們性格兇暴，韌性很強，穩定性很強。
+灰體‧巨牆的頭部及軀幹裡含有礦物，具有導體特性，使用電擊可以對它們造成有效傷害。",
+monster_NightGuard,夏塔拉士兵,Shadarrish Soldier,シャダラの兵士,샤다라 병사,夏塔拉士兵,
+monster_NightGuardDescription,"夏塔拉坠落后，部分追随星的夏塔拉普通士兵在事故中存活下来，继续承担着护卫夏塔拉城的职责。他们身着由金色矿物制造的盔甲，体型英伟。他们的灰体被包裹在矿物盔甲内，需要排除威胁时，臂甲会爆裂，露出黑红色的灰体烟雾。
+夏塔拉士兵具有稳固和导体双重特性，使用冲击或电击可以突破他们的防守。","After Shadarra fell, a number of soldiers serving Astero survived the incident. They continue to perform their duties of defending their city. These imposing warriors are clad in golden armor forged with various minerals. Their symbionts are usually tucked underneath their armor. If a threat must be eliminated at all costs, their arm armor would burst forth and expose a symbiont of dark red smoke. 
+
+Shadarrish Soldiers have Stable and Conductive traits. Impact or shock attacks can break their defenses.","シャダラが墜ちた後、アステロに追従しているシャダラの兵士の一部は事故から生き延びて、シャダラ城を守り続けている。金色の鉱物から製造された甲冑を着ていて、がっしりした体格をしている。
+彼らの灰体は甲冑の中に包まれていて、危険な目に遭うと、腕当てが爆裂し、暗紅色の灰体の煙が出てくる。シャダラの兵士は堅固と導体、2つの特性を持っており、衝突や電撃で攻撃すると倒しやすくなる。","샤다라가 추락한 후, 아스테로를 따르는 샤다라의 병사들 중 일부는 사고에서 살아남아 샤다라 성을 지키는 임무를 계속 수행하고 있다. 그들은 황금색 광물로 만들어진 갑옷을 착용하고 있으며 웅장한 체격을 자랑한다. 그들의 심비온트는 광물 갑옷에 싸여 있으며 위협을 제거할 때 팔 보호구에서 터져 나와 검붉은 회색 연기를 드러낸다.
+샤다라 병사들은 스테이블과 도체 두 가지 특성을 갖고 있어, 충격 혹은 쇼크를 사용하여 그들의 방어를 뚫을 수 있다.","夏塔拉墜落後，部分追隨星的夏塔拉普通士兵在事故中存活下來，繼續承擔著護衛夏塔拉城的職責。他們身著由金色礦物製造的盔甲，體型雄偉。他們的灰體被包裹在礦物盔甲內，需要排除威脅時，臂甲會爆裂，露出黑紅色的灰體煙霧。
+夏塔拉士兵具有穩固和導體雙重特性，使用衝擊或電擊可以突破他們的防守。",
+monster_NightWarden,监管者,Monitor,監視者,감시자,監管者,
+monster_NightWardenDescription,"夏塔拉坠落后，部分追随星的夏塔拉高阶士兵在事故中存活下来，他们被称作“监管者”。监管者在事故后，继续承担着护卫夏塔拉城的职责。监管者身上穿戴由金色矿物制造的盔甲，盔甲上覆盖着绒毛斗篷。监管者除了具备和夏塔拉士兵一样的作战技能外，还能够掌控灰体的聚散。他们总在高处监管灰体向敌人发动攻击，并且让这些灰体不断再生。
+为了摆脱灰体的干扰，必须要找到监管者的位置，先将他们打败。
+监管者盔甲上的斗篷易燃，不耐火焰。另外，他们具有导体特性，使用电击可以突破他们的防守。","After Shadarra fell, a number of military officers known as the ""Monitors"" serving Astero survived the incident. They continue to perform their duties of defending their city. Monitors are clad in armor fashioned using gold-colored minerals and adorned with fur cloaks. In addition to fighting techniques used by Shadarrish soldiers, they can control the convergence or dispersion of symbionts. Monitors always monitor battles from elevated positions, directing their symbionts to attack their opponents and regrow their losses in an endless fashion. 
+
+To end the symbiont threat in an area, one must locate the Monitor's position and defeat them. 
+
+The cloak adorning the Monitor's armor is flammable. Monitors also have the Conductive trait. Use shock attacks to break their defenses.","シャダラが墜ちた後、アステロに追従しているシャダラの上級兵士の一部は事故から生き延びていた。彼らは「監視者」と呼ばれ、事故の後のシャダラ城を守り続けている。普段は金色の鉱物から製造された甲冑を着ており、その上にふわふわのマントを羽織っている。監視者は普通のシャダラ兵士のスキルを使える他に、灰体を集めたり散らしたりすることもできる。彼らはいつも高いところから灰体を操って敵を攻撃し、同時に何度も灰体を再生させる。
+灰体に邪魔させないように、監視者を見つけて倒す必要がある。
+監視者の羽織っているマントは可燃のため、火焔に弱い。監視者は導体特性を持ち、電撃で攻撃すると倒しやすくなる。","샤다라가 추락한 후, 아스테로를 따르는 샤다라의 고위급 병사들 중 일부는 사고에서 살아남아 ""감시자""로 불리게 되었다. 감시자들은 사고 이후에도 샤다라 성을 지키는 임무를 계속 수행하고 있다. 감시자는 황금색 광물로 만들어진 갑옷을 착용하고 있으며 갑옷 위에는 털 달린 망토가 덮여져 있다. 감시자들은 샤다라 병사들과 같은 전투 스킬뿐만 아니라 심비온트의 집합과 해산을 통제할 수 있는 능력을 갖추고 있다. 그들은 항상 높은 곳에서 심비온트를 감시하고 적에게 공격을 지휘하며 이러한 심비온트를 계속해서 부활시킨다. 
+심비온트의 방해를 피하려면 감시자의 위치를 찾아내 먼저 그들을 처치해야 한다.
+감시자 갑옷에 덮여 있는 털 망토는 가연성으로 불에 취약하다. 또한, 그들은 도체 특성이 있어 쇼크를 사용하여 그들의 방어를 뚫을 수 있다.","夏塔拉墜落後，部分追隨星的夏塔拉高階士兵在事故中存活下來，他們被稱作「監管者」。監管者在事故後，繼續承擔著護衛夏塔拉城的職責。監管者身上穿戴由金色礦物製造的盔甲，盔甲上覆蓋著絨毛斗篷。監管者除了具備和夏塔拉士兵一樣的作戰技能外，還能夠掌控灰體的聚散。他們總在高處監管灰體向敵人發動攻擊，並且讓這些灰體不斷再生。
+為了擺脫灰體的干擾，必須要找到監管者的位置，先將他們打敗。
+監管者盔甲上的斗篷易燃，不耐火焰。另外，他們具有導體特性，使用電擊可以突破他們的防守。",
+monster_Astero,星,Astero,アステロ,아스테로,星,
+monster_AsteroDescription,“太阳熄灭的时候，我是唯一的太阳。”,"Astero possesses her wyrm and eagle, the strongest symbionts in all of Shadarra. The Sovereign randomly controls one of them to strike her enemy. Always remain vigilant when fighting her. Astero can also tap into the Sun of Shadarra and draw upon an endless reservoir of high-speed Astrom. During battle, Astero's body would be wholly engulfed by the Sun's blaze. The brighter the flames, the stronger her power. Astero fights with an aura that seems to burn through her very self. When the aura reaches its maximum strength, she would concentrate all Astrom within range and unleash an intimidating blast that temporarily disables the senses of her opponents. 
+
+Astero's power is the reason that she became the Sovereign of Shadarra. Her ultimate, Reel of the Utu-Vvan, is how she describes herself: 
+
+""Once the Sun flickers out, I will be the only Sun left.""",「太陽が墜ちたのならば、余が太陽となればよい」,"""태양이 소멸할 때 비로소 내가 유일한 태양이다.""",「太陽熄滅的時候，我是唯一的太陽。」,
+monster_behavior_default,警惕,Alert,警戒,경계,警惕,
+monster_behavior_angry,愤怒,Angry,憤怒,분노,憤怒,
+monster_behavior_drillwolf_accelerate,狂暴,Vexed,激昂,광분,狂暴,
+monster_behavior_drillwolf_weak,虚弱,Weakened,衰弱,허약,虛弱,
+monster_behavior_defend,防守,Defensive,防御,방어,防守,
+monster_behavior_noRun,背水一战,No Retreat,決戦,필사의 싸움,背水一戰,
+MonsterState_Carefull,警惕,Alert,警戒,경계,警惕,
+MonsterState_Defence,防御,Defending,防御,방어,防禦,
+MonsterState_Drill,转动,Revved Up,回転,회전,轉動,
+MonsterState_Weak,虚弱,Weakened,衰弱,허약,虛弱,
+MonsterState_Bersaka,狂暴,Vexed,激昂,광분,狂暴,
+MonsterState_Conscientious,认真,Focused,真剣,전력,認真,
+MonsterState_Despair,绝望,Despair,絶望,절망,絕望,
+MonsterState_Latent,潜沙,Burrowing,潜伏,잠복,潛沙,
+MonsterState_Fear,恐惧,Terrified,恐怖,공포,恐懼,
+MonsterState_Storage,聚能,Empowered,増強,에너지 축적,聚能,
+MonsterState_Death,残骸,Carcass,残骸,잔해,殘骸,
+MonsterState_Theft,盗窃得手,Dodgy Art,強奪,도둑질 성공,盜竊得手,
+MonsterState_Explosion,自爆预备,Detonating,自爆準備,자폭 경고,自爆預備,
+MonsterState_Calm,平静,His Mind is Tranquil,冷静,냉정함,平靜,
+MonsterState_However,无奈,His Hand is Forced,苦渋,답답함,無奈,
+MonsterState_Relieved,释然,His Heart is Relieved,釈然,개운함,釋然,
+MonsterState_WinOrDie,舍命一搏,All Out,決死,목숨을 건 승부,捨命一搏,

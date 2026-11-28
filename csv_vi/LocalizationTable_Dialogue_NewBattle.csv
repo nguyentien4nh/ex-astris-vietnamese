@@ -1,0 +1,222 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+BK_C01_Common_V3_NewStartBattle_001,随时进入状态。,Lúc nào cũng sẵn sàng.,いつでも戦えるよ。,언제든 준비되어 있다고.,隨時進入狀態。,BK_C01_Common_V3_NewStartBattle_001
+BK_C01_Common_V3_NewStartBattle_002,开始战斗！是这样吗？,Bắt đầu chiến đấu! Nói thế này đúng không?,戦闘開始！　で合ってるかな？,전투 시작! 이렇게?,開始戰鬥！是這樣嗎？,BK_C01_Common_V3_NewStartBattle_002
+BK_C01_Common_V3_NewStartBattle_003,起手式要足够漂亮哦——,Thế mở màn cũng phải thật đẹp mắt nhé—,技の始まりはいつもキレイにね――,시작은 충분히 아름다워야지.,起手式要夠漂亮哦——,BK_C01_Common_V3_NewStartBattle_003
+BK_C01_Common_V3_NewStartBattle_004,战斗也是使命的一部分。,Chiến đấu cũng là một phần sứ mệnh.,戦闘も私の使命だから。,전투 역시 사명의 일부야.,戰鬥也是使命的一部分。,BK_C01_Common_V3_NewStartBattle_004
+BK_C01_Common_Yan_NewStartBattle_001,开始战斗！,Bắt đầu chiến đấu!,戦闘開始だ！,전투 시작!,開始戰鬥！,BK_C01_Common_Yan_NewStartBattle_001
+BK_C01_Common_Yan_NewStartBattle_002,别让他们挡住去路。,Đừng để chúng ngáng đường.,邪魔はさせない。,그들이 길을 막지 못하도록 해!,別讓他們擋住去路。,BK_C01_Common_Yan_NewStartBattle_002
+BK_C01_Common_Yan_NewStartBattle_003,进攻是最好的防御。,Tấn công là cách phòng thủ tốt nhất.,攻撃こそ最大の防御だ。,공격이 최고의 방어지.,進攻是最好的防禦。,BK_C01_Common_Yan_NewStartBattle_003
+BK_C01_Common_Yan_NewStartBattle_004,作战是军人的天职。,Tác chiến là thiên chức của quân nhân.,作戦実行は軍人の職務だ。,작전 수행은 군인의 의무지.,作戰是軍人的天職。,BK_C01_Common_Yan_NewStartBattle_004
+BK_C01_Common_Yan_NewStartBattle_005,要加班了。,Lại phải tăng ca rồi.,一仕事するか……,야근해야겠네.,要加班了。,BK_C01_Common_Yan_NewStartBattle_005
+BK_C02_Common_V3_NewStartBattle_001,随时进入状态。,Lúc nào cũng sẵn sàng.,いつでも戦えるよ。,언제든 준비되어 있다고.,隨時進入狀態。,BK_C02_Common_V3_NewStartBattle_001
+BK_C02_Common_V3_NewStartBattle_002,潮水涌来，只能踏浪前往。,"Thủy triều dâng rồi, chỉ còn cách đạp sóng tiến lên.",波が押し寄せてきたら、それを越えるまでだよ。,파도가 밀려오면 파도를 타고 나아가는 수밖에.,潮水湧來，只能踏浪前往。,BK_C02_Common_V3_NewStartBattle_002
+BK_C02_Common_V3_NewStartBattle_003,作战，开始！,"Tác chiến, bắt đầu!",作戦、開始！,"전투, 시작!",作戰，開始！,BK_C02_Common_V3_NewStartBattle_003
+BK_C02_Common_V3_NewStartBattle_004,这次也要赢得漂亮！,Lần này cũng phải thắng thật đẹp nhé!,今回もちゃんと勝たなきゃ！,이번에도 아름답게 이겨야지!,這次也要贏得漂亮！,BK_C02_Common_V3_NewStartBattle_004
+BK_C02_Common_V3_NewStartBattle_005,该我们上啦！,Tới lượt tụi mình!,いくよ！,우리가 나설 차례야!,該我們上啦！,BK_C02_Common_V3_NewStartBattle_005
+BK_C02_Common_Yan_NewStartBattle_001,可恶，又要加班了。,"Chết tiệt, lại tăng ca nữa.",ふう、また仕事か。,"젠장, 또 야근이야.",可惡，又要加班了。,BK_C02_Common_Yan_NewStartBattle_001
+BK_C02_Common_Yan_NewStartBattle_002,别犹豫，动手。,"Đừng chần chừ, ra tay đi.",迷うな、やれ！,"망설이지 마, 움직여.",別猶豫，動手。,BK_C02_Common_Yan_NewStartBattle_002
+BK_C02_Common_Yan_NewStartBattle_003,速战速决。,Đánh nhanh thắng nhanh.,速戦即決で行こう。,속전속결.,速戰速決。,BK_C02_Common_Yan_NewStartBattle_003
+BK_C02_Common_Yan_NewStartBattle_004,注意观察敌人的行动。,Chú ý quan sát động thái của địch.,敵をよく観察するんだ。,적의 행동을 주의 깊게 관찰하도록 해.,注意觀察敵人的行動。,BK_C02_Common_Yan_NewStartBattle_004
+BK_C02_Common_O2_NewStartBattle_001,别莽撞，注意区分不同敌人的作战风格。,"Đừng vội vàng, hãy quan sát lối đánh của từng kẻ địch.",焦らず、敵の戦闘スタイルを分析しましょう。,"경솔하게 행동하지 말고, 적의 전투 방식을 파악하세요.",別莽撞，注意區分不同敵人的作戰風格。,BK_C02_Common_O2_NewStartBattle_001
+BK_C02_Common_O2_NewStartBattle_002,别冲动，注意配合。,"Đừng nóng vội, chú ý phối hợp.",仲間との連携を意識しつつ、慎重にいきましょう。,흥분하지 말고 협동하세요.,别衝動，注意配合。,BK_C02_Common_O2_NewStartBattle_002
+BK_C02_Common_O2_NewStartBattle_003,请回归吧！,Xin hãy Quy Về đi!,アストリスに還ってください！,리턴하세요!,請回歸吧！,BK_C02_Common_O2_NewStartBattle_003
+BK_C02_Common_O2_NewStartBattle_004,风声再次响起。,Gió lại nổi lên rồi.,風が再び……,바람 소리가 다시 울려 퍼집니다.,風聲再次響起。,BK_C02_Common_O2_NewStartBattle_004
+BK_C02_Common_Dete_NewStartBattle_001,来吧，来吧，来吧。,"Nào, nhào vô hết đây!",どんとこい！,덤벼라 덤벼.,來吧，來吧，來吧。,BK_C02_Common_Dete_NewStartBattle_001
+BK_C02_Common_Dete_NewStartBattle_002,一鼓作气，击溃敌人！,"Thừa thắng xông lên, nghiền nát chúng!",行くぞ！　撃破してやる！,단숨에 적을 격파하자!,一鼓作氣，擊潰敵人！,BK_C02_Common_Dete_NewStartBattle_002
+BK_C02_Common_Dete_NewStartBattle_003,没有骑士会畏惧战斗！,Không kỵ sĩ nào chùn bước trước thử thách!,戦闘を恐れる騎士はいねえ！,전투를 두려워할 기사는 없다!,沒有騎士會畏懼戰鬥！,BK_C02_Common_Dete_NewStartBattle_003
+BK_C03_Common_V3_NewStartBattle_001,献上一支安魂曲。,Xin dâng một khúc cầu hồn.,レクイエムを、あなたに。,애도곡을 바칩니다.,獻上一首安魂曲。,BK_C03_Common_V3_NewStartBattle_001
+BK_C03_Common_V3_NewStartBattle_002,你们会被记住，我承诺。,"Mọi người sẽ được khắc ghi, tôi xin hứa.",あなたたちは記憶される。約束するよ。,여러분을 기억할게요. 제가 약속드리죠.,你們會被記住，我承諾。,BK_C03_Common_V3_NewStartBattle_002
+BK_C03_Common_V3_NewStartBattle_003,我听见你们的叹息。,Tôi nghe thấy tiếng thở dài của các người.,あなたたちのため息が聞こえてくる……,너희들의 한숨 소리를 들었어.,我聽見你們的嘆息。,BK_C03_Common_V3_NewStartBattle_003
+BK_C03_Common_V3_NewStartBattle_004,死亡并不是终结。,Cái chết không phải là dấu chấm hết.,死は終わりなんかじゃない。,죽음이 끝은 아니야.,死亡並不是終結。,BK_C03_Common_V3_NewStartBattle_004
+BK_C03_Common_Yan_NewStartBattle_001,挡我者死。,Ngáng đường tôi thì chỉ có chết.,邪魔する者には、容赦はしない。,날 막는 자는 죽게 될 것이다.,擋我者死。,BK_C03_Common_Yan_NewStartBattle_001
+BK_C03_Common_Yan_NewStartBattle_002,战斗，只为一切终结。,Trận chiến này là hồi kết cho tất cả.,全てを終わらせるために、戦うんだ。,전투는 모든 것을 끝내기 위한 것이다.,戰鬥，只為一切終結。,BK_C03_Common_Yan_NewStartBattle_002
+BK_C03_Common_Yan_NewStartBattle_003,时间不多，速战速决。,"Không còn nhiều thời gian, đánh nhanh thắng nhanh.",時間がない。速戦即決で行こう。,시간 없어. 빨리 끝내.,時間不多，速戰速決。,BK_C03_Common_Yan_NewStartBattle_003
+BK_C03_Common_Yan_NewStartBattle_004,我会帮你们解脱。,Tôi sẽ giúp các người giải thoát.,解放してやる。,내가 너희들을 해방시켜 주마.,我會幫你們解脫。,BK_C03_Common_Yan_NewStartBattle_004
+BK_C03_Common_O2_NewStartBattle_001,你们的痛苦我听到了。,Tôi nghe thấy nỗi đau của các người rồi.,あなたたちの苦しみ、聞こえていますよ。,"당신들의 고통, 잘 들었어요.",你們的痛苦我聽到了。,BK_C03_Common_O2_NewStartBattle_001
+BK_C03_Common_O2_NewStartBattle_002,让它们安静下来。,Hãy để chúng yên nghỉ.,黙ってもらいましょう。,그들을 평온하게 해주세요.,讓它們安靜下來。,BK_C03_Common_O2_NewStartBattle_002
+BK_C03_Common_O2_NewStartBattle_003,别留恋这片土地。,Đừng lưu luyến mảnh đất này nữa.,この場所に未練など残さないことです。,이 땅에 연연하지 마세요.,別留戀這片土地。,BK_C03_Common_O2_NewStartBattle_003
+BK_C03_Common_O2_NewStartBattle_004,风声诉说着你们的过往。,Tiếng gió đang kể lại quá khứ của các người.,風が教えてくれる、あなたたちの過去を。,바람의 소리가 당신들의 과거를 전하고 있어요.,風聲訴說著你們的過往。,BK_C03_Common_O2_NewStartBattle_004
+BK_C03_Common_Dete_NewStartBattle_001,我回来了，夏塔拉。,"Tôi đã trở về rồi đây, Shadarra.",帰ってきたぞ、シャダラ！,내가 돌아왔다! 샤다라.,我回來了，夏塔拉。,BK_C03_Common_Dete_NewStartBattle_001
+BK_C03_Common_Dete_NewStartBattle_002,请给予他们慈悲。,Xin hãy ban cho họ lòng từ bi.,彼らに慈悲を。,그들에게 자비를 베풀어 주십시오.,請給予他們慈悲。,BK_C03_Common_Dete_NewStartBattle_002
+BK_C03_Common_Dete_NewStartBattle_003,谢谢你们为夏塔拉做的一切…,Cảm ơn vì tất cả những gì các anh đã làm cho Shadarra...,シャダラのために、ありがとうな……,샤다라를 위해 애써 주신 모든 것에 감사드립니다.,謝謝你們為夏塔拉做的一切……,BK_C03_Common_Dete_NewStartBattle_003
+BK_C03_Common_Dete_NewStartBattle_004,很抱歉，伙伴们…,"Thật xin lỗi, các đồng đội...",すまない、みんな……,너무 미안하네. 동료들한테...,很抱歉，伙伴們……,BK_C03_Common_Dete_NewStartBattle_004
+BK_All_Common_Mn_NewStartBattle_001,咕哩咕——咕哩咕——咕哩咕——,Gù-ri-gù—gù-ri-gù—gù-ri-gù—,グリグ～！　グリグ～！　グリグ～！,구리구~ 구리구~ 구리구~,咕哩咕——咕哩咕——咕哩咕——,BK_All_Common_Mn_NewStartBattle_001
+BK_All_Common_Roy_NewStartBattle_001,摄像机准备就绪。,Máy quay đã sẵn sàng.,カメラ、準備完了。,카메라 준비 완료.,錄影機準備就緒。,BK_All_Common_Roy_NewStartBattle_001
+BK_All_Common_Roy_NewStartBattle_002,状态调整至最佳。,Trạng thái đã điều chỉnh về mức tối ưu.,最善の状態に調整しました。,컨디션 최상 조절 완료.,狀態調整至最佳。,BK_All_Common_Roy_NewStartBattle_002
+BK_All_Common_Roy_NewStartBattle_003,与您同行是我的荣幸。,Đồng hành cùng cô là vinh hạnh của tôi.,あなたと同行できて、光栄です。,당신과 함께할 수 있어서 영광이에요.,與您同行是我的榮幸。,BK_All_Common_Roy_NewStartBattle_003
+BK_C01_Common_V3_NewEndBattle_001,赢了耶！,Thắng rồi yeah!,勝ったね！,이겼다!,贏了耶！,BK_C01_Common_V3_NewEndBattle_001
+BK_C01_Common_V3_NewEndBattle_002,我们一定选择了最佳战术！,Chúng ta đã đánh hết sức rồi nhỉ!,最善を尽くしたよね！,우린 분명 최고의 전략을 펼친 거야!,我們一定選擇了最佳戰術！,BK_C01_Common_V3_NewEndBattle_002
+BK_C01_Common_V3_NewEndBattle_003,麻烦解决啦，继续前进！,"Xử lý xong rắc rối rồi, tiến lên nào!",これにて解決！　行こうっ！,성가신 일은 해결됐어. 계속 전진해!,麻煩解決啦，繼續前進！,BK_C01_Common_V3_NewEndBattle_003
+BK_C01_Common_V3_NewEndBattle_004,这次战斗，变得更熟练了吗！,Qua trận này thấy mình đánh thuần thục hơn hẳn nhỉ!,今回の戦闘で、もっと強くなったかな！,이번 전투로 더 능숙해진 것 같아!,這次戰鬥，變得更熟練了嗎！,BK_C01_Common_V3_NewEndBattle_004
+BK_C01_Common_Yan_NewEndBattle_001,收工。,Xong việc.,戦闘終了。,완료.,收工。,BK_C01_Common_Yan_NewEndBattle_001
+BK_C01_Common_Yan_NewEndBattle_002,加班完毕。,Hết giờ tăng ca.,業務終了。,야근 끝.,加班完畢。,BK_C01_Common_Yan_NewEndBattle_002
+BK_C01_Common_Yan_NewEndBattle_003,还不够尽兴。,Vẫn chưa đã tay.,この程度か。,흥이 나기엔 좀 역부족이군.,還不夠盡興。,BK_C01_Common_Yan_NewEndBattle_003
+BK_C01_Common_Yan_NewEndBattle_004,实战训练完毕。,Hoàn tất huấn luyện thực chiến.,実戦訓練、完了。,실전 훈련 완료.,實戰訓練完畢。,BK_C01_Common_Yan_NewEndBattle_004
+BK_C02_Common_V3_NewEndBattle_001,呼，酣畅淋漓的战斗！,"Phù, đúng là một trận đánh sảng khoái!",ふーっ、スカッとしたね！,"후, 아주 통쾌한 전투야!",呼，酣暢淋漓的戰鬥！,BK_C02_Common_V3_NewEndBattle_001
+BK_C02_Common_V3_NewEndBattle_002,这次战斗变得更熟练了呢。,Qua trận này mình lại tiến bộ hơn rồi.,今回の戦闘で、もっと強くなったかな。,이번 전투는 더 능숙해졌어!,這次戰鬥變得更熟練了呢。,BK_C02_Common_V3_NewEndBattle_002
+BK_C02_Common_V3_NewEndBattle_003,前进吧，路还很长。,"Tiến lên thôi, đường vẫn còn dài.",行こう。まだ先は長いよ。,앞으로 전진. 아직 갈 길이 멀어.,前進吧，路還很長。,BK_C02_Common_V3_NewEndBattle_003
+BK_C02_Common_Yan_NewEndBattle_001,麻烦可够多了。,Rắc rối đúng là nhiều thật.,やれやれだな。,귀찮은 일은 이미 충분히 많아.,麻煩可夠多了。,BK_C02_Common_Yan_NewEndBattle_001
+BK_C02_Common_Yan_NewEndBattle_002,能不能一次性把这些家伙铲除？,Không quét sạch lũ này một lần cho xong được à?,こいつら、まとめて消す方法はないかな。,이 녀석들을 한번에 없앨 수는 없을까?,能不能一次性把這些傢伙剷除？,BK_C02_Common_Yan_NewEndBattle_002
+BK_C02_Common_Yan_NewEndBattle_003,回到地球，我要好好睡觉。,Về đến Trái Đất tôi phải ngủ một giấc thật đã.,地球に戻ったら、しっかり寝よう……,지구로 돌아가면 푹 잘 거야.,回到地球，我要好好睡覺。,BK_C02_Common_Yan_NewEndBattle_003
+BK_C02_Common_Yan_NewEndBattle_004,再次加班完毕，累了。,"Lại xong một ca tăng ca nữa, mệt thật.",仕事続きで疲れたな。,다시 야근 완료. 피곤하네.,再次加班完畢，累了。,BK_C02_Common_Yan_NewEndBattle_004
+BK_C02_Common_O2_NewEndBattle_001,又掌握了新的研究资料。,Lại thu thập thêm tư liệu nghiên cứu mới.,また新しい研究材料を手に入れてしまいました。,또 새로운 연구 자료를 얻었어요.,又掌握了新的研究資料。,BK_C02_Common_O2_NewEndBattle_001
+BK_C02_Common_O2_NewEndBattle_002,战斗结束，该总结一下了。,"Trận đấu kết thúc, nên tổng kết lại một chút.",戦闘終了です。資料にまとめておかなくては。,전투 끝났으니 정리해야죠.,戰鬥結束，該總結一下了。,BK_C02_Common_O2_NewEndBattle_002
+BK_C02_Common_O2_NewEndBattle_003,回归，是我们共同的宿命。,Quy Về là số mệnh chung của tất cả chúng ta.,アストリスに還ることは……みなの宿命なのです。,리턴은 우리의 공통된 숙명이에요.,回歸，是我們共同的宿命。,BK_C02_Common_O2_NewEndBattle_003
+BK_C02_Common_Dete_NewEndBattle_001,保持住这个状态。,Giữ vững phong độ này nhé.,このステータスを維持だ。,이 상태를 유지하십시오.,維持住這個狀態。,BK_C02_Common_Dete_NewEndBattle_001
+BK_C02_Common_Dete_NewEndBattle_002,真好，能再次和人并肩作战。,"Tuyệt thật, lại được sát cánh chiến đấu cùng mọi người.",背中を任せられる仲間がいるってのは、心強いぜ。,또 한 번 여러분과 함께 전투할 수 있어 정말 좋습니다.,真好，能再次和人並肩作戰。,BK_C02_Common_Dete_NewEndBattle_002
+BK_C02_Common_Dete_NewEndBattle_003,战斗，只为下一次胜利。,Chiến đấu vì trận thắng tiếp theo!,次もまた勝とうぜ。,전투는 오직 다음 번 승리를 위한 것입니다.,戰鬥，只為下一次勝利。,BK_C02_Common_Dete_NewEndBattle_003
+BK_C03_Common_V3_NewEndBattle_001,我已将你们铭记。,Tôi đã khắc ghi tất cả mọi người.,あなたたちのこと、忘れないから。,여러분을 가슴에 새겼어요.,我已將你們銘記。,BK_C03_Common_V3_NewEndBattle_001
+BK_C03_Common_V3_NewEndBattle_002,带着他们的回忆前进吧。,Hãy mang theo ký ức của họ mà bước tiếp.,あなたたちの記憶と一緒に、進んでいくの。,그들의 추억을 가지고 전진하세요.,帶著他們的回憶前進吧。,BK_C03_Common_V3_NewEndBattle_002
+BK_C03_Common_V3_NewEndBattle_003,愿阳光照亮夏塔拉。,Nguyện ánh nắng chiếu rọi Shadarra...,シャダラに光あらんことを……,태양이 샤다라를 비추길.,願陽光照亮夏塔拉。,BK_C03_Common_V3_NewEndBattle_003
+BK_C03_Common_Yan_NewEndBattle_001,没有退路，只有向前。,"Không còn đường lui, chỉ có tiến lên.",逃げられない。前へ進むぞ。,퇴로는 없고 오직 전진 뿐이야.,沒有退路，只有向前。,BK_C03_Common_Yan_NewEndBattle_001
+BK_C03_Common_Yan_NewEndBattle_002,我们还有更重要的事，必须完成。,Chúng ta còn việc quan trọng hơn phải hoàn thành.,もっと大切なことが残っている……やり遂げなくては。,우리에겐 더 중요한 일이 있으니 반드시 완료해야 해.,我們還有更重要的事，必須完成。,BK_C03_Common_Yan_NewEndBattle_002
+BK_C03_Common_Yan_NewEndBattle_003,安息吧。,Yên nghỉ đi.,安らかに眠れ。,편히 쉬세요.,安息吧。,BK_C03_Common_Yan_NewEndBattle_003
+BK_C03_Common_O2_NewEndBattle_001,夏塔拉恢复了寂静。,Sự tĩnh lặng đã trở lại với Shadarra.,シャダラは静寂を取り戻した……,샤다라가 평온을 되찾았어요.,夏塔拉恢復了寂靜。,BK_C03_Common_O2_NewEndBattle_001
+BK_C03_Common_O2_NewEndBattle_002,睡吧，在如水的夜色里。,"Ngủ đi nhé, trong màn đêm êm dịu như làn nước.",眠りなさい、静かな夜の中で。,잠드세요. 물처럼 잔잔한 밤하늘 아래에서.,睡吧，在如水的夜色裡。,BK_C03_Common_O2_NewEndBattle_002
+BK_C03_Common_O2_NewEndBattle_003,我们终将回归。,Rồi tất cả chúng ta đều sẽ Quy Về.,いずれ、アストリスへ還ることになるのです。,결국에는 리턴할 거예요.,我們終將回歸。,BK_C03_Common_O2_NewEndBattle_003
+BK_C03_Common_Dete_NewEndBattle_001,骑士终归乡。,Người kỵ sĩ cuối cùng cũng về nhà.,騎士たるもの、最後には故郷に帰るものだ。,기사는 결국 돌아간다.,騎士終歸鄉。,BK_C03_Common_Dete_NewEndBattle_001
+BK_C03_Common_Dete_NewEndBattle_002,他们曾认真地生活过。,Họ từng sống một cuộc đời thật trọn vẹn.,彼らは真剣に暮らしてたんだぞ。,그들은 열심히 살았습니다.,他們曾認真地生活過。,BK_C03_Common_Dete_NewEndBattle_002
+BK_C03_Common_Dete_NewEndBattle_003,我把最后的热血留在这里。,"Nhiệt huyết cuối cùng của tôi, gửi lại nơi đây!",俺の最後の情熱をここに。,저의 마지막 뜨거운 피를 이곳에 남깁니다.,我把最後的熱血留在這裡。,BK_C03_Common_Dete_NewEndBattle_003
+BK_All_Common_Mn_NewEndBattle_001,咕哩咕~,Gù-ri-gù,グリグ～！,구리구~,咕哩咕~,BK_All_Common_Mn_NewEndBattle_001
+BK_All_Common_Roy_NewEndBattle_001,完美的记录。,Ghi hình hoàn hảo.,完璧なデータが取れました。,완벽한 기록입니다.,完美的記錄。,BK_All_Common_Roy_NewEndBattle_001
+BK_All_Common_Roy_NewEndBattle_002,经验再次升级。,Kinh nghiệm lại tăng thêm một bậc.,再びレベルアップです。,경험은 성장의 원동력.,經驗再次升級。,BK_All_Common_Roy_NewEndBattle_002
+BK_All_Common_Roy_NewEndBattle_003,一次很好的训练。,Một buổi thực tập rất tốt.,いい訓練でしたね。,아주 좋은 훈련입니다.,一次很好的訓練。,BK_All_Common_Roy_NewEndBattle_003
+BK_All_Common_Roy_NewEndBattle_004,障碍排除成功。,Đã dọn sạch chướng ngại.,邪魔者の排除に成功しました。,장애물 제거 성공.,障礙排除成功。,BK_All_Common_Roy_NewEndBattle_004
+BK_All_Common_Roy_NewEndBattle_005,战斗数据收集完毕。,Đã thu thập xong dữ liệu chiến đấu.,戦闘データ、収集完了。,전투 데이터 수집 완료.,戰鬥數據收集完畢。,BK_All_Common_Roy_NewEndBattle_005
+BK_C01_Common_V3andYan_NewWin1_001,哇，雁，你超厉害！,"Oa, Yan, cậu siêu đỉnh luôn!",わーっ、雁、すごいよ！,"우와! 옌, 정말 대단해!",哇~雁，你超厲害！,BK_C01_Common_V3andYan_NewWin1_001
+BK_C01_Common_V3andYan_NewWin1_002,是吗？,Vậy à?,そうか？,그래?,是嗎？,BK_C01_Common_V3andYan_NewWin1_002
+BK_C01_Common_V3andYan_NewWin2_001,雁，你怎么这么厉害！,"Yan, sao cậu đánh giỏi thế!",雁、どうしてそんなにすごいの？,"옌, 어떻게 이렇게 대단한 거야!",雁，你怎麼這麼厲害！,BK_C01_Common_V3andYan_NewWin2_001
+BK_C01_Common_V3andYan_NewWin2_002,你也不赖。,Cậu cũng đâu kém.,そっちも悪くなかったぞ。,너도 나쁘지 않았어.,你也不賴。,BK_C01_Common_V3andYan_NewWin2_002
+BK_C01_Common_V3andMn_NewWin_001,好样的，锰！,"Giỏi lắm, Manganese!",マンガン、よくやったね！,"잘했어, 망가니즈!",好樣的，錳！,BK_C01_Common_V3andMn_NewWin_001
+BK_C01_Common_V3andMn_NewWin_002,咕哩咕！,GÙ-RI-GÙ!,グリグ！,구리구!,咕哩咕！,BK_C01_Common_V3andMn_NewWin_002
+BK_C01_Common_RoyandYan_NewWin_001,你的表现很出色。,Cô thể hiện rất xuất sắc.,大活躍ですね。,멋진 전투였다.,你的表現很出色。,BK_C01_Common_RoyandYan_NewWin_001
+BK_C01_Common_RoyandYan_NewWin_002,记得汇报。,Nhớ ghi lại báo cáo đấy.,報告を忘れずに。,꼭 보고해.,記得匯報。,BK_C01_Common_RoyandYan_NewWin_002
+BK_C02_Common_V3andYan_NewWin_001,雁，你果然很厉害。,"Yan, quả nhiên cậu rất lợi hại.",雁はやっぱりすごいね！,"옌, 넌 역시 대단해.",雁，你果然很厲害。,BK_C02_Common_V3andYan_NewWin_001
+BK_C02_Common_V3andYan_NewWin_002,…你果然很会夸。,...Cậu quả nhiên rất biết khen người khác.,……褒め上手だな。,...칭찬을 너무 잘하네.,……你很會誇獎人。,BK_C02_Common_V3andYan_NewWin_002
+BK_C02_Common_V3andO2_NewWin_001,零²，合作超级愉快！,"Cô ZERO², hợp tác siêu vui luôn!",0²さん、お疲れ様！,"레이² 씨, 함께 해서 너무 즐거웠어요!",零²，合作超級愉快！,BK_C02_Common_V3andO2_NewWin_001
+BK_C02_Common_V3andO2_NewWin_002,谢谢你的肯定。,"Cảm ơn cô, cô Vi³ cũng vất vả rồi.",ふふっ、Vi³さんもお疲れ様です。,좋게 봐줘서 고마워요.,謝謝你的肯定。,BK_C02_Common_V3andO2_NewWin_002
+BK_C02_Common_YanandO2_NewWin_001,雁的战斗经验很丰富啊。,Kinh nghiệm chiến đấu của Yan phong phú thật đấy.,雁さん、手慣れていますね。,옌 씨의 전투 경험이 정말 풍부하군요.,雁的戰鬥經驗很豐富啊。,BK_C02_Common_YanandO2_NewWin_001
+BK_C02_Common_YanandO2_NewWin_002,那是当然。,Đương nhiên rồi.,それは当然だ。,그건 당연하죠.,那是當然。,BK_C02_Common_YanandO2_NewWin_002
+BK_C02_Common_V3andDete_NewWin_001,您的灰体超级帅！,Thể Xám của anh ngầu kinh khủng!,ディタさんの灰体は本当にカッコいいね！,심비온트가 너무 멋있어요!,您的灰體超級帥！,BK_C02_Common_V3andDete_NewWin_001
+BK_C02_Common_V3andDete_NewWin_002,我也觉得！,Tôi cũng thấy thế!,だろう？　俺もそう思う！,저도 그렇게 생각합니다!,我也覺得！,BK_C02_Common_V3andDete_NewWin_002
+BK_C02_Common_YanandDete_NewWin_001,本次星际联合作战很成功。,Chiến dịch liên hợp liên sao lần này rất thành công.,星間連合作戦、大成功だぜ。,이번 행성 연합 작전은 대성공입니다.,本次星際聯合作戰很成功。,BK_C02_Common_YanandDete_NewWin_001
+BK_C02_Common_YanandDete_NewWin_002,……哈？,...Hả?,……なんだ？,...하?,……哈？,BK_C02_Common_YanandDete_NewWin_002
+BK_C02_Common_YanandRoy_NewWin_001,酣畅淋漓的战斗。,Một trận chiến thật sảng khoái.,清々しい戦闘でしたね。,아주 통쾌한 전투였다.,酣暢淋漓的戰鬥。,BK_C02_Common_YanandRoy_NewWin_001
+BK_C02_Common_YanandRoy_NewWin_002,打架就是要畅快。,Đánh nhau thì phải sảng khoái chứ.,思いっきりやらなくてはな。,싸움은 통쾌해야지.,打架就是要暢快。,BK_C02_Common_YanandRoy_NewWin_002
+BK_C02_Common_V3andMn_NewWin_001,锰，我们又赢了！,"Manganese, chúng ta lại thắng rồi!",マンガン、また勝ったよ！,"망가니즈, 우리가 또 이겼어!",錳，我們又贏了！,BK_C02_Common_V3andMn_NewWin_001
+BK_C02_Common_V3andMn_NewWin_002,咕哩咕——咕哩咕——咕哩咕——,Gù-ri-gù—gù-ri-gù—gù-ri-gù—,グリグ～！　グリグ～！　グリグ～！,구리구~ 구리구~ 구리구~,咕哩咕——咕哩咕——咕哩咕——,BK_C02_Common_V3andMn_NewWin_002
+BK_C03_Common_V3andYan_NewWin_001,艰险的道路，还好有你们。,"Con đường hiểm trở này, may mà có mọi người.",お前たちがいてよかった。,험난한 길에서 여러분들이 있어서 다행이에요.,艱險的道路，還好有你們。,BK_C03_Common_V3andYan_NewWin_001
+BK_C03_Common_V3andYan_NewWin_002,嗯，一起到最后。,"Ừ, cùng đi đến cuối cùng.",ああ、最後まで一緒だ。,"응, 함께 끝까지 가자.",嗯，一起到最後。,BK_C03_Common_V3andYan_NewWin_002
+BK_C03_Common_V3andO2_NewWin_001,永恒的流亡终结了。,Cuộc lưu đày vĩnh hằng đã khép lại.,果てしない亡命も、これでお終い。,영원한 방황은 이제 끝났어.,永恆的流亡終結了。,BK_C03_Common_V3andO2_NewWin_001
+BK_C03_Common_V3andO2_NewWin_002,愿他们安息。,Nguyện họ yên nghỉ.,心安らかに……,그들이 편히 쉬기를.,願他們安息。,BK_C03_Common_V3andO2_NewWin_002
+BK_C03_Common_V3andDete_NewWin_001,过去有许多人向往都燃的明媚。,Trước kia từng có nhiều người khao khát ánh nắng rực rỡ của Doran.,昔は多くのシャダラ人がドランの光に憧れていた。,과거에는 많은 사람들이 도란의 햇볕을 갈망했습니다.,過去有許多人嚮往都燃的明媚。,BK_C03_Common_V3andDete_NewWin_001
+BK_C03_Common_V3andDete_NewWin_002,比起夏塔拉，都燃是幸运的。,"So với Shadarra, Doran thật may mắn.",シャダラに比べたら、ドランは幸運だよね。,샤다라에 비해 도란은 행운이에요.,比起夏塔拉，都燃是幸運的。,BK_C03_Common_V3andDete_NewWin_002
+BK_C03_Common_YanandO2_NewWin_001,地球人常说，幽魂是死者的执念所化。,"Người Trái Đất hay nói, u hồn là chấp niệm của người chết hóa thành.",地球では、幽霊は死者の執念だと言う。,지구인들은 유령이 죽은 자의 집념이 변한 거라고 말하곤 했어요.,地球人常說，幽魂是死者的執念所化。,BK_C03_Common_YanandO2_NewWin_001
+BK_C03_Common_YanandO2_NewWin_002,我想他们也有未尽的心愿。,Tôi nghĩ họ cũng có những tâm nguyện chưa tròn.,終わらない願いがあるのですね。,그들도 끝없는 소망이 있을 거로 생각해요.,我想他們也有未盡的心願。,BK_C03_Common_YanandO2_NewWin_002
+BK_C03_Common_YanandDete_NewWin_001,见到这些亡者，仿佛见到另一个自己。,Nhìn những linh hồn này cứ như thấy một bản thân khác vậy.,亡者たち……自分を見てる気分になるな。,이 망자들을 보니 또 다른 자신을 만난 것 같습니다.,見到這些亡者，彷彿見到另一個自己。,BK_C03_Common_YanandDete_NewWin_001
+BK_C03_Common_YanandDete_NewWin_002,就像平行时空。,Như một vũ trụ song song.,平行世界のようだな。,시공을 넘나드는 평행이론 같아요.,就像平行時空。,BK_C03_Common_YanandDete_NewWin_002
+BK_C03_Common_YanandRoy_NewWin_001,你变温柔了，雁。,"Cô trở nên dịu dàng hơn rồi đấy, Yan.",優しくなりましたね、雁。,"옌, 부드러워졌네.",你變溫柔了，雁。,BK_C03_Common_YanandRoy_NewWin_001
+BK_C03_Common_YanandRoy_NewWin_002,是吗？,Vậy à?,そうか？,그래?,是嗎？,BK_C03_Common_YanandRoy_NewWin_002
+BK_All_Common_V3_NewAward_001,把握时机，就是现在！,"Nắm lấy thời cơ, ngay lúc này!",タイミングをみて、今だよ！,기회를 잘 노려. 지금이야!,把握時機，就是現在！,BK_All_Common_V3_NewAward_001
+BK_All_Common_V3_NewAward_002,好极啦，好极啦，好极啦！,"Tuyệt quá, tuyệt quá, TUYỆT QUÁ!",やったやった！　やったね！,"좋았어, 좋았어, 좋았어!",好極啦，好極啦，好極啦！,BK_All_Common_V3_NewAward_002
+BK_All_Common_V3_NewAward_003,感受莱拉的怒火吧！,Hãy nếm thử cơn thịnh nộ của Laylah!,ライラの怒りを受けよ！,라일라의 분노를 느껴라!,感受萊拉的怒火吧！,BK_All_Common_V3_NewAward_003
+BK_All_Common_V3_NewAward_004,表演——开始咯！,Màn trình diễn—bắt đầu rồi nhé!,ステージ――開幕！,공연 시작!,表演——開始囉！,BK_All_Common_V3_NewAward_004
+BK_All_Common_Yan_NewAward_001,进入最佳打击状态！,Vào tư thế tấn công tối ưu!,今だ！　攻撃態勢！,최적의 공격 상태야!,進入最佳打擊狀態！,BK_All_Common_Yan_NewAward_001
+BK_All_Common_Yan_NewAward_002,对准缺口发起猛攻！,"Nhắm sơ hở, tổng công!",隙を狙え！,빈틈을 노린 강력한 공격이야!,對準缺口發起猛攻！,BK_All_Common_Yan_NewAward_002
+BK_All_Common_Yan_NewAward_003,听我号令，全面出击！,"Theo lệnh tôi, xuất kích!",全員、攻撃だ！,내 명령을 따르라. 전체 출격!,聽我號令，全面出擊！,BK_All_Common_Yan_NewAward_003
+BK_All_Common_Yan_NewAward_004,碾碎他们！,Nghiền nát chúng!,潰せ！,그들을 부숴버려라!,碾碎他們！,BK_All_Common_Yan_NewAward_004
+BK_All_Common_O2_NewAward_001,目标已进入虚弱状态。,Mục tiêu đã rơi vào trạng thái suy yếu.,ターゲットが衰弱状態に入りました。,목표는 허약 상태입니다.,目標已進入虛弱狀態。,BK_All_Common_O2_NewAward_001
+BK_All_Common_O2_NewAward_002,高强度打击开始！,Bắt đầu tấn công cường độ cao!,さあ、力一杯攻撃です！,고강도 공격 시작!,高強度打擊開始！,BK_All_Common_O2_NewAward_002
+BK_All_Common_O2_NewAward_003,听，起风了。,"Nghe kìa, gió nổi rồi.",風が吹いている……,"들리나요, 바람의 소리가…",聽，起風了。,BK_All_Common_O2_NewAward_003
+BK_All_Common_O2_NewAward_004,高风怒号！,Cuồng phong gầm thét!,怒りの声を聞くのです！,하이윈드 로어링 스톰!,高風怒號！,BK_All_Common_O2_NewAward_004
+BK_All_Common_Dete_NewAward_001,已突破敌方防御！,Đã xuyên thủng phòng tuyến địch!,敵の防御を突破したぞ！,적의 방어를 뚫었습니다!,已突破敵方防禦！,BK_All_Common_Dete_NewAward_001
+BK_All_Common_Dete_NewAward_002,不能错过这一瞬！,Đừng bỏ lỡ khoảnh khắc này!,チャンスだ、逃すな！,이 순간을 놓칠 수 없습니다!,不能錯過這一瞬！,BK_All_Common_Dete_NewAward_002
+BK_All_Common_Dete_NewAward_003,致胜时刻已至！,Giờ thắng lợi đến rồi!,勝利の時だ！,승리를 가져올 순간입니다!,致勝時刻已至！,BK_All_Common_Dete_NewAward_003
+BK_All_Common_Dete_NewAward_004,铁骑冲锋！,Thiết kỵ xung phong!,喰らえ！,철기병 돌격!,鐵騎衝鋒！,BK_All_Common_Dete_NewAward_004
+BK_All_Common_Mn_NewAward_001,咕哩——咕！,GÙ-RI—GÙ!,グリ――グッ！,구리!구!,咕哩——咕！,BK_All_Common_Mn_NewAward_001
+BK_All_Common_Mn_NewAward_002,咕哩！,Gù-ri!,グリ！,구리!,咕哩！,BK_All_Common_Mn_NewAward_002
+BK_All_Common_V3_NewSkill_001,月华如水。,Ánh trăng tựa làn nước.,月がきれいだね。,물과 같은 달빛.,月華如水。,BK_All_Common_V3_NewSkill_001
+BK_All_Common_V3_NewSkill_002,沐浴此光！,Tắm trong ánh sáng này đi!,この光を浴びて！,이 빛을 받아라!,沐浴此光！,BK_All_Common_V3_NewSkill_002
+BK_All_Common_V3_NewSkill_003,如月之恒，如日之升。,"Vĩnh hằng như vầng trăng, bừng sáng tựa mặt trời.",月が輝き、日が登るように……,달처럼 영원하고 해처럼 떠오르네.,如月之恆，如日之升。,BK_All_Common_V3_NewSkill_003
+BK_All_Common_Yan_NewSkill_001,刃出！,Rút kiếm!,失せろ！,검현참!,刃出！,BK_All_Common_Yan_NewSkill_001
+BK_All_Common_Yan_NewSkill_002,焰冲！,Diễm xung!,炎よ！,화염격!,焰衝！,BK_All_Common_Yan_NewSkill_002
+BK_All_Common_Yan_NewSkill_003,影追！,Ảnh truy!,影撃！,그림자 일격!,影追！,BK_All_Common_Yan_NewSkill_003
+BK_All_Common_O2_NewSkill_001,且听风吟。,Hãy lắng nghe tiếng gió.,風の音を聞け……,바람의 소리를 들으세요.,且聽風吟。,BK_All_Common_O2_NewSkill_001
+BK_All_Common_O2_NewSkill_002,起舞吧！,Nhảy múa đi nào!,踊るのよ！,춤을 춰봐요!,起舞吧！,BK_All_Common_O2_NewSkill_002
+BK_All_Common_O2_NewSkill_003,疾风如刃！,Gió sắc như dao!,ついて来られますか？,칼날 바람!,疾風如刃！,BK_All_Common_O2_NewSkill_003
+BK_All_Common_Dete_NewSkill_001,燃尽吧，黑炎！,"Thiêu rụi đi, hắc diễm!",焼き尽くせ！　黒炎！,다 불태워라. 블랙 파이어!,燃盡吧，黑炎！,BK_All_Common_Dete_NewSkill_001
+BK_All_Common_Dete_NewSkill_002,碾碎吧，千轫！,"Nghiền nát đi, thiên nhận!",砕けろ、粉々に！,"부서져라, 멀티 브레이크!",碾碎吧，千軔！,BK_All_Common_Dete_NewSkill_002
+BK_All_Common_Dete_NewSkill_003,回旋吧，千轮！,"Xoay chuyển đi, thiên luân!",回れ、永遠に！,"돌아라, 멀티 휠!",迴旋吧，千輪！,BK_All_Common_Dete_NewSkill_003
+BK_All_Common_V3_NewKill_001,好样的！,Giỏi lắm!,よくやったね！,잘했어!,好樣的！,BK_All_Common_V3_NewKill_001
+BK_All_Common_Yan_NewKill_001,击败目标。,Đã hạ mục tiêu.,ターゲット、撃破完了。,대상 처치 완료.,擊敗目標。,BK_All_Common_Yan_NewKill_001
+BK_All_Common_O2_NewKill_001,就这样继续。,Cứ tiếp tục như vậy.,この調子でいきましょう。,계속하세요.,就這樣繼續。,BK_All_Common_O2_NewKill_001
+BK_All_Common_Dete_NewKill_001,安息吧。,Yên nghỉ đi.,安らかに眠れ。,편히 쉬십시오.,安息吧。,BK_All_Common_Dete_NewKill_001
+BK_All_Common_Mn_NewKill_001,咕哩！,Gù-ri!,グリ！,구리!,咕哩！,BK_All_Common_Mn_NewKill_001
+BK_All_Common_Roy_NewMagic_001,熵核已释放。,Đã phóng Lõi Entropy.,エントロピース、発動済み。,엔트로피스 방출 완료.,熵核已釋放。,BK_All_Common_Roy_NewMagic_001
+BK_C01_Monster_NewSpecial_Hearth_001,听我说！风信已经不在了。,Nghe tôi nói đi! Hyacinth không còn ở đây nữa rồi.,聞いて！ ヒヤシンスさんはもういないんです！,제 말 좀 들어보세요! 히아신스는 이미 없어요.,聽我說！風信已經不在了。,BK_C01_Monster_NewSpecial_Hearth_001
+BK_C01_Monster_NewSpecial_Hearth_002,外表变了，但她飞出去的心愿从未改变。,"Dáng vẻ đổi thay, nhưng ước nguyện bay đi của con bé chưa từng thay đổi.",変わったのは外見だけ。飛び立ちたいという願いは変わっていない。,외모는 변했지만 하늘을 날고 싶어하는 그녀의 소원은 변하지 않았어.,外表變了，但她飛出去的心願從未改變。,BK_C01_Monster_NewSpecial_Hearth_002
+BK_C01_Monster_NewSpecial_Hearth_003,星尘生物永远飞不出阿尔林铎，这是风信留下的信息！,"Sinh Vật Tinh Trần không bao giờ bay khỏi Allindo được, đó là lời nhắn Hyacinth để lại!",アストラモーフは一生アリンドから出られないって、ヒヤシンスさんが言ってた！,"아스트라몰프는 영원히 알린도를 떠날 수 없다, 이게 히아신스 씨가 남긴 말이에요.",星塵生物永遠飛不出阿爾林鐸，這是風信留下的訊息！,BK_C01_Monster_NewSpecial_Hearth_003
+BK_C01_Monster_NewSpecial_Hearth_004,不试试怎么知道？,Không thử sao biết được?,試しもせずに、なぜ分かる？,해 보지도 않고 어떻게 알지?,不試試怎麼知道？,BK_C01_Monster_NewSpecial_Hearth_004
+BK_C01_Monster_NewSpecial_Hearth_005,请别再违背她的遗志了。,Xin đừng làm trái di nguyện của cô ấy nữa.,ヒヤシンスさんの意志を無視しないで。,다시는 그녀의 의지를 저버리지 마세요.,請別再違背她的遺志了。,BK_C01_Monster_NewSpecial_Hearth_005
+BK_C01_Monster_NewSpecial_Hearth_006,违背她的是你们！,Kẻ làm trái ý con bé là các ngươi!,あの子の意志を無視したのは貴様らのほうだ！,그녀의 마음을 저버린 건 바로 너희들이야!,違背她的是你們！,BK_C01_Monster_NewSpecial_Hearth_006
+BK_C01_Monster_NewSpecial_Hearth_007,来啊，我奉陪到底！,"Đến đi, ta tiếp hết!",来い、どこまででも付き合ってやる！,"덤벼라, 내가 끝까지 상대해 줄 테니!",來啊，我奉陪到底！,BK_C01_Monster_NewSpecial_Hearth_007
+BK_C01_Monster_NewSpecial_Hearth_008,攻势好像更猛烈了。,Thế công có vẻ dữ dội hơn rồi.,攻撃が激しくなるぞ。,공세가 더 강해진 것 같아.,攻勢好像更猛烈了。,BK_C01_Monster_NewSpecial_Hearth_008
+BK_C01_Monster_NewSpecial_Hearth_009,放弃吧，赫，现在还来得及。,"Từ bỏ đi, Hearth, giờ vẫn còn kịp.",諦めて、ハースさん。今ならまだ間に合う。,"포기하세요, 하스 씨. 지금이라도 늦지 않았어요.",放棄吧，赫，現在還來得及。,BK_C01_Monster_NewSpecial_Hearth_009
+BK_C01_Monster_NewSpecial_Hearth_010,就凭你们，还阻挡不了我！,Cỡ các ngươi không cản nổi ta đâu!,お前たちには、止められない！,너희들로는 날 막을 수 없다!,就憑你們，還阻擋不了我！,BK_C01_Monster_NewSpecial_Hearth_010
+BK_C01_Monster_NewSpecial_Hearth_011,停下来吧……,Xin hãy dừng lại đi...,もうやめて……,그만해요...,停下来吧……,BK_C01_Monster_NewSpecial_Hearth_011
+BK_C01_Monster_NewSpecial_Hearth_012,攻势越猛，破绽越多，他越来越狂暴了。,"Đánh càng hăng sơ hở càng lộ rõ, ông ta đang điên cuồng lên rồi.",攻撃が激しくなるほど、隙が多くなって、狂暴化が進むみたいだ。,공격이 거세질수록 허점은 많아지는 법이야. 점점 더 폭주하고 있어.,攻勢越猛，破綻越多，他越來越狂暴了。,BK_C01_Monster_NewSpecial_Hearth_012
+BK_C01_Monster_NewSpecial_Hearth_013,我们一定要死战到底吗？,Chúng ta nhất thiết phải liều chết thế này sao?,どちらかが死ぬまで戦い続けなきゃならないの？,꼭 끝까지 싸워야겠어요?,我們一定要死戰到底嗎？,BK_C01_Monster_NewSpecial_Hearth_013
+BK_C01_Monster_NewSpecial_Hearth_014,闭嘴！,Im miệng!,黙れ！,닥쳐!,閉嘴！,BK_C01_Monster_NewSpecial_Hearth_014
+BK_C01_Monster_NewSpecial_Hearth_015,任由她离开阿尔林铎，会发生很可怕的事情。,Để cô ấy rời khỏi Allindo sẽ xảy ra chuyện khủng khiếp đấy.,彼女がアリンドを離れれば、恐ろしいことが起こるんだよ。,그녀가 알린도를 떠나게 두면 끔찍한 일이 발생할 거예요.,任由她離開阿爾林鐸，會發生很可怕的事情。,BK_C01_Monster_NewSpecial_Hearth_015
+BK_C01_Monster_NewSpecial_Hearth_016,那又怎么样？我只在乎风信的愿望！,Thì sao chứ? Ta chỉ quan tâm đến ước nguyện của Hyacinth!,だったらなんだ？　俺はヒヤシンスの願いを叶えたいだけだ！,그게 뭐 어떻다는 거지? 난 오직 히아신스의 소원만 신경 쓸 뿐이다!,那又怎麼樣？我只在乎風信的願望！,BK_C01_Monster_NewSpecial_Hearth_016
+BK_C01_Monster_NewSpecial_Hearth_017,她将自由！,Con bé sẽ được tự do!,これで、彼女は自由になれるんだ！,그 아이는 자유를 얻을 거야!,她將自由！,BK_C01_Monster_NewSpecial_Hearth_017
+BK_C01_Monster_NewSpecial_Hearth_018,这不是自由，这是纵容！,"Đó không phải tự do, mà là đẩy cô ấy vào chỗ chết!",こんなの、自由なんかじゃないよ！,그건 자유가 아니라 방치예요!,這不是自由，這是縱容！,BK_C01_Monster_NewSpecial_Hearth_018
+BK_C01_Monster_NewSpecial_Hearth_019,胆敢阻挡者必死！,Kẻ nào dám cản đường đều phải chết!,邪魔をする者は、殺す！,날 막으려는 자는 반드시 죽을 것이다!,膽敢阻擋者必死！,BK_C01_Monster_NewSpecial_Hearth_019
+BK_C01_Monster_NewSpecialAward_Hearth_001,接招！,Đỡ lấy!,喰らえ！,받아라!,接招！,BK_C01_Monster_NewSpecialAward_Hearth_001
+BK_C01_Monster_NewSpecialAward_Hearth_002,上！,Lên!,行け！,공격!,上！,BK_C01_Monster_NewSpecialAward_Hearth_002
+BK_C01_Monster_NewSpecialAward_Hearth_003,趁现在全力输出！,Dồn toàn lực ngay!,全力だよ！,지금 전력을 다해 공격해!,趁現在全力輸出！,BK_C01_Monster_NewSpecialAward_Hearth_003
+BK_C01_Monster_NewSpecialAward_Hearth_004,已突破敌方防御。,Đã xuyên thủng phòng tuyến địch.,敵の防御を突破しました。,적의 방어를 뚫었습니다.,已突破敵方防禦。,BK_C01_Monster_NewSpecialAward_Hearth_004
+BK_C01_Monster_NewSpecialLowHP_Hearth_001,请求补给！,Yêu cầu tiếp tế!,回復しなきゃ！,지원 요청!,請求補給！,BK_C01_Monster_NewSpecialLowHP_Hearth_001
+BK_C02_Monster_NewSpecial_SecondValkyrie_001,她在蓄力。,Cô ta đang tụ lực.,力を蓄えている。,그녀가 에너지 충전을 하고 있어.,她在蓄力。,BK_C02_Monster_NewSpecial_SecondValkyrie_001
+BK_C02_Monster_NewSpecial_SecondValkyrie_002,怕是要故技重施。,E là lại giở chiêu cũ.,また来るのでは？,다시 같은 기술을 쓸 것 같아.,恐怕是要故技重施。,BK_C02_Monster_NewSpecial_SecondValkyrie_002
+BK_C02_Monster_NewSpecial_SecondValkyrie_003,快想办法！,Nghĩ cách nhanh lên!,方法を考えましょう！,어서 방법을 생각해 내야 해요.,快想辦法！,BK_C02_Monster_NewSpecial_SecondValkyrie_003
+BK_C02_Monster_NewSpecial_SecondValkyrie_004,已经结束了。,Kết thúc rồi.,終わりだよ！,다 끝났다.,已經結束了。,BK_C02_Monster_NewSpecial_SecondValkyrie_004
+BK_C02_Monster_NewSpecial_SecondValkyrie_005,正面迎击将造成致命危害，紧急躲避！,"Đỡ trực diện sẽ gây thương vong chí mạng, né tránh khẩn cấp!",命の危険を感知、緊急回避！　緊急回避！,정면으로 맞으면 치명적입니다. 어서 피하십시오!,正面迎擊將造成致命危害，緊急躲避！,BK_C02_Monster_NewSpecial_SecondValkyrie_005
+BK_C02_Monster_NewSpecial_SecondValkyrie_006,快使用【光屏】熵核防御。,Mau dùng Lõi Entropy [Quang Bình] để phòng thủ.,急いで「守護」のエントロピースで防御してください。,어서 [배리어] 엔트로피스를 사용해 방어하세요.,快使用【光屏】熵核防禦。,BK_C02_Monster_NewSpecial_SecondValkyrie_006
+BK_C02_Monster_NewSpecial_SecondValkyrie_007,再一次！,Thêm lần nữa!,もう一度！,한 번 더!,再一次！,BK_C02_Monster_NewSpecial_SecondValkyrie_007
+BK_C02_Monster_NewSpecial_SecondValkyrie_008,防御奏效。,Đỡ được rồi.,防いだ。,방어 효과가 나타났어.,防禦奏效。,BK_C02_Monster_NewSpecial_SecondValkyrie_008
+BK_C02_Monster_NewSpecial_SecondValkyrie_009,继续。,Tiếp tục.,まだだ！,계속.,繼續。,BK_C02_Monster_NewSpecial_SecondValkyrie_009
+BK_C02_Monster_NewSpecial_SecondValkyrie_010,雕虫小技。,Trò vặt.,くだらない小細工を！,잔재주 따위는 통하지 않는다.,雕蟲小技。,BK_C02_Monster_NewSpecial_SecondValkyrie_010
+BK_C02_Monster_NewSpecialAward_SecondValkyrie_001,火力全开！,Hỏa lực tối đa!,全力で行くよ！,화력 개시!,火力全開！,BK_C02_Monster_NewSpecialAward_SecondValkyrie_001
+BK_C02_Monster_NewSpecialAward_SecondValkyrie_002,突破防御，进攻！,"Phá vỡ phòng thủ rồi, tấn công!",防御を突破しました！　今です！,"방어 돌파, 공격하세요!",突破防禦，進攻！,BK_C02_Monster_NewSpecialAward_SecondValkyrie_002
+BK_C02_Monster_NewSpecialAward_SecondValkyrie_003,复仇时间到。,Đến giờ trả đũa rồi.,さあ、復讐の時間だ。,복수의 시간이 왔다.,復仇時間到。,BK_C02_Monster_NewSpecialAward_SecondValkyrie_003
+BK_C02_Monster_NewSpecialLowHP_SecondValkyrie_001,请求补给！,Yêu cầu tiếp tế!,回復しなきゃ！,지원 요청!,請求補給！,BK_C02_Monster_NewSpecialLowHP_SecondValkyrie_001
+BK_C02_Monster_NewSpecial_Prince_001,这招式看着很眼熟。,Chiêu này trông quen lắm.,この技はもう見切った。,아주 익숙한 동작인데.,這招式看起來很眼熟。,BK_C02_Monster_NewSpecial_Prince_001
+BK_C02_Monster_NewSpecial_Prince_002,和薇³小姐几乎一样的招式，但更强。,"Chiêu thức gần như y hệt cô Vi³, nhưng mạnh hơn nhiều.",より高威力である点を除けば、Vi³さんの技とほぼ同じです。,비³ 씨와 거의 흡사한 공격 방식이지만 더 강합니다.,和薇³小姐幾乎一樣的招式，但更強。,BK_C02_Monster_NewSpecial_Prince_002
+BK_C02_Monster_NewSpecial_Prince_003,玩闹到此为止。,Trò đùa chấm dứt tại đây.,遊びはここまでだ。,장난은 여기까지 하지.,玩鬧到此為止。,BK_C02_Monster_NewSpecial_Prince_003
+BK_C02_Monster_NewSpecial_Prince_004,就这点本事了吗？,Chỉ có thế thôi sao?,この程度かい？,겨우 이 정도밖에 안 되는 것인가?,就這點本事了嗎？,BK_C02_Monster_NewSpecial_Prince_004
+BK_C02_Monster_NewSpecial_Prince_005,阻止我，你们还不配。,"Ngăn cản ta, các ngươi chưa đủ tư cách.",君たちじゃ、私は止められないよ。,너희는 날 막을 수 없어.,阻止我，你們還不配。,BK_C02_Monster_NewSpecial_Prince_005
+BK_C02_Monster_NewSpecial_Prince_006,你成长了，足够站在我的面前。,"Em đã trưởng thành rồi, đủ sức đứng trước mặt ta.",成長したね。この私に立ちはだかるとは……,"많이 컸구나, 이 나와 맞설 수 있을 정도로.",你成長了，足夠站在我的面前。,BK_C02_Monster_NewSpecial_Prince_006
+BK_C02_Monster_NewSpecial_Prince_007,为了无畏号，永不言弃！,"Vì tàu Dauntless, tuyệt đối không lùi bước!",ドーントレス号のために、諦めはしない！,돈틀리스를 위하여 영원히 포기하지 않아!,為了無畏號，永不言棄！,BK_C02_Monster_NewSpecial_Prince_007
+BK_C02_Monster_NewSpecial_Prince_008,来吧，拿出你真正的实力！,"Lên đi, cho ta thấy sức mạnh thật sự của em!",さあ、真の力を見せてごらん。,"자, 너의 진정한 실력을 보여 주렴!",來吧，拿出你真正的實力！,BK_C02_Monster_NewSpecial_Prince_008
+BK_C02_Monster_NewSpecialAward_Prince_001,莱，对不起。,"Lam, em xin lỗi.",Λ、ごめんね。,"라이, 미안해.",萊，對不起。,BK_C02_Monster_NewSpecialAward_Prince_001
+BK_C02_Monster_NewSpecialAward_Prince_002,抱歉了。,Xin lỗi nhé.,ごめんなさい。,죄송해요.,抱歉了。,BK_C02_Monster_NewSpecialAward_Prince_002
+BK_C02_Monster_NewSpecialAward_Prince_003,我可不会手下留情。,Tôi sẽ không nương tay đâu.,手加減はしない。,난 절대 안 봐 줄 거야!,我可不會手下留情。,BK_C02_Monster_NewSpecialAward_Prince_003
+BK_C02_Monster_NewSpecialAward_Prince_004,抓住此刻。,Nắm lấy cơ hội này.,タイミングを逃さないでください。,그 순간을 놓치지 마십시오.,抓住此刻。,BK_C02_Monster_NewSpecialAward_Prince_004
+BK_C02_Monster_NewSpecialLowHP_Prince_001,…还不能倒下。,...Vẫn chưa thể gục ngã.,……まだやるべきことがあるの。,아직 쓰러질 수 없어.,……還不能倒下。,BK_C02_Monster_NewSpecialLowHP_Prince_001
+BK_C02_Monster_NewSpecialLowHP_Prince_002,请求补给，还能再战。,"Yêu cầu tiếp tế, vẫn còn đánh được!",回復すれば、まだ戦える。,"지원 요청, 아직 더 싸울 수 있어.",請求補給，還能再戰。,BK_C02_Monster_NewSpecialLowHP_Prince_002
+BK_C03_Monster_NewSpecial_Astero_001,她的动作让人眼花。,Động tác của cô ta khó đoán quá.,あいつの動き、よく見えない。,그녀의 움직임이 너무 빨라.,她的動作讓人眼花。,BK_C03_Monster_NewSpecial_Astero_001
+BK_C03_Monster_NewSpecial_Astero_002,小心！有些姿势是欺骗性的。,Cẩn thận! Có vài tư thế là đòn nhử đấy.,気をつけろ！　ハッタリも混じってる！,조심하십시오! 속임수를 쓰는 자세도 있습니다.,小心！有些姿勢是欺騙性的。,BK_C03_Monster_NewSpecial_Astero_002
+BK_C03_Monster_NewSpecial_Astero_003,小心那只黑鹰，它的俯冲非常迅猛！,"Cẩn thận con đại bàng đen kia, cú bổ nhào của nó nhanh khủng khiếp!",黒い鷹に気をつけろ！　あれが飛び込んでくるとかなり痛いぞ！,저 검은 매를 조심하셔야 합니다. 급강하를 사용하는 공격은 상당히 빠릅니다!,小心那隻黑鷹，它的俯衝非常迅猛！,BK_C03_Monster_NewSpecial_Astero_003
+BK_C03_Monster_NewSpecial_Astero_004,躲不掉了，只能招架！,"Né không kịp đâu, chỉ có thể Đỡ Đòn!",避けられない！　ブロックだ！,피할 수 없습니다. 막아야 합니다!,躲不掉了，只能招架！,BK_C03_Monster_NewSpecial_Astero_004
+BK_C03_Monster_NewSpecial_Astero_005,黑龙的攻击我们招架不住，只能闪避！,"Đòn của hắc long đỡ không nổi đâu, chỉ có thể Né Tránh!",あの黒龍の攻撃は防げなさそうだ。回避するしかねぇ！,흑룡의 공격은 저희들이 감당할 수 없으니 피하셔야 합니다.,黑龍的攻擊我們招架不住，只能閃避！,BK_C03_Monster_NewSpecial_Astero_005
+BK_C03_Monster_NewSpecial_Astero_006,怎么回事……感觉动不了……,Chuyện gì thế này... không cử động được...,どういうこと？　なんだか……うまく動けない……！,어떻게 된 일이지... 몸을 움직일 수가 없어...,怎麼回事……感覺動不了……,BK_C03_Monster_Special_Astero_006
+BK_C03_Monster_NewSpecial_Astero_007,无尽的火焰，灼烧垂头的玫瑰。,"Ngọn lửa vô tận, thiêu rụi đóa hồng cúi đầu.",終わりなき焔が、首垂れた薔薇を焼き尽くす。,끝이 없는 불꽃이 물들어가는 장미를 태우리라.,無盡的火焰，灼燒垂頭的玫瑰。,BK_C03_Monster_Special_Astero_007
+BK_C03_Monster_NewSpecial_Astero_008,冰冷的太阳，遍及沉默的大地。,"Vầng thái dương băng giá, phủ khắp mặt đất lặng câm.",凍える太陽が、沈黙の大地を遍く照らす。,얼어붙은 태양이 조용한 대지를 가득 채우리라.,冰冷的太陽，遍及沉默的大地。,BK_C03_Monster_Special_Astero_008
+BK_C03_Monster_NewSpecial_Astero_009,我们奋不顾身，抬起大地，大地颠倒，我们站在苍穹之顶。,"Ta hiến thân nâng dậy mặt đất, lật ngược càn khôn, kiêu hãnh đứng trên đỉnh vòm trời.",我々は恐れることなく大地を高く挙げ……大地が傾けば、我々は蒼穹の頂きにて立つ。,우리는 몸을 던져 대지를 들어 올려 뒤집고 우리는 하늘의 꼭대기에 서있으리라.,我們奮不顧身，抬起大地，大地顛倒，我們站在蒼穹之頂。,BK_C03_Monster_Special_Astero_009
+BK_C03_Monster_NewSpecial_Astero_010,星，停下来，太阳已经熄灭。,"Astero, dừng lại đi, mặt trời đã tắt rồi.",アステロ、もうやめて。太陽の明かりは消えたわ,"아스테로 씨, 멈추세요. 태양은 이미 꺼졌어요.",星，停下來，太陽已經熄滅。,BK_C03_Monster_Special_Astero_010
+BK_C03_Monster_NewSpecial_Astero_011,它正重新升起。,Nó đang mọc lại rồi đây.,いいえ。再び昇り始めている。,"아니, 다시 떠오르고 있다.",它正重新升起。,BK_C03_Monster_Special_Astero_011
+BK_C03_Monster_NewSpecialAward_Astero_001,星，对不起。,"Astero, xin lỗi.",アステロ、ごめんね。,"아스테로 씨, 미안해요.",星，對不起。,BK_C03_Monster_NewSpecialAward_Astero_001
+BK_C03_Monster_NewSpecialAward_Astero_002,必须赢得最后的胜利。,Phải giành chiến thắng cuối cùng.,最後の勝利を、勝ち取るぞ。,끝까지 싸워 이겨야 해.,必須贏得最後的勝利。,BK_C03_Monster_NewSpecialAward_Astero_002
+BK_C03_Monster_NewSpecialLowHP_Astero_001,坚持住，各位。,Cố lên mọi người.,耐えてくれ、みんな。,"다들, 끝까지 버티십시오.",堅持住，各位。,BK_C03_Monster_NewSpecialLowHP_Astero_001
+BK_C03_Monster_NewSpecialLowHP_Astero_002,…还不能倒下。,...Vẫn chưa thể gục ngã.,……まだやるべきことがあるの。,...아직 쓰러질 수 없어.,……還不能倒下。,BK_C03_Monster_NewSpecialLowHP_Astero_002

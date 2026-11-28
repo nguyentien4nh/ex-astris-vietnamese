@@ -1,0 +1,98 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+hime_trait,开合波动,Volatile Waveform,開合波動,발러타일 웨이브폼,開合波動,
+hime_trait_info,"薇³的体内拥有磅礴的原质流，她目前还不能很好地控制它们。她的暴击率远高于其他角色，但是造成的暴击伤害不稳定。
+ 薇³的暴击伤害每提升3%，暴击伤害下限降低1%。","The Astroflow within Vi³ is immense, giving her far higher Crit Rate than other characters. However, lack of proper mastery causes her Crit DMG output to fluctuate. 
+For every +3% Crit DMG gained, Vi³ also suffers 1% reduction to her minimum Crit DMG.","Vi³の体内には膨大な原質が流れており、会心率は他のキャラクターより非常に高いが、コントロールが難しいため会心ダメージが不安定になる。
+Vi³の会心ダメージが3%増加するごとに最小値が1%減少する。","비³의 몸 안에는 엄청난 아스트롬 웨이브가 있어 치명타 확률이 다른 캐릭터보다 매우 높지만, 제어에 미숙하여 치명타 피해가 불안정합니다.
+비³의 치명타 피해가 3% 증가할 때마다 치명타 피해 최소치가 1% 감소됩니다.","薇³的體內擁有磅礴的原質流，她目前還不能很好地控制它們。她的暴擊率遠高於其他角色，但是造成的暴擊傷害不穩定。
+薇³的暴擊傷害每提升3%，暴擊傷害下限降低1%。",
+black_trait,能量装置,Energy Gear,エネルギーギア,에너지 장치,能量裝置,
+black_trait_info,"雁的手臂上装备着特制的装置，能够收集阿尔林铎环境中散溢的原质。
+ 雁在战斗中，每回合开始时可获得1层原质。累计至3层原质时，雁在攻击时会一次性消耗所有原质，并能为队伍恢复1行动点。","Yan's arm is equipped with a special device that collects ambient Astrom from the environment of Allindo. 
+During battle, Yan gains 1 stack of Astrom at the start of every turn. At 3 stacks, Yan consumes all stored Astrom in her attack and creates a new window of opportunity for the party by restoring 1 AP.","雁の腕にはアリンド中に漂う原質を集めることができる特殊なギアが装備されている。
+戦闘中は毎ターン開始時に原質を1スタック分獲得できる。原質が合計3スタック分集まると、すべての原質を消費して攻撃を行うことができ、さらにチームのAPを1回復させる。","옌의 팔에 달린 장치는 알린도에 존재하는 아스트롬을 모아주는 특수한 장비입니다.
+전투 중에 옌은 매번 턴이 시작할 때마다 1층의 아스트롬을 획득합니다. 3층의 아스트롬을 쌓으면 옌이 공격할 때 모든 아스트롬을 소모하고 파티의 행동력을 1포인트 회복합니다.","雁的手臂上裝備著特製的裝置，能夠收集阿爾林鐸環境中散溢的原質。
+雁在戰鬥中，每回合開始時可獲得1層原質。累積至3層原質時，雁在攻擊時會一次性消耗所有原質，並能為隊伍恢復1行動值。",
+owl_trait,怒气积攒,Seething Anger,怒気蓄積,시딩 앵거,怒氣積攢,
+owl_trait_info,"锰易被激怒，在受到攻击时会积蓄怒气。当怒气积攒到一定程度时，它可以通过攻击来宣泄这些怒气。
+若当前怒气超过50%，则锰攻击时会消耗50%的怒气，从而大幅提升本次攻击的威力和范围。","Mn is extremely irritable and gains Anger when taking hits. With enough Anger, Mn can unleash the pent-up Anger through its attacks. 
+With at least 50% Anger, Mn's attack will consume 50% Anger to greatly boost the power and area of the said attack.","マンガンは攻撃を受けるたびに怒気を蓄積し、一定量に達すると放出され攻撃を行う。
+攻撃を行う際に怒気が50%以上の場合、怒気の50%を消費して攻撃の威力と範囲を大幅にアップさせる。","욱하는 성격인 망가니즈는 공격을 받을 때마다 적개심을 축적시키고 일정한 양을 쌓으면 공격을 통해 적개심을 방출합니다.
+망가니즈의 적개심이 50% 이상일 경우, 공격할 때 적개심 50%를 방출하여 위력과 범위를 큰 폭으로 증가시킵니다.","錳易被激怒，在受到攻擊時會積蓄怒氣。當怒氣積攢到一定程度時，它可以透過攻擊來宣洩這些怒氣。
+若當下怒氣超過50%，則錳攻擊時會消耗50%的怒氣，從而大幅提升本次攻擊的威力和範圍。",
+o2_trait,双流汇聚,Twin Cascade,双流会合,트윈 캐스케이드,雙流匯聚,
+o2_trait_info,"零²拥有两把原质增幅器，“风鸣腔”用于攻击；“风透膛”用于辅助。她在战斗中同一时间只能使用其中一把。
+ 非战斗状态时，可以通过配置技能决定她在波流/粒象技能组下使用的增幅器种类；在战斗时，可以通过切换波流/粒象技能组决定她当前使用的增幅器。","ZERO² has 2 Astrom amplifiers: the Roiling Clasp for attack and the Mending Coil for support. During combat, she can only wield 1 amplifier at any given time. 
+While out of combat, configure her skills to determine the type of amplifier she wields for her Wave or Particle skill sets. During combat, switch to the Wave or Particle skill sets to choose the amplifier she wields.","0²は2つの原質増幅ギアを装備している。攻撃用のギアは「紫電」、サポート用は「清風」という。戦闘中、1度にどちらか1つしか使用できない。
+戦闘外では波動や粒子のスキルの配置、戦闘中は波動や粒子のスキルを変更することで、使用するギアを決める。","레이²는 두 개의 아스트롬 증폭기를 가지고 있으며 하나는 공격용인 '로일링 클래스프'와 다른 하나는 보조용인 '멘딩 코일'입니다. 전투할 때, 한 번에 하나만 사용할 수 있습니다.
+전투 상태가 아닐 때, 스킬 설정에서 웨이브 혹은 파티클 스킬들 중에서 어떤 증폭기를 사용할지 결정할 수 있습니다. 전투 중에는 웨이브 혹은 파티클 스킬을 전환하여 현재 사용 중인 증폭기를 결정할 수 있습니다.","零²擁有兩把原質增幅器，「風鳴腔」用於攻擊；「風透膛」用於輔助。她在戰鬥中同一時間只能使用其中一把。
+非戰鬥狀態時，可以透過配置技能決定她在波流/粒象技能組下使用的增幅器種類；在戰鬥時，可以透過切換波流/粒象技能組決定她當下使用的增幅器。",
+bigHan_trait,锻造山岳,Mountain Forge,山岳鍛造,마운틴 포지,鍛造山岳,
+bigHan_trait_info,德特在自身和队友释放技能时，会获得原质作为锻造材料；每获得3颗锻造材料，德特就会将材料锻造成武器，并用强力的武器攻击替代下一次攻击技能。,"Deter gains Astrom as forging materials when he or his allies use skills. Every time he gains 3 forging materials, Deter forges them into a weapon and replaces his next offensive skill with a powerful weapon attack.",ディタは自身や仲間がスキルを発動する際、鍛造の素材として原質を獲得できる。素材を3つ獲得すると武器を造り出し、次の攻撃スキルを発動するかわりに強力な武器で攻撃する。,"디터는 자신과 파티원이 스킬을 발동할 때마다 아스트롬을 제작 재료로 획득합니다. 3개의 아스트롬을 모을 때마다 디터는 해당 재료로 무기를 제작하여, 강력한 무기 공격으로 다음 공격 스킬을 대체합니다.",德特在自身和隊友釋放技能時，會獲得原質作為鍛造材料；每獲得3顆鍛造材料，德特就會將材料鍛造成武器，並用強力的武器攻擊替代下一次攻擊技能。,
+hime_combat_style_1,双向控制,Duality Control,双月転換,듀얼리티 컨트롤,雙向控制,
+hime_combat_style_info_1,薇³可以选择她的战斗方式：追求精准控制，使每次造成的伤害稳定可控；追求极致力量，有可能造成惊人的伤害，但这种情况不能稳定发生。,"Vi³ can choose between two fighting styles. One prioritizes precise control to ensure stable damage output. The other emphasizes extreme power with a chance of dealing tremendous damage, though there is no guarantee this can happen in every attack.",Vi³は自身の戦闘スタイルとして、精密なコントロールを追求するか、不安定だが攻撃力の高さを重視するか選択できる。,비³의 선택 가능한 전투 스타일: 정밀한 컨트롤 공격으로 주는 피해가 안정적입니다. 강력한 힘으로 공격하여 엄청난 피해를 줄 수도 있지만 안정적으로 발생하지는 않습니다.,薇³可以選擇她的戰鬥方式：追求精準控制，使每次造成的傷害穩定可控；追求極致力量，有可能造成驚人的傷害，但這種情況不能穩定發生。,
+hime_combat_style_ult,月华流转,Aurolight Javelin,月華流転,오로라이트 자벨린,月華流轉,
+hime_combat_style_info_ult,薇³的必杀技。发动时，她将原质凝成实体长矛，用力掷出，对大范围内的敌方造成伤害。,"Vi³'s ultimate skill. Upon activation, Vi³ solidifies Astrom into a physical spear and hurls it with great power, dealing damage to all enemies in a large AOE.",Vi³のアルティメット。原質で凝縮した槍を力いっぱい投げ出し、広範囲の敵にダメージを与える。,비³의 궁극기. 아스트롬을 실체화한 스피어를 던져 광범위의 적에게 피해를 줍니다.,薇³的必殺技。發動時，她將原質凝成實體長矛，用力擲出，對大範圍內的敵方造成傷害。,
+hime_combat_style_scene,月水纹,Moon Ripple,月下波紋,문 리플,月水紋,
+hime_combat_style_info_scene,"薇³发动场景攻击时产生的原质流，像月光之下水的波纹一样。
+通过场景攻击进入战斗的首个回合能额外获得1行动点。","The Astroflow generated when Vi³ performs Traveling Strikes. The effects resemble rippling water under the moonlight. 
+Initiating a battle with Vi³'s Traveling Strike grants 1 additional AP for Turn 1 of the battle.","Vi³がアタックを仕掛けるときに生じる原質の流れは、月の光に照らされる水面の波紋のように広がっていく。
+アタックで戦闘に入る場合は、最初のターンに追加で1APが付与される。","비³가 전투 진입을 위한 선제공격에 생성되는 아스트롬 웨이브는 마치 달빛 아래의 물결처럼 보입니다.
+전투 시작 첫 번째 턴에 추가로 1포인트의 행동력을 획득합니다.","薇³發動場景攻擊時產生的原質流，像月光之下水的波紋一樣。
+透過場景攻擊進入戰鬥的首個回合能額外獲得1行動值。",
+black_combat_style_1,动能流转,Dynamic Flow,動力循環,에너지 흐름,動能流轉,
+black_combat_style_info_1,雁能通过更改能量装置的用法选择支援队友，为团队创造更多进攻机会，或者独当一面，发动更高频次的攻击。,"Yan can alter the use of her Energy Device to either support the party by creating more opportunities of attack, or focus on herself and perform more attacks instead.",雁はエネルギーギアの種類を切替えることで、サポーターとしてチームの攻撃回数を増やすか、アタッカーとして敵を薙ぎ払うかを選択することができる。,"옌은 에너지 장치의 사용 방식을 변경하여 파티원을 지원하고 파티원에게 더 많은 공격 기회를 만들어주거나, 혼자서 적에게 강력한 연타 공격을 할 수 있습니다.",雁能透過更改能量裝置的用法選擇支援隊友，為團隊創造更多進攻機會，或者獨當一面，發動更高頻次的攻擊。,
+black_combat_style_ult,环影幻象,Shadowreath Falchion,冥闇斬,그림자 참격,環影幻象,
+black_combat_style_info_ult,雁的必杀技。发动时，她向敌方释放强力的垂直斩击，并使能量装置立刻充满原质。,"Yan's ultimate skill. Upon activation, she unleashes a powerful overhead cleave at the enemy and fully charges her Energy Device with Astrom in an instant.",雁のアルティメット。敵に垂直方向の強力な斬撃を打ち込み、エネルギーギアの原質を即座に最大まで溜めることができる。,"옌의 궁극기. 적에게 강력한 수직 참격을 시전하고, 즉시 에너지 장치의 아스트롬을 채웁니다.",雁的必殺技。發動時，她向敵方釋放強力的垂直斬擊，並使能量裝置立刻充滿原質。,
+black_combat_style_scene,弓影刻,Crescent Umbra,弓影斬,초승달 그림자,弓影刻,
+black_combat_style_info_scene,"雁发动场景攻击时产生的原质流，弯弓形状的影子划过眼前。
+通过场景攻击进入战斗能直接破坏1敌方单位50%的稳定性。","The Astroflow generated by Yan's Traveling Strikes. It resembles an arched streak of shadow. 
+Initiating a battle with Yan's Traveling Strike directly removes 50% balance from 1 enemy unit.","雁がアタックを仕掛けるときに生じる原質の流れは、目の前を弓の影のように通り抜けていく。
+アタックで戦闘に入る場合は、戦闘開始時に単体目標の体勢値が-50%となる。","옌이 전투 진입을 위한 선제공격에 생성되는 아스트롬 웨이브는 마치 활처럼 휜 그림자가 지나가는 것 같이 보입니다.
+전투 진입 시, 적 1명의 균형을 50% 파괴합니다.","雁發動場景攻擊時產生的原質流，彎弓形狀的影子劃過眼前。
+透過場景攻擊進入戰鬥能直接破壞1敵方單位50%的穩定性。",
+owl_combat_style_1,怒气承载,Furious Duty,激怒奮発,퓨리어스 듀티,怒氣承載,
+owl_combat_style_info_1,锰有足够的担当，能够代替队员承受攻击，并从受到的攻击中积攒怒气用于进攻强化。,"Mn is brave and reliable. It can block attacks intended for other party members, gain Anger from hits, and use that Anger to empower its attacks.",マンガンはほかのチームメンバーの代わりに攻撃を受けることができる。さらに受けた攻撃を怒気としてためることができ、ためた怒気で自身の攻撃を強化できる。,"망가니즈는 책임감이 강하며, 다른 파티원을 대신해 공격을 받고 적개심을 축적하여 공격을 강화합니다.",錳有足夠的擔當，能夠代替隊員承受攻擊，並從受到的攻擊中積攢怒氣用於進攻強化。,
+owl_combat_style_ult,黄金交界,Chimera Ultragold,爆炎突貫,키메라 울트라골드,黃金交界,
+owl_combat_style_info_ult,锰的必杀技。发动时，以敌方为目标进行多段冲击，最后造成一次大范围的群体爆炸。,"Mn's ultimate skill. Upon casting, Mn rams its target multiple times before ending it with a large AOE explosion.",マンガンのアルティメット。敵に向かって突進し、爆撃を数回与える。最後は広範囲の爆発を引き起こす。,망가니즈의 궁극기. 적을 대상으로 여러 차례 충격을 가하고 마지막에는 광범위의 폭발을 일으킵니다.,錳的必殺技。發動時，以敵方為目標進行多段衝擊，最後造成一次大範圍的群體爆炸。,
+o2_combat_style_1,自动援护,Auto-Assist,自動援護,오토-어시스트,自動援護,
+o2_combat_style_info_1,当队友发动攻击时，零²若持有风鸣腔，则协助队友发起进攻；若持有风透膛，则在队友发动攻击时，为队友恢复生命值。,"When her allies attack, ZERO² would auto-assist her allies' attacks with her own when using the Roiling Clasp, or restore their Vitality when using the Mending Coil.",仲間が攻撃を仕掛ける時、0²が紫電を使用中の場合は、仲間と共に攻撃を行う。清風を使用中の場合は、仲間が攻撃する時に仲間の活性値を回復する。,"파티원이 공격 시, 레이²가 로일링 클래스프를 사용하고 있다면 파티원의 공격을 돕습니다. 만약 멘딩 코일을 사용하고 있다면 파티원이 공격을 할 때 전체 파티원의 활력을 회복해 줍니다.",當隊友發動攻擊時，零²若持有風鳴腔，則協助隊友發起進攻；若持有風透膛，則在隊友發動攻擊時，為隊友恢復生命值。,
+o2_combat_style_ult,风起月咏,Grasp of the Stars,星降一閃,그래스프 오브 더 스타즈,風起月詠,
+o2_combat_style_info_ult,"零²的必杀技。发动时，她将敌方目标抬升并定在半空，再从自身散射出大量的铎金碎片穿透敌方，对目标造成超高的单体伤害。
+需要注意，若敌方无法被击飞，则技能打空。","The ultimate skill of ZERO². Upon casting, ZERO² lifts and holds the target mid-air. She then launches a barrage of piercing Doronium shrapnel and deals massive damage to the said target. 
+Be aware that this skill would miss when cast on enemies that cannot be lifted.","0²のアルティメット。目標を浮かせて捕縛し、大量のドロニウムの欠片を放ち対象を貫いて単体に特大ダメージを与える。
+ただし、敵を打ち上げることができなければ、攻撃は命中しない。","레이²의 궁극기. 적을 들어 올려 공중에 고정시키고 체내에서 대량의 도로늄 조각을 방출하여 단일 적을 관통시켜 매우 높은 피해를 줍니다. 
+주의할 점은 적을 공중으로 띄울 수 없다면 공격에 실패합니다.","零²的必殺技。發動時，她將敵方目標抬升並定在半空，再從自身散射出大量的鐸金碎片穿透敵方，對目標造成超高的單體傷害。
+需要注意，若敵方無法被擊飛，則技能打空。",
+bigHan_combat_style_1,量材为用,Material Feed,適材適所,메테리얼 피드,量材為用,
+bigHan_combat_style_info_1,德特会根据队友精准化解的方式，为锻造武器的锻造材料做出区别：当精准化解-闪避的队友释放技能，则德特填充影质；当精准化解-招架的队友释放技能，则德特填充光质。,"Forging materials gained by Deter are based on his allies' Obscuran Maneuver (either Shadow Shift or Warding Light). Deter gains Umbroms when an ally with Shadow Shift casts skills, and gains Photoms when an ally with Warding Light casts skills.",ディタは仲間の光影協同の種類により武器を鍛造する素材を獲得する。スキルを発動した仲間が光影協同-回避を持つ場合は影質を、光影協同-ブロックを持つ場合は光質を獲得する。,디터는 파티원의 옵스큐란 매뉴버의 성질에 따라 무기 제작 재료가 달라집니다. 옵스큐란 매뉴버-그림자 회피 능력을 가진 파티원이 스킬을 발동하면 디터는 움브롬을 획득합니다. 옵스큐란 매뉴버-워딩 라이트 능력을 가진 파티원이 스킬을 발동하면 디터는 포톰을 획득합니다.,德特會根據隊友光影協同的方式，為鍛造武器的鍛造材料做出區別：當光影協同-閃避的隊友釋放技能，則德特填充影質；當光影協同-招架的隊友釋放技能，則德特填充光質。,
+bigHan_combat_style_2,百巧千工,Artisan,百錬成鋼,아르티장,百巧千工,
+bigHan_combat_style_info_2,"当德特获得3颗锻造材料时：
+如果影质占多数，则德特会锻造战锤，并利用战锤对敌方造成大范围伤害。
+如果光质占多数，则德特会锻造大剑，并利用大剑对敌方造成多段单体伤害。","Deter can forge weapons when he has 3 forging materials. 
+With more Umbroms, Deter forges a hammer that deals large AOE damage. 
+With more Photoms, Deter forges a claymore and deals multi-hit attack on one target.","ディタは素材を3つ獲得すると：
+影質が多い場合、広範囲の攻撃が可能なハンマーを造り出す。
+光質が多い場合、数回の単体攻撃が可能な大剣を造り出す。","디터가 3개의 제작 재료를 획득한 경우: 
+만약 움브롬이 많으면 디터는 워해머를 제작하여 적에게 광범위 피해를 줍니다. 
+만약 포톰이 많으면 디터는 클레이모어를 제작하여 단일 적에게 여러 번 공격을 하는 클레이모어를 제작합니다.","當德特獲得3顆鍛造材料時：
+如果影質占多數，則德特會鍛造戰錘，並利用戰錘對敵方造成大範圍傷害。
+如果光質占多數，則德特會鍛造大劍，並利用大劍對敵方造成多段單體傷害。",
+bigHan_combat_style_ult,锈蚀鼎岳,Rustforge Crucible,銹蝕の晶塚,러스트포지 크루서블,鏽蝕鼎岳,
+bigHan_combat_style_info_ult,德特的必杀技。发动时，德特能制造大范围伤害，并根据先前锻造武器的次数恢复必杀技能量，每锻造一次恢复5%。,"Deter's ultimate skill. Upon casting, Deter inflicts large AOE damage and restores Laylah Surge based on the number of weapons forged (5% restoration for each weapon).",広範囲ダメージを与えるディタのアルティメット。さらに武器を鍛造した回数に応じて、ライラエネルギーを5%回復する。,"디터의 궁극기. 디터는 적에게 광범위 피해를 주고, 앞서 제작된 무기의 횟수에 따라 라일라 에너지를 회복합니다. 매 제작 횟수마다 5% 회복.",德特的必殺技。發動時，德特能製造大範圍傷害，並根據先前鍛造武器的次數恢復必殺技能量，每鍛造一次恢復5%。,
+hime_profile_info_1,身份特殊的都燃少女，有一个奇怪的名字。,A mysterious young Doranese lady. She has a strange name.,特殊な身分と、風変わりな名前を持つドランの少女。,특별한 신분을 가진 도란 출신 소녀로 특이한 이름을 가졌다.,身份特殊的都燃少女，有一個奇怪的名字。,
+hime_profile_info_2,因为使命踏上旅行，看起来是个天生的乐天派，偶尔有烦恼。,Embarked upon an adventure to carry out her duties. A sunny optimist who is occasionally troubled.,とある事情で旅に出ることになった。一見楽天的に見えるが、時折何か思い悩んでいる節がある。,사명 때문에 여행을 시작했고 천성적으로 낙천적인 성격을 가진 것으로 보이지만 가끔 근심거리가 있는 것처럼 보인다.,因為使命踏上旅行，看起來是個天生的樂天派，偶爾有煩惱。,
+hime_profile_info_3,使用星尘生物特有的星尘原质进行战斗，天赋极高，正在努力研习更精准地控制原质的方法。,"Vi³ is incredibly gifted. She wields Astrom, a material exclusive to Astramorphs, in combat. She's still working on her ""precision"" in Astrom control.",アストラモーフ特有の、アストリスの原質を駆使した戦い方をする。天賦の才を備え持ち、今はより高みを目指し、原質のコントロールの研究に励んでいる。,아스트라몰프 특유의 아스트롬으로 전투를 하고 재능이 뛰어나며 현재는 정밀한 아스트롬 컨트롤을 연마하고 있다.,使用星塵生物特有的星塵原質進行戰鬥，天賦極高，正在努力研習更精準地控制原質的方法。,
+black_profile_info_1,地球特派调查员，相机和笔记本是职责所在。,An investigator from Earth. Carries a camera and a notebook for her mission.,地球から派遣されてきた特別調査員。任務の関係でいつもカメラとノートを持ち歩いている。,지구 특별 파견 조사원이며 직업 특성상 항상 카메라와 노트북을 가지고 다닌다.,地球特派調查員，相機和筆記型電腦是職責所在。,
+black_profile_info_2,身体可以适应星尘原质，并使用这些原质进行战斗。,"Yan's physiology is adapted to Astrom, allowing her to use it in combat.",アストリスの原質に適応する体を持ち、その原質を利用して戦うことができる。,신체가 아스트롬에 적응하여 아스트롬을 이용한 전투를 한다.,身體可以適應星塵原質，並使用這些原質進行戰鬥。,
+black_profile_info_3,自称因调查的必要性，正与薇³结伴旅行。,She now travels with Vi³ and she claims it is necessary for her investigative mission.,調査が必要という理由で、Vi³と旅を共にすることとなった。,조사가 필요하다는 이유로 비³와 함께 여행 중이다.,自稱因調查的必要性，正與薇³結伴旅行。,
+owl_profile_info_1,来自都燃的神秘生物，一直跟在薇³身边。,A mysterious Doranese creature. Always stays by Vi³'s side.,ドランの謎の生命体。いつもVi³のそばにいる。,도란의 신비한 생물. 계속 비³와 함께 다닌다.,來自都燃的神秘生物，一直跟在薇³身邊。,
+owl_profile_info_2,总是在睡觉，总是在喊饿。,It is either asleep or growling with hunger.,寝るか食べるかの生活を送っている。,"평소에 잠이 많고, 항상 배고프다고 말한다.",總是在睡覺，總是在喊餓。,
+o2_profile_info_1,都燃女性研究员，聪明灵巧。,An intelligent and dexterous Doranese researcher.,ドランの聡明な女性研究員。,도란의 여성 연구원. 매우 영리하고 재주가 남다르다.,都燃女性研究員，聰明靈巧。,
+o2_profile_info_2,是一位善解人意的大姐姐，一直以来都是队伍的保障。,"She is an understanding and reliable lady, and has reliably kept the party healthy and alive.",思いやりがあって頼れるチームのお姉さん的存在。常にチームの安全を第一に考えている。,남의 마음을 잘 헤아리는 사람으로 항상 팀을 최우선으로 여긴다.,是一位善解人意的大姐姐，一直以來都是隊伍的保障。,
+bigHan_profile_info_1,性格耿直的夏塔拉男子，在日风港待了很久，追随莱。,An honest and upright man from Shadarra. He was once loyal to Lam and stayed at Port Windward for quite a while.,真面目なシャダラの男性。Λに従い、長いあいだ日風港にいた。,우직한 샤다라 남자. 윈드워드 포트에서 오랫동안 머물면서 라이를 따랐다.,性格耿直的夏塔拉男子，在日風港待了很久，追隨萊。,
+bigHan_profile_info_2,出于某些原因离开了莱，选择跟随薇³行动。,He eventually left Lam for some reasons and chose to join Vi³ and her party.,訳があってΛの元を離れ、今はVi³と共に行動している。,어떤 이유에서인지 라이를 떠나 비³와 함께 행동하기로 했다.,出於某些原因離開了萊，選擇跟隨薇³行動。,
+defence_style_parry,精准化解-招架,Obscuran Maneuver: Warding Light,光影協同-ブロック,옵스큐란 매뉴버 - 워딩 라이트,光影協同-招架,
+defence_style_parry_info,精准化解技能，在准确时机发动能瞬间抵挡敌方的攻击，并且在大多数情况下能够对敌方的稳定性造成损伤。,Precision defense skill. Using it at the right time parries the incoming enemy attack and inflicts damage on the enemy's balance (in most cases).,防御スキル。タイミングに合わせて発動することで敵の攻撃を瞬時に防ぎ、一部の場合を除き、敵に体勢ダメージを与えることができる。,"정밀 방어 스킬. 정확한 타이밍에 사용하면 순간적으로 적의 공격을 막고, 대부분 경우 적에게 균형 피해를 줄 수 있습니다.",光影協同技能，在準確時機發動能瞬間抵擋敵方的攻擊，並且在大多數情況下能夠對敵方的穩定性造成損傷。,
+defence_style_doge,精准化解-闪避,Obscuran Maneuver: Shadow Shift,光影協同-回避,옵스큐란 매뉴버 - 그림자 회피,光影協同-閃避,
+defence_style_doge_info,精准化解技能，在准确时机发动能精准避开敌方的攻击，并恢复少量必杀技能量。,Precision defense skill. Using it at the right time evades the incoming enemy attack and restores some Laylah Surge.,防御スキル。タイミングに合わせて発動することで敵の攻撃を躱すことができ、ライラエネルギーが小回復する。,"정밀 방어 스킬. 정확한 타이밍에 사용하면 적의 공격을 회피하고, 소량의 라일라 에너지를 회복합니다.",光影協同技能，在準確時機發動能精準避開敵方的攻擊，並恢復少量必殺技能量。,

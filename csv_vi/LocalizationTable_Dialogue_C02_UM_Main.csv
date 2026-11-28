@@ -1,0 +1,389 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+CT_C02_UM_Main2007001_AboutRedhood_001,我们到日风港贸易地了，你感觉到石碑了吗？,"Chúng ta tới Khu Giao Thương của Cảng Nhật Phong rồi, cô có cảm nhận được bia đá không?",そろそろ日風港の貿易地域ですが……石碑の感知はいかがですか？,"윈드워드 포트 무역 지역에 도착했네요, 스텔라가 느껴지나요?",我們到日風港貿易地了，你感覺到石碑了嗎？,CT_C02_UM_Main2007001_AboutRedhood_001
+CT_C02_UM_Main2007001_AboutRedhood_002,零²小姐，我们不太能在人前提起石碑……,"Cô ZERO², chúng ta không nên nhắc chuyện bia đá trước mặt người khác đâu...",しーっ！　0²さん、人がいるところでは石碑の話は秘密にしないと……,"레이² 씨, 사람들 앞에서는 되도록이면 스텔라 얘기는 안 꺼내는 게 좋을 거 같아요...",零²小姐，我們不太能在人前提起石碑……,CT_C02_UM_Main2007001_AboutRedhood_002
+CT_C02_UM_Main2007001_AboutRedhood_003,我想先找人，可以吗？,"Tôi muốn tìm một người trước, được không?",あと、その前に人探しをしたいんだけど……いい、かな？,먼저 사람을 찾고 싶은데 괜찮을까요?,我想先找人，可以嗎？,CT_C02_UM_Main2007001_AboutRedhood_003
+CT_C02_UM_Main2007001_AboutRedhood_004,看来他对你很重要，没问题的。,"Xem ra người đó rất quan trọng với cậu, tất nhiên là được.",……大切な方なんですね。わかりました。,"상관없어요, 당신한테 매우 중요한 사람인가 봐요.",看來他對你很重要，沒問題的。,CT_C02_UM_Main2007001_AboutRedhood_004
+CT_C02_UM_Main2007001_AboutRedhood_005,我没记错的话，这里有个情报商人，向她打听看看吧？,"Nếu tôi nhớ không nhầm thì ở đây có một người buôn tình báo, mình qua hỏi thăm cô ấy thử xem?","ここには情報屋さんがいるはずです。
+まずは彼女に聞いてみましょう。",제 기억이 틀리지 않았다면 여기엔 정보 브로커가 있어요. 한번 가서 물어볼까요?,我沒記錯的話，這裡有個情報商人，向她打聽看看吧？,CT_C02_UM_Main2007001_AboutRedhood_005
+DLG_C02_UM_Main2007001_TalkWithRedhood_001,本地最优秀的乐师，兼最厉害的情报商人¹十很高兴为您服务！,"Nhạc sĩ xuất sắc nhất kiêm người buôn tình báo giỏi nhất vùng này — ¹Ish, hân hạnh được phục vụ!","いらっしゃい。
+わたしは¹Ish。天才楽師で情報屋だよ。","만나서 반가워요, 저는 현지 최고의 음악가 겸 최고의 정보 브로커 ¹이쉬라고 해요.",當地最優秀的樂師，兼最厲害的情報商人¹十很高興為您服務！,DLG_C02_UM_Main2007001_TalkWithRedhood_001
+DLG_C02_UM_Main2007001_TalkWithRedhood_002,您都会什么曲子？,Cô biết chơi những bản nhạc nào?,すごいね！　どんな曲が演奏できるの？,어떤 곡을 연주하실 수 있나요?,您都會什麼曲子？,DLG_C02_UM_Main2007001_TalkWithRedhood_002
+DLG_C02_UM_Main2007001_TalkWithRedhood_003,你好，我们在找人。,"Xin chào, chúng tôi đang tìm người.",あの……ええ、私たち、人を探しているのですが。,"안녕하세요, 저희가 사람을 찾고 있거든요.",你好，我們在找人。,DLG_C02_UM_Main2007001_TalkWithRedhood_003
+DLG_C02_UM_Main2007001_TalkWithRedhood_004,只要你们找的人在日风港，我就知道他在哪儿。,"Miễn người các vị cần tìm còn ở Cảng Nhật Phong, tôi đều biết rõ hắn ở đâu.","なるほどね…お安い御用だよ。
+探す相手が日風港にいるなら、だけど。",여러분들이 찾으려는 사람이 윈드워드 포트에 있다면 제가 알 수도 있겠네요.,只要你們找的人在日風港，我就知道他在哪。,DLG_C02_UM_Main2007001_TalkWithRedhood_004
+DLG_C02_UM_Main2007001_TalkWithRedhood_005,不过，我也说了我是一名情报商人。,Nhưng tôi cũng đã nói mình là người buôn tình báo mà.,それから……わたしはあくまでも情報屋だからね。,말씀드렸다시피 저는 정보 브로커이기도 합니다.,不過，我也說了我是一名情報商人。,DLG_C02_UM_Main2007001_TalkWithRedhood_005
+DLG_C02_UM_Main2007001_TalkWithRedhood_006,请你们先描述一下要找的人，我再决定索取什么报酬吧？,"Các vị cứ mô tả người cần tìm trước đi, rồi tôi sẽ định giá thù lao nhé?",どんな人を探しているのか、説明してもらってから報酬を決めるよ。,먼저 찾으려는 분의 인상착의부터 알려주시면 듣고 난 후에 다시 보수에 대해 얘기할까요?,請你們先描述一下要找的人，我再決定索取什麼報酬吧。,DLG_C02_UM_Main2007001_TalkWithRedhood_006
+DLG_C02_UM_Main2007001_TalkWithRedhood_007,两个男人。,Hai người đàn ông.,……2人組の男だ。,남자 2명이요.,兩個男人。,DLG_C02_UM_Main2007001_TalkWithRedhood_007
+DLG_C02_UM_Main2007001_TalkWithRedhood_008,到处都是。,Đâu đâu chẳng có.,……その説明で誰を探せというんだい？,...그런 설명으로 누구를 찾으라는 거죠?,到處都是。,DLG_C02_UM_Main2007001_TalkWithRedhood_008
+DLG_C02_UM_Main2007001_TalkWithRedhood_009,一位都燃人和一位夏塔拉人，他们分别穿着白色与红褐色上衣。,"Một người Doran và một người Shadarra, lần lượt mặc áo màu trắng và màu nâu đỏ.","えっと……ひとりはドラン人で、もうひとりはシャダラ人です。
+それぞれ、白と深紅の上着を着ています。",한 분은 도란인이고 다른 한 분은 샤다라인이에요. 각각 흰색과 적갈색 상의를 입고 있고요.,一位都燃人和一位夏塔拉人，他們分別穿著白色與紅褐色上衣。,DLG_C02_UM_Main2007001_TalkWithRedhood_009
+DLG_C02_UM_Main2007001_TalkWithRedhood_010,似乎有点印象了，还不能完全确定，有更具体的吗？,Hơi có ấn tượng nhưng chưa chắc lắm — còn chi tiết nào rõ hơn không?,ほう……それから？,오호... 그리고 또?,似乎有點印象了，還不能完全確定，有更詳細的嗎？,DLG_C02_UM_Main2007001_TalkWithRedhood_010
+DLG_C02_UM_Main2007001_TalkWithRedhood_011,和我一样的金发，配有一把金色长剑，用满汐奇点的高密铎初矿锻造。,"Tóc vàng giống tôi, đeo một thanh trường kiếm màu vàng kim rèn từ Quặng Sơ Khai Doronite Đậm Đặc ở Kỳ Điểm Mãn Tịch.",片方は、私と同じ金髪で……あと、満汐特異点の高密度ドロニウム原鉱で作られた金色の大剣を持ってるよ！,저랑 같은 금발머리에 금색의 롱소드를 차고 있어요. 풀타이드 싱귤래리티의 덴스 도로나이트 프라임으로 만들었죠.,和我一樣的金髮，配有一把金色長劍，用滿汐奇點的高密鐸初礦鍛造。,DLG_C02_UM_Main2007001_TalkWithRedhood_011
+DLG_C02_UM_Main2007001_TalkWithRedhood_012,是吗？,Thật sao?,え……？　それは……,그랬나요?,是嗎？,DLG_C02_UM_Main2007001_TalkWithRedhood_012
+DLG_C02_UM_Main2007001_TalkWithRedhood_013,是一位“大人物”呀！,"Hóa ra là một ""nhân vật tầm cỡ""!",やれやれ。どうやらとんでもない大物みたいだね。,"""거물급"" 이셨군요!",是一位「大人物」呀！,DLG_C02_UM_Main2007001_TalkWithRedhood_013
+DLG_C02_UM_Main2007001_TalkWithRedhood_014,有关他的情报很昂贵，或许，运气好的话你们自己也能找到他？,"Tình báo về nhân vật này đắt đỏ lắm đấy, hoặc nếu may mắn các vị cứ tự đi tìm thử xem?","その人物は……高くつくよ。キミたちだけで探した方がいいんじゃない？
+運がよければ、見つかるだろうよ。",그분에 대한 정보 비용은 매우 비싸요. 어쩌면 운 좋게 우연히 마주칠 수도 있지 않을까요?,有關他的情報很昂貴，或許，運氣好的話你們自己也能找到他？,DLG_C02_UM_Main2007001_TalkWithRedhood_014
+DLG_C02_UM_Main2007001_TalkWithRedhood_015,我们需要您的帮助。,Chúng tôi cần cô giúp.,そんな……力を貸してください！,당신의 도움이 필요해요.,我們需要您的幫助。,DLG_C02_UM_Main2007001_TalkWithRedhood_015
+DLG_C02_UM_Main2007001_TalkWithRedhood_016,我先收取报酬，没问题吧。,"Tôi thu thù lao trước, không vấn đề gì chứ?",だったら報酬は先払いになるけど。構わないね？,먼저 보수를 받아도 문제없겠죠?,我先收取報酬，沒問題吧。,DLG_C02_UM_Main2007001_TalkWithRedhood_016
+DLG_C02_UM_Main2007001_TalkWithRedhood_017,没问题。,Không vấn đề gì.,うん、もちろん！,"네, 괜찮아요.",沒問題。,DLG_C02_UM_Main2007001_TalkWithRedhood_017
+DLG_C02_UM_Main2007001_TalkWithRedhood_018,我的三笔债务，如果你们能帮我回收，我就告诉你们他在哪儿。,"Tôi có ba khoản nợ cần đòi, nếu các vị thu hồi giúp tôi thì tôi sẽ chỉ chỗ của hắn.","なら、私が金を貸しているやつらへの取り立てが3件あるのだけど。
+もし手伝ってくれるなら、その2人組の男の居場所を教えるよ。","제가 전에 세 사람에게 돈을 빌려줬는데, 만약 그 돈들을 받아오신다면 찾고 있는 분의 정보를 드리죠.",我的三筆債務，如果你們能幫我回收，我就告訴你們他在哪。,DLG_C02_UM_Main2007001_TalkWithRedhood_018
+Choice_C02_UM_Main2007001_RedhoodAdditionalInfo_001,需要更多的信息,Cần thêm thông tin,もっと教えて,더 많은 정보가 필요해요.,需要更多的資訊,
+Choice_C02_UM_Main2007001_RedhoodAdditionalInfo_002,我明白了,Tôi hiểu rồi,分かった,알겠어요.,我明白了,
+DLG_C02_UM_Main2007001_RedhoodAdditionalInfo_001,关于这三个人的地点，您能再多给我们一些提示吗？,"Về vị trí của ba người đó, cô có thể gợi ý thêm chút không?",３人の居場所をもっと詳しく教えてもらえる？,이 세 사람의 위치에 대해 좀 더 알려주실 수 있을까요?,關於這三個人的地點，您能再多給我們一些提示嗎？,DLG_C02_UM_Main2007001_RedhoodAdditionalInfo_001
+DLG_C02_UM_Main2007001_RedhoodAdditionalInfo_002,第一个人大致躲在居民区内，较高处，我暂时找不到他。,"Người thứ nhất chắc đang trốn đâu đó trên cao trong khu dân cư, tạm thời tôi chưa tìm ra hắn.",1人目は、居住地区の高いところに隠れているはず。,첫 번째 사람은 하우징 존에 비교적 높은 곳에 숨어 있어서 저도 더 이상 찾기가 어려워요.,第一個人大致躲在居民區內，較高處，我暫時找不到他。,DLG_C02_UM_Main2007001_RedhoodAdditionalInfo_002
+DLG_C02_UM_Main2007001_RedhoodAdditionalInfo_003,第二个人是远近闻名的……“厨子”？你们到了地方就会懂。,"Người thứ hai là một... ""đầu bếp"" nổi danh khắp vùng? Tới nơi là các vị hiểu ngay.",２人目は、有名な……「シェフ」？　まあ、行けば分かるさ。,"두 번째 사람은 인근에 유명한... ""요리사""?라서 거기에 도착하면 알게 될 거예요.",第二個人是遠近聞名的……「廚子」？你們到了地方就會懂。,DLG_C02_UM_Main2007001_RedhoodAdditionalInfo_003
+DLG_C02_UM_Main2007001_RedhoodAdditionalInfo_004,第三个人，大致在贸易地蚤盒，是那个地方的老大。,"Người thứ ba đại khái ở Hộp Bọ Chét trong Khu Giao Thương, là đại ca của khu đó.",３人目は貿易地域のノミ箱を仕切ってるやつだ。,"세 번째 사람은 무역 지역의 플리샤크에 있어요, 그 지역에 우두머리예요.",第三個人，大致在貿易地蚤盒，是那個地方的老大。,DLG_C02_UM_Main2007001_RedhoodAdditionalInfo_004
+CT_C02_UM_Main2007001_AboutLai_001,薇³小姐，够格使用高密铎初矿打造武器的人……,"Cô Vi³, người đủ tư cách dùng vũ khí rèn từ Quặng Sơ Khai Doronite Đậm Đặc...",Vi³さん、高密度ドロニウム原鉱製の武器を扱う資格があるのは……,"비³ 씨, 덴스 도로나이트 프라임으로 만든 무기를 가질 정도의 사람이라면...",薇³小姐，夠格使用高密鐸初礦打造武器的人……,CT_C02_UM_Main2007001_AboutLai_001
+CT_C02_UM_Main2007001_AboutLai_002,是不是该向我们先交代一下？,Cô có nên nói rõ cho chúng tôi biết trước không?,……説明、していただけないでしょうか。,저희한테 먼저 얘기해 줬어야 하지 않나요?,是不是該向我們先交代一下？,CT_C02_UM_Main2007001_AboutLai_002
+CT_C02_UM_Main2007001_AboutLai_003,怎么样的高密铎被称作初矿。,Doronite Đậm Đặc thế nào mới gọi là Quặng Sơ Khai?,すまないが、そもそも高密度ドロニウムの原鉱というのは何だ？,어떤 덴스 도로나이트를 프라임이라고 하는데?,怎麼樣的高密鐸被稱作初礦？,CT_C02_UM_Main2007001_AboutLai_003
+CT_C02_UM_Main2007001_AboutLai_004,满汐奇点被开掘后，阿尔林铎人获得的第一批高密铎。,Là mẻ Doronite Đậm Đặc đầu tiên người Allindo khai thác được sau khi mở mỏ Kỳ Điểm Mãn Tịch.,"満汐特異点の発掘成功により、アリンド人は
+高密度ドロニウムという鉱石を手にしました。",알린도인이 풀타이드 싱귤래리티에서 제일 처음으로 채굴한 덴스 도로나이트를 프라임이라고 해요.,滿汐奇點被開掘後，阿爾林鐸人獲得的第一批高密鐸。,CT_C02_UM_Main2007001_AboutLai_004
+CT_C02_UM_Main2007001_AboutLai_005,在整个矿储量中占比极微的部分。,Nó chỉ chiếm một tỷ lệ cực nhỏ trong toàn bộ trữ lượng quặng.,鉱山全体で見ても僅かな量しか採掘できない、極めて希少な鉱石です。,모든 광석 중에서도 자원량이 극히 드문 편에 속해요.,在整個礦儲量中占比極微的部分。,CT_C02_UM_Main2007001_AboutLai_005
+CT_C02_UM_Main2007001_AboutLai_006,后由初矿打造成几件武器，分别在阿尔林铎几位人物手中。,"Sau đó chúng được rèn thành vài món vũ khí, nằm trong tay một số nhân vật lớn của Allindo.","この高密度ドロニウム鉱石を素材として、いくつかの武器が作られましたが……
+当然ながら、所有者は限られています。",이런 프라임으로 만든 무기들은 알린도에서도 극소수의 몇 사람만 가지고 있죠.,後由初礦打造成幾件武器，分別在阿爾林鐸幾位人物手中。,CT_C02_UM_Main2007001_AboutLai_006
+CT_C02_UM_Main2007001_AboutLai_007,日风港能拥有一件的，只能是一个人。,Ở Cảng Nhật Phong này chỉ có đúng một người đủ quyền sở hữu món vũ khí đó.,"そして……日風港において
+そんな武器を扱える方はひとりしかいません。",윈드워드 포트에서 가질 수 있는 건 오직 그 한 사람일 거예요.,日風港能擁有一件的，只能是一個人。,CT_C02_UM_Main2007001_AboutLai_007
+CT_C02_UM_Main2007001_AboutLai_008,要先确认是他。,Phải xác nhận xem có đúng là anh ấy không đã.,……まずは……確認しなきゃ。,우선 그 사람이 맞는지 확인부터 해야죠.,要先確認是他。,CT_C02_UM_Main2007001_AboutLai_008
+CT_C02_UM_Main2007002_FindOnTheRoof_001,哝，屋顶有个人。,"Kìa, trên mái nhà có người.",……屋上に誰かいる。,"저기 봐, 옥상 위에 사람이 있어.",噥，屋頂有個人。,CT_C02_UM_Main2007002_FindOnTheRoof_001
+CT_C02_UM_Main2007002_FindOnTheRoof_002,就是他吧？去前面问问看。,Chắc là hắn rồi? Lên trước hỏi thử xem.,あれが¹Ishさんが言ってたひとりだよね？　行ってみよう！,저 사람이겠지? 가서 직접 물어보자.,就是他吧？去前面問問看。,CT_C02_UM_Main2007002_FindOnTheRoof_002
+DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_001,宇宙中最伟大的怪物猎人啊——你的能量，你的血泪，你的一切！,"Hỡi Thợ Săn Quái Vật vĩ đại nhất vũ trụ—năng lượng của ngươi, máu lệ của ngươi, tất cả của ngươi!","おお、宇宙で最も偉大なる怪物ハンターよ！
+その力！　その血と涙！　その全て！！","우주에서 제일 위대한 몬스터 헌터여─ 당신의 에너지, 당신의 피와 땀, 당신의 모든 것!",宇宙中最偉大的怪物獵人啊——你的能量，你的血淚，你的一切！,DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_001
+DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_002,先生，¹十小姐说您欠她一笔钱。,"Thưa anh, cô ¹Ish bảo anh nợ cô ấy một khoản tiền.",あの……¹Ishさんの代わりに、お金を回収しに来たんだけど……,"실례합니다, 예전에 ¹이쉬 씨한테 돈 빌리셨죠?",先生，¹十小姐說您欠她一筆錢。,DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_002
+DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_003,为什么世界总要用琐事来惊扰他，阻止他。,Tại sao thế gian cứ dùng mấy chuyện vặt vãnh để quấy rầy và trói buộc ngài ấy?,なぜ、世界は彼の者の邪魔をする。なぜ妨げる。,어찌 이 세상은 이런 사소한 일들로 그를 괴롭히고 방해하려 하는 것인가.,為什麼世界總要用瑣事來驚擾他，阻止他。,DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_003
+DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_004,制止他在宇宙中展开波澜壮阔的航行——,Ngăn cản ngài ấy thực hiện chuyến viễn du hào hùng khắp vũ trụ—,彼の者が宇宙へ羽ばたこうとするのを阻止しようとする。,우주에서의 펼쳐질 그의 파란만장한 항해를 막아설 것인가─,制止他在宇宙中展開波瀾壯闊的航行——,DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_004
+DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_004_1,这是何等的不公？！,THẬT BẤT CÔNG ĐẾN NHƯỜNG NÀO?!,何という不公平だ！？,이 얼마나 불공평하단 말인가?!,這是何等的不公？！,DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_004_1
+DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_005,他在干嘛？,Gã này bị sao thế?,……どういうことだ？,뭐라는 거야?,他在幹嘛？,DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_005
+DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_006,他在说他没钱。,Anh ta đang bảo là mình hết tiền.,おそらく「金ならないぞ！」と言っているのでしょう。,돈이 없다는 것 같은데.,他在說他沒錢。,DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_006
+DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_007,尊贵的怪物猎人阁下，请问您能先帮帮我们，把钱还上吗？,"Thưa ngài Thợ Săn Quái Vật tôn quý, ngài có thể giúp chúng tôi trả nợ trước được không?","えーっと、怪物ハンターさん……？
+¹Ishさんに借りたお金を返してもらっていいかな？","고귀하신 몬스터 헌터님, 실례가 안된다면 저희를 도와주신다 생각하시고 돈을 갚아주시면 안 될까요?",尊貴的怪物獵人閣下，請問您能先幫幫我們，把錢還上嗎？,DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_007
+DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_008,我拒绝一切庸俗的对话！,Ta từ chối mọi cuộc đối thoại tầm thường!,くだらん！　凡庸な話は一切断る！,미천한 대화는 거절한다!,我拒絕一切庸俗的對話！,DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_008
+DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_009,锰，让这位先生抓住你吧……,"Manganese, lại cho vị quý ngài này ôm một cái nào...",マンガン！　このおじさんを捕まえて！,"망가니즈, 저분이 널 사냥했으면 좋겠다...",錳，讓這位先生抓住你吧……,DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_009
+DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_010,别，别……我给你们就是了。,"Đừng, đừng... tôi... tôi trả là được chứ gì.",か、金なら返す！　許してくれ！,"안, 안 돼... 돈 갚으면 되잖아.",別，別……我給你們就是了。,DLG_C02_UM_Main2007002_DebtOwnerOnTheRoof_010
+CT_C02_UM_Main2007003_OnTheRoofNeedAWay_001,看来，要上去找他好好说说才行呢。,Xem ra phải trèo lên nói chuyện phải quấy với hắn mới được.,うーん……上がって、ちゃんと話さないとダメだね。,아무래도 직접 올라가서 좋게 얘기해 봐야겠어.,看來，要上去找他好好說說才行呢。,CT_C02_UM_Main2007003_OnTheRoofNeedAWay_001
+DLG_C02_UM_Main2007003_DebtOwnerCooker_001,我记得……好像我记得……不对，我刚要做什么来着？,"Tôi nhớ... hình như tôi nhớ... khoan, tôi vừa định làm gì ấy nhỉ?",んん～？　何をしようとしてたんだっけ？,"내 기억엔... 그러니까 내 기억엔... 아니, 내가 뭘 하려고 했더라?",我記得……好像我記得……不對，我剛要做什麼來著？,DLG_C02_UM_Main2007003_DebtOwnerCooker_001
+DLG_C02_UM_Main2007003_DebtOwnerCooker_002,您好！,Xin chào!,こんにちは！,안녕하세요!,您好！,DLG_C02_UM_Main2007003_DebtOwnerCooker_002
+DLG_C02_UM_Main2007003_DebtOwnerCooker_003,等下，我在想事！,"Đợi chút, tôi đang nghĩ chuyện!",……しっ！　考え中なの。邪魔しないで！,"기다려, 생각 중이잖아!",等一下，我在想事！,DLG_C02_UM_Main2007003_DebtOwnerCooker_003
+DLG_C02_UM_Main2007003_DebtOwnerCooker_004,¹十小姐让我们来向您要回一笔债？,Cô ¹Ish nhờ chúng tôi tới đòi khoản nợ của cô.,¹Ishさんの依頼で、お金を回収しに来たんだけど……,¹이쉬 씨가 저희한테 빌린 돈을 받아오라고 하셔가지고요.,¹十小姐讓我們來向您要回一筆債。,DLG_C02_UM_Main2007003_DebtOwnerCooker_004
+DLG_C02_UM_Main2007003_DebtOwnerCooker_005,别打扰我，我在想食谱！,Đừng làm phiền lúc tôi đang nghĩ công thức nấu ăn!,レシピの開発中なの！　あとにして！,"귀찮게 하지 마, 지금 레시피를 생각하고 있단 말이야!",別打擾我，我在想食譜！,DLG_C02_UM_Main2007003_DebtOwnerCooker_005
+DLG_C02_UM_Main2007003_DebtOwnerCooker_006,债务呢？,Thế còn khoản nợ?,ええ……えっと、お金は……？,빌린 돈은 어떻게 하시려고요?,債務呢？,DLG_C02_UM_Main2007003_DebtOwnerCooker_006
+DLG_C02_UM_Main2007003_DebtOwnerCooker_007,我特喜欢地球人做的风味炒甘草，如果能让我再吃一次，我怎么都愿意！,"Tôi mê tít món Cam Thảo Xào Thơm của người Trái Đất, nếu được ăn lại lần nữa thì bảo gì tôi cũng chịu!",前に地球人が作った甘草玉の風味炒めがどうしても忘れられないの。あれがもう一度食べられるなら、なんでもいうこと聞くわ！,"난 지구인이 만든 리커스피어 프라이가 너무 좋아, 다시 한번만 맛보게 해준다면 어떤 요구든 다 들어줄게.",我超喜歡地球人做的風味炒甘草，如果能讓我再吃一次，我怎樣都願意！,DLG_C02_UM_Main2007003_DebtOwnerCooker_007
+DLG_C02_UM_Main2007003_DebtOwnerCooker_008,你们在我房子的侧边可以找到甘草球，但要做风味炒甘草，食材还不够。,"Các cô có thể tìm thấy Củ Cam Thảo bên hông nhà tôi, nhưng làm Cam Thảo Xào Thơm thì vẫn thiếu nguyên liệu.",甘草玉はこの近くにもあるけど、量が足りなくてねえ……,"우리 집 옆에 리커스피어가 있긴 한데, 리커스피어 프라이를 만들기에는 양이 부족해.",你們在我房子的側邊可以找到甘草球，但要做風味炒甘草，食材還不夠。,DLG_C02_UM_Main2007003_DebtOwnerCooker_008
+DLG_C02_UM_Main2007003_DebtOwnerCooker_009,剩下的食材能在哪里买到呢？,Mấy nguyên liệu còn lại mua ở đâu thế?,足りない分を買える場所はある？,남은 식재료는 어디서 찾을 수 있을까요?,剩下的食材能在哪裡買到呢？,DLG_C02_UM_Main2007003_DebtOwnerCooker_009
+DLG_C02_UM_Main2007003_DebtOwnerCooker_010,你们去一家叫“蔚蓝星球”的商店看看吧。,"Các cô qua cửa hàng tên ""Hành Tinh Xanh"" xem thử đi.","そうだね……
+「アズールプラネット」っていう店にならあると思う。","""아줄 행성""이라는 상점을 찾아가 봐.",你們去一家叫「蔚藍星球」的商店看看吧。,DLG_C02_UM_Main2007003_DebtOwnerCooker_010
+DLG_C02_UM_Main2007003_DebtOwnerCooker_011,你们已经答应过了，不吃到风味炒甘草，我不会给钱的。,"Các cô hứa rồi đấy nhé, chưa được ăn Cam Thảo Xào Thơm là tôi không trả tiền đâu.",甘草玉の風味炒めを食べるまで、お金は返さない約束だからね！,"약속했잖아, 리커스피어 프라이를 못 먹으면 나도 돈 못 줘.",你們已經答應過了，不吃到風味炒甘草，我不會給錢的。,DLG_C02_UM_Main2007003_DebtOwnerCooker_011
+Placeholder_C02_UM_Chinese2007003_DebtOwnerCookerBreakingJars_001,【破坏过程中，有一些对话。,[Một vài lời thoại trong quá trình phá hủy],【破坏过程中，有一些对话。,【破坏过程中，有一些对话。,【破壞過程中，有一些對話。,
+CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_001,所以，炒甘草是啥？,Vậy Cam Thảo Xào là món gì thế?,甘草玉の風味炒め……どんな料理だ？,그래서 리커스피어 프라이가 뭔데?,所以，炒甘草是什麼？,CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_001
+CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_002,就像烂掉好几年的腌酱菜——,Giống như dưa muối để thối rữa suốt mấy năm trời—,そうですね……腐った漬物に近い味の料理です。,몇 년 삭힌 장아찌 같던데─,就像爛掉好幾年的醃醬菜——,CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_002
+CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_003,雁不喜欢发酵的味道吗？我最喜欢了！,Yan không thích mùi lên men à? Tôi thích nhất luôn đấy!,私、発酵食品大好きだよ！　雁は嫌いなの？,옌은 삭힌 냄새 싫어해? 난 정말 좋아해!,雁不喜歡發酵的味道嗎？我最喜歡了！,CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_003
+CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_004,我比较喜欢清新的口感，酱风母一类的。,"Tôi thích vị thanh mát hơn, kiểu như Sứa Gió Muối Tương ấy.","私はフリリンマリネのような、さっぱりした味の方が好きです。
+風味を加えるソースもたっぷりかけて……","저는 신선한 식감을 좋아해요, 윈드 젤리 젓갈처럼요.",我比較喜歡清新的口感，醬香風利利一類的。,CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_004
+CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_005,呃，究竟是哪个地球人发明了什么炒甘草的……,"Ư, rốt cuộc người Trái Đất nào phát minh ra cái món Cam Thảo Xào thế không biết...",ああ。それにしてもいったい、どこの地球人がそんな料理を作ったのか……,"윽, 도대체 어떤 지구인이 리커스피어 프라이를 발명한 거야.",呃，究竟是哪個地球人發明了什麼炒甘草的……,CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_005
+CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_006,雁，什么是你最喜欢的地球食物？,"Yan, món ăn Trái Đất cậu thích nhất là gì?",雁は、地球の食べ物で何が一番好きなの？,"옌, 지구에서 어떤 음식을 제일 좋아해?",雁，什麼是你最喜歡的地球食物？,CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_006
+CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_007,巧克力，卡布奇诺一类的甜点。,Mấy món ngọt như sô-cô-la với cappuccino.,……甘いもの……チョコやカプチーノのデザートとか……,"초콜릿, 카푸치노 같은 달콤한 걸 좋아해.",巧克力，卡布奇諾一類的甜點。,CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_007
+CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_008,雁，回到地球我首先会为你预约牙医。,"Yan, về Trái Đất việc đầu tiên tôi làm sẽ là đặt lịch khám nha sĩ cho cô.",雁。地球帰還後は、ただちに歯医者の予約を入れておきます。,"옌, 지구에 돌아가면 내가 제일 먼저 치과부터 예약해 줄게.",雁，回到地球我首先會為你預約牙醫。,CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_008
+CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_009,我更喜欢清爽一点的，都燃的菌类植物非常不错。,"Tôi thích vị thanh đạm hơn, mấy loại nấm của Doran ngon lắm.","私はやっぱりさっぱりした……
+ああ！特にドラン特産のキノコがお気に入りです。","저는 깔끔한 맛을 더 좋아해요, 도란의 버섯류가 일품이죠.",我更喜歡清爽一點的，都燃的菌類植物非常不錯。,CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_009
+CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_010,您对都燃的菌类好像一直都很喜欢？,Có vẻ cô luôn rất chuộng các loại nấm Doran nhỉ?,0²さんはキノコが好きなんですか？,도란의 버섯들을 굉장히 좋아하시는 것 같네요?,您對都燃的菌類好像一直都很喜歡？,CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_010
+CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_011,我过去想过当一个菌类植物专家哦——,Trước đây tôi từng mơ làm chuyên gia nghiên cứu nấm đấy—,"ええ。
+昔、菌類の専門家になろうとしたこともあったくらいですから。",전 과거에 균류학자를 꿈꾸기도 했답니다.,我過去想過當一個菌類植物專家哦——,CT_C02_UM_Main2007002_DebtOwnerCookerAfterTalk_011
+CT_C02_UM_Main2007003_DebtOwnerCookerBreakingJars_006,加快速度！,Tăng tốc lên nào!,スピードを上げて！,빨리빨리!,加快速度！,
+DLG_C02_UM_Main2007002_DebtOwnerCookerGiveFood_001,嘿嘿，做好了吗？,"Hì hì, nấu xong chưa?",うまくできたかな？,"헤헤, 끝났나요?",嘿嘿，做好了嗎？,DLG_C02_UM_Main2007002_DebtOwnerCookerGiveFood_001
+DLG_C02_UM_Main2007002_DebtOwnerCookerGiveFood_002,交付料理,Giao món ăn,料理を渡す,요리 제출하기.,交付料理,
+DLG_C02_UM_Main2007003_DebtOwnerCookerAfterBreakJars_001,就是这个味道！超级无敌好吃风味炒甘草！,Đúng hương vị này rồi! Cam Thảo Xào Thơm siêu cấp vô địch ngon!,"この味よ！　ああ、このニオイがたまらない……
+クセになって止まらない……最高の甘草玉の風味炒め……！",바로 이 맛이야! 내가 세상에서 제일 좋아하는 리커스피어 프라이!,就是這個味道！超級無敵好吃風味炒甘草！,DLG_C02_UM_Main2007003_DebtOwnerCookerAfterBreakJars_001
+DLG_C02_UM_Main2007003_DebtOwnerCookerAfterBreakJars_002,来来来，答应你们的，给给给！,"Lại đây lại đây, tiền hứa trả các cô đây!",これは約束のお金よ。どうぞ。,"자자, 여기 여기 약속했던 거 가져가!",來來來，答應你們的，給給給！,DLG_C02_UM_Main2007003_DebtOwnerCookerAfterBreakJars_002
+CT_C02_UM_Main2007004_EnterRefugeArea_001,什么气味。,Mùi gì thế này.,……嫌な感じがする。,이게 뭔 냄새야.,什麼氣味。,CT_C02_UM_Main2007004_EnterRefugeArea_001
+CT_C02_UM_Main2007004_EnterRefugeArea_002,这种咸湿粘腻的感觉，不适合呆太久。,"Cảm giác ẩm mặn nhớp nháp này thật khó chịu, không nên ở lại đây quá lâu.","湿っていて粘度と塩分濃度が高いですね。
+このような環境では長時間滞在に適していません。","습하고 끈적거리는 느낌, 여기 오래 있으면 안 될 거 같아.",這種鹹濕黏膩的感覺，不適合待太久。,CT_C02_UM_Main2007004_EnterRefugeArea_002
+CT_C02_UM_Main2007004_EnterRefugeArea_003,这里是贸易地“蚤盒”一带，流民和马斯噶拉混居的地方。,"Đây là khu ""Hộp Bọ Chét"" của Khu Giao Thương, nơi Dân lưu vong sống lẫn lộn với Mascarar.",ここは貿易地域の「ノミ箱」。流浪者とマスカのたまり場です。,"여기는 무역 지역의 ""플리샤크"" 일대예요. 유랑민과 마스케이라가 같이 살고 있죠.",這裡是貿易地「蚤盒」一帶，流民和馬斯噶拉混居的地方。,CT_C02_UM_Main2007004_EnterRefugeArea_003
+CT_C02_UM_Main2007004_EnterRefugeArea_004,要小心一点。,Nhớ cẩn thận một chút.,治安はよくありません……気をつけてください。,모두 조심해요.,要小心一點。,CT_C02_UM_Main2007004_EnterRefugeArea_004
+CT_C02_UM_Main2007004_ThroughRefugeeCracks_001,好吧，非得从这儿过。,"Được rồi, nhất định phải chui qua chỗ này mới chịu.",ここを通るしかないのか……仕方がない。,"그래, 굳이 꼭 여기로 지나가야 한다는 거지?",好吧，非得從這裡過。,CT_C02_UM_Main2007004_ThroughRefugeeCracks_001
+CT_C02_UM_Main2007004_ThroughRefugeeCracks_002,嗅觉功能确实是生物体的固有缺陷，但在早期，还是有利于识别生物维持物质的性质的。,"Khứu giác đúng là khiếm khuyết bẩm sinh của sinh vật, nhưng thời sơ khai nó lại giúp nhận biết đặc tính vật chất duy trì sự sống.","嗅覚は生物学的欠陥かと認識されがちですが
+物質状態を確認するという意味では、非常に有用な機能ですね。","사실 후각이란 생물체에게 있어서 고질적인 결함이야, 태초에는 생물을 구별하는 정도로만 쓰였었지.",嗅覺功能確實是生物體的固有缺陷，但在早期，還是有利於識別生物維持物質的性質的。,CT_C02_UM_Main2007004_ThroughRefugeeCracks_002
+CT_C02_UM_Main2007004_EnterRefugeArea3_001,哇……还挺壮观的耶。,Oa... trông cũng hoành tráng phết đấy chứ.,わあ……壮観、だね……,우와... 꽤 멋있잖아.,哇……還蠻壯觀的耶。,CT_C02_UM_Main2007004_EnterRefugeArea3_001
+CT_C02_UM_Main2007004_EnterRefugeArea3_002,贫穷和混乱，以及在这之中查找目标。,"Nghèo đói và hỗn loạn, và chúng ta còn phải tìm mục tiêu giữa chốn này.",貧困と無秩序……このなかからターゲットを見つけるのは非常に難しいことですから……,가난과 혼란 속에서도 목표를 찾아라.,貧窮和混亂，以及在這之中查找目標。,CT_C02_UM_Main2007004_EnterRefugeArea3_002
+CT_C02_UM_Main2007004_EnterRefugeArea4_001,走哪边？,Đi lối nào đây?,どっちだ。,어디로 가라는 건데?,走哪邊？,CT_C02_UM_Main2007004_EnterRefugeArea4_001
+CT_C02_UM_Main2007004_EnterRefugeArea4_002,必须要指出，你刚才的表述非常粗野，希望改善用语。,"Tôi buộc phải chỉ ra cách diễn đạt vừa rồi của cô rất thô lỗ, mong cô cải thiện ngôn từ.",雁、今の乱暴な扱いはよくないです。改善してください。,"이건 꼭 얘기해야겠어, 방금 네 말투가 굉장히 거칠었어. 좀 부드럽게 얘기해 줄래.",必須要指出，你剛才的表述非常粗野，希望改善用語。,CT_C02_UM_Main2007004_EnterRefugeArea4_002
+CT_C02_UM_Main2007004_EnterRefugeArea4_003,但你变成两半的时候，只需要插入一把剑，猜猜是谁的？,"Nhưng để bổ anh làm đôi chỉ cần cắm một thanh kiếm thôi, đoán xem kiếm của ai nào?",……真っ二つになりたいか？,"칼 한 자루로 널 두 동강 내는 건 일도 아니야. 자 그럼 질문, 그 칼의 주인은 누구일까요?",但你變成兩半的時候，只需要插入一把劍，猜猜是誰的？,CT_C02_UM_Main2007004_EnterRefugeArea4_003
+CT_C02_UM_Main2007004_EnterRefugeArea4_004,必须认可，语言具有灵活性，在表意准确的前提下，感情是次要的。,"Xin ghi nhận: ngôn ngữ cần linh hoạt, chỉ cần biểu đạt rõ ý thì sắc thái cảm xúc chỉ là thứ yếu.","……正しい自分の意志を言語化するのは前提として
+感情はその次かもしれません。",언어는 매우 유연성이 지녔지만 사실 의미 전달이 정확하다면 굳이 감정까지 생각할 필요는 없을 거 같네.,必須認可，語言具有靈活性，在表達準確的前提下，感情是次要的。,CT_C02_UM_Main2007004_EnterRefugeArea4_004
+CT_C02_UM_Main2007004_EnterRefugeArea5_001,哇吼，视野真好呀。,"Ồ hô, tầm nhìn ở đây thoáng thật đấy.",うわー、いい眺め！,"와아, 경치 좋다.",哇吼，視野真好呀。,CT_C02_UM_Main2007004_EnterRefugeArea5_001
+CT_C02_UM_Main2007004_EnterRefugeArea6_001,正在计算：从空无一人的悬崖边找到目标的概率。,Đang tính toán: xác suất tìm thấy mục tiêu ở một vách đá không một bóng người.,計算中……人影のない崖からターゲットを発見できる確率は……,데이터 분석 중: 인적이 드문 절벽에서 목표를 찾을 확률.,正在計算：從空無一人的懸崖邊找到目標的機率。,CT_C02_UM_Main2007004_EnterRefugeArea6_001
+CT_C02_UM_Main2007004_EnterRefugeArea6_002,哈哈，再走走看吧？,"Ha ha, đi tiếp xem sao nhé?",あはは、他のところに行ってみよっか？,"아하하, 좀 더 가보는 게 어때?",哈哈，再走走看吧？,CT_C02_UM_Main2007004_EnterRefugeArea6_002
+CT_C02_UM_Main2007004_EnterRefugeArea7_001,这些人的视线好像不怎么友善。,Ánh mắt của đám người này có vẻ không thân thiện lắm.,周囲の視線から敵意を感じるな……,이 사람들 우릴 보는 시선들이 곱지 않네.,這些人的視線好像不怎麼友善。,CT_C02_UM_Main2007004_EnterRefugeArea7_001
+CT_C02_UM_Main2007004_EnterRefugeArea7_002,你只管前进，我会将珍贵的战斗影像带回地球，纳入电影动作资源库收藏。,"Cô cứ tiến lên đi, tôi sẽ mang những thước phim chiến đấu quý giá này về Trái Đất bổ sung vào kho phim hành động.","心配はいりません。戦闘映像はすべて記録して、
+地球帰還後、アクション映画にしますので。思う存分戦ってください。",당당히 맞서! 귀중한 전투 영상들은 내가 지구로 돌아가면 액션 영화 모음집에 추가해 줄 테니까.,你只管前進，我會將珍貴的戰鬥影像帶回地球，納入電影動作資源庫收藏。,CT_C02_UM_Main2007004_EnterRefugeArea7_002
+CT_C02_UM_Main2007004_EnterRefugeArea7_003,随你。不过，那个首领……还挺弱的。,Tùy anh. Cơ mà tên thủ lĩnh kia... yếu thật đấy.,"……好きにしろ。
+それにしても、さっきの相手はあまり手応えがなかった。",마음대로 해. 근데 방금 그 보스... 약해도 너무 약하잖아.,隨你。不過，那個首領……還挺弱的。,CT_C02_UM_Main2007004_EnterRefugeArea7_003
+CT_C02_UM_Main2007004_EnterRefugeArea7_004,他交代我们不要告诉别人，就是不想被发现吧。,Ông ta dặn mình đừng nói với ai chắc vì sợ bị lộ đấy.,"「誰にも言わないでほしい」とおっしゃったのも
+ご自分の実力をほかの方に知られたくないからかもしれませんね。",그는 들키기 싫어서 저희에게 다른 사람한테는 말하지 말아 달라고 하는 거 같네요.,他交代我們不要告訴別人，就是不想被發現吧。,CT_C02_UM_Main2007004_EnterRefugeArea7_004
+CT_C02_UM_Main2007004_EnterRefugeArea7_005,地球上专门有个词形容他，比如人仗……,"Trên Trái Đất có hẳn một câu để tả loại người như hắn, kiểu như cáo mượn...",地球では、こういう人を……,지구에선 이런 사람들을 허풍쟁...,地球上專門有個詞形容他，比如人仗……,CT_C02_UM_Main2007004_EnterRefugeArea7_005
+CT_C02_UM_Main2007004_EnterRefugeArea7_006,什么什么什么？,Gì cơ gì cơ nói nghe đi!,なんていうの？,뭐라고 뭐라고?,什麼什麼什麼？,CT_C02_UM_Main2007004_EnterRefugeArea7_006
+CT_C02_UM_Main2007004_EnterRefugeArea7_007,为了这颗星球，你可打住吧。,"Vì sự bình yên của hành tinh này, cậu dừng lại đi.",……そこまでにしておけ。,이 행성을 위해서라도 여기까지만 해.,為了這顆星球，你可打住吧。,CT_C02_UM_Main2007004_EnterRefugeArea7_007
+Placeholder_C02_UM_Main2007004_DebtOwnerRefugee_001,【跑路chatter。雁会说“他们盯着我”等表示受到威胁的对话，罗意会提示雁提高警戒。,"[THOẠI KHI DI CHUYỂN. Yan nói ""chúng đang nhìn chằm chằm tôi"" thể hiện mối đe dọa; Roy nhắc Yan đề cao cảnh giác.]",【跑路chatter。雁会说“他们盯着我”等表示受到威胁的对话，罗意会提示雁提高警戒。,【跑路chatter。雁会说“他们盯着我”等表示受到威胁的对话，罗意会提示雁提高警戒。,【跑路chatter。雁會說「他們盯著我」等表示受到威脅的對話，羅意會提示雁提高警戒。,
+CT_C02_UM_Main2007004_DebtOwnerRefugee_001,哈，地球人，马斯噶拉需要新鲜的饲料。,"Ha, người Trái Đất! Mascarar đang cần thức ăn tươi đây.","おいおい地球人さんよ。
+ちょうどマスカがうまいエサを欲しがってるぜ！","흐흐, 지구인이다. 마스케이라의 싱싱한 먹잇감이 되겠군.",哈，地球人，馬斯噶拉需要新鮮的飼料。,CT_C02_UM_Main2007004_DebtOwnerRefugee_001
+Placeholder_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_001,【战斗，获胜。流民团战败后变成普通npc，可对话。,[CHIẾN ĐẤU. CHIẾN THẮNG. Đám Dân lưu vong bại trận trở thành NPC thường có thể đối thoại.],【戦闘、勝利。流浪者の集団は敗北後、通常のNPCになり、会話が可能になる。,【战斗，获胜。流民团战败后变成普通npc，可对话。,【戰鬥，獲勝。流民團戰敗後變成普通npc，可對話。,
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_001,不敢了，不敢了……尊贵的地球客人，请问您需要什么？,"Không dám nữa, không dám nữa... thưa quý khách Trái Đất tôn quý, ngài cần gì ạ?","ごめんなさい、ごめんなさい……二度と粗相はいたしません！
+それで……地球から来たお客様。どのようなご用件で？","아닙니다, 아닙니다... 존경하는 지구의 선생님들, 필요하신 거라도?",不敢了，不敢了……親愛的地球客人，請問您需要什麼？,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_001
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_002,你们的头儿是谁？,Thủ lĩnh của bọn ngươi là ai?,お前たちの頭目はどこにいる。,너희들 보스가 누구야?,你們的頭兒是誰？,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_002
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_003,朝这条主路一路往前，他在最高处。,"Cứ đi thẳng con đường chính này, ông ta ở chỗ cao nhất.",この大通りに沿って、まっすぐ行った一番高いところにいます。,이쪽 주요 도로를 따라 쭉 직진하시면 끝에 보이는 제일 높은 곳에 있습죠.,朝這條主路一路往前，他在最高處。,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_003
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_004,行了，我认输，需要什么你们说。,"Thôi được, tôi chịu thua, cần gì các cô cứ nói.",俺の負けだ……要件を言ってくれ。,"그래, 내가 졌다. 원하는 게 뭐야?",行了，我認輸，需要什麼你們說。,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_004
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_005,告诉我们，你们老大的位置。,"Nói mau, đại ca các ngươi ở đâu?",お前たちの頭目の居場所はどこだ。,너희들 보스 위치를 말해.,告訴我們，你們老大的位置。,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_005
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_006,老大？我可没有老大，我就是自己的老大。,"Đại ca á? Tôi làm gì có đại ca, tôi tự làm đại ca của chính mình.",頭目ぅ？　そんなのいねぇよ、俺が俺のボスだ！,"보스? 내겐 보스 따위 없어, 나 자신이 보스지.",老大？我可沒有老大，我就是自己的老大。,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_006
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_007,你们为什么要打我……,Sao các cô lại đánh tôi...,うぅ、暴力反対だぁ……,왜 나를 때리는 거야...,你們為什麼要打我……？,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_007
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_008,不是您先发起攻击的吗，先生？,Chẳng phải anh ra tay tấn công trước sao?,先に仕掛けてきたのはそっちだよね！？,그쪽이 먼저 공격했잖아요. 안 그래요?,不是您先發起攻擊的嗎，先生？,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_008
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_009,果然，地球人真的很可恶……,Đúng là lũ người Trái Đất đáng ghét...,地球人め……,참으로 지구인들은 얄미워 죽겠어...,果然，地球人真的很可惡……,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_009
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_010,你们的老大在哪里。,Đại ca của các ngươi ở đâu?,お前らの頭目の居場所を教えろ。,너희들 보스 어딨어?,你們的老大在哪裡？,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_010
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_011,谁？我哪儿知道啊！,Ai cơ? Làm sao tôi biết được!,はぁ？　誰のことだ？　そんなもん、知るか！,누구? 내가 어떻게 알아!,誰？我哪知道啊！,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBattle_011
+Placeholder_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_001,【找到流民团首领D，被一群星尘狗包围。,"[CHẠM TRÁN. Tìm thấy thủ lĩnh Dân lưu vong D, xung quanh có bầy Mascarar.]",【流浪者の集団のリーダーDを見つける。彼はアストロ犬に囲まれている。,【找到流民团首领D，被一群星尘狗包围。,【找到流民團首領D，被一群星塵狗包圍。,
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_001,听说你们把我的人给打了？,Nghe bảo bọn bay vừa đánh đàn em của tao à?,うちの子分どもがずいぶんと世話になったらしいな。,내 부하를 때린 놈들이 네놈들이냐?,聽說你們把我的人給打了？,DLG_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_001
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_002,先生，我们的本意是……,"Thưa ông, vốn dĩ chúng tôi chỉ định...",そういうつもりはなかったんだけど……,"저기, 저희가 여기 온 이유는...",先生，我們的本意是……,DLG_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_002
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_003,打人无所谓，但不能打我的“宝贝”！,"Đánh người thì kệ xác, nhưng tuyệt đối không được đụng tới ""cục cưng"" của tao!",まあ、やつらはどうでもいい。だが、俺の「宝物」に手を出すのは許さん！,"다른 사람을 때리는 건 상관없는데, 우리 ""귀염둥이""를 때리는 건 못 참지!",打人無所謂，但不能打我的「寶貝」！,DLG_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_003
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_004,宝贝？,Cục cưng?,宝物？,귀염둥이?,寶貝？,DLG_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_004
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_005,去吧！,XÔNG LÊN!,かかれ！,가랏!,去吧！,DLG_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_005
+Placeholder_C02_UM_Main2007004_DebtOwnerRefugeeBeforeBoss_002,【D放出星尘狗，主角团获胜。,[CHIẾN ĐẤU. D thả bầy Mascarar nhưng nhóm nhân vật chính giành chiến thắng.],【Dがアストロ犬を指揮し、攻撃させるが、主人公たちが勝利する,【D放出星尘狗，主角团获胜。,【D放出星塵狗，主角團獲勝。,
+Placeholder_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_001,【D变成一个普通npc，可以对话。,[ĐỐI THOẠI. D trở thành NPC thường có thể đối thoại.],【Dは通常のNPCに変わり、会話が可能になる。,【D变成一个普通npc，可以对话。,【D變成一個普通npc，可以對話。,
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_001,你是他们的头儿？,Ông là thủ lĩnh của đám người kia à?,ここを仕切っているのはお前か？,네가 여기 보스야?,你是他們的頭兒？,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_001
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_002,是，是的……我叫道格道……,"Phải, phải... tôi tên là Dogdor...",あ、ああ……ドクドルだ……,"예, 맞습니다... 도그도르라고 합니다...",是，是的……我叫道格道……,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_002
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_003,先生，听说您欠了¹十小姐一笔钱？,"Thưa ông, nghe nói ông nợ cô ¹Ish một khoản tiền?",あの、ドクドルさん。¹Ishさんからお金を借りましたよね？,"저기, ¹이쉬 씨한테 돈을 빌리셨다고 하시던데요?",先生，聽說您欠了¹十小姐一筆錢？,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_003
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_004,给你，赶紧拿走吧……,"Tiền đây, mau cầm lấy rồi đi đi...",今すぐ返す……だが。,여깄습니다. 받고 빨리 가 주세요.,給你，趕快拿走吧……,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_004
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_005,还有一件事求你们，可以吗？,"Còn một chuyện nữa muốn nhờ các vị, được không?",最後に、頼みがある……,그리고 부탁 하나만 들어주시면 안 될까요?,還有一件事求你們，可以嗎？,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_005
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_006,您说。,Ông cứ nói.,どうしたの？,말해보세요.,您說。,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_006
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_007,如果有人问起，您可以告诉他们是我主动把东西给你们的，行吗？,"Nếu có ai hỏi, các vị cứ bảo là tôi tự nguyện đưa tiền cho các vị, được không?","誰かにこのことを聞かれたら……
+俺が自分から金を返したことにしてくれないか。",혹시 누가 이 일에 대해 물어보면 제가 직접 스스로 줬다고 해주시면 안 될까요?,如果有人問起，您可以告訴他們是我主動把東西給你們的，好嗎？,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_007
+DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_008,没问题！,Không vấn đề gì!,……いいよ、わかった！,알겠어요!,沒問題！,DLG_C02_UM_Main2007004_DebtOwnerRefugeeAfterBoss_008
+DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_001,¹十小姐，所有的钱都在这里，您看一下。,"Cô ¹Ish, toàn bộ tiền đều ở đây, cô kiểm tra xem.",¹Ishさん、お金の取り立て、終わりました！,"¹이쉬 씨, 돈 전부 찾아왔어요. 확인해 보세요.",¹十小姐，所有的錢都在這裡，您看一下。,DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_001
+DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_002,动作挺快嘛，能搞定那三个家伙，有点本事。,"Nhanh tay phết nhỉ, xử lý được cả ba gã đó là có bản lĩnh đấy.","なんだ、思ったより早かったね。
+あの３人をどうにかするなんて、なかなかやるじゃないか。",행동이 빠르시네요. 그 세 사람을 다 처리하다니 솜씨가 대단하군요.,動作很快嘛，能搞定那三個傢伙，有點本事。,DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_002
+DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_003,还好啦……,Cũng thường thôi mà...,ふふん！　それほどでも……,과찬이에요...,還好啦……,DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_003
+DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_004,你们要找的人，也在这块地方不错。你们找到这一带唯一有水的地方，能看见小瀑布。,"Người các vị cần tìm đúng là ở khu này. Hãy tìm nơi duy nhất có nước ở đây, các vị sẽ thấy một thác nước nhỏ.","さて……キミたちが探している相手はこの近くにいるみたいだね。
+この地域唯一の水源、そこに滝があるが……",여러분이 찾고 있는 분은 분명히 여기에 있을 거예요. 이 지역에 유일하게 물이 있는 곳을 쫓다 보면 작은 폭포를 찾을 수 있어요.,你們要找的人，也在這塊地方沒錯。你們找到這一帶唯一有水的地方，能看見小瀑布。,DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_004
+DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_005,他藏身在瀑布的右侧。,Hắn ẩn náu ở phía bên phải thác nước đó.,どうやらお探しの人物は滝の右側に隠れ家を作っているようだ。,그는 바로 폭포의 오른쪽에 숨어있어요.,他藏身在瀑布的右側。,DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_005
+DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_006,谢谢！,Cảm ơn cô!,ありがとう！,감사합니다!,謝謝！,DLG_C02_UM_Main2007005_ReturnMoneyToRedhood_006
+CT_C02_UM_Main2007005_ReturnMoneyToRedhood_001,完成任务，咱们赶紧回去找¹十小姐吧。,"Xong việc rồi, mau quay lại gặp cô ¹Ish thôi.",借金の回収はこれで終わりだね。早く¹Ishさんのところに帰ろう。,"임무 완료, 어서 ¹이쉬 씨한테 돌아가자.",完成任務，我們趕緊回去找¹十小姐吧。,CT_C02_UM_Main2007005_ReturnMoneyToRedhood_001
+DLG_C02_UM_Main2007006_LittleBoyBeforeFindWell_001,这里一定有古怪，这里一定有古怪……,"Chỗ này chắc chắn có gì kỳ lạ, chỗ này chắc chắn có gì kỳ lạ...",おかしいぞ……何かがおかしい。,"여기 뭔가 이상한 게 있어요, 여기 뭔가 이상한 게 있어요...",這裡一定有古怪，這裡一定有古怪……,DLG_C02_UM_Main2007006_LittleBoyBeforeFindWell_001
+DLG_C02_UM_Main2007006_LittleBoyBeforeFindWell_002,你好，你觉得这里有问题吗？,"Xin chào, cậu thấy chỗ này có vấn đề gì sao?",……こんにちは、どうかしたの？,"안녕, 여기에 뭔가 이상한 게 있다는 말이니?",你好，你覺得這裡有問題嗎？,DLG_C02_UM_Main2007006_LittleBoyBeforeFindWell_002
+DLG_C02_UM_Main2007006_LittleBoyBeforeFindWell_003,是的！这里一定有古怪，这里一定有古怪……,"Đúng thế! Chỗ này chắc chắn có gì kỳ lạ, chỗ này chắc chắn có gì kỳ lạ...",そう！　変なんだ。ぜったい変だ！,"맞아요! 여기 뭔가 이상한 게 있어요, 여기 뭔가 이상한 게 있어요...",是的！這裡一定有古怪，這裡一定有古怪……,DLG_C02_UM_Main2007006_LittleBoyBeforeFindWell_003
+DLG_C02_UM_Main2007006_LittleBoyAfterFindWell_001,救命！救命！谁能拉我上去！,Cứu với! CỨU VỚI! CÓ AI KÉO TÔI LÊN KHÔNG!,助けて！　誰か助けて！！,살려주세요! 살려주세요! 저 좀 잡아주세요!,救命！救命！誰能拉我上去！,DLG_C02_UM_Main2007006_LittleBoyAfterFindWell_001
+Placeholder_C02_UM_Main2007006_LittleBoyAfterFindWell_001,【薇³等靠近井口旁，踹一脚，把藤曼放下去。,[ĐÁ DÂY LEO. Vi³ tiến tới miệng giếng đá một cú để thả dây leo xuống.],【Vi³たちは井戸のそばに近づき、一蹴りして、つるを降ろす。,【薇³等靠近井口旁，踹一脚，把藤曼放下去。,【薇³等靠近井口旁，踹一腳，把藤曼放下去。,
+DLG_C02_UM_Main2007006_LittleBoyAfterFindWell_002,我就知道这里一定有古怪！,Tôi biết ngay mà! Chỗ này chắc chắn có gì kỳ lạ!,わかっているんだ！　ここに変なものがあるって！,여기 뭔가 이상한 게 있다는 걸 알고 있었다고요!,我就知道這裡一定有古怪！,DLG_C02_UM_Main2007006_LittleBoyAfterFindWell_002
+DLG_C02_UM_Main2007006_LittleBoyAfterFindWell_003,您的工程师只为你接入了第一代的语言模型吗？,Kỹ sư của cậu chỉ cài mô-đun ngôn ngữ thế hệ đầu tiên cho cậu thôi à?,あなたは開発エンジニアに初級言語モデルしかもらえなかったのですか？,당신을 만든 사람은 당신에게 초기 언어 기술만 지원하도록 설계했나요?,您的工程師只為你接入了第一代的語言模型嗎？,DLG_C02_UM_Main2007006_LittleBoyAfterFindWell_003
+DLG_C02_UM_Main2007006_LittleBoyAfterFindWell_004,谢谢你们，我自己会上去的。,"Cảm ơn mọi người, tôi tự trèo lên được rồi.",ありがとう、自分で登れるから。,"고마워요, 제가 알아서 올라갈게요.",謝謝你們，我自己會上去的。,DLG_C02_UM_Main2007006_LittleBoyAfterFindWell_004
+DLG_C02_UM_Main2007006_LittleBoyAfterFindWell_005,小心！这里一定还有古怪！,Cẩn thận đấy! Chỗ này chắc chắn vẫn còn gì đó kỳ lạ!,気をつけて！　ここはやっぱり変だ！,조심하세요! 여기 뭔가 이상한 게 있어요!,小心！這裡一定還有古怪！,DLG_C02_UM_Main2007006_LittleBoyAfterFindWell_005
+CT_C02_UM_Main2007006_MeetPrinceLai_001,嘿嘿，要见面了……,"Hì hì, sắp được gặp rồi...",……っ……ははっ……あと少しで……会えるんだ……,"하하, 곧 만나겠네요...",嘿嘿，要見面了……,CT_C02_UM_Main2007006_MeetPrinceLai_001
+CT_C02_UM_Main2007006_MeetPrinceLai_002,你怎么了？,Cậu ổn chứ?,どうした？,괜찮아?,你怎麼了？,CT_C02_UM_Main2007006_MeetPrinceLai_002
+CT_C02_UM_Main2007006_MeetPrinceLai_003,嘿嘿，没事的。,"Hì hì, không sao đâu.",あ……ううん、何でもないよ。,"으응, 괜찮아.",嘿嘿，沒事的。,CT_C02_UM_Main2007006_MeetPrinceLai_003
+CT_C02_UM_Main2007006_MeetPrinceLai_004,耳熟的音乐，似乎……,"Bản nhạc này quen quá, chẳng lẽ...?",これは、聞き覚えがあるメロディーです。何だったか……,"귀에 익숙한 음악인데, 뭐였더라...",耳熟的音樂，似乎……,CT_C02_UM_Main2007006_MeetPrinceLai_004
+CT_C02_UM_Main2007006_MeetPrinceLai_005,您有印象吗？薇³小姐。,"Cô có ấn tượng gì không, cô Vi³?",心当たりはありませんか？　Vi³さん。,들어봤나요? 비³ 씨.,您有印象嗎？薇³小姐。,CT_C02_UM_Main2007006_MeetPrinceLai_005
+CT_C02_UM_Main2007006_MeetPrinceLai_006,黄金耀眼，黑色凝固，彩虹在天上，人们在跳舞。,"Hoàng kim chói lọi, hắc ám ngưng đọng, cầu vồng trên cao, muôn người nhảy múa.",黄金は輝く、漆黒は固まる。虹は空の上、人々は舞う……,"황금은 눈부시게 빛나고, 검은 것은 딱딱하게 굳고, 무지개는 하늘에 펼쳐지고, 사람들은 즐겁게 춤을 추네.",黃金耀眼，黑色凝固，彩虹在天上，人們在跳舞。,CT_C02_UM_Main2007006_MeetPrinceLai_006
+CT_C02_UM_Main2007006_MeetPrinceLai_007,祝福之歌。,Khúc ca chúc phúc.,祝福の歌、だ……,축복의 노래네요.,祝福之歌。,CT_C02_UM_Main2007006_MeetPrinceLai_007
+CT_C02_UM_Main2007006_MeetPrinceLai_008,小姐们，那我有一些好奇。,"Thưa các cô, tôi có chút tò mò.",お嬢さん方。少し気になるのですが。,"저기, 좀 궁금한 게 있습니다.",小姐們，那我有一些好奇。,CT_C02_UM_Main2007006_MeetPrinceLai_008
+CT_C02_UM_Main2007006_MeetPrinceLai_009,为什么这四句话有祝福的意思呢？,Tại sao bốn câu này lại mang ý nghĩa chúc phúc?,黄金、漆黒、虹、人々……これがアリンドの祝福を意味する理由は何でしょうか。,네 마디가 왜 축복의 의미를 갖고 있나요?,為什麼這四句話有祝福的意思呢？,CT_C02_UM_Main2007006_MeetPrinceLai_009
+CT_C02_UM_Main2007006_MeetPrinceLai_010,黄金指阿尔林铎的贵重金属，讲它的开采。,Hoàng kim chỉ kim loại quý của Allindo và việc khai thác chúng.,黄金とはアリンドの貴金属を指し、その採掘過程を歌っています。,"황금은 알린도에서 귀중한 메탈을 뜻하고, 그 메탈을 채굴한다는 걸 말해요.",黃金指阿爾林鐸的貴重金屬，講它的開採。,CT_C02_UM_Main2007006_MeetPrinceLai_010
+CT_C02_UM_Main2007006_MeetPrinceLai_011,黑色指巨大的石碑，你们也见到许多复制品，我们用来记录历史。,"Hắc ám chỉ tấm bia đá khổng lồ, các vị cũng thấy nhiều bản sao rồi, chúng tôi dùng để ghi chép lịch sử.",漆黒とは巨大な石碑です。今までたくさんのレプリカをごらんになったと思いますが……我々は石碑を通じて歴史を記録しています。,"검은색은 거대한 스텔라를 말하는 거고, 너네들도 이미 많은 복제품들을 봤겠지만, 우리는 그것들을 통해 역사를 기록해요.",黑色指巨大的石碑，你們也見到許多複製品，我們用來記錄歷史。,CT_C02_UM_Main2007006_MeetPrinceLai_011
+CT_C02_UM_Main2007006_MeetPrinceLai_012,彩虹是阿尔林铎的传说，据说每一次看见，都是将生物送回天上。,"Cầu vồng là truyền thuyết của Allindo, tương truyền mỗi khi xuất hiện đều đưa sinh linh trở về bầu trời.",虹はこの星の伝説で、生き物を空に送り返すといわれています。,"무지개는 알린도에 전해져오는 전설이에요, 전설에 따르면 생물을 하늘로 돌려보내는 거라고 하더군요.",彩虹是阿爾林鐸的傳說，據說每一次看見，都是將生物送回天上。,CT_C02_UM_Main2007006_MeetPrinceLai_012
+CT_C02_UM_Main2007006_MeetPrinceLai_013,最后一句，我想在哪儿都一样吧，情不自禁、手舞足蹈。,"Còn câu cuối thì ở đâu chắc cũng giống nhau thôi, bất giác vui sướng mà nhảy múa.","最後の言葉は、どの星でも同じように……昂る気持を抑えられず
+思わず身体が動き出してしまう。そういうことです。",마지막 노랫말은 자신이 어디에 있던 상관없이 자신도 모르게 즐겁게 춤을 춘다는 말이에요.,最後一句，我想在哪都一樣吧，情不自禁、手舞足蹈。,CT_C02_UM_Main2007006_MeetPrinceLai_013
+CT_C02_UM_Main2007006_MeetPrinceLai_014,已经记下来了，感谢您慷慨的解答。,"Đã ghi chép đầy đủ, cảm ơn cô đã hào phóng giải đáp.",なるほど。記録いたしました。ありがとうございます。,해당 내용은 이미 기록되었습니다. 좋은 답변 감사드립니다.,已經記下來了，感謝您慷慨的解答。,CT_C02_UM_Main2007006_MeetPrinceLai_014
+CT_C02_UM_Main2007006_MeetPrinceLai_015,哦——我的船长！,Ôi—Thuyền trưởng của tôi!,おお、船長！　我が船長よ！,아─나의 선장이시여!,哦——我的船長！,CT_C02_UM_Main2007006_MeetPrinceLai_015
+CT_C02_UM_Main2007006_MeetPrinceLai_016,快看看墙上的文字，雁。,"Yan, mau xem dòng chữ trên tường kìa.",雁、壁に何か書かれている様子です！,"옌, 여기 벽에 있는 문자들 좀 봐봐.",快看看牆上的文字，雁。,CT_C02_UM_Main2007006_MeetPrinceLai_016
+CT_C02_UM_Main2007006_MeetPrinceLai_017,别大惊小怪。,Đừng làm quá lên thế.,ずいぶんと大げさだな。,왜 이렇게 호들갑이야.,別大驚小怪。,CT_C02_UM_Main2007006_MeetPrinceLai_017
+CT_C02_UM_Main2007006_MeetPrinceLai_018,地球人为日风港带来了航海故事，远航的船、滑翔的白鸟。,"Người Trái Đất đã mang tới Cảng Nhật Phong những câu chuyện viễn du, những con tàu vượt biển sao và loài chim trắng sải cánh.","地球人が日風港に航海の物語を持ち込んだんですよ。
+海に出る船そして空を舞う白鳥の物語を……","지구인이 윈드워드 포트를 위해, 항해에 대한 이야기들, 멀리 항해할 수 있는 배, 하늘을 나는 하얀 새를 가지고 왔대.",地球人為日風港帶來了航海故事，遠航的船、滑翔的白鳥。,CT_C02_UM_Main2007006_MeetPrinceLai_018
+CT_C02_UM_Main2007006_MeetPrinceLai_019,薇³小姐……,Cô Vi³...,Vi³さん……,비³ 씨...,薇³小姐……,CT_C02_UM_Main2007006_MeetPrinceLai_019
+CT_C02_UM_Main2007006_MeetPrinceLai_020,怎么了？,Sao thế?,なに？,무슨 일이시죠?,怎麼了？,CT_C02_UM_Main2007006_MeetPrinceLai_020
+CT_C02_UM_Main2007006_MeetPrinceLai_021,你有什么心事？,Cô đang có tâm sự gì à?,何か悩みがあるのでしょうか。,무슨 걱정이 있으신가요?,你有什麼心事？,CT_C02_UM_Main2007006_MeetPrinceLai_021
+CT_C02_UM_Main2007006_MeetPrinceLai_022,没什么。怎么会这么问呢？零²小姐。,"Không có gì. Sao cô lại hỏi thế, cô ZERO²?",どうしてそう思うの？,아니에요. 왜 그렇게 물어보시죠? 레이² 씨.,沒什麼。怎麼會這麼問呢？零²小姐。,CT_C02_UM_Main2007006_MeetPrinceLai_022
+CT_C02_UM_Main2007006_MeetPrinceLai_023,是平时的你，脑子里会有很多想法，脱口而出，甚至不需要我问。,"Bình thường trong đầu cô có đầy ý tưởng, nói ra luôn chẳng cần tôi phải hỏi.","いえ……いつものVi³さんは何でもお話してくださるのに……
+今日は少し様子が違うようでしたので……","평소의 당신이라면, 제가 굳이 물어보지 않아도 알아서 머릿속의 생각들을 입 밖으로 꺼냈을 테니까요.",是平時的你，腦子裡會有很多想法，脫口而出，甚至不需要我問。,CT_C02_UM_Main2007006_MeetPrinceLai_023
+CT_C02_UM_Main2007006_MeetPrinceLai_024,嗯……对不起，我说不明白。,"Ừm... xin lỗi, tôi cũng không giải thích rõ được.",……そんなことないよ。,"음... 미안해요, 어떻게 말해야 될지 모르겠어요.",嗯……對不起，我也說不清楚。,CT_C02_UM_Main2007006_MeetPrinceLai_024
+CT_C02_UM_Main2007006_MeetPrinceLai_025,没关系的。,Không sao đâu.,……失礼しました。変なことを言ってしまいましたね……,괜찮아요.,沒關係的。,CT_C02_UM_Main2007006_MeetPrinceLai_025
+DLG_C02_UM_Main2007006_MeetPrinceLai_001,亲爱的“薇奥拉”，无畏号即将启航，你来的正是时候。,"""Viola"" yêu dấu, tàu Dauntless sắp khởi hành rồi, em tới thật đúng lúc.","ああ……Vi³……いや、親愛なる「ヴィオラ」。
+この、ドーントレス号が間もなく出航になるときに来てくれるなんて。","사랑하는 ""비올라"", 마침 잘 왔어. 이제 곧 돈틀리스가 출항할 거란다.",親愛的「薇奧拉」，無畏號即將啟航，你來的正是時候。,DLG_C02_UM_Main2007006_MeetPrinceLai_001
+DLG_C02_UM_Main2007006_MeetPrinceLai_002,我不再是那个听你讲航海故事的女孩儿了。,Em không còn là cô bé ngồi nghe anh kể chuyện viễn du nữa rồi.,Λ……私はもうΛの航海物語を黙って聞いているだけの子どもじゃない……,난 더 이상 당신의 항해 이야기를 듣기만 하던 꼬마 애가 아니야.,我不再是那個聽你講航海故事的女孩了。,DLG_C02_UM_Main2007006_MeetPrinceLai_002
+DLG_C02_UM_Main2007006_MeetPrinceLai_003,这可不是航海故事，这是莎士比亚。,"Đây không phải chuyện viễn du, đây là Shakespeare.",『十二夜』はシェイクスピアだ。ただの物語じゃないよ。,"이건 단순한 항해 이야기가 아니란다, 이건 셰익스피어야.",這可不是航海故事，這是莎士比亞。,DLG_C02_UM_Main2007006_MeetPrinceLai_003
+DLG_C02_UM_Main2007006_MeetPrinceLai_004,谁是莎士比亚？,Shakespeare là ai?,シェイクスピア？,셰익스피어가 누군데?,誰是莎士比亞？,DLG_C02_UM_Main2007006_MeetPrinceLai_004
+DLG_C02_UM_Main2007006_MeetPrinceLai_005,你需要，我会为你预约文学课。,"Cô cần học thêm văn học đấy, tôi sẽ đặt lịch lớp cho cô.",雁、必要であれば今すぐ文学のレッスンを予約しましょう。,필요하다면 내가 문학수업을 예약해 줄게.,你需要，我會為你預約文學課。,DLG_C02_UM_Main2007006_MeetPrinceLai_005
+DLG_C02_UM_Main2007006_MeetPrinceLai_006,黑发的小姐，你手里拿的是地球相机，对吧？过去有位摄影师为日风港开埠留下合影。,"Quý cô tóc đen, trên tay cô là máy ảnh Trái Đất phải không? Trước kia có một nhiếp ảnh gia đã chụp ảnh kỷ niệm ngày khai trương Cảng Nhật Phong.","地球のお嬢さんだね。
+あなたが持っているそれは……地球製のカメラだ。懐かしい……
+昔、地球人のカメラマンが日風港を開放した記念に写真を撮ってくれたことを思い出すよ。","흑발의 아가씨, 손에 들고 있는 건 지구의 카메라 맞나요? 전에 윈드워드 포트 항구를 개항할 때도 사진가 한 분이 오셔서 사진을 찍으셨죠.",黑髮的小姐，你手裡拿的是地球相機，對吧？過去有位攝影師為日風港開埠留下合影。,DLG_C02_UM_Main2007006_MeetPrinceLai_006
+Placeholder_C02_UM_Main2007006_MeetPrinceLai_001,【莱掏出照片。,[Lam lấy ra một tấm ảnh],【Λが写真を取り出す。,【莱掏出照片。,【萊掏出照片。,
+Placeholder_C02_UM_Main2007006_MeetPrinceLai_002,【照片出现在雁的笔记本里。,[Tấm ảnh xuất hiện trong Sổ Ghi Chép của Yan],【写真が雁のノートに現れる。,【照片出现在雁的笔记本里。,【照片出現在雁的筆記本裡。,
+DLG_C02_UM_Main2007006_MeetPrinceLai_007,等待起飞的日子，每天都在重复，见到你我才意识到时间已经过去。,"Những ngày chờ cất cánh cứ lặp đi lặp lại, mãi đến khi gặp lại em anh mới nhận ra thời gian đã trôi qua bao lâu.","私はね、出航の日をずっと待ち望んでいたんだ……
+ヴィオラ、君に会えてようやく実感が湧いてきたよ。","이륙을 고대하던 날들이 계속 반복되었고, 너를 만나고 나서야 비로소 시간이 훌쩍 흘렀다는 걸 느꼈단다.",等待起飛的日子，每天都在重複，見到你我才意識到時間已經過去。,DLG_C02_UM_Main2007006_MeetPrinceLai_007
+DLG_C02_UM_Main2007006_MeetPrinceLai_008,距离那一天越来越近，风暴指引你到此，你愿意登上“无畏号”吗？,"Ngày đó đang tới rất gần, Cơn Bão đã dẫn lối cho em tới đây, em có muốn lên tàu ""Dauntless"" không?","その日はーーもうすぐだ。暴風が君をここまで導いたんだから。
+さあ、一緒にドーントレス号に乗ってくれるだろう？","점점 그날이 가까워져 스톰이 널 이곳으로 인도했구나. ""돈틀리스""에 오르지 않겠니?",距離那一天越來越近，風暴指引你到此，你願意登上「無畏號」嗎？,DLG_C02_UM_Main2007006_MeetPrinceLai_008
+DLG_C02_UM_Main2007006_MeetPrinceLai_009,“无畏”的终点在哪里。,"Điểm đến của ""Dauntless"" là ở đâu?",「ドーントレス号」で何をするの？,"""돈틀리스""의 그 끝은 어디지?",「無畏」的終點在哪裡？,DLG_C02_UM_Main2007006_MeetPrinceLai_009
+DLG_C02_UM_Main2007006_MeetPrinceLai_010,它必须飞出阿尔林铎，我对所有人承诺过。,"Nó nhất định phải bay khỏi Allindo, anh đã hứa với tất cả mọi người rồi.",惑星アリンドからの旅立ちーーみんなと約束をしたからね。,"꼭 알린도를 벗어날 거란다, 난 여기 모든 사람들과 약속했어.",它必須飛出阿爾林鐸，我對所有人承諾過。,DLG_C02_UM_Main2007006_MeetPrinceLai_010
+DLG_C02_UM_Main2007006_MeetPrinceLai_011,我们飞不出去的。,Chúng ta không bay ra khỏi đây được đâu.,アリンドを離れるなんて……無理なんだよ……,우린 절대 벗어날 수 없어.,我們飛不出去的。,DLG_C02_UM_Main2007006_MeetPrinceLai_011
+DLG_C02_UM_Main2007006_MeetPrinceLai_012,我们能。,Chúng ta làm được.,必ずやり遂げるさ。,우린 할 수 있어.,我們能。,DLG_C02_UM_Main2007006_MeetPrinceLai_012
+DLG_C02_UM_Main2007006_MeetPrinceLai_013,我走过的每一段路都在提醒我，阿尔林铎生命的负重。,Mỗi con đường anh từng đi qua đều nhắc nhở anh về gánh nặng của sinh mệnh Allindo.,"……ここまでの旅で……
+私は「この星」の命の重さをずっと感じてた。",내가 한발 한발 걸어온 모든 길들이 나에게 알린도의 생명의 무게에 대해 일깨워줬어.,我走過的每一段路都在提醒我，阿爾林鐸生命的負重。,DLG_C02_UM_Main2007006_MeetPrinceLai_013
+DLG_C02_UM_Main2007006_MeetPrinceLai_014,如果，星空从不为阿尔林铎而降落，我们就超越它。,"Nếu bầu trời sao chưa bao giờ sà xuống vì Allindo, vậy chúng ta sẽ tự mình vượt lên trên nó.","星空がアリンドのために降ることがないのなら、
+私たちがその上へ行くしかないだろう？",만약 별로 가득한 하늘이 알린도에 떨어져 주지 않는다면 우리가 그 하늘을 뛰어넘겠어.,如果，星空從不為阿爾林鐸而降落，我們就超越它。,DLG_C02_UM_Main2007006_MeetPrinceLai_014
+DLG_C02_UM_Main2007006_MeetPrinceLai_015,留在这里，就永远不知道我们的渺小。,Ở mãi nơi này thì chẳng bao giờ biết được chúng ta nhỏ bé đến nhường nào.,ここに留まっていれば、自分がいかに小さな存在であるかということも……永遠に知ることはない。,계속 이곳에 머물면 영원히 우리 자신이 얼마나 미미한 존재인지 알지 못할 테지.,留在這裡，就永遠不知道我們的渺小。,DLG_C02_UM_Main2007006_MeetPrinceLai_015
+Placeholder_C02_UM_Main2007006_MeetPrinceLai_003,【有一只车票鸟飘进莱的藏身处，莱伸出手，车票鸟停在他的手指上。莱似乎读取到了某种信息。,"[Một con chim đưa tin bay vào chỗ ẩn náu của Lam, đậu lên ngón tay anh. Lam dường như đọc được thông tin gì đó.]",【一羽の鳥がΛの隠れ家に飛び込んで、Λのそばに止まる。Λは頭を傾け、なにかの情報を読み取ったようだ。,【有一只车票鸟飘进莱的藏身处，莱伸出手，车票鸟停在他的手指上。莱似乎读取到了某种信息。,【有一隻車票鳥飄進萊的藏身處，萊伸出手，車票鳥停在他的手指上。萊似乎讀取到了某種訊息。,
+Placeholder_C02_UM_Main2007006_MeetPrinceLai_004,【有个白兵进入莱的藏身处，对话。,[Một lính áo trắng bước vào chỗ ẩn náu của Lam. BẮT ĐẦU THOẠI.],【白兵士がΛの隠れ家に入り、会話する。,【有个白兵进入莱的藏身处，对话。,【有個白兵進入萊的藏身處，對話。,
+DLG_C02_UM_Main2007006_MeetPrinceLai_016,报——报告！,Báo—báo cáo!,ほ……報告します！,보─ 보고드립니다!,報——報告！,DLG_C02_UM_Main2007006_MeetPrinceLai_016
+DLG_C02_UM_Main2007006_MeetPrinceLai_017,被发现了！,Bị phát hiện rồi!,見つかってしまいました……！,발각됐습니다!,被發現了！,DLG_C02_UM_Main2007006_MeetPrinceLai_017
+DLG_C02_UM_Main2007006_MeetPrinceLai_018,知道了。,Biết rồi.,……そうか。,알겠다.,知道了。,DLG_C02_UM_Main2007006_MeetPrinceLai_018
+Placeholder_C02_UM_Main2007006_MeetPrinceLai_005,【莱起身。,[Lam đứng dậy.],【莱起身。,【莱起身。,【萊起身。,
+DLG_C02_UM_Main2007006_MeetPrinceLai_019,我们还没谈完。,Chúng ta vẫn chưa nói xong.,ちょっと待って。話はまだーー,우리 얘기 아직 안 끝났어.,我們還沒談完。,DLG_C02_UM_Main2007006_MeetPrinceLai_019
+DLG_C02_UM_Main2007006_MeetPrinceLai_020,有紧急的事情，我们先到这儿。,"Có việc khẩn cấp, hôm nay tạm dừng ở đây.",急用ができたんだ。またあとで話そう。,"급한 일이 생겼으니, 우리의 얘기는 여기까지만 하도록 하자꾸나.",有緊急的事情，我們先到這。,DLG_C02_UM_Main2007006_MeetPrinceLai_020
+DLG_C02_UM_Main2007006_MeetPrinceLai_021,给我一点时间，我能帮你解决麻烦。,"Cho em chút thời gian, em có thể giải quyết rắc rối giúp anh.",待てない、だから……私もその急用っての、手伝うよ。,"내게 시간을 좀 줘, 내가 해결할 수 있어.",給我一點時間，我能幫你解決麻煩。,DLG_C02_UM_Main2007006_MeetPrinceLai_021
+DLG_C02_UM_Main2007006_MeetPrinceLai_022,你去试试吧，可以从另一侧回到上面。,"Cứ thử xem, em có thể đi lên phía trên từ lối bên kia.",……そうか。なら、あちら側から登った方に向かってほしい。,"한번 해보려무나, 다른 쪽으로 돌아가서 올라갈 수 있단다.",你去試試吧，可以從另一側回到上面。,DLG_C02_UM_Main2007006_MeetPrinceLai_022
+DLG_C02_UM_Main2007006_MeetPrinceLai_023,等等，在风榫古道的时候攻击我们的女人，现在也在贸易地吗？,"Khoan đã, người phụ nữ tấn công tụi mình ở Cổ Đạo Xói Gió giờ cũng đang ở Khu Giao Thương sao?",すみません……風蝕古道で私たちを襲撃した女性もこの先にいますか？,"잠깐만요, 스카워드 로드에서 우릴 공격했던 여자는 지금도 무역 지역에 있는 건가요?",等等，在風榫古道的時候攻擊我們的女人，現在也在貿易地嗎？,DLG_C02_UM_Main2007006_MeetPrinceLai_023
+DLG_C02_UM_Main2007006_MeetPrinceLai_024,很可能是她……为了以防万一，给你们。,"Rất có thể là cô ta... phòng hờ bất trắc, cầm lấy thứ này đi.",ああ、きっと彼女もいる。念のため、これを渡しておくよ。,아마 그럴 거예요. 혹시 모르니 이걸 여러분들께 드리죠.,很可能是她……以防萬一，給你們。,DLG_C02_UM_Main2007006_MeetPrinceLai_024
+DLG_C02_UM_Main2007006_MeetPrinceLai_025,你们一定见过她的红眼，凭现在的你们是没办法对付的。,"Các vị hẳn đã thấy con chim mắt đỏ của cô ta rồi, với thực lực hiện tại các vị không đối phó nổi đâu.","彼女とはもう会ったんだろう。
+あの赤眼はーー今の君たちでは太刀打ちできないはずだ。",당신들은 이미 그녀의 레드 아이를 만나 본 적이 있겠죠. 하지만 현재 당신들로는 대처할 방법이 없을 겁니다.,你們一定見過她的紅眼，憑現在的你們是沒辦法對付的。,DLG_C02_UM_Main2007006_MeetPrinceLai_025
+DLG_C02_UM_Main2007006_MeetPrinceLai_026,针对她这样灰体强大的夏塔拉人，我们制造了这种熵核。,"Để khắc chế những người Shadarra có Thể Xám hùng mạnh như cô ta, chúng tôi đã chế tạo ra loại Lõi Entropy này.","これは、彼女のような強い灰体を持つシャダラ人への対策として
+私たちが作ったものだよ。","그녀처럼 강한 심비온트를 가진 샤다라인과 대항하기 위해, 저희는 이와 같은 엔트로피스를 만들었습니다.",針對她這樣灰體強大的夏塔拉人，我們製造了這種熵核。,DLG_C02_UM_Main2007006_MeetPrinceLai_026
+DLG_C02_UM_Main2007006_MeetPrinceLai_027,在冲击熵核的基础上调整内芯的排列方法。,Được cải tiến cách sắp xếp lõi bên trong dựa trên Lõi Entropy Xung Kích.,「衝撃」のエントロピースをベースに、内部のコアを調整した。,충격 엔트로피스를 기반으로 내부 코어를 정렬하는 방법을 사용했습니다.,在衝擊熵核的基礎上調整內芯的排列方法。,DLG_C02_UM_Main2007006_MeetPrinceLai_027
+DLG_C02_UM_Main2007006_MeetPrinceLai_028,在对方攻击时释放能冲散她的原质束，起到防御效果。,"Kích hoạt khi đối phương tấn công sẽ làm phân tán Tia Nguyên Chất của cô ta, tạo hiệu quả phòng thủ.",彼女の攻撃時に使用すれば、その原質線を無効化できるだろう。,상대방이 공격해올 때 발사하여 그녀의 아스트로스펙트를 분산시켜 방어 효과를 만듭니다.,在對方攻擊時釋放能衝散她的原質束，起到防禦效果。,DLG_C02_UM_Main2007006_MeetPrinceLai_028
+DLG_C02_UM_Main2007006_MeetPrinceLai_029,预祝你们平安返航。,Chúc các vị thượng lộ bình an.,ーー武運を祈るよ。,무사 귀항을 기원합니다.,預祝你們平安返航。,DLG_C02_UM_Main2007006_MeetPrinceLai_029
+DLG_C02_UM_Main2007007_ChessWithLiang_001,这是一种很直接的游戏。,Đây là một trò chơi rất trực diện.,これはシンプルなゲームだ……,이건 매우 원초적인 게임이지.,這是一種很直接的遊戲。,DLG_C02_UM_Main2007007_ChessWithLiang_001
+DLG_C02_UM_Main2007007_ChessWithLiang_002,占据，翻转，吞噬。,"Chiếm giữ, lật ngược, nuốt chửng.",奪い合い、ひっくり返して、呑み込む。,"뺏고, 뒤집고, 삼킨다.",佔據，翻轉，吞噬。,DLG_C02_UM_Main2007007_ChessWithLiang_002
+DLG_C02_UM_Main2007007_ChessWithLiang_003,来一局？,Làm một ván chứ?,よかったら、一局どうだい？,한 판 붙어볼래?,來一局？,DLG_C02_UM_Main2007007_ChessWithLiang_003
+Placeholder_C02_UM_Main2007007_ChessWithLiang_001,【椋放下一个棋子，示意主角坐下。,"[Starling đặt một quân cờ Astra-Do xuống, ra hiệu cho nhóm nhân vật chính ngồi xuống.]",【リョウが1つの駒を置き、主人公に座るように示す。,【椋放下一个棋子，示意主角坐下。,【椋放下一個棋子，示意主角坐下。,
+Placeholder_C02_UM_Main2007007_ChessWithLiang_002,【强制玩家必须玩一局人机黑白棋局，从这里开始黑白棋投放。,[BẮT BUỘC. Người chơi phải đấu một ván cờ Astra-Do với máy. BẮT ĐẦU VÁN CỜ],【プレイヤーを強制的にNPCとオセロ対局を1局プレイさせる。ここからオセロモードを投入。,【强制玩家必须玩一局人机黑白棋局，从这里开始黑白棋投放。,【強制玩家必須玩一局機器人黑白棋局，從這裡開始黑白棋投放。,
+Placeholder_C02_UM_Main2007007_ChessWithLiangInChess_001,【棋局中对话。,[Trong ván cờ Astra-Do. BẮT ĐẦU THOẠI],【対局中の会話。,【棋局中对话。,【棋局中對話。,
+BK_C02_UM_Main2007007_ChessWithLiangInChess_001,德特谈起他的航海了吗？,Deter có nhắc tới chuyến viễn du của hắn không?,ディタはなんか言ってたかい？,디터가 자신의 항해 이야기에 대해 얘기한 적 있어?,德特談起他的航海了嗎？,BK_C02_UM_Main2007007_ChessWithLiangInChess_001
+BK_C02_UM_Main2007007_ChessWithLiangInChess_002,谁？,Ai cơ?,ディタ？,누구요?,誰？,BK_C02_UM_Main2007007_ChessWithLiangInChess_002
+BK_C02_UM_Main2007007_ChessWithLiangInChess_003,那就不重要了。我也认识你，薇³小姐。或许你对我完全没印象了，但我的确见过你。,"Vậy không quan trọng. Ta cũng biết ngươi, cô Vi³. Có lẽ ngươi chẳng còn chút ấn tượng nào, nhưng ta chắc chắn từng gặp ngươi.","……いや、なんでもない。
+ところで、あたしはアンタのことを知っている。アンタは忘れているかもしれないけど…実は会ったこともあるんだ。","딱히 중요한 건 아냐. 비³ 씨, 난 당신을 알아. 당신은 나를 모를 수도 있겠지만, 확실한 건 난 당신을 본 적이 있어.",那就不重要了。我也認識你，薇³小姐，或許你對我完全沒印象了，但我的確見過你。,BK_C02_UM_Main2007007_ChessWithLiangInChess_003
+BK_C02_UM_Main2007007_ChessWithLiangInChess_004,抱歉，我确实想不起来。您为什么要攻击我们？,"Xin lỗi, tôi thật sự không nhớ ra. Tại sao cô lại tấn công chúng tôi?","……申し訳ないけど、本当に思い出せない。
+それに、なんで私たちを襲ったの？","죄송해요, 기억이 잘 안 나네요. 왜 저희를 공격하시는 건가요?",抱歉，我確實想不起來，您為什麼要攻擊我們？,BK_C02_UM_Main2007007_ChessWithLiangInChess_004
+BK_C02_UM_Main2007007_ChessWithLiangInChess_005,破碎的夏塔拉，倒吊在太阳上灼烧。,"Shadarra tan vỡ, bị treo ngược trên mặt trời mà thiêu đốt.",壊れた夜ノ国……吊されて太陽に焼かれ……,산산조각이 나버린 샤다라는 태양에 거꾸로 매달린 채 타오르고 있지.,破碎的夏塔拉，倒吊在太陽上灼燒。,BK_C02_UM_Main2007007_ChessWithLiangInChess_005
+BK_C02_UM_Main2007007_ChessWithLiangInChess_006,都燃的阳光很刺眼了……,Ánh nắng Doran thật chói mắt...,ドランはまぶしいほど光を浴びているというのに……,도란의 햇빛은 너무나도 눈부셔...,都燃的陽光很刺眼了……,BK_C02_UM_Main2007007_ChessWithLiangInChess_006
+BK_C02_UM_Main2007007_ChessWithLiangInChess_007,凭什么都燃阳光普照，夏塔拉不见光明。,"Dựa vào đâu mà Doran ngập tràn ánh dương, còn Shadarra chẳng bao giờ thấy ánh sáng?","なぜドランばかりが太陽に祝福されて
+シャダラは光を浴びることすらかなわないんだ……！","어째서 도란은 햇빛으로 가득 찬 데, 샤다라는 어둠만 있는 걸까.",憑什麼都燃陽光普照，夏塔拉不見光明。,BK_C02_UM_Main2007007_ChessWithLiangInChess_007
+BK_C02_UM_Main2007007_ChessWithLiangInChess_008,星曾安慰我们，都燃和夏塔拉是一样的命运。你觉得呢，薇³小姐？,"Astero từng an ủi chúng ta rằng Doran và Shadarra cùng chung số phận. Ngươi thấy sao, cô Vi³?","アステロはそんなあたしたちを慰めてくれたんだ。
+両方とも結局同じ運命をたどる、と。Vi³……アンタはどう思う？","아스테로 님은 도란과 샤다라는 같은 운명이라고 우릴 위로해 주셨지. 당신은 어떻게 생각해, 비³ 씨?",星曾安慰我們，都燃和夏塔拉是一樣的命運。你覺得呢？薇³小姐。,BK_C02_UM_Main2007007_ChessWithLiangInChess_008
+BK_C02_UM_Main2007007_ChessWithLiangInChess_009,您为什么而痛苦呢？,Điều gì khiến cô đau khổ đến vậy?,……どうして、そんなに苦しそうにしているの……？,무엇이 당신을 그토록 고통스럽게 하는 거죠?,您為什麼而痛苦呢？,BK_C02_UM_Main2007007_ChessWithLiangInChess_009
+CG_C02_UM_Main07_BattleWithLiang_001,对局才刚刚开始。,Ván cờ mới chỉ bắt đầu thôi.,……遊びはここまでだ！,대결은 지금부터야.,對局才剛剛開始。,CG_C02_UM_Main07_BattleWithLiang_001
+DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_001,请您告诉我，夏塔拉到底发生了什么事。,"Xin hãy nói cho tôi biết, rốt cuộc Shadarra đã xảy ra chuyện gì?",……私、シャダラで何があったか知らないの。いったい、何があったの……？,샤다라에 도대체 무슨 일이 있었던 건지 알려주세요.,請您告訴我，夏塔拉到底發生了什麼事。,DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_001
+DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_002,……我遭遇了一次风暴。,...Tôi đã gặp một cơn bão.,……私たちは、暴風に遭遇した。,...저는 스톰을 만났어요.,……我遭遇了一次風暴。,DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_002
+DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_003,远不到重启的时间，但是……石碑发出这么强烈的警告。,"Vẫn còn rất lâu mới đến kỳ Tái Khởi, vậy mà... bia đá lại phát ra cảnh báo dữ dội đến thế.","まだまだ先のはずなのに……黒石碑から強烈なーー
+リセットへの警告を感じたの。",아직 리셋할 시간이 아닌데... 스텔라가 이 정도로 강력하게 경고를 하고 있다니.,遠不到重啟的時間，但是……石碑發出這麼強烈的警告。,DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_003
+DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_004,星一定做了什么。,Nhất định là Astero đã làm gì đó.,だから、アステロが何かしたんじゃないかって……,아스테로 씨가 뭔가를 한 게 틀림없어요.,星一定做了什麼。,DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_004
+DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_005,这件事和我们所有人都有关。,Chuyện này liên quan tới tất cả chúng ta.,どうか、教えてください。ここにいる私たち……全員に関わることです。,이 일은 우리 모두와 연관이 있어요.,這件事和我們所有人都有關。,DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_005
+Placeholder_C02_UM_Main2007007_BattleWithLiangAfterWin_001,【椋沉默。,[Starling im lặng],【リョウは黙っている。,【椋沉默。,【椋沉默。,
+DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_006,MAdo saNONru EnoroECHkon,MAdo saNONru EnoroECHkon,MAdo saNONru EnoroECHkon,MAdo saNONru EnoroECHkon,MAdo saNONru EnoroECHkon,DLG_C02_UM_Main2007007_BattleWithLiangAfterWin_006
+Placeholder_C02_UM_Main2007007_BattleWithLiangAfterWin_002,【椋起身，冷眼看薇³，离开赌场。,"[Starling đứng dậy, lạnh lùng nhìn Vi³ rồi rời khỏi tiệm cờ Astra-Do.]",【リョウが立ち上がり、Vi³を冷たい目で見つめ、カジノを去る。,【椋起身，冷眼看薇³，离开赌场。,【椋起身，冷眼看薇³，離開賭場。,
+Placeholder_C02_UM_Main2007007_LiangLeave_001,【演出：椋来到赌场门口，与站在门口等待的德特对视。,"[CẢNH DIỄN: Starling ra tới cửa tiệm cờ Astra-Do, chạm mắt với Deter đang đứng chờ ngoài cửa.]",【演出：リョウがカジノの入り口にやって来て、そこで待っているディタと視線を交わす。,【演出：椋来到赌场门口，与站在门口等待的德特对视。,【演出：椋來到賭場門口，與站在門口等待的德特對視。,
+Placeholder_C02_UM_Main2007007_LiangLeave_002,【切回主角团，对话。,[CHUYỂN CẢNH. Quay lại nhóm nhân vật chính. BẮT ĐẦU THOẠI],【カメラは主人公たちに戻り、会話。,【切回主角团，对话。,【切回主角團，對話。,
+DLG_C02_UM_Main2007007_LiangLeave_001,她不愿意告诉我。,Cô ấy không chịu nói cho tôi biết.,…何も教えてくれない、か……,저에게 말해주기 싫은가 봐요.,她不願意告訴我。,DLG_C02_UM_Main2007007_LiangLeave_001
+DLG_C02_UM_Main2007007_LiangLeave_002,可能就是你想的那样，只是我们还需要更多线索。,"Có lẽ đúng như cậu đoán, nhưng chúng ta vẫn cần thêm manh mối.","私たちの考えは合っているのかもしれませんが…
+確信までの手がかりが足りません","아마도 당신이 생각하는 그런 것 같아요, 다만 저희는 더 많은 단서가 필요해요.",可能就是你想的那樣，只是我們還需要更多線索。,DLG_C02_UM_Main2007007_LiangLeave_002
+DLG_C02_UM_Main2007007_LiangLeave_003,在黑石碑警告我们的情况下，不能让莱再做冒险的事情。,"Hắc Bi đã cảnh báo rồi, không thể để Lam tiếp tục làm chuyện mạo hiểm nữa.","とにかく、黒石碑（ペナンブラン）から警告が発せられた以上
+Λには思いとどまってもらわないと……",페넘브라의 경고에 의하면 라이가 더 이상 위험한 행동을 하면 안 돼요.,在黑石碑警告我們的情況下，不能讓萊再做冒險的事情。,DLG_C02_UM_Main2007007_LiangLeave_003
+DLG_C02_UM_Main2007007_LiangLeave_004,去找他，我得再和他谈谈。,"Đi tìm anh ấy thôi, tôi phải nói chuyện với anh ấy lần nữa.",Λともう一度、話をしてみる,그를 찾아서 다시 이야기를 해봐야겠어요.,去找他，我得再和他談談。,DLG_C02_UM_Main2007007_LiangLeave_004
+DLG_C02_UM_Main2007007_LiangLeave_005,和你要做的事有关系吗？我是指你提到了风暴和重启。,Chuyện này liên quan tới việc cậu phải làm sao? Ý tôi là lúc nãy cậu nhắc tới Cơn Bão và Tái Khởi.,"すまないが、どういうことだ…
+暴風や、そのリセットというのは…Vi³の「使命」に関係があるのか…？",그게 네가 해야 할 일이랑 관계가 있는 거야? 내 말은 네가 말한 스톰이랑 리셋에 대해 말이야.,和你要做的事有關係嗎？我是指你提到了風暴和重啟。,DLG_C02_UM_Main2007007_LiangLeave_005
+DLG_C02_UM_Main2007007_LiangLeave_006,是的，雁。很不幸，我的使命与灾难相关。,"Đúng vậy, Yan. Thật không may, sứ mệnh của tôi gắn liền với thảm họa.",うん、残念ながら、ね。私の使命は災いにかかわるものだから……,"있어, 옌. 불행히도 내 사명은 재난과 연관되어 있어.",是的，雁。很不幸，我的使命與災難相關。,DLG_C02_UM_Main2007007_LiangLeave_006
+DLG_C02_UM_Main2007007_LiangAndDete_001,星呢？,Astero đâu?,アステロはどこだ？,아스테로 님은?,星呢？,DLG_C02_UM_Main2007007_LiangAndDete_001
+DLG_C02_UM_Main2007007_LiangAndDete_002,我找不到她。,Ta không tìm thấy ngài ấy.,見つからない……,아직 못 찾았어.,我找不到她。,DLG_C02_UM_Main2007007_LiangAndDete_002
+DLG_C02_UM_Main2007007_LiangAndDete_003,要不跟我们走。,Hay đi cùng chúng tôi đi.,じゃあ、いっしょに来るか,아니면 우리랑 같이 가자.,要不跟我們走。,DLG_C02_UM_Main2007007_LiangAndDete_003
+DLG_C02_UM_Main2007007_LiangAndDete_004,莱对你来说重要吗？,Lam quan trọng với anh đến thế sao?,……アンタにとって、Λはどういう人間？,라이가 너한테 그렇게 중요한 존재야?,萊對你來說重要嗎？,DLG_C02_UM_Main2007007_LiangAndDete_004
+DLG_C02_UM_Main2007007_LiangAndDete_005,就像星对你一样。,Giống như Astero đối với cô vậy.,おまえにとってのアステロと同じだよ,아스테로 님에 대한 너의 마음과 같아.,就像星對你一樣。,DLG_C02_UM_Main2007007_LiangAndDete_005
+DLG_C02_UM_Main2007007_LiangAndDete_006,也对，我们追随的人多少有点疯。,"Cũng phải, người mà cả hai chúng ta đi theo đều hơi điên rồi.",ははっ……どっちもイカれてるってことだね,하긴 우리가 따르는 사람들이 제정신은 아니지.,也對，我們追隨的人多少有點瘋。,DLG_C02_UM_Main2007007_LiangAndDete_006
+DLG_C02_UM_Main2007007_LiangAndDete_007,看看这颗无聊的星球，取笑我们好不容易积累了一些东西，却要推倒重来。,"Nhìn hành tinh nhàm chán này xem, nó chế giễu mọi thứ chúng ta chật vật tích lũy rồi đòi xóa sạch làm lại.",ホント……つまらない惑星だよ。あたしたちが必死に積み重ねたものをあざ笑うみたいに…リセットしようとしてるんだからさ,"지루해져 버린 행성을 좀 봐봐, 우리가 힘들게 쌓아온 것을 무너뜨리고 다시 쌓는 우릴 보면서 비웃겠지.",看看這顆無聊的星球，取笑我們好不容易積累了一些東西，卻要推倒重來。,DLG_C02_UM_Main2007007_LiangAndDete_007
+DLG_C02_UM_Main2007007_LiangAndDete_008,夏塔拉到底怎么了？,Rốt cuộc Shadarra đã xảy ra chuyện gì?,……シャダラに何があったんだ,샤다라에 도대체 무슨 일이 있었던 거야?,夏塔拉到底怎麼了？,DLG_C02_UM_Main2007007_LiangAndDete_008
+Placeholder_C02_UM_Main2007007_LiangAndDete_001,【椋随手捡起地上的石头，捏碎。,"[Starling tiện tay nhặt hòn đá dưới đất lên, bóp nát.]",【リョウはさりげなく地面から拾った石を握り潰す。,【椋随手捡起地上的石头，捏碎。,【椋隨手撿起地上的石頭，捏碎。,
+DLG_C02_UM_Main2007007_LiangAndDete_009,这就是下场。,Đây chính là kết cục.,アンタの想像通り。,이게 바로 그 끝이다.,這就是下場。,DLG_C02_UM_Main2007007_LiangAndDete_009
+DLG_C02_UM_Main2007007_LiangAndDete_010,莱也一样。,Lam cũng đang làm điều tương tự.,Λも結局、同じ末路をたどるだろうさ。,라이도 똑같아.,萊也一樣。,DLG_C02_UM_Main2007007_LiangAndDete_010
+Placeholder_C02_UM_Main2007007_LiangAndDete_002,【德特震惊，旋即悲痛的表情。,"[Deter bàng hoàng, rồi gương mặt thoáng vẻ đau đớn.]",【ディタは驚く。が、すぐに悲しみの表情を浮かべる。,【德特震惊，旋即悲痛的表情。,【德特震驚，旋即悲痛的表情。,
+DLG_C02_UM_Main2007007_LiangAndDete_011,黑幕，切到主角团视角,[MÀN HÌNH ĐEN. CHUYỂN GÓC NHÌN sang nhóm nhân vật chính.],翻訳不要,黑幕，切到主角团视角,黑幕，切到主角團視角,
+CT_C02_UM_Main2007008_LookForLai_001,夏塔拉……不管了，先去找莱。,"Shadarra... kệ đi, tìm Lam trước đã.","シャダラのことは気にかかるけど……
+まずはΛを探さないと。","샤다라... 됐어, 일단 라이부터 찾자.",夏塔拉……不管了，先去找萊。,CT_C02_UM_Main2007008_LookForLai_001
+CT_C02_UM_Main2007008_LookForLai_002,他在做危险的事情。,Anh ta đang làm chuyện nguy hiểm.,ええ。彼がしようとしていることは危険だと……わかります。,그는 위험한 일을 저지르고 있어요.,他在做危險的事情。,CT_C02_UM_Main2007008_LookForLai_002
+CT_C02_UM_Main2007008_LookForLai_003,是的，要阻止他。,"Đúng vậy, phải ngăn anh ấy lại.",急いで止めないとーー,"알아요, 그를 막아야 해요.",是的，要阻止他。,CT_C02_UM_Main2007008_LookForLai_003
+CT_C02_UM_Main2007008_LookForLai_004,哈哈，雁，在和我聊聊地球吧。,"Ha ha, Yan, kể thêm cho tôi nghe chuyện về Trái Đất đi.",そういえばさ、雁。もっと地球のこと、教えてよ！,"하하, 옌. 나랑 지구 얘기 좀 하자.",哈哈，雁，再和我聊聊地球吧。,CT_C02_UM_Main2007008_LookForLai_004
+CT_C02_UM_Main2007008_LookForLai_005,我可以告诉你一种，我解决不开心的方法。,Tôi có thể bày cho cậu một cách tôi hay dùng mỗi khi thấy không vui.,……地球のストレス解消方法がある。,기분 안 좋을 때 기분 전환하는 방법을 좀 알려줄 수도 있어.,我可以告訴你一種，我解決不開心的方法。,CT_C02_UM_Main2007008_LookForLai_005
+CT_C02_UM_Main2007008_LookForLai_006,嗯……你觉得我……,Ừm... cậu thấy tôi...,……え？　私はーー,음... 네가 보기엔 난...,嗯……你覺得我……,CT_C02_UM_Main2007008_LookForLai_006
+CT_C02_UM_Main2007008_LookForLai_007,我也要听，雁快说。,"Tôi cũng muốn nghe, Yan nói mau đi.",私も知りたいです。どういう方法なんですか？,"저도 듣고 싶네요. 옌 씨, 어서 말해봐요.",我也要聽，雁快說。,CT_C02_UM_Main2007008_LookForLai_007
+CT_C02_UM_Main2007008_LookForLai_008,如果你不开心，你就要尽情的冲天空大吼三声“笨蛋”。,"Nếu thấy không vui, cậu cứ ngửa mặt lên trời hét thật to ba tiếng ""ĐỒ NGỐC"".",空に向かって、思いっきり「バカ」と３回叫ぶ。,"만약 기분이 안 좋은 일이 있을 때는 하늘을 향해 ""바보""라고 세 번 크게 외치면 돼.",如果你不開心，你就要盡情的對天空大吼三聲「笨蛋」。,CT_C02_UM_Main2007008_LookForLai_008
+CT_C02_UM_Main2007008_LookForLai_009,笨蛋！笨蛋！笨蛋！,ĐỒ NGỐC! ĐỒ NGỐC! ĐỒ NGỐC!,………バカ！　バカ！　バカァァァッ！,바보! 바보! 바보!,笨蛋！笨蛋！笨蛋！,CT_C02_UM_Main2007008_LookForLai_009
+CT_C02_UM_Main2007008_LookForLai_010,我真的开心了，雁！,"Tôi thấy vui lên thật rồi này, Yan!",……雁の言う通り、少し楽になったかも……,"기분이 한결 나아졌어, 옌!",我真的開心了，雁！,CT_C02_UM_Main2007008_LookForLai_010
+CT_C02_UM_Main2007008_LookForLai_011,我想，雁要这么做的话，估计会选没人的地方？,Tôi nghĩ nếu là Yan làm vậy thì chắc sẽ chọn chỗ không có ai nhỉ?,雁なら、きっと誰もいないところでしかやらない方法でしょうね。,"내 생각엔 옌, 이건 사람이 없는 곳에서 해야 되는 거 아닐까?",我想，雁要這麼做的話，估計會選沒人的地方？,CT_C02_UM_Main2007008_LookForLai_011
+Placeholder_C02_UM_Main2007008_LookForLai_001,【主角团跑路回到莱藏身处，却发现莱不见了。,[Nhóm nhân vật chính quay lại chỗ ẩn náu của Lam nhưng phát hiện anh đã biến mất.],【主人公たちはΛの隠れ家に戻ってくるが、Λの姿は消えている。,【主角团跑路回到莱藏身处，却发现莱不见了。,【主角團跑路回到萊藏身處，卻發現萊不見了。,
+DLG_C02_UM_Main2007008_LookForLai_001,莱走了，给我留下了这个。,"Lam đi rồi, nhưng để lại thứ này cho tôi.",Λ、行っちゃったの……？　残っていたのはこれだけ……,라이는 나한테 이것만 주고 떠났어.,萊走了，給我留下了這個。,DLG_C02_UM_Main2007008_LookForLai_001
+DLG_C02_UM_Main2007008_LookForLai_002,他如果真的要失踪，会更彻底一点，先找下他留给我们什么线索。,"Nếu anh ta thật sự muốn biến mất thì đã xóa sạch dấu vết rồi, cứ tìm xem anh ta để lại manh mối gì cho chúng ta.","ううん……Λがもし本当に行方をくらますならもっとうまくやるはずよ。
+まずは落ち着いて……手がかりを探そう！",만약 정말로 종적을 감출 생각이었다면 더 철저하게 했을 거야. 일단 어떤 단서들을 남겼는지 찾아보자.,他如果真的要失蹤，會更徹底一點，先找下他留給我們什麼線索。,DLG_C02_UM_Main2007008_LookForLai_002
+Placeholder_C02_UM_Main2007008_LookForLai_002,【探索莱的藏身处，随即找到墙面上的一处，浮现图案：一个一侧三片翅膀，一侧螺旋的章纹，和一串阿尔林铎文字。,"[Khi lục tìm chỗ ẩn náu của Lam, một huy hiệu hiện lên trên tường: một bên là 3 cánh chim, một bên là hình xoắn ốc, kèm một dòng chữ Allindish.]",【Λの隠れ家を探索すると、すぐに壁に浮かび上がる紋様を見つける：片側に三枚の羽根、もう片方に螺旋の文様、そして一行のアリンド文字。,【探索莱的藏身处，随即找到墙面上的一处，浮现图案：一个一侧三片翅膀，一侧螺旋的章纹，和一串阿尔林铎文字。,【探索萊的藏身處，隨即找到牆面上的一處，浮現圖案：一個一側三片翅膀，一側螺旋的章紋，和一串阿爾林鐸文字。,
+DLG_C02_UM_Main2007008_LookForLai_003,雁，这是都燃地区神秘又传统的章纹，我已拍照记录，具体你可以查看。,"Yan, đây là huy hiệu truyền thống đầy bí ẩn của Doran, tôi đã chụp ảnh lưu lại để cô xem.","雁。これはドランの紋章です。
+記録とともにノートへ転送しましたので、いつでも閲覧可能です。","옌, 이건 도란 지역의 신비하고 매우 전통적인 문양이야. 사진은 내가 이미 기록해놨으니까, 찾아보면 돼.",雁，這是都燃地區神秘又傳統的章紋，我已拍照記錄，細節你可以查看。,DLG_C02_UM_Main2007008_LookForLai_003
+DLG_C02_UM_Main2007008_LookForLai_004,“黑金”，什么人在使用它？,"""Hắc Kim"", ai là người sử dụng nó?",「黒金」……？　こんなの、使う人いるの？,"""에본겔드"", 어떤 사람들이 사용할까?",「黑金」，什麼人在使用它？,DLG_C02_UM_Main2007008_LookForLai_004
+DLG_C02_UM_Main2007008_LookForLai_005,“你站在中央，天空敞开大门”，一句谶语。,"""Người đứng ở trung tâm, bầu trời rộng mở cánh cửa"", một lời sấm truyền cổ.",「中央に立てば、空への扉が開かれる」……ですか。,"""그대가 중앙에 서니, 하늘의 문이 활짝 열렸노라"" 예언이네요.",「你站在中央，天空敞開大門」，一句讖語。,DLG_C02_UM_Main2007008_LookForLai_005
+DLG_C02_UM_Main2007008_LookForLai_006,我们得尝试找到解读它的人。,Chúng ta phải tìm người có thể giải mã nó.,解読できる人を探してみましょう。,이걸 해독할 수 있는 사람부터 찾아야 해요.,我們得嘗試找到解讀它的人。,DLG_C02_UM_Main2007008_LookForLai_006
+DLG_C02_UM_Main2007009_AskRedhood_001,又见面了呀，我们可真有缘分。,"Lại gặp nhau rồi, chúng ta đúng là có duyên đấy.",また君たちか。なにかと縁があるようだね。,또 만났네요. 아무래도 우린 인연이 있나 봐요.,又見面了呀，我們可真有緣分。,DLG_C02_UM_Main2007009_AskRedhood_001
+DLG_C02_UM_Main2007009_AskRedhood_002,能请您告诉我们，在哪里可以找到“黑金”章纹的使用者？我们会付给您报酬。,"Cô có thể cho chúng tôi biết tìm người sử dụng huy hiệu ""Hắc Kim"" ở đâu không? Chúng tôi sẽ trả thù lao.",「黒金」の紋章の使い手を探しているの。なにか知っていたら教えてくれませんか……？　もちろん、報酬はお支払いします。,"어딜 가면 ""에본겔드"" 문양을 사용하는 사람을 찾을 수 있나요? 알려주시면 보수는 충분히 드릴게요.",能請您告訴我們，在哪裡可以找到「黑金」章紋的使用者？我們會付給您報酬。,DLG_C02_UM_Main2007009_AskRedhood_002
+DLG_C02_UM_Main2007009_AskRedhood_003,这并不难找，你们对照着它，能找到相似图案的地方，就可以摸索到。,"Dễ thôi, các vị cứ đối chiếu theo nó, tìm nơi nào có hoa văn tương tự là lần ra ngay.","簡単なことさ。
+その紋章と同じ模様を探して辿っていけば、見つかるよ。","어렵지 않아요, 먼저 그것과 비슷한 문양들을 대조하며 찾는다면 단서를 얻을 수 있을 거예요.",這並不難找，你們對照著它，能找到相似圖案的地方，就可以摸索到。,DLG_C02_UM_Main2007009_AskRedhood_003
+DLG_C02_UM_Main2007009_AskRedhood_004,我就不收你们报酬啦。,Lần này tôi miễn phí cho các vị đấy.,この程度なら、報酬は必要ないね。,보수는 받지 않을게요.,我就不收你們報酬啦。,DLG_C02_UM_Main2007009_AskRedhood_004
+DLG_C02_UM_Main2007009_AskRedhood_005,恳请您说的具体一点。,Xin cô nói cụ thể hơn một chút được không?,もっと具体的な場所とか……教えてもらえますか……？,좀 더 구체적으로 설명해 주시면 안 될까요?,懇請您說的詳細一點。,DLG_C02_UM_Main2007009_AskRedhood_005
+DLG_C02_UM_Main2007009_AskRedhood_006,从这里起，向前走100步，看到拐角向右走100步，再向左走50步……,"Từ đây đi thẳng 100 bước, gặp góc rẽ phải đi thêm 100 bước, rồi rẽ trái đi tiếp 50 bước...",そうだね……ここから前へ百歩、角まで進んだら右折してまた百歩。で、左折してさらに五十歩……,"여기서부터 100보 전진 후 모퉁이를 돌아 오른쪽으로 100보, 왼쪽으로 50보...",從這裡起，向前走100步，看到拐角向右走100步，再向左走50步……,DLG_C02_UM_Main2007009_AskRedhood_006
+DLG_C02_UM_Main2007009_AskRedhood_007,走吧。,Đi thôi.,……もういい。行こう。,가자.,走吧。,DLG_C02_UM_Main2007009_AskRedhood_007
+CT_C02_UM_Main2007009_AskRedhood_001,去找那个穿红斗篷的人，对不对。,Đi tìm người mặc áo choàng đỏ kia đúng không?,赤マントの女の所に行くのか。,빨간 망토를 입은 사람을 찾는 거 맞지?,去找那個穿紅斗篷的人，對不對？,CT_C02_UM_Main2007009_AskRedhood_001
+CT_C02_UM_Main2007009_AskRedhood_002,是的，希望她还在。,"Đúng vậy, hy vọng cô ấy vẫn còn ở đó.",ええ、まだいればいいのですが。,"네, 그녀가 아직 있으면 좋겠네요.",是的，希望她還在。,CT_C02_UM_Main2007009_AskRedhood_002
+DLG_C02_UM_Main2007010_DeteAndLaiArgue_001,你知道风暴不是单纯的天灾，星已经早一步尝试过了，但是……,"Ngài biết rõ Cơn Bão không chỉ là thiên tai đơn thuần, Astero đã thử trước một bước rồi, nhưng...","わかっているはずだ。暴風はただの天災じゃない。
+アステロがそれを証明してくれたんだ。しかし……","스톰은 일반적인 이변이랑 다른 거 알고 계시지 않습니까, 아스테로 님이 이미 시도를 하셨지만...",你知道風暴不是單純的天災，星已經早一步嘗試過了，但是……,DLG_C02_UM_Main2007010_DeteAndLaiArgue_001
+DLG_C02_UM_Main2007010_DeteAndLaiArgue_002,风暴提醒我该做的事，趁一切重来之前。,"Cơn Bão nhắc nhở ta việc ta phải làm, trước khi mọi thứ bước vào Tái Khởi.","暴風のおかげでやるべきことが理解できたんだ。
+すべてはリセットされる前にやらなければならないから……",스톰은 모든 것이 다시 시작되기 전에 내가 해야 할 일을 알려주는 거야.,風暴提醒我該做的事，趁一切重來之前。,DLG_C02_UM_Main2007010_DeteAndLaiArgue_002
+DLG_C02_UM_Main2007010_DeteAndLaiArgue_003,星失败了！,Astero đã thất bại!,アステロは……失敗したんだ！,아스테로 님도 실패했었습니다.,星失敗了！,DLG_C02_UM_Main2007010_DeteAndLaiArgue_003
+DLG_C02_UM_Main2007010_DeteAndLaiArgue_004,该起程了吗？,Đã đến lúc khởi hành chưa?,ーー出航の日はまだだろうか。,출발해도 되겠는가?,該起程了嗎？,DLG_C02_UM_Main2007010_DeteAndLaiArgue_004
+DLG_C02_UM_Main2007010_DeteAndLaiArgue_005,你的意志，一切。,Ý chí của ngài là tuyệt đối.,あなたの意志がすべてです。,당신의 의지가 곧 모든 것입니다.,你的意志，一切。,DLG_C02_UM_Main2007010_DeteAndLaiArgue_005
+DLG_C02_UM_Main2007010_DeteAndLaiArgue_006,那可是整个夏塔拉……,Đó là cả một đất nước Shadarra đấy...,"あのシャダラがーー
+失敗したんだぞ……",그건 샤다라의 전체였습니다...,那可是整個夏塔拉……,DLG_C02_UM_Main2007010_DeteAndLaiArgue_006
+DLG_C02_UM_Main2007010_DeteAndLaiArgue_007,哪怕是一秒钟的自由，让我们背离星球的意志，像不惧风浪的航海家一样，对灾难昂起头。,"Dù chỉ là một giây tự do, hãy rời bỏ ý chí của hành tinh này, ngẩng cao đầu đối mặt thảm họa như những nhà hàng hải không sợ sóng gió.","たとえ一瞬だけの自由だとしても、喜んで星を離れるよ。
+荒波に屈しない航海士のように…私たちも決して災いに負けはしない……",단 1초라는 자유가 우리에게 이 행성을 떠나고 싶은 의지를 북돋아 주지. 마치 거센 파도를 두려워하지 않는 항해사처럼 어떤 고난에도 굴복하지 않아.,哪怕是一秒鐘的自由，讓我們背離星球的意志，像不懼風浪的航海家一樣，對災難昂起頭。,DLG_C02_UM_Main2007010_DeteAndLaiArgue_007
+DLG_C02_UM_Main2007010_DeteAndLaiArgue_008,只要还有人追随，我仍是船长。,"Chỉ cần vẫn còn người đi theo, ta vẫn là Thuyền trưởng.",ともに船に乗るものがいる限り、私は船長の責務を果たそう,"어느 누구든 나를 따르는 한, 난 여전히 선장이다.",只要還有人追隨，我仍是船長。,DLG_C02_UM_Main2007010_DeteAndLaiArgue_008
+DLG_C02_UM_Main2007010_DeteAndLaiArgue_009,但是，你不再是我的舵手。,Nhưng ngươi không còn là hoa tiêu của ta nữa.,"ただ……君にはもう舵は任せられないみたいだ。
+ーー残念だが。",하지만 넌 더 이상 나의 조타수가 아니구나.,但是，你不再是我的舵手。,DLG_C02_UM_Main2007010_DeteAndLaiArgue_009
+DLG_C02_UM_Main2007011_TalkWithDete_001,先生……,Thưa anh...,あの……すみません……,아저씨...,先生……,DLG_C02_UM_Main2007011_TalkWithDete_001
+DLG_C02_UM_Main2007011_TalkWithDete_002,我刚才还是无畏号的舵手德特。现在，我是个无处可去的夏塔拉人。,"Mới giây trước tôi còn là Deter, hoa tiêu của tàu Dauntless. Giờ đây tôi chỉ là một người Shadarra không chốn dung thân.","ああ、俺か……？
+ついさっきまでドーントレス号の舵取りだった。
+今は……居場所をなくしたただのシャダラ人ってとこだ……","방금 전까지의 전 돈틀리스의 조타수 디터였지만, 지금의 전 그저 갈 곳을 잃은 샤다라인 뿐입니다.",我剛才還是無畏號的舵手德特。現在，我是個無處可去的夏塔拉人。,DLG_C02_UM_Main2007011_TalkWithDete_002
+DLG_C02_UM_Main2007011_TalkWithDete_003,夏塔拉回不去了。,Không thể quay về Shadarra được nữa rồi.,シャダラにも、もう……戻れやしない。,샤다라로 돌아갈 수도 없습니다.,夏塔拉回不去了。,DLG_C02_UM_Main2007011_TalkWithDete_003
+DLG_C02_UM_Main2007011_TalkWithDete_004,您不留在莱的身边吗？,Anh không ở lại bên cạnh Lam nữa sao?,Λのそばにはいられないの？,라이 곁을 떠나실 건가요?,您不留在萊的身邊嗎？,DLG_C02_UM_Main2007011_TalkWithDete_004
+DLG_C02_UM_Main2007011_TalkWithDete_005,他是对的，在远大的航行之前，如果舵手动摇了信念，就没有资格上船。,"Ngài ấy nói đúng, trước chuyến viễn du vĩ đại, một hoa tiêu đã lung lay niềm tin thì không đủ tư cách bước lên tàu.","ああ……
+舵取りの信念がブレた以上、船に乗る資格なんかないさ。",그분의 말씀도 맞습니다. 위대한 항해에 앞서 신념을 어지럽히는 조타수는 배에 탑승할 자격이 없습니다.,他是對的，在遠大的航行之前，如果舵手動搖了信念，就沒有資格上船。,DLG_C02_UM_Main2007011_TalkWithDete_005
+DLG_C02_UM_Main2007011_TalkWithDete_006,我也想航行，但更在乎其他的事，关系到……,"Tôi cũng muốn ra khơi, nhưng có những điều khác tôi quan tâm hơn, liên quan đến...","俺だってΛとならドーントレス号に乗ったっていいと思ってる。
+だけどな、もっと大切なことだってあるんだ……",저도 항해를 하고 싶지만 그것보다 다른 일에 더 신경이 쓰여서...,我也想航行，但更在乎其他的事，關係到……,DLG_C02_UM_Main2007011_TalkWithDete_006
+DLG_C02_UM_Main2007011_TalkWithDete_007,您不希望船坠落，宁可它没有起飞，对吗？,"Anh không muốn con tàu rơi xuống, thà rằng nó chưa từng cất cánh, đúng không?",船が墜ちてしまうなら……最初から飛ばなければいいと？,당신은 배가 추락하느니 차라리 이륙하지 않았으면 하는 거죠?,您不希望船墜落，寧可它沒有起飛，對嗎？,DLG_C02_UM_Main2007011_TalkWithDete_007
+DLG_C02_UM_Main2007011_TalkWithDete_008,还不止如此。莱去了灯塔，阻止他还来得及。,"Không chỉ thế đâu. Lam đã tới các ngọn tháp rồi, ngăn ngài ấy lại vẫn còn kịp.","それだけじゃないさ。
+……Λはいま灯台に向かってるはずだ。今ならまだ間に合う。",그뿐만이 아니라 라이 님은 현재 등대에 가셨습니다. 아직 막을 수 있습니다.,還不止如此。萊去了燈塔，阻止他還來得及。,DLG_C02_UM_Main2007011_TalkWithDete_008
+DLG_C02_UM_Main2007011_TalkWithDete_009,我们正好需要人带路呢，德特先生。,"Chúng tôi cũng đang cần người dẫn đường đây, anh Deterrent.","だったら……
+ディタさん、一緒にきて私たちを案内してくれませんか？",저희는 마침 안내해 줄 사람이 필요했어요. 디터 씨.,我們正好需要人帶路呢，德特先生。,DLG_C02_UM_Main2007011_TalkWithDete_009
+DLG_C02_UM_Main2007011_TalkWithDete_010,我们的房车很宽敞，您可以选个喜欢的座位。,"Xe của chúng tôi rộng rãi lắm, anh cứ chọn chỗ ngồi nào mình thích nhé.",私たちのヴィークルは広いから、好きな席に乗ってね！,"저희 캠핑카가 꽤 커요, 앉고 싶은 자리에 앉으세요.",我們的房車很寬敞，您可以選個喜歡的座位。,DLG_C02_UM_Main2007011_TalkWithDete_010
+CT_C02_UM_Main2007011_AfterDeteJoin_001,我离开夏塔拉时，星正在筹备让夏塔拉离开阿尔林铎的“三原光计划”。,"Lúc tôi rời Shadarra, Astero đang chuẩn bị ""Dự Án Tam Nguyên Quang"" nhằm đưa cả nước rời khỏi Allindo.",俺がシャダラを離れたとき……アステロはシャダラを惑星アリンドから脱出させる計画――「プロジェクト・三原光」を実行に移そうとしていた。,"제가 샤다라를 떠날 당시에 아스테로 님은 샤다라를 알린도에서 떠날 ""트리니티 프라임 프로젝트""를 준비하고 있었습니다.",我離開夏塔拉時，星正在籌備讓夏塔拉離開阿爾林鐸的「三原光計劃」。,CT_C02_UM_Main2007011_AfterDeteJoin_001
+CT_C02_UM_Main2007011_AfterDeteJoin_002,椋来到日风港，证明她失败了。,Việc Starling xuất hiện ở Cảng Nhật Phong chứng tỏ ngài ấy đã thất bại.,"しかしーー
+リョウが日風港にやって来たということは、アステロの計画は失敗したんだろう。",료가 윈드워드 포트로 왔다는 건 그분이 실패했다는 뜻이죠.,椋來到日風港，證明她失敗了。,CT_C02_UM_Main2007011_AfterDeteJoin_002
+CT_C02_UM_Main2007011_AfterDeteJoin_003,我还没有夏塔拉具体的情况，但石碑的动静足够说明，重启将被提前。,"Tôi chưa rõ tình hình cụ thể ở Shadarra, nhưng phản ứng của Hắc Bi đủ chứng minh kỳ Tái Khởi sẽ đến sớm.","今のシャダラがどうなっているかは分からない。
+だが、少なくとも石碑の状況からして……リセットは早まるだろうな。",전 아직 샤다라의 자세한 상황들은 모르지만 스텔라의 움직임으로 보더라도 리셋이 앞당겨졌다는 걸 알 수 있습니다.,我還沒有夏塔拉實際的情況，但石碑的動靜足夠說明，重啟將被提前。,CT_C02_UM_Main2007011_AfterDeteJoin_003
+CT_C02_UM_Main2007011_AfterDeteJoin_004,这是我来日风港的理由。,Đó là lý do tôi tới Cảng Nhật Phong.,……私はそれを確認するために、ここまで来たの。,이게 바로 제가 윈드워드 포트에 온 이유예요.,這是我來日風港的理由。,CT_C02_UM_Main2007011_AfterDeteJoin_004
+CT_C02_UM_Main2007011_AfterDeteJoin_005,我知道您的身份，薇³小姐，您已经发现石碑不在风榫古道，莱把它搬到了船上。,"Tôi biết thân phận của cô, cô Vi³. Cô đã phát hiện bia đá không còn ở Cổ Đạo Xói Gió nữa, Lam đã chuyển nó lên tàu rồi.","……アンタのことはよく知っている。気づいてたんだろ？
+石碑が風蝕古道になかったことも、Λがそれを船へ運んだことも。","비³ 씨, 전 당신의 신분을 알고 있습니다. 당신도 이미 아시겠지만 스텔라는 스카워드 로드에 없습니다. 라이 님이 배로 옮기셨으니까요.",我知道您的身份，薇³小姐，您已經發現石碑不在風榫古道，萊把它搬到了船上。,CT_C02_UM_Main2007011_AfterDeteJoin_005
+CT_C02_UM_Main2007011_AfterDeteJoin_006,无限接近黑石碑的石碑能够成为“无畏号”动力的重要部分，莱当初是为了造船考虑。,"Tấm bia đá gần giống Hắc Bi nhất ấy có thể trở thành nguồn động lực cốt lõi cho tàu ""Dauntless"", Lam làm vậy là để đóng tàu.",黒石碑に限りなく近い石碑であれば、ドーントレス号にとっての強力な動力源になる。,"페넘브라와 매우 흡사하게 만들어진 스텔라는 ""돈틀리스"" 의 중요한 동력이 됩니다. 처음부터 모든 걸 고려하시고 배를 설계하신 겁니다.",無限接近黑石碑的石碑能夠成為「無畏號」動力的重要部分，萊當初是為了造船考慮。,CT_C02_UM_Main2007011_AfterDeteJoin_006
+CT_C02_UM_Main2007011_AfterDeteJoin_007,嗯，我的预感没有错。,"Ừm, linh cảm của tôi không hề sai.",やっぱり……そうだったんだ。,"역시, 제 예상이 맞았네요.",嗯，我的預感沒有錯。,CT_C02_UM_Main2007011_AfterDeteJoin_007
+CT_C02_UM_Main2007011_AfterDeteJoin_008,一定是厄⁶的要求，他一直考虑把石碑作为能量运用。,"Chắc chắn là yêu cầu của Ep⁶, ông ấy luôn tìm cách tận dụng bia đá làm nguồn năng lượng.","……それはEp⁶先生の研究でしょうか。
+先生はずっと石碑をエネルギーとして使用することを考えていらっしゃいましたから。",분명 이피⁶ 님께서 하신 거겠죠. 그분은 계속 스텔라를 에너지로 사용할 방법을 연구하셨으니까요.,一定是厄⁶的要求，他一直考慮把石碑作為能量運用。,CT_C02_UM_Main2007011_AfterDeteJoin_008
+CT_C02_UM_Main2007011_AfterDeteJoin_009,对。如果说莱是日风港的心脏，厄⁶则是头脑。他用石碑作为动力源创造的庞然大物叫“绝对棱”。,"Đúng vậy. Nếu Lam là trái tim của Cảng Nhật Phong thì Ep⁶ chính là bộ não. Ông ta dùng bia đá làm nguồn năng lượng tạo ra cỗ máy khổng lồ gọi là ""Lăng Kính Tuyệt Đối"".","……日風港にとって、Λは心臓、そしてEp⁶は頭脳。
+その２人が作った石碑を動力源とする仕組みが「アブソリュート・プリズム」だ。","맞습니다. 라이 님이 윈드워드 포트의 심장이라 한다면, 이피⁶ 님은 두뇌라고 할 수 있습니다. 그분께서는 스텔라를 원동력으로 삼아 만들어낸 것이 바로 ""앱솔루트 프리즘""입니다.",對。如果說萊是日風港的心臟，厄⁶則是頭腦。他用石碑作為動力源創造的龐然大物叫「絕對棱」。,CT_C02_UM_Main2007011_AfterDeteJoin_009
+CT_C02_UM_Main2007011_AfterDeteJoin_010,我们上船就能看见。,Lên tàu là chúng ta sẽ nhìn thấy nó.,船に乗れば……全部わかるさ。,배에 탑승하면 볼 수 있습니다.,我們上船就能看見。,CT_C02_UM_Main2007011_AfterDeteJoin_010
+DLG_C02_UM_Main2007001_TalkWithRedhood_066,蚤盒里藏着密道，相信这难不倒你。,"Trong Hộp Bọ Chét có giấu mật đạo, tin rằng chuyện này không làm khó được các vị.",ノミ箱には隠し通路がある。君なら見つけられるはず。,플리샤크 안에는 비밀 통로가 숨겨져 있어요. 당신이라면 금방 찾을 수 있을 거예요.,蚤盒裡藏著密道，相信這難不倒你。,
+CT_C02_UM_Main2007006_LittleBoyBeforeFindWell_001,这里一定有古怪，这里一定有古怪……,"Chỗ này chắc chắn có gì kỳ lạ, chỗ này chắc chắn có gì kỳ lạ...",おかしい……何かがおかしいな。,여기에 분명 이상한 게 있어요. 여기에 분명 이상한 게 있어요...,這裡一定有古怪，這裡一定有古怪……,EM_Bnpc_Sigh_01_B
+CT_C02_UM_Main2007006_LittleBoyBeforeFindWell_002,他在看什么？很有趣的样子。,Cậu bé đó đang nhìn gì thế? Trông có vẻ thú vị đấy.,何を見ているのかな？　そんなに興味津々で。,무엇을 보고 있는 걸까? 흥미로운 표정이네.,他在看什麼？很有趣的樣子。,EM_Hero01_Interesting_01
+CT_C02_UM_Main2007006_LittleBoyBeforeFindWell_003,这个洞口成年人无法通行，请另寻出路。,"Cửa hang này người lớn không chui qua được, xin hãy tìm lối khác.",ここは大人は通行できません。別の出口を探してください。,이 동굴 입구를 보아하니 성인은 들어가기 힘들 것 같아. 다른 길을 찾아보자.,這個洞口成年人無法通行，請另尋出路。,EM_Drone1_Unhappy_01
+CT_C02_UM_Main2007006_AfterBoyBeforeFindWell_001,瀑布的右边应该就是指这里。,Phía bên phải thác nước chắc là chỗ này rồi.,滝の右側はおそらくここを指しています。,폭포의 오른쪽이라면 여기가 맞는 것 같아.,瀑布的右邊應該就是指這裡。,EM_Drone1_Confirm_01
+CT_C02_UM_Main2007006_AfterBoyBeforeFindWell_002,那个有趣的小男孩不见了...,Cậu bé thú vị kia biến đâu mất rồi...,あの男の子がいない……,흥미로운 어린 소년이 어디로 갔는지 안보이네...,那個有趣的小男孩不見了……,EM_Hero01_Regret_01_B
+DLG_C02_UM_Main2007006_LittleBoyReturn_001,又回来啦，果然下面有古怪。,"Lại quay lại rồi à, quả nhiên bên dưới có gì kỳ lạ.",また戻って来ちゃった。やっぱり下がなんかおかしいな。,또 왔어요. 역시 아래에는 이상한 게 있어요.,又回來啦，果然下面有古怪。,EM_Bnpc_Confirm_01
+DLG_C02_UM_Main2007006_LittleBoyReturn_002,我们有些迷路呢。,Chúng tôi hơi bị lạc đường.,道に迷っちゃってるね。,길을 잃어버린 것 같아.,我們有些迷路呢。,EM_Hero01_Sigh_01_B
+DLG_C02_UM_Main2007006_LittleBoyReturn_003,你们知道吗，碎星触手可以破坏那种堵路的大石头。,Mọi người có biết Xúc Tu Phá Đá có thể phá hủy mấy tảng đá lớn chắn đường không?,知ってた？　星砕きの触手は道を塞ぐ大きな石を破壊できるんだよ。,그거 아세요? 블라스팅 텐타클은 저렇게 길을 막고 있는 큰 바위들을 부술 수 있어요.,你們知道嗎，碎星觸手可以破壞那種堵路的大石頭。,
+DLG_C02_UM_Main2007006_LittleBoyReturn_004,石头后面也许就是正确的路哦！,Biết đâu sau tảng đá lại là con đường đúng đấy!,石の後ろに正しい道があるかもしれないよ！,큰 바위 뒤에는 아마도 맞는 길이 있을지도 몰라요.,石頭後面也許就是正確的路哦！,EM_Bnpc_Happy_01_B
+CT_C02_UM_Main2007007_BeforeFightLiang_001,真的是她。,Đúng là cô ta thật.,もう一度、あの人と戦わなくちゃ、か……,정말로 그녀야.,真的是她。,CT_C02_UM_Main2007007_BeforeFightLiang_001
+CT_C02_UM_Main2007007_BeforeFightLiang_002,再次交手，我们胜算不高。,Đánh thêm trận nữa thì cơ hội thắng của tụi mình không cao đâu.,再戦はこちらが不利になる。,또다시 붙는다면 이긴다고 장담 못 해.,再次交手，我們勝算不高。,CT_C02_UM_Main2007007_BeforeFightLiang_002
+CT_C02_UM_Main2007007_BeforeFightLiang_003,防御力不足，请装备【光屏】熵核。,"Phòng thủ không đủ, hãy trang bị Lõi Entropy <b>Quang Bình</b>.",エントロピース「守護」を装備して、防御力を強化しましょう。,방어력이 부족해요. [배리어] 엔트로피스를 장착하세요.,防禦力不足，請裝備【光屏】熵核。,CT_C02_UM_Main2007007_BeforeFightLiang_003

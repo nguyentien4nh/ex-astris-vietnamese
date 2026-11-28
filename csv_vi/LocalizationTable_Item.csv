@@ -1,0 +1,1098 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+item_acquisition_quest,任务获得,Nhiệm vụ,任務から獲得,임무 획득,任務獲得,
+item_acquisition_mob,怪物掉落,Quái vật rơi,ドロップから獲得,몬스터 드롭,怪物掉落,
+item_acquisition_mob_conduct,<color=#03887d>导体</color>类怪物掉落,Quái vật <color=#03887d>Dẫn điện</color>,<color=#03887d>導体</color>類の敵からドロップ,<color=#03887d>도체</color> 몬스터 드롭,<color=#03887d>導體</color>類怪物掉落,
+item_acquisition_mob_shield,<color=#03887d>稳固</color>类怪物掉落,Quái vật <color=#03887d>Vững chắc</color>,<color=#03887d>堅固</color>類の敵からドロップ,<color=#03887d>스테이블</color> 몬스터 드롭,<color=#03887d>穩固</color>類怪物掉落,
+item_acquisition_mob_fly,<color=#03887d>漂浮</color>类怪物掉落,Quái vật <color=#03887d>Bay lơ lửng</color>,<color=#03887d>浮遊</color>類の敵からドロップ,<color=#03887d>공중에 떠다니는</color> 몬스터 드롭,<color=#03887d>漂浮</color>類怪物掉落,
+item_acquisition_mob_flammable,<color=#03887d>易燃</color>类怪物掉落,Quái vật <color=#03887d>Dễ cháy</color>,<color=#03887d>可燃</color>類の敵からドロップ,<color=#03887d>가연성</color> 몬스터 드롭,<color=#03887d>易燃</color>類怪物掉落,
+item_acquisition_explore,探索发现,Khám phá,探索から入手,탐색 발견,探索發現,
+item_acquisition_merchant,商人出售,Thương nhân,商人から購入,상인 판매,商人出售,
+item_acquisition_curiosity_aphid,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,
+item_acquisition_curiosity_calculus,#item_acquisition_mob#；#item_acquisition_explore#,#item_acquisition_mob#; #item_acquisition_explore#,#item_acquisition_mob#；#item_acquisition_explore#,#item_acquisition_mob#，#item_acquisition_explore#,#item_acquisition_mob#；#item_acquisition_explore#,
+item_acquisition_curiosity_metal,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,
+item_acquisition_magic_quest,#item_acquisition_quest#；#item_acquisition_merchant#,#item_acquisition_quest#; #item_acquisition_merchant#,#item_acquisition_quest#；#item_acquisition_merchant#,#item_acquisition_quest#，#item_acquisition_merchant#,#item_acquisition_quest#；#item_acquisition_merchant#,
+item_acquisition_magic_scene,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#; #item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#，#item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,
+item_acquisition_magic_update,#item_acquisition_explore#；#item_acquisition_quest#,#item_acquisition_explore#; #item_acquisition_quest#,#item_acquisition_explore#；#item_acquisition_quest#,#item_acquisition_explore#，#item_acquisition_quest#,#item_acquisition_explore#；#item_acquisition_quest#,
+item_acquisition_material_conduct_merchant,#item_acquisition_mob_conduct#；#item_acquisition_merchant#,#item_acquisition_mob_conduct#; #item_acquisition_merchant#,#item_acquisition_mob_conduct#；#item_acquisition_merchant#,#item_acquisition_mob_conduct#，#item_acquisition_merchant#,#item_acquisition_mob_conduct#；#item_acquisition_merchant#,
+item_acquisition_material_shield_merchant,#item_acquisition_mob_shield#；#item_acquisition_merchant#,#item_acquisition_mob_shield#; #item_acquisition_merchant#,#item_acquisition_mob_shield#；#item_acquisition_merchant#,#item_acquisition_mob_shield#，#item_acquisition_merchant#,#item_acquisition_mob_shield#；#item_acquisition_merchant#,
+item_acquisition_material_earth_food,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#; #item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#，#item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,
+item_acquisition_material_fly_merchant,#item_acquisition_mob_fly#；#item_acquisition_merchant#,#item_acquisition_mob_fly#; #item_acquisition_merchant#,#item_acquisition_mob_fly#；#item_acquisition_merchant#,#item_acquisition_mob_fly#，#item_acquisition_merchant#,#item_acquisition_mob_fly#；#item_acquisition_merchant#,
+item_acquisition_material_flammable_merchant,#item_acquisition_mob_flammable#；#item_acquisition_merchant#,#item_acquisition_mob_flammable#; #item_acquisition_merchant#,#item_acquisition_mob_flammable#；#item_acquisition_merchant#,#item_acquisition_mob_flammable#，#item_acquisition_merchant#,#item_acquisition_mob_flammable#；#item_acquisition_merchant#,
+item_acquisition_material_herb,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#; #item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#，#item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,
+item_acquisition_material_meat,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#; #item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#，#item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,
+item_acquisition_material_ore,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#; #item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#，#item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,
+item_acquisition_material_tear,#item_acquisition_mob#,#item_acquisition_mob#,#item_acquisition_mob#,#item_acquisition_mob#,#item_acquisition_mob#,
+item_acquisition_potion,#item_acquisition_explore#；#item_acquisition_quest#；#item_acquisition_merchant#,#item_acquisition_explore#; #item_acquisition_quest#; #item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_quest#；#item_acquisition_merchant#,#item_acquisition_explore#，#item_acquisition_quest#，#item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_quest#；#item_acquisition_merchant#,
+item_acquisition_recipe,#item_acquisition_explore#；#item_acquisition_quest#；#item_acquisition_merchant#,#item_acquisition_explore#; #item_acquisition_quest#; #item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_quest#；#item_acquisition_merchant#,#item_acquisition_explore#，#item_acquisition_quest#，#item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_quest#；#item_acquisition_merchant#,
+item_acquisition_recipe_explore,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#; #item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,#item_acquisition_explore#，#item_acquisition_merchant#,#item_acquisition_explore#；#item_acquisition_merchant#,
+item_acquisition_recipe_quest,#item_acquisition_quest#；#item_acquisition_merchant#,#item_acquisition_quest#; #item_acquisition_merchant#,#item_acquisition_quest#；#item_acquisition_merchant#,#item_acquisition_quest#，#item_acquisition_merchant#,#item_acquisition_quest#；#item_acquisition_merchant#,
+item_acquisition_recipe_merchant,#item_acquisition_merchant#,#item_acquisition_merchant#,#item_acquisition_merchant#,#item_acquisition_merchant#,#item_acquisition_merchant#,
+item_acquisition_scene_tritris_recipe,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,
+item_acquisition_tritris_recipe,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,#item_acquisition_explore#,
+item_bait_village,虚闪生物诱导仪,Máy Dụ Sinh Vật Hư Thiểm,フラッシュルアー,플래시 유도기,虛閃生物誘導儀,
+item_effect_info_bait_village,生物实验仪器,Thiết bị thí nghiệm sinh học.,生物用実験機材,생물 실험 장치,生物實驗儀器,
+item_info_bait_village,"阿尔林铎实验仪器。
+该诱导仪会通过模拟某种星尘生物的原质流动方式，制造虚假的信息素，并以此吸引特定的星尘生物。","Thiết bị thí nghiệm của người Allindo. 
+Máy dụ mô phỏng quy luật Dòng Nguyên Chất của một số Sinh Vật Tinh Trần, tạo ra tín hiệu sinh học giả để dẫn dụ chúng.","アリンドの実験機材。
+生物の原質構造と流速の特徴を再現し、疑似フェロモンを発生させることで、特定の生物をおびき寄せることができる。","알린도의 실험 장치.
+해당 유도기는 특정 아스트라몰프의 아스트롬 흐름을 모방하여, 가짜 트레이스를 만들어 특정 아스트라몰프를 유도기로 끌어들일 수 있다.","阿爾林鐸實驗儀器。
+該誘導儀會透過類比某種星塵生物的原質流動方式，製造虛假的訊息素，並以此吸引特定的星塵生物。",
+item_dark_fishman_stardust,赫的星尘,Tinh Trần của Hearth,ハースのアストリス,하스의 아스트리스,赫的星塵,
+item_effect_info_dark_fishman_stardust,星尘,Tinh Trần.,アストリス,아스트리스,星塵,
+item_info_dark_fishman_stardust,一生充满不幸的夏塔拉男子，在生命的最后，燃烧体内所有的原质，帮助变为特赫莱特的女儿挣脱阿尔林铎的重力枷锁。只可惜这倾注全力的挣扎，最终还是以特赫莱特无可避免的坍缩而遗憾告终。,"Người đàn ông Shadarra mang số phận bất hạnh. Vào khoảnh khắc cuối đời, anh đốt cháy toàn bộ Nguyên Chất còn lại để giúp đứa con gái hóa thành Trygonyte thoát khỏi xiềng xích trọng lực của Allindo. Đáng tiếc, sự hy sinh tột cùng ấy vẫn không ngăn được Trygonyte khỏi kết cục sụp đổ tất yếu.",不幸に満ちた生涯を送ったシャダラの男性は、生命の最後に体内のすべての原質を燃やし尽くした。それは、テヘレットに変異した自身の娘がアリンドの負荷の束縛から解放を手助けするためであった。力の限りを尽くしたが、最終的にテヘレットは避けることができない「崩壊」という形を迎えることになった。,불행으로 가득 찬 삶을 살았던 샤다라 남자는 테켈레트로 변한 딸이 알린도의 속박에서 벗어나도록 돕기 위해 생의 마지막 순간에 체내의 모든 아스트롬을 태웠다. 안타깝게도 모든 것을 쏟아부었지만 끝내 테켈레트의 붕괴를 막을 수는 없었다.,一生充滿不幸的夏塔拉男子，在生命的最後，燃燒體內所有的原質，幫助變為特赫萊特的女兒掙脫阿爾林鐸的重力枷鎖。 只可惜這傾注全力的掙扎，最終還是以特赫萊特無可避免的坍縮而遺憾告終。,
+item_doll_village,玩偶,Búp Bê,ぬいぐるみ,인형,玩偶,
+item_effect_info_doll_village,一个小女孩遗失的玩偶,Món đồ chơi bị thất lạc của một cô bé.,とある女の子が失くしたぬいぐるみ,어린 소녀가 잃어버린 인형,一個小女孩遺失的玩偶,
+item_info_doll_village,"在阿尔林铎捡到的一个玩偶。
+满汐湖村庄里的小女孩在寻找一个被她称作“妹妹”的玩偶。这个玩偶看上去像是地球玩具。","Con búp bê nhặt được ở Allindo. 
+Một cô bé tại làng Hồ Mãn Tịch đang tìm con búp bê mà em gọi thân mật là ""em gái"". Món đồ chơi này trông rất giống sản phẩm từ Trái Đất.","アリンドで拾ったぬいぐるみ。
+満汐湖の村で出会った女の子はこのぬいぐるみを「妹」と呼び、探していた。地球によくあるぬいぐるみのようだ。","알린도에서 주운 인형.
+풀타이드 호수 마을에서 어린 소녀가 ""여동생""이라고 불리는 인형을 찾고 있었다. 이 인형은 지구의 장난감처럼 보인다.","在阿爾林鐸撿到的一個玩偶。
+滿汐湖村莊裡的小女孩在尋找一個被她稱作「妹妹」的玩偶。這個玩偶看上去像是地球玩具。",
+item_Mechanic_Core,机械核心,Lõi Cơ Khí,機械コア,메카트로닉 코어,機械核心,
+item_effect_info_Mechanic_Core,来自地球的道具,Vật phẩm đến từ Trái Đất.,地球のアイテム,지구에선 온 물품,來自地球的道具,
+item_info_Mechanic_Core,"在阿尔林铎捡到的能源道具。
+地球陪伴型玩偶的储蓄能源，与在满汐湖村庄中捡到的玩偶刚好匹配。","Thiết bị năng lượng tìm thấy trên Allindo. 
+Lõi cơ khí là nguồn dự trữ năng lượng cho búp bê bầu bạn sản xuất tại Trái Đất, khớp vừa vặn với con búp bê nhặt được ở làng Hồ Mãn Tịch.","アリンドで拾ったエネルギーアイテム。
+この機械コアは地球のコンパニオンロボットを動かすのに必要なエネルギーが蓄えられている。満汐湖の村で拾ったぬいぐるみ用のようだ。","알린도에서 주운 에너지 물품.
+메카트로닉 코어는 지구에서 만든 로봇 인형의 에너지 축적 장치로 풀타이드 호수 마을에 주운 인형과 딱 어울린다.","在阿爾林鐸撿到的能源道具。
+地球陪伴型玩偶的儲蓄能源，與在滿汐湖村莊中撿到的玩偶剛好配對。",
+item_earth_food,风味炒甘草,Cam Thảo Xào Hương Vị,甘草玉の風味炒め,리커스피어 프라이,風味炒甘草,
+item_effect_info_earth_food,地球口味的特色菜,Món ăn đặc sản mang hương vị Trái Đất.,地球の風味がある郷土料理,지구 특유의 맛을 담은 특색 요리,地球口味的特色菜,
+item_info_earth_food,"日风港地区的特色美食。
+地球人第一次登陆日风港贸易地时，用当地食材甘草球与地球调味剂创造的一道新菜品，深受日风港地区阿尔林铎人的喜爱。这道菜对地球人适应当地干燥缺水的环境有好处。","Đặc sản vùng Cảng Nhật Phong. Khi người Trái Đất mới đặt chân tới Khu Giao Thương, họ đã dùng gia vị Trái Đất nêm cho món Cầu Cam Thảo bản địa. Món ăn này rất được người Allindo ở Cảng Nhật Phong ưa chuộng và còn giúp người Trái Đất thích nghi với khí hậu khô hanh nơi đây.","日風港の名物料理。
+地球人がはじめて日風港貿易地域に上陸したとき、地元食材の「甘草玉」に地球の調味料を加えて作った新しい料理。日風港のアリンド人からも大好評だった。乾燥して水に乏しい環境に慣れていない地球人にとっても、なかなかありがたい一品だ。","윈드워드 포트 지역의 독특한 음식.
+지구인들이 처음으로 윈드워드 포트 무역 지역에 도착했을 때, 현지 식재료인 리커스피어와 지구의 조미료를 사용하여 만든 새로운 요리는 윈드워드 포트 지역의 알린도인들에게 큰 인기를 얻었다. 이 요리는 지구인들이 현지의 건조하고 물이 부족한 환경에 적응하는 데 도움을 주었다.","日風港地區的特色美食。
+地球人第一次登陸日風港貿易地時，用當地食材甘草球與地球調味料創造的一道新菜品，深受日風港地區阿爾林鐸人的喜愛。這道菜對地球人適應當地乾燥缺水的環境有好處。",
+item_material_earth_food,超时空银河玛莎拉,Gia Vị Ngân Hà Masala,超時空銀河マサラ,초차원 은하 마살라,超時空銀河瑪莎拉,
+item_info_material_earth_food,原产于地球的辣味咖喱调味料。据调查员前辈说，在地球人尚未登陆阿尔林铎之前，这里难以下咽的料理一直处在原始的黑暗时代，是“超时空银河玛莎拉” 拯救了调查团的味蕾，为工作餐来了光明。阿尔林铎本地人也非常喜欢这种调料，这使得它至今在贸易地都十分抢手。遗憾的是，地球调查团离开阿尔林铎后，这种调味料也就跟着一起断供了。,"Hỗn hợp gia vị cà ri cay có nguồn gốc từ Trái Đất. Các điều tra viên tiền bối kể rằng trước khi người Trái Đất tới, ẩm thực Allindo khó nuốt chẳng khác nào thời kỳ tăm tối nguyên thủy. Chính Gia Vị Ngân Hà Masala đã cứu rỗi vị giác của đoàn điều tra và mang ánh sáng tới khẩu phần ăn. Người Allindo bản địa cũng cực kỳ mê loại gia vị này khiến nó bán rất chạy ở Khu Giao Thương. Tiếc là sau khi đoàn điều tra Trái Đất rời đi, nguồn cung cũng đứt đoạn theo.",地球産の辛口カレー香辛料。先人の調査員によると、地球人がアリンドに訪れる前は料理が原始的な暗黒時代だった。「超時空銀河マサラ」が調査隊の味覚を救い、仕事中の「食」に光をもたらした。アリンドの人々もこの調味料が好物で、現在でも貿易地で人気を誇っている。しかし残念ながら、地球の調査隊がアリンドを離れたと同時に、この調味料の供給も終了となった。,"지구가 원산지인 매운 카레 향신료. 조사단 선배의 말에 따르면, 지구인이 알린도에 상륙하기 전, 이곳의 음식은 먹기 힘들 정도로 원시적이고 괴상했다고 한다. 그러던 중 ""초시공 은하 마살라""가 조사단의 입맛을 살렸고, 식사에 한 줄기의 빛을 선사했다. 알린도 현지인들도 이 향신료를 매우 좋아해서 오늘날까지도 무역 지역에서 매우 인기가 있다. 안타깝게도 지구 조사단이 알린도를 떠나면서 이 향신료의 공급도 함께 끊겼다.",原產於地球的辣味咖哩調味料。據調查員前輩說，在地球人尚未登陸阿爾林鐸之前，這裡難以下嚥的料理一直處在原始的黑暗時代，是「超時空銀河瑪莎拉」拯救了調查團的味蕾，為工作餐帶來了光明。阿爾林鐸當地人也非常喜歡這種調料，這使得它至今在貿易地都非常搶手。遺憾的是，地球調查團離開阿爾林鐸後，這種調味料也就跟著一起斷貨了。,
+item_fengxin_box,风信的盒子,Chiếc Hộp của Hyacinth,ヒヤシンスの箱,히아신스의 박스,風信的盒子,
+item_effect_info_fengxin_box,都燃风格的小容器,Hộp đựng nhỏ kiểu Doran,ドラン風の小型容器,도란 디자인의 작은 용기,都燃風格的小容器,
+item_info_fengxin_box,都燃人使用的小型储物盒。里面存放着风信留给零²的某样东西。,Chiếc hộp nhỏ người Doran hay dùng. Bên trong cất giữ thứ gì đó Hyacinth để lại cho ZERO².,ドラン人が使用する小型の貯蔵箱。この中にヒヤシンスが0²に残した何かが保管されている。,도란인이 사용하는 소형 박스. 히아신스가 레이²에게 남긴 무언가가 보관되어 있다.,都燃人使用的小型儲物盒。裡面存放著風信留給零²的某樣東西。,
+item_galaxybottle_village,银河水瓶,Bình Thủy Ngân Hà,銀河の瓶,은하수 물병,銀河水瓶,
+item_effect_info_galaxybottle_village,窥测命运之瓶,Chiếc bình tiên tri vận mệnh.,運命を覗ける瓶,운명을 볼 수 있는 병,窺測命運之瓶,
+item_info_galaxybottle_village,"阿尔林铎的占卜道具。
+银河水瓶用特殊的材质装起银色的流动原质，据说可以显现出持有者的未来。
+“天将晴朗。”
+“钱将复来。”
+“黑色的岩。”
+“再见……”
+这是薇³从中获得的四句预言。","Đạo cụ chiêm tinh của người Allindo. 
+Bình Thủy Ngân Hà được chế tác từ vật liệu đặc biệt chứa Nguyên Chất lỏng màu bạc, tương truyền có thể hé lộ tương lai của người cầm nó. 
+
+""Trời sẽ quang đãng."" 
+""Của cải sẽ quay về."" 
+""Hòn đá màu đen."" 
+""Tạm biệt...""
+
+Đây là bốn lời tiên tri Vi³ nhận được từ Bình Thủy Ngân Hà.","アリンドの占い道具。
+特殊な材料で造られた瓶。中には流れる原質が入っており、所持者の未来を示すと言われている。
+「天は晴れる」
+「金は戻る」
+「黒き岩」
+「また会おう…」
+Vi³は瓶から4つの予言を得た。","알린도인이 점술 할 때 사용하는 아이템.
+특수한 재질로 만든 은하수 물병은 은색의 흐르는 아스트롬을 담고 있어, 보유자의 미래를 볼 수 있다고 한다.
+""하늘은 곧 맑아지리라"",
+""금전은 다시 채워지리"",
+""검은색의 바위"",
+""다시 만나는…""
+이것은 비³가 얻은 네 마디 예언이다.","阿爾林鐸的占卜道具。
+銀河水瓶用特殊的材質裝起銀色的流動原質，據說可以顯現出持有者的未來。
+「天將晴朗。」
+「錢將復來。」
+「黑色的岩。」
+「再見……」
+這是薇³從中獲得的四句預言。",
+item_key_station,车辆启动器,Bộ Khởi Động Xe,車両起動器,차량 기동장치,車輛啟動器,
+item_effect_info_station_key,车辆的启动装置,Thiết bị khởi động phương tiện.,車両を起動するための装置,차량의 기동장치,車輛的啟動裝置,
+item_info_station_key,"位于满汐湖车站里一个装置。
+阿尔林铎人可以利用自己的金属控制能力，通过这个装置来启动任意一种本土的交通工具。个中的原理尚不明晰。","Một thiết bị tìm thấy trong Ga Hồ Mãn Tịch. 
+Người Allindo có thể dùng năng lực điều khiển kim loại bẩm sinh thông qua thiết bị này để khởi động nhiều loại phương tiện bản địa. Nguyên lý hoạt động chính xác vẫn chưa rõ.","満汐湖駅にある装置。
+アリンド人は自身の金属制御能力を使うことによって、この装置であらゆる交通ツールを起動できる。その原理は今でも解き明かされていない。","풀타이드 호수역에 설치된 장치.
+알린도인은 자신들의 금속 제어 능력을 이용하여 이 장치로 어떠한 현지 교통수단이든 작동시킬 수 있다. 그 원리는 아직 명확히 밝혀지지 않았다.","位於滿汐湖車站裡一個裝置。
+阿爾林鐸人可以利用自己的金屬控制能力，透過這個裝置來啟動任意一種當地的交通工具。個中的原理尚不明晰。",
+item_prince_flute,骨笛,Sáo Xương,骨笛,뼈 피리,骨笛,
+item_effect_info_prince_flute,阿尔林铎乐器,Nhạc cụ Allindo.,アリンドの楽器,알린도 악기,阿爾林鐸樂器,
+item_info_prince_flute,"阿尔林铎的吹奏乐器。
+骨笛由生物骨骼外壳制成，声音清亮。","Nhạc cụ hơi của người Allindo. 
+
+Sáo Xương được chế tác từ vỏ xương sinh vật, phát ra âm thanh trong trẻo.","生物の骨で造られたアリンドの管楽器。
+透き通った音色を奏でる。","알린도의 관악기.
+뼈 피리는 생물의 뼈로 만들어졌으며 청량한 소리를 낸다.","阿爾林鐸的吹奏樂器。
+骨笛由生物骨骼外殼製成，聲音清亮。",
+item_prince_sheet,乐谱《远风》,Bản Nhạc <i>Viễn Phong</i>,楽譜『遠い風』,악보 『산들바람』,樂譜《遠風》,
+item_prince_sheet_left,乐谱《远风》（上半）,Bản Nhạc <i>Viễn Phong</i> (Nửa đầu),楽譜『遠い風』（左）,악보 『산들바람』 (좌),樂譜《遠風》（上半）,
+item_prince_sheet_right,乐谱《远风》（下半）,Bản Nhạc <i>Viễn Phong</i> (Nửa sau),楽譜『遠い風』（右）,악보 『산들바람』 (우),樂譜《遠風》（下半）,
+item_effect_info_prince_sheet,完整的乐谱,Bản nhạc hoàn chỉnh,全曲の楽譜,전체 악보,完整的樂譜,
+item_effect_info_prince_sheet_left,在日风港地区传唱的乐谱,Bản nhạc của ca khúc phổ biến tại Cảng Nhật Phong.,日風港地域に伝わる楽曲,윈드워드 포트 지역에서 전해지는 악보,在日風港地區傳唱的樂譜,
+item_effect_info_prince_sheet_right,隐藏的乐谱,Phần bị ẩn của bản nhạc.,隠された楽譜,숨겨진 악보,隱藏的樂譜,
+item_info_prince_sheet,"阿尔林铎的乐谱。
+《远风》是厄⁶创作的曲子，曲中寄托了他对日风港的美好回忆。《远风》只在重要的时刻奏响。","Một bản nhạc Allindo. 
+<i>Viễn Phong</i> do Ep⁶ sáng tác, gửi gắm những ký ức tươi đẹp của anh về Cảng Nhật Phong. Bản nhạc này chỉ được tấu lên vào những thời khắc trọng đại.","アリンドの楽譜。
+『遠い風』はEp⁶によって創られた楽曲である。楽曲には、彼の日風港に対する色褪せない思い出が込められている。『遠い風』は重要な時にのみ奏でられる。","알린도의 악보.
+『산들바람』은 이피⁶가 만든 곡이고, 윈드워드 포트에 대한 아름다운 추억을 담고 있다. 『산들바람』은 특별한 순간에만 연주된다.","阿爾林鐸的樂譜。
+《遠風》是厄⁶創作的曲子，曲中寄託了他對日風港的美好回憶。《遠風》只在重要的時刻奏響。",
+item_info_prince_sheet_left,"阿尔林铎的乐谱，只有半页。
+由情报商¹十交出的乐谱《远风》，作曲者为厄⁶，只有半页。这首曲子在日风港地区广为流传，¹十通常站在贸易地门口用骨笛吹奏它。",Một nửa bản nhạc Allindo. Người bán tin ¹Ish đã giao nửa bản nhạc <i>Viễn Phong</i> do Ep⁶ sáng tác. Giai điệu này rất phổ biến ở Cảng Nhật Phong và ¹Ish thường đứng trước cổng Khu Giao Thương thổi nó bằng sáo xương.,"アリンドの楽譜の前半部分。
+Ep⁶が作曲した『遠い風』の前半部分。情報商人である¹Ishが所持していた。日風港の人々に歌い継がれるこの曲を、¹Ishはいつも貿易地域の入り口で、骨笛で奏でている。","알린도의 악보, 반 페이지만 있다.
+정보상 ¹이쉬가 꺼낸 악보 『산들바람』, 작곡자는 이피⁶로, 오직 반 페이지만 있다. 이 곡은 윈드워드 포트에서 널리 전해졌으며, ¹이쉬는 보통 무역 지역 입구에서 뼈 피리로 이 곡을 연주한다.","阿爾林鐸的樂譜，只有半頁。
+由情報商¹十交出的樂譜《遠風》，作曲者為厄⁶，只有半頁。這首曲子在日風港地區廣為流傳，¹十通常站在貿易地門口用骨笛吹奏它。",
+item_info_prince_sheet_right,"阿尔林铎的乐谱，另外半页。
+《远风》乐谱的另一半。厄⁶知道¹十的眼睛有感光缺陷，故意将下半部分的乐谱编刻在满足一定光照条件才能看清的墙上，不让她看见。","Một nửa còn lại của bản nhạc <i>Viễn Phong</i>. Biết mắt ¹Ish kém nhạy sáng, Ep⁶ cố tình khắc nửa sau lên tường sao cho chỉ hiện rõ dưới điều kiện ánh sáng nhất định để giấu cô ấy.","アリンドの楽譜の後半部分。
+『遠い風』の後半部分。¹Ishの目のことを知っていたEp⁶は、後半の楽譜を光で照らさないと見えない壁に残し、見つからないようにした。","알린도의 악보, 나머지 반 페이지.
+악보 『산들바람』의 다른 반 페이지. 이피⁶은 ¹이쉬의 눈이 빛에 민감하다는 점을 이용하여, 일정한 조명 아래에서만 볼 수 있는 벽에 악보의 뒷부분을 새겨 그녀가 볼 수 없게 만들었다.","阿爾林鐸的樂譜，另外半頁。
+《遠風》樂譜的另一半。厄⁶知道¹十的眼睛有感光缺陷，故意將下半部分的樂譜編刻在滿足一定光照條件才能看清的牆上，不讓她看見。",
+item_station_master_stardust,车站的星尘,Tinh Trần ở Nhà Ga,駅内のアストリス,정거장의 아스트리스,車站的星塵,
+item_effect_info_station_master_stardust,一粒未知星尘,Một hạt Tinh Trần vô danh.,未知のアストリス,미지의 아스트리스 1개,一粒未知星塵,
+item_info_station_master_stardust,"一粒未知星尘。
+我们再次回到满汐湖站后，在站内找到的一粒星尘。","Ai đó đã sụp đổ thành hạt Tinh Trần này. 
+Chúng ta tìm thấy nó khi quay trở lại Ga Hồ Mãn Tịch.","未知のアストリス。
+再び満汐湖駅に戻ると、駅構内でとあるアストリスを見つけた。","미지의 아스트리스 1개.
+풀타이드 호수역에 다시 돌아간 후, 정거장에서 미지의 아스트리스 1개를 찾았다.","一粒未知星塵。
+我們再次回到滿汐湖站後後，在站內找到的一粒星塵。",
+item_sampling_tube,取样仪,Máy Lấy Mẫu,サンプル採取器,샘플러,取樣儀,
+item_effect_info_sampling_tube,从地球生产的制式采样工具,Dụng cụ lấy mẫu tiêu chuẩn từ Trái Đất,地球製のサンプリングツール,지구에서 생산된 제식 샘플링 도구,從地球生產的制式採樣工具,
+item_info_sampling_tube,"地球实验用仪器。
+取样仪使用特殊的金属材质制成，环状，为收集星尘原质而制造。调查员在进行调查任务时，通常将其装备在他们的交通工具上。","Thiết bị nghiên cứu của Trái Đất. 
+Máy Lấy Mẫu dạng vòng làm từ kim loại đặc biệt, chuyên dùng thu thập mẫu Nguyên Chất Tinh Trần. Các điều tra viên thường gắn nó lên phương tiện khi làm nhiệm vụ.","地球の実験用具。
+特殊な金属で造られたリング状の実験用具。アストリスの原質を収集するために造られた。調査任務を行う際は調査員たちの乗り物に装備される。","지구의 실험용 기기.
+샘플러는 특수 메탈 재료로 만든 원형 장치로 아스트롬을 수집하기 위해 제작되었다. 조사원들이 조사 임무를 수행할 때, 보통 교통수단에 해당 장비를 설치한다.","地球實驗用儀器。
+取樣儀使用特殊的金屬材質製成，環狀，為收集星塵原質而製造。調查員在進行調查任務時，通常將其裝備在他們的交通工具上。",
+item_glove_stardust,椋的铎金手甲,Găng Giáp Doronium của Starling,リョウのドロニウムの鉄腕,료의 도로늄 장갑,椋的鐸金手甲,
+item_effect_info_glove_stardust,铎金定制的特殊手甲,Bộ giáp tay chế tác riêng bằng Doronium.,ドロニウムで作られた特殊な鉄腕,도로늄으로 맞춤 제작된 특수한 장갑,鐸金定製的特殊手甲,
+item_info_glove_stardust,椋曾经装备在手臂上的铎金手甲。我们在夏塔拉骑士圣堂击败骑士团暴走的灰体后，从其遗骸中发现了这个手甲。椋的一生，难道就这样草草落幕了吗？,Găng giáp Doronium mà Starling từng đeo trên tay. Tìm thấy giữa tàn tích của Thể Xám cuồng loạn chúng ta đánh bại tại Thánh Đường Kỵ Sĩ Shadarra. Phải chăng cuộc đời Starling đã khép lại một cách vội vã như thế?,リョウがかつて腕に装備していたドロニウムの鉄腕。シャダラの騎士団聖堂で暴走した灰体を倒した後、その遺骸から見つけた。リョウの一生は、ここで幕を閉じてしまったのだろうか？,"료가 팔에 착용하던 도로늄 장갑. 우리는 샤다라 기사단의 성당에서 폭주한 기사단의 심비온트를 처치한 후, 그 잔해에서 이 장갑을 발견했다. 결국 료의 삶은 이렇게 막을 내렸을까?",椋曾經裝備在手臂上的鐸金手甲。我們在夏塔拉騎士聖堂擊敗騎士團暴走的灰體後，從其遺骸中發現了這個手甲。椋的一生，難道就這樣草草落幕了嗎？,
+item_stone_bearing,石质轴承,Vòng Bi Đá,石製のベアリング,석재 베어링,石質軸承,
+item_effect_info_stone_bearing,夏塔拉的机械零件,Linh kiện cơ khí Shadarra.,シャダラの機械部品,샤다라의 기계 부품,夏塔拉的機械零件,
+item_info_stone_bearing,"夏塔拉的机械零件。
+夏塔拉石匠打造的一种圆盘形仪器零件。阿尔林铎最重要的矿产是铎金矿，但夏塔拉的自然环境中鲜有铎金矿（也因此被称作“贫矿之国”）。本地石匠就地取材，用本土矿石打造轴承，工艺复杂。","Linh kiện hình đĩa tròn do thợ đá Shadarra chế tác. Doronium là khoáng sản quan trọng nhất của Allindo, nhưng Shadarra lại cực kỳ khan hiếm nên từng bị gọi là ""Quốc gia nghèo khoáng"". Thợ đá địa phương đã tận dụng quặng bản địa và quy trình phức tạp để chế tạo vòng bi này.","シャダラの機械部品。
+シャダラの石匠によって造られた円盤状の機械部品。アリンドでの最も重要な鉱産物はドロニウム鉱のため、シャダラは自らのドロニウム鉱の乏しさゆえ、「貧鉱の国」とも呼ばれている。石匠は現地の鉱石からベアリングを作っている。いずれもとても複雑な作りをしている。","샤다라의 기계 부품.
+샤다라의 석장이 만든 원반형 기기 부품이다. 알린도의 가장 중요한 광물 자원은 도로늄 광물이다. 하지만 샤다라에는 도로늄 광물이 아주 드물다(그래서 ""로우 그레이드 오어의 나라""라고도 불린다.) 이곳의 석장들은 현지에 있는 광석으로 베어링을 만들었고 공예도 매우 복잡하다.","夏塔拉的機械零件。
+夏塔拉石匠打造的一種圓盤形儀器零件。阿爾林鐸最重要的礦產是鐸金礦，但夏塔拉的自然環境中鮮有鐸金礦（也因此被稱作「貧礦之國」）。當地石匠就地取材，用本土礦石打造軸承，工藝複雜。",
+item_iron_bearing,铁质轴承,Vòng Bi Sắt,鉄製のベアリング,철제 베어링,鐵質軸承,
+item_effect_info_iron_bearing,夏塔拉的机械零件,Linh kiện cơ khí Shadarra.,シャダラの機械部品,샤다라의 기계 부품,夏塔拉的機械零件,
+item_info_iron_bearing,"夏塔拉的机械零件。
+夏塔拉铁匠打造的一种圆盘形仪器零件，外形上与石质轴承近似。阿尔林铎最重要的矿产是铎金矿，但夏塔拉的自然环境中鲜有铎金矿（也因此被称作“贫矿之国”）。本地铁匠在轴承中混入粗矿、光矿和削矿三种分布在夏塔拉的原质结构特殊的矿石，使材质足够达到锻铁的标准。","Linh kiện hình đĩa tròn do thợ rèn Shadarra chế tác, ngoại hình tương tự Vòng Bi Đá. Vì Shadarra rất ít Doronium (nên bị gọi là ""Quốc gia nghèo khoáng""), thợ rèn đã trộn Quặng Thô, Quặng Quang và Quặng Tiện — ba loại quặng có cấu trúc Nguyên Chất đặc biệt ở Shadarra — để tạo vật liệu đủ chuẩn rèn sắt.","シャダラの機械部品。
+シャダラの鍛冶屋によって造られた円盤状の機械部品。石製のベアリングに似た形をしている。アリンドでの最も重要な鉱産物はドロニウム鉱のため、シャダラは自らのドロニウム鉱の乏しさゆえ、「貧鉱の国」とも呼ばれている。特別な原質構造を持つ3種のシャダラの鉱石、「粗鉱」「光鉱」「削鉱」を混ぜることで、鍛造の基準を満たしている。","샤다라의 기계 부품.
+샤다라의 대장장이가 만든 원반형 기기 부품이다. 외형으로 봤을 때 석재 베어링이랑 비슷하게 생겼다. 알린도의 가장 중요한 광물 자원은 도로늄 광물이다. 하지만 샤다라에는 도로늄 광물이 아주 드물다(그래서 ""로우 그레이드 오어의 나라""라고도 불린다.) 이곳의 대장장이들은 베어링을 단조할 때 샤다라에 분포되어 있는 아스트롬 구조가 특수한 광석인 루프 오어, 폴리쉬드 오어, 셰이브드 오어를 섞는다. 재료를 이렇게 하면 단조 기준에 도달할 수 있다.","夏塔拉的機械零件。
+夏塔拉鐵匠打造的一種圓盤形儀器零件，外形上與石質軸承近似。阿爾林鐸最重要的礦產是鐸金礦，但夏塔拉的自然環境中鮮有鐸金礦（也因此被稱作「貧礦之國」）。當地鐵匠在軸承中混入粗礦、光礦和削礦三種分布在夏塔拉的原質結構特殊的礦石，使材質足夠達到鍛鐵的標準。",
+item_market_prince_token,黑金,Hắc Kim,黒金,에본겔드,黑金,
+item_effect_info_market_prince_token,阿尔林铎传统章纹,Hoa văn truyền thống Allindo,アリンドに伝わる伝統的な紋章,알린도의 전통문양,阿爾林鐸傳統章紋,
+item_info_market_prince_token,"阿尔林铎人将这种图案称作“黑金”，它被认为是远古的智慧星尘生物留下的印记。
+黑金图案由“翅膀”和“螺旋”等意象构成，上面附有文字：你站在中央，天空敞开大门。
+这种图案在风信的调查里已经见过一次，在贸易地再次见到这个图案，让人不禁思考莱、风信和都燃研究员零²之间关联。","Người Allindo gọi hoa văn này là ""Hắc Kim"", tương truyền là dấu ấn do chủng tộc Sinh Vật Tinh Trần trí tuệ cổ đại để lại. 
+Hắc Kim kết hợp hình tượng ""đôi cánh"" và ""vòng xoáy"", đi kèm dòng chữ: ""Ngươi đứng nơi tâm điểm, bầu trời rộng mở cánh cổng."" 
+Hoa văn này từng xuất hiện trong hồ sơ điều tra của Hyacinth; việc lại thấy nó ở Khu Giao Thương gợi lên mối liên hệ giữa Lam, Hyacinth và nghiên cứu viên Doran ZERO².","アリンド人はこの紋章を「黒金」と呼ぶ。古代の知恵のアストラモーフが残した痕跡と見られる。
+黒金の模様は「翼」や「螺旋」などのイメージで構成され、上部には「中央に立てば、空への扉が開かれる」という言葉が刻まれている。
+この模様はヒヤシンスの調査中に一度見たことがある。貿易地で再びこの模様を目にすると、Λとヒヤシンスそしてドランの研究員0²の関係性を考えざるを得ない。","알린도인들은 이러한 문양을 ""에본겔드""라고 부르며, 이것은 고대의 지혜로운 아스트라몰프가 남긴 표시로 여겨진다.
+에본겔드 문양에는 ""날개""와 ""나선"" 등 패턴들로 구성되어 있고, ""그대가 중앙에 서니, 하늘의 문이 활짝 열렸노라.""라는 글귀가 새겨져 있다. 
+이런 문양은 히아신스를 조사 중에 이미 한 번 본 적이 있었고, 무역 지역에서 다시 보게 되니, 라이 그리고 히아신스와 도란 연구원인 레이² 간에 연관성을 고려하게 된다.","阿爾林鐸人將這種圖案稱作「黑金」，它被認為是遠古的智慧星塵生物留下的印記。
+黑金圖案由「翅膀」和「螺旋」等意象構成，上面附有文字：你站在中央，天空敞開大門。
+這種圖案在風信的調查裡已經見過一次，在貿易地再次見到這個圖案，讓人不禁思考萊、風信和都燃研究員零²之間關聯。",
+item_juan_gift,藏有钥匙的胸针,Trâm Cài Giấu Chìa Khóa,キーが隠されているプローチ,열쇠가 숨겨져 있는 브로치,藏有鑰匙的胸針,
+item_effect_info_juan_gift,华丽的夏塔拉饰品,Trang sức Shadarra lộng lẫy.,シャダラの美麗なる装飾品,화려한 샤다라 장식품,華麗的夏塔拉飾品,
+item_info_juan_gift,我们在夏塔拉的城镇中遇到了一个奇怪的犬形灰体。它请求我们将它和它母亲的残余星尘从一个“充满罐子的房间”中解救出来。而这个胸针中藏匿的钥匙就是解救它们的关键。,"Chúng ta gặp một Thể Xám dạng chó kỳ lạ ở Thành Thị Shadarra. Nó cầu xin ta giải cứu phần Tinh Trần còn sót lại của nó và mẹ khỏi một ""căn phòng đầy bình lọ"". Chiếc chìa khóa giấu trong trâm cài này có thể là mấu chốt để cứu họ.",シャダラの町で不思議な犬型の灰体に出会い、彼と彼のお母さんの残り僅かなアストリスをツボがたくさんある部屋から救い出すように頼まれた。このブローチに隠されているキーは彼らを救うための鍵となる。,"우리는 샤다라의 도시에서 이상한 강아지 형체의 심비온트를 만났다. 그것은 우리에게 그와 그의 어머니의 남은 아스트리스를 ""병들이 가득한 방""에서 구출해 달라고 부탁했다. 그리고 이 브로치 안에 숨겨진 열쇠가 바로 그들을 구하는 핵심이다.",我們在夏塔拉的城鎮中遇到了一個奇怪的犬形灰體。它請求我們將它和牠母親的殘餘星塵從一個「充滿罐子的房間」中解救出來。而這個胸針中藏匿的鑰匙就是解救它們的關鍵。,
+item_juan_gift_key,神秘钥匙,Chìa Khóa Bí Ẩn,不思議なキー,신비한 열쇠,神秘鑰匙,
+item_effect_info_juan_gift_key,可以开启某扇门的钥匙,Chiếc chìa khóa có thể mở một cánh cửa nào đó.,あるドアを開けることができるキー,어떤 방을 열 수 있는 열쇠,可以開啟某扇門的鑰匙,
+item_info_juan_gift_key,"胸针中藏匿的钥匙。
+也许用它就可以打开廊桥上的房门。","Chiếc chìa khóa giấu bên trong trâm cài. 
+Có lẽ nó dùng để mở cánh cửa khóa trên cầu có mái che.","ブローチの中に隠されていたキー。
+これを使うと屋根付橋にあるドアを開けられるかもしれない。","브로치 안에 열쇠가 숨겨져 있다.
+그 열쇠로 다리 위에 있는 방을 열 수 있을지도 모른다.","胸針中藏匿的鑰匙。
+也許用它就可以打開廊橋上的房門。",
+item_quest_village_researchmaterial,不明生物的鳞片,Vảy Sinh Vật Không Rõ,謎の生物の鱗,미확인 생물의 비늘,不明生物的鱗片,
+item_effect_info_village_researchmaterial,实验用生物材料,Vật liệu sinh học dùng cho nghiên cứu,実験用生体素材,실험용 생물 재료,實驗用生物材料,
+item_info_village_researchmaterial,"满汐奇点研究所急着找回的关键生物材料。
+罗意对此表现出强烈的兴趣，但暂时没办法带回地球。","Vật liệu sinh học quan trọng mà Viện Nghiên Cứu Kỳ Điểm Mãn Tịch đang gấp rút tìm lại. 
+Roy tỏ ra cực kỳ hứng thú với nó, nhưng hiện chưa có cách mang về Trái Đất.","満汐湖の研究員たちが緊急で回収しようとしている重要な生体素材。
+ロイはこの素材に強く興味を示しているが、しばらくは地球に持ち帰ることができない。","풀타이드 싱귤래리티 연구소에서 급하게 찾고 있는 생물 재료.
+로이는 이에 강한 관심을 보이지만 현재로서는 지구로 가져갈 방법이 없다.","滿汐奇點研究所急著找回的關鍵生物材料。
+羅意對此表現出強烈的興趣，但暫時沒辦法帶回地球。",
+item_stardust_pile,无名的星尘堆,Khối Tinh Trần Vô Danh,名もなきアストリスの塊,무명인의 아스트리스,無名的星塵堆,
+item_effect_info_stardust_pile,凝聚的大团星尘,Khối Tinh Trần ngưng tụ lớn,大量のアストリスの集合体,융합된 아스트리스 덩어리,凝聚的大團星塵,
+item_info_stardust_pile,"在夏塔拉发现的大团星尘。
+不知是谁的残余星尘，被人藏匿在罐子后。","Một khối Tinh Trần lớn tìm thấy ở Shadarra. 
+Không rõ là tàn dư của ai, bị ai đó giấu sau mấy chiếc bình lọ.","シャダラで見つけた大量のアストリスの集合体。
+誰が残したものかはわからないが、人為的にツボの後ろに隠されていた。","샤다라에서 발견된 아스트리스 덩어리.
+누구의 아스트리스인지 모르겠지만 의도적으로 병 뒤에 감춘듯하다.","在夏塔拉發現的大團星塵。
+不知是誰的殘餘星塵，被人藏匿在罐子後。",
+item_stardust,星尘,Tinh Trần,アストリス,아스트리스,星塵,
+item_magic_update,金核莱拉,Kim Hạch Laylah,金核ライラ,라일라 커널,金核萊拉,
+item_effect_info_magic_update,熵核升级道具,Vật phẩm nâng cấp Lõi Entropy,エントロピース強化アイテム,엔트로피스 업그레이드에 사용되는 아이템,熵核升級道具,
+item_info_magic_update,"能够用于强化熵核性能的物品
+金核莱拉嵌入熵核后会深入其内部，将自己与熵核中的高密度原质分解并重组，最终提升熵核的整体性能","Vật phẩm đặc biệt giúp cường hóa hiệu năng Lõi Entropy. 
+Khi khảm vào Lõi Entropy, Kim Hạch Laylah sẽ thấm sâu vào bên trong, phân giải và tái cấu trúc cùng lượng Nguyên Chất đậm đặc, từ đó nâng cao toàn diện uy lực của Lõi Entropy.","エントロピースを強化できるアイテム。
+エントロピースにはめ込むと内部まで浸透し、自身とエントロピースの高密度な原質コアを分解して再構築する。この過程によりエントロピースの全体的な性能を上げることができる。","엔트로피스의 성능을 강화할 수 있는 아이템.
+라일라 커널이 엔트로피스에 장착하면 내부로 깊숙이 들어가 엔트로피스 내부의 고밀도 아스트롬과 분해 및 재조합하여, 엔트로피스의 전반적인 성능을 향상시킨다.","能夠用於強化熵核性能的物品
+金核萊拉嵌入熵核後會深入其內部，將自己與熵核中的高密度原質分解並重組，最終提升熵核的整體性能。",
+item_quest_explosiveore,碎星触手,Xúc Tu Phá Đá,星砕きの触手,블라스팅 텐타클,碎星觸手,
+item_effect_info_quest_explosiveore,用于爆破的矿石,Khoáng vật nổ dùng để phá đá,爆破用鉱石,폭파용 광석,用於爆破的礦石,
+item_info_quest_explosiveore,"一种地球人最先发现的阿尔林铎的爆炸矿物。
+能瞬间释放大量的能量，炸碎岩石。","Loại khoáng vật phát nổ trên Allindo do người Trái Đất phát hiện đầu tiên. 
+Nó có thể giải phóng năng lượng khổng lồ tức thì, nghiền nát cả tảng đá lớn thành vụn.","地球人がアリンドで発見した最初の爆発鉱石。
+瞬時に膨大なエネルギーを放ち、岩石を爆破することができる。","지구인이 가장 먼저 발견한 알린도의 폭발성 광물.
+순간적으로 대량의 에너지를 방출하여 바위를 부술 수 있다.","一種地球人最先發現的阿爾林鐸的爆炸礦物。
+能瞬間釋放大量的能量，炸碎岩石。",
+item_UAV_battery,熵核束管,Ống Lõi Entropy,エントロピース増倍管,엔트로피스 튜브,熵核束管,
+item_effect_info_UAV_battery,用于储蓄熵核的储蓄束管,Ống lưu trữ năng lượng cho Lõi Entropy,エントロピースの貯蔵に用いる増倍管,엔트로피스 저장용 튜브,用於儲蓄熵核的儲蓄束管,
+item_info_UAV_battery,"一种熵核专用的供能电池，使用后可以帮助罗意恢复1格电力。
+地球调查团撤离阿尔林铎时，留下了不少熵核束管，供滞留的太空探索辅助仪使用。这些辅助仪滞留的的目的至今无人知晓。","Pin chuyên dụng cấp năng lượng cho Lõi Entropy; sử dụng giúp Roy hồi 1 vạch điện năng. 
+Khi rút khỏi Allindo, đoàn điều tra Trái Đất đã để lại rất nhiều Ống Lõi Entropy cho các thiết bị thăm dò lưu lại trên hành tinh.","エントロピース専用のバッテリー。使用後、ロイの電力を1ゲージ回復する。
+
+地球人がアリンドから撤退した時、宇宙探索補助機に使用されるエントロピース増倍管がたくさん残された。この補助機がここに残されている理由はまだ誰にも知られていない。","엔트로피스 전용 에너지 공급 배터리로, 사용 후 로이가 1칸의 전력을 회복할 수 있다.
+지구 조사단이 알린도를 철수할 때, 많은 엔트로피스 튜브를 남겨두었는데, 이는 남겨진 우주 탐색 보조기에 사용되었다. 
+이 보조기들이 왜 남겨졌는지는 아직 아무도 모른다.","一種熵核專用的供能電池，使用後可以幫助羅意恢復1格電力。
+ 
+地球調查團撤離阿爾林鐸時，留下了不少熵核束管，供滯留的太空探索輔助儀使用。這些輔助儀滯留的目的至今無人知曉。",
+item_potion_atk_to_chc,强流琥珀,Hổ Phách Cường Lưu,強流琥珀,플럭스 앰버,強流琥珀,
+item_info_potion_atk_to_chc,"一种强制型药剂，能在短时间内急剧提升莱拉环活性。
+在当前回合中提升1名角色20%的暴击率，但回合结束之后造成伤害将下降20%，持续至战斗结束。","Dược phẩm kích thích tăng vọt hoạt tính Vòng Laylah trong thời gian ngắn. Tăng +20% Tỉ Lệ Bạo Kích cho 1 nhân vật trong lượt hiện tại, nhưng sau khi hết lượt sẽ giảm -20% sát thương gây ra đến hết trận.","短時間でライラリングの活性を急激に高める事ができる薬剤。
+使用したターンに会心率が+20%、次のターンから戦闘終了までは与ダメージが-20%。","일종의 자극성 약제, 짧은 시간 내에 라일라 링의 활성을 급속하게 증가시킬 수 있다.
+해당 턴에서 파티원 1명에게 치명타 확률을 20% 증가시키지만, 턴이 끝난 후 주는 피해가 20% 감소하며, 전투가 끝날 때까지 지속된다.","一種強制型藥劑，能在短時間內急劇提升萊拉環活性。
+在該回合中提升1名角色20%的暴擊率，但回合結束之後造成傷害將下降20%，持續至戰鬥結束。",
+item_potion_attack_1,力量琥珀,Hổ Phách Sức Mạnh,攻撃琥珀,파워 앰버,力量琥珀,
+item_info_potion_attack_1,"一种提升型药剂，能提升体内原质的流速。
+ 外观上是凝结的红色琥珀，内含活性原质。可大幅提升我方一名角色的攻击力，持续至本回合结束。","Dược phẩm tăng cường đẩy nhanh Dòng Nguyên Chất trong cơ thể. 
+Dạng hổ phách đỏ ngưng tụ chứa Nguyên Chất hoạt tính, giúp tăng mạnh Tấn Công cho 1 nhân vật đến hết lượt này.","体内にある原質の流速を上げられる強化薬剤。
+見た目は凝縮した赤い琥珀で、中には活性原質が含まれている。ターン終了まで味方1人の攻撃力を大幅にアップさせる。","일종의 향상시키는 약제, 체내의 아스트롬의 흐름 속도를 높일 수 있다.
+외관상으로는 응고된 붉은색 앰버, 내부에는 활력 아스트롬이 함유되어 있어, 파티원 1명의 공격력을 큰 폭으로 증가시키고, 턴이 끝날 때까지 지속된다.","一種提升型藥劑，能提升體內原質的流速。
+外觀上是凝結的紅色琥珀，內含活性原質。可大幅提升我方一名角色的攻擊力，持續至本回合結束。",
+item_potion_berserke,兑流琥珀,Hổ Phách Cuồng Lưu,覚醒琥珀,프렌지 앰버,兌流琥珀,
+item_info_potion_berserke,"一种转化型药剂，能使服用者在受到伤害后迸发出强烈的攻击欲望。
+从食用药剂时开始计算，使1名角色受到伤害时每损失1%生命值，获得0.5%的造成伤害增幅，持续3回合。","Dược phẩm chuyển hóa khơi dậy khát khao tấn công mãnh liệt khi bị thương. Trong 3 lượt sau khi dùng, mỗi 1% Sinh Lực đã mất từ sát thương sẽ tăng +0,5% sát thương gây ra.","攻撃を受けた後、衝動的な攻撃意欲が生まれる転化薬剤。
+使用してから3ターンの間、1人がダメージを受けた後、活性値を1%失うたびに、与ダメージが0.5%アップ。","일종의 변환성 약제, 사용자는 피해를 받으면 강한 공격 욕구를 일으킨다.
+약제를 사용한 후, 파티원 1명이 피해를 입을 때마다 활력을 1% 잃고 주는 피해가 0.5% 증가하며, 3턴 동안 지속된다.","一種轉化型藥劑，能使服用者在受到傷害後併發出強烈的攻擊欲望。
+從食用藥劑時開始計算，使1名角色受到傷害時每損失1%生命值，獲得0.5%的造成傷害增幅，持續3回合。",
+item_potion_chc_to_atk,爆流琥珀,Hổ Phách Bộc Lưu,爆流琥珀,버스트 앰버,爆流琥珀,
+item_info_potion_chc_to_atk,"一种强制型药剂，能在短时间内急剧提升莱拉环活性。
+在当前回合中提升1名角色20%的造成伤害，但回合结束之后暴击率将下降20%，持续至战斗结束。","Dược phẩm kích thích tăng vọt hoạt tính Vòng Laylah trong thời gian ngắn. Tăng +20% sát thương gây ra cho 1 nhân vật trong lượt hiện tại, nhưng sau khi hết lượt sẽ giảm -20% Tỉ Lệ Bạo Kích đến hết trận.","短時間でライラリングの活性を急激に高める事ができる薬剤。
+使用したターンに与ダメージが+20%、次のターンから戦闘終了までは会心率が-20%。","일종의 자극성 약제, 짧은 시간 내에 라일라 링의 활성을 급속하게 증가시킬 수 있다.
+해당 턴에서 파티원 1명에게 주는 피해를 20% 증가시키지만, 턴이 끝난 후 치명타 확률이 20% 감소하며, 전투가 끝날 때까지 지속된다.","一種強制型藥劑，能在短時間內急劇提升萊拉環活性。
+在該回合中提升1名角色20%的造成傷害，但回合結束之後暴擊率將下降20%，持續至戰鬥結束。",
+item_potion_health_1,Sa—SDs,Sa-SDs,Sa—SDs,Sa—SDs,Sa-SDs,
+item_info_potion_health,"在地球被称作“活性剂”的体能激发药物。
+该药剂能够帮助地球调查员在体能过损的情况下快速恢复过来，仅对地球人有效。","Thuốc kích thích thể năng được gọi là ""Hoạt tính kế"" trên Trái Đất. Điều tra viên Trái Đất dùng nó để hồi phục nhanh khi kiệt sức, nhưng thuốc chỉ có tác dụng với người Trái Đất.","地球では「活性剤」と呼ばれているスタミナ促進薬剤。
+地球人にしか効果がなく、地球の調査員が使用すると即座に疲労が回復する。","지구에서는 ""활력제""로 불리는 체력 향상제.
+해당 약물은 지구의 조사원이 체력 손실 시 빠르게 회복할 수 있으며 지구인에게만 효과가 있다.","在地球被稱作「活性劑」的體能激發藥物。
+該藥劑能夠幫助地球調查員在體能過損的情況下快速恢復過來，僅對地球人有效。",
+item_potion_health_2,活性琥珀,Hổ Phách Sinh Lực,活性琥珀,활력 앰버,活性琥珀,
+item_info_potion_health_2,"一种补充型药剂，能够治疗服用者，恢复其体内原质。
+我方1名角色恢复60%生命值。但是机体在修复后一段时间内会对类似的效果产生[keyword=buffDescription_9100072 text=拮抗反应]。","Dược phẩm hồi phục bổ sung Nguyên Chất cho người dùng. Yan cũng hưởng lợi từ nó vì một phần cơ thể cô cấu tạo từ Nguyên Chất. 
+Hồi 60% Sinh Lực cho 1 nhân vật, nhưng cơ thể sẽ tạm thời sinh [keyword=buffDescription_9100072 text=Phản Ứng Đối Kháng] với hiệu ứng tương tự.","体内の原質を回復することができる補給薬剤。
+味方1人の活性値を60%回復させる。回復後、しばらく同様の効果に対して[keyword=buffDescription_9100072 text=拒絶反応]が起きる。","일종의 보충형 약제, 체내의 아스트롬을 보충해 줄 수 있다.
+외관상으로는 응집된 푸른색 앰버, 내부에는 응집된 아스트롬이 함유되어 있어, 파티원 1명의 활력을 60% 회복시킨다. 기계가 회복한 후, 일정한 시간 동안 유사한 효과는 [keyword=buffDescription_9100072 text=억제 반응]이 일어납니다.",一種補充型藥劑，能夠治療服用者，恢復其體內原質。我方1名角色恢復60%生命值。但是機體在修復後一段時間內會對類似的效果產生[keyword=buffDescription_9100072 text=拮抗反應]。,
+item_potion_health_3,群流琥珀,Hổ Phách Quần Lưu,群流琥珀,파티 앰버,群流琥珀,
+item_info_potion_health_3,"一种补充型药剂，可以起到群体治疗的效果。
+为我方所有角色恢复25%生命值。但是机体在修复后一段时间内会对类似的效果产生[keyword=buffDescription_9100062 text=拮抗反应]。","Dược phẩm hồi phục phát tán hạt hổ phách hoạt tính cho các Sinh Vật Tinh Trần xung quanh hấp thụ. 
+Hồi 25% Sinh Lực cho toàn bộ đồng minh, nhưng cơ thể sẽ tạm thời sinh [keyword=buffDescription_9100072 text=Phản Ứng Đối Kháng] với hiệu ứng tương tự.","複数の目標に対して治療効果を発動できる補給薬剤。
+味方全員の活性値を25%回復させる。回復後、しばらく同様の効果に対して[keyword=buffDescription_9100062 text=拒絶反応]が起きる。","일종의 변환성 약제, 생물이 환경에 있는 아스트롬을 흡수하는 데 촉진할 수 있다.
+외관상으로는 응집된 푸른색 앰버, 내부에는 응집된 아스트롬이 함유되어 있어, 전체 파티원의 활력을 25% 회복시킨다. 기계가 회복한 후, 일정한 시간 동안 유사한 효과는 [keyword=buffDescription_9100062 text=억제 반응]이 일어납니다.","一種補充型藥劑，可以起到群體治療的效果。
+ 為我方所有角色恢復25%生命值。但是機體在修復後一段時間內會對類似的效果產生[keyword=buffDescription_9100062 text=拮抗反應]。",
+item_potion_ironclad,硬化琥珀,Hổ Phách Cứng Hóa,硬化琥珀,하드닝 앰버,硬化琥珀,
+item_info_potion_ironclad,"一种强化型药剂，能在短时间内提高服用者抗打击能力。
+在下个我方回合开始前提升1名角色50%的防御力，但造成伤害也将下降50%。","Dược phẩm cường hóa tạm thời tăng khả năng chịu đòn của người dùng. 
+Tăng +50% Phòng Thủ cho 1 nhân vật đến trước lượt ta tiếp theo, nhưng cũng giảm -50% sát thương gây ra.","短時間で打撃耐性を高めることができる強化薬剤。
+味方の次のターンが開始するまで味方1名の防御力が+50%、与ダメージが-50%。","일종의 강화성 약제, 짧은 시간 내에 사용자의 방어력이 증가한다.
+다음 나의 턴 전에 파티원 1명의 방어력을 50% 증가시키지만, 주는 피해가 50% 감소한다.","一種強化型藥劑，能在短時間內提高服用者抗打擊能力。
+在下個我方回合開始前提升1名角色50%的防禦力，但造成傷害也將下降50%。",
+item_potion_overload,竭力琥珀,Hổ Phách Kiệt Lực,傾注琥珀,오버로드 앰버,竭力琥珀,
+item_info_potion_overload,"一种强化型药剂，能快速恢复体能。
+在当前回合中立即增加2行动点，但下一回合全队造成伤害下降50%。","Dược phẩm kích thích phục hồi thể lực tức thì. 
+Dùng trong lượt để nhận ngay 2 AP, nhưng toàn đội chịu giảm -50% sát thương gây ra ở lượt tiếp theo.","ただちにスタミナを回復することができる強化薬剤。
+使用したターンにAPを2つ獲得し、次のターン味方全体の与ダメージが-50%。","일종의 강화성 약제, 체력을 빠르게 회복시킬 수 있다.
+해당 턴에서 즉시 행동력 2포인트가 증가하지만, 다음 턴에는 전체 파티원이 주는 피해가 50% 감소한다.","一種強化型藥劑，能快速恢復體能。
+在當前回合中立即增加2行動值，但下一回合全隊造成傷害下降50%。",
+item_potion_redemption,殊流琥珀,Hổ Phách Kích Lưu,死闘琥珀,스티뮬런트 앰버,殊流琥珀,
+item_info_potion_redemption,"一种特殊药剂，能够在一段时间内持续增强其作用范围内所有目标的攻击欲望，但存在代偿性消耗。
+当前回合开始，我方全队造成伤害提升5%，之后每回合额外提升5%；如果在3回合内未能击杀任何目标，则我方角色失去全部生命值。","Dược phẩm đặc biệt kích tăng ý chí chiến đấu của toàn đội với cái giá cực đắt. 
+Từ lượt này, toàn đội nhận +5% sát thương gây ra và tăng thêm +5% mỗi lượt sau; nhưng nếu không hạ gục được mục tiêu nào trong 3 lượt, toàn đội sẽ mất sạch Sinh Lực.","条件付きで、一定時間範囲内の味方の攻撃意欲を継続的にあげることができる特殊な薬剤。
+使用したターンに味方全体の与ダメージ+5%、その後1ターンごとに追加で与ダメージ+5%。また、3ターン以内にいずれの敵も撃破できなかった場合、味方全員は活性値をすべて失う。","일종의 특수한 약제, 일정한 시간 동안 범위 내에 있는 모든 대상의 공격 욕구를 지속적으로 증가시킬 수 있지만, 대가를 치러야 한다.
+해당 턴부터 전체 파티원이 주는 피해를 5% 증가시키고, 이후 매 턴마다 추가로 5% 증가한다. 단 3턴 내에 아무 대상도 처치하지 못했다면 전체 파티원의 모든 활력을 잃게 된다.","一種特殊藥劑，能夠在一段時間內持續增強其作用範圍內所有目標的攻擊欲望，但存在代償性消耗。
+當前回合開始，我方全隊造成傷害提升5%，之後每回合額外提升5%；如果在3回合內未能擊殺任何目標，則我方角色失去全部生命值。",
+item_material_alloy_exoskeleton,类合金外骨骼,Vỏ Ngoài Giả Hợp Kim,類合金外骨格,알로이드 외골격,類合金外骨骼,
+item_info_material_alloy_exoskeleton,透明度较高，形态柔软，具有一定流动性的胶状物质，可以提升物品之间的粘合度，作粘合剂使用。,"Chất gel mềm trong suốt cao, có độ chảy nhất định, dùng làm chất kết dính gắn kết vật liệu.",柔らかく透明なゲル状の流体物質。接着剤としてよく使用される。,"높은 투명도를 가지며 유연한 형태로 일정한 유동성을 가진 젤 상태 물질로, 물품 사이의 점착성을 높이는 데 접착제로 사용된다.",透明度較高，形態柔軟，具有一定流動性的膠狀物質，可以提升物品之間的黏合度，作黏合劑使用。,
+item_material_carbon_exoskeleton,类碳外骨骼,Vỏ Ngoài Giả Carbon,類炭質外骨格,카보이드 외골격,類碳外骨骼,
+item_info_material_carbon_exoskeleton,铎金与阿尔林铎原始土壤的混合物。一些阿尔林铎生物会收集这类物质，用以武装自己。,Hỗn hợp giữa Doronium và đất nguyên sinh Allindo. Một số sinh vật Allindo thu thập chất này để tự vũ trang.,ドロニウムとアリンドの土壌との混合物。一部のアリンド生物はこのような物質を集めて自身を武装する。,도로늄과 알린도 원시 토양의 혼합물이다. 일부 알린도 생물들은 이런 물질을 수집하여 자신을 무장시킨다.,鐸金與阿爾林鐸原始土壤的混合物。一些阿爾林鐸生物會收集這類物質，用以武裝自己。,
+item_material_carbon_fascia,炭化筋膜,Màng Gân Carbon Hóa,炭化ファシア,탄화된 페시아,碳化筋膜,
+item_info_material_carbon_fascia,阿尔林铎生物体内的薄膜，可食用，口感筋道。,"Lớp màng bên trong sinh vật Allindo, ăn được và có độ dai sần sật.",アリンド生物の体内にある薄い膜。食材として使用され、歯ごたえのある食感が特徴的。,알린도 생물 체내의 막으로 식용이 가능하고 쫄깃쫄깃한 식감이 있다.,阿爾林鐸生物體內的薄膜，可食用，口感筋道。,
+item_material_carbon_film,炭化脆膜,Màng Giòn Carbon Hóa,炭化ヒアリン,탄화된 하이알린,碳化脆膜,
+item_info_material_carbon_film,阿尔林铎生物体内的薄膜，可食用，口感爽脆。,"Lớp màng bên trong sinh vật Allindo, ăn được và có độ giòn sần sật.",アリンド生物の体内にある薄い膜。食材として使用され、サクサクとした食感が特徴的。,알린도 생물 체내의 막으로 식용이 가능하고 신선하고 바삭한 맛이 있다.,阿爾林鐸生物體內的薄膜，可食用，口感爽脆。,
+item_material_deposit,生物沉积石,Đá Trầm Tích Sinh Học,生物堆積岩,바이오 디파짓,生物沉積石,
+item_info_material_deposit,环境中的粉尘在生物体表沉积形成的体积相对较大的硬块。据说其中的某些成分来自阿尔林铎星球的星环。,Khối bụi cứng lớn lắng đọng trên bề mặt cơ thể sinh vật. Tương truyền một số thành phần của nó có nguồn gốc từ vành đai hành tinh Allindo.,空気中の塵が生物の体表に蓄積することによって形成された大きな石の塊。アリンドの環が成分として含まれているという説がある。,자연에서 가루와 먼지들이 생물체 표면에 쌓여 퇴적되어 형성된 비교적 큰 덩어리다. 이 중에 어떤 성분은 알린도 스타링에서 나온 거라고 한다.,環境中的粉塵在生物體表沉積形成的體積相對較大的硬塊。據說其中的某些成分來自阿爾林鐸星球的星環。,
+item_material_deposit_debris,生物沉积石屑,Vụn Đá Trầm Tích Sinh Học,生物堆積岩の欠片,바이오 데브리스,生物沉積石屑,
+item_info_material_deposit_debris,环境中的粉尘在生物体表沉积形成的细碎的小型硬块。据说其中某些成分来自阿尔林铎星球的星环。,Mảnh bụi cứng nhỏ lắng đọng trên bề mặt cơ thể sinh vật. Tương truyền một số thành phần của nó có nguồn gốc từ vành đai hành tinh Allindo.,空気中の塵が生物の体表に蓄積することによって形成された大きな石の欠片。アリンドの環が成分として含まれているという説がある。,자연에서 가루와 먼지들이 생물체 표면에 쌓여 퇴적되어 형성된 작은 덩어리다. 이 중에 어떤 성분은 알린도 스타링에서 나온 거라고 한다.,環境中的粉塵在生物體表沉積形成的細碎的小型硬塊。據說其中某些成分來自阿爾林鐸星球的星環。,
+item_material_flexible_gel,柔性凝胶,Gel Dẻo,柔性ゲル,몰딩젤,柔性凝膠,
+item_info_material_flexible_gel,透明的胶状物质，杂质少，有点粘手，可以当作填充剂使用。,"Chất keo trong suốt ít tạp chất, hơi dính tay, có thể dùng làm vật liệu lấp đầy.",粘り気のある透明なゲル状の物質。不純物が少なく、充填剤として使用できる。,투명한 젤 상태 물질로 불순물이 적고 손에 잘 달라붙어 충전제로 사용된다.,透明的膠狀物質，雜質少，有點黏手，可以當作填充劑使用。,
+item_material_fruit_fiber,纤维果实,Quả Sợi,繊維果実,섬유 열매,纖維果實,
+item_info_material_fruit_fiber,被坚韧的纤维包裹的植物果实，外层的纤维能起到很好的隔绝效果。,"Loại quả bọc trong lớp sợi dai chắc, có khả năng cách ly rất tốt.",丈夫な繊維に包まれた植物の実。外層には優れた遮断効果がある。,질긴 섬유로 둘러싸인 식물의 열매이며 껍질이 매우 질기고 불에 잘 타지 않고 방수에도 탁월하다.,被堅韌的纖維包裹的植物果實，外層的纖維能起到很好的隔絕效果。,
+item_material_seed_fiber,纤维种子,Hạt Sợi,繊維種子,섬유 씨앗,纖維種子,
+item_info_material_seed_fiber,被坚韧的纤维包裹的植物种子，外层的纤维能起到很好的隔绝效果。,"Loại hạt bọc trong lớp sợi dai chắc, có khả năng cách ly rất tốt.",丈夫な繊維に包まれた植物の種。外層には優れた遮断効果がある。,질긴 섬유로 둘러싸인 식물의 씨앗이며 껍질이 매우 질기고 불에 잘 타지 않고 방수에도 탁월하다.,被堅韌的纖維包裹的植物種子，外層的纖維能起到很好的隔絕效果。,
+item_material_fur,块状毛皮,Mảng Da Lông,野生獣皮,털가죽 덩어리,塊狀毛皮,
+item_info_material_fur,阿尔林铎生物体表剥落的块状毛皮，具有不错的韧性。,"Mảng da lông bong ra từ cơ thể sinh vật Allindo, có độ bền kéo rất tốt.",アリンド生物の体表から落ちた毛皮。優れたじん性が特徴的。,알린도 생물 몸에서 떨어져 나온 털가죽 덩어리로 질긴 성질을 가졌다.,阿爾林鐸生物體表剝落的塊狀毛皮，具有不錯的韌性。,
+item_material_gel,凝胶,Gel,ゲル,젤,凝膠,
+item_info_material_gel,透明度较高、较硬的胶状物质，可以提升物品之间的粘合度，作粘合剂使用。,"Chất gel cứng hơn và có độ trong suốt cao, dùng làm chất kết dính gắn kết vật liệu.",やや硬めで透明なゲル状の物質。接着剤としてよく使用される。,"높은 투명도를 가지며 비교적 단단한 젤 상태 물질로, 물품 사이의 점착성을 높이는데 접착제로 사용된다.",透明度較高、較硬的膠狀物質，可以提升物品之間的黏合度，作黏合劑使用。,
+item_material_hair_fiber,纤维毛发,Sợi Lông,獣毛繊維,섬유 털,纖維毛髮,
+item_info_material_hair_fiber,阿尔林铎生物体表脱落的零星毛发，具有不错的韧性。,"Những sợi lông rụng từ cơ thể sinh vật Allindo, có độ bền kéo rất tốt.",アリンド生物の体表から脱落した毛髪。優れたじん性が特徴的。,알린도 생물 몸에서 떨어져 나온 자질구레한 털로 질긴 성질을 가졌다.,阿爾林鐸生物體表脫落的零星毛髮，具有不錯的韌性。,
+item_material_aphid_bitter,啮虫（涩）,Rệp Mật (Đắng),苦いポットムシ,쓴맛 팟버그,囓蟲（澀）,
+item_material_aphid_sour,啮虫（酸）,Rệp Mật (Chua),酸っぱいポットムシ,신맛 팟버그,囓蟲（酸）,
+item_material_aphid_sweet,啮虫（蜜）,Rệp Mật (Ngọt),甘いポットムシ,단맛 팟버그,囓蟲（蜜）,
+item_curiosity_aphid,啮虫（壳）,Vỏ Rệp Mật,ポットムシの殻,팟버그 껍데기,囓蟲（殼）,
+item_info_material_aphid,"一种小小的、形状与昆虫相似的生物。
+巨大的腹腔内储存着营养丰富的汁液，其口味会随着该个体食用的食物而变化。这种小虫时常被当作料理调味剂使用。","Một sinh vật nhỏ bé có hình dáng giống côn trùng. 
+Khoang bụng lớn chứa đầy dịch lỏng giàu dinh dưỡng, hương vị thay đổi tùy theo thức ăn của nó. Loài bọ nhỏ này thường dùng làm gia vị nấu ăn.","昆虫に似た形をした小さな生き物。
+腹腔に栄養豊富な液体が蓄えられており、味も餌にするものによってそれぞれ異なる。ポットムシは料理の味付けに使用されることが多い。","곤충을 닮은 작은 생명체.
+커다란 배 안에는 영양이 풍부한 액체가 저장되어 있으며, 이 액체의 맛은 그것이 먹는 먹이에 따라 맛이 변한다. 이런 작은 벌레는 종종 조미료로 사용된다.","一種小小的、形狀與昆蟲相似的生物。
+巨大的腹腔內儲存著營養豐富的汁液，其口味會隨著該個體食用的食物而變化。這種小蟲時常被當作料理調味劑使用。",
+item_info_curiosity_aphid,啮虫的遗骸，内部的营养物质已降解，只剩下躯体的空壳。营养价值极低，只能作为一些动物的饲料使用。,"Xác một con Rệp Mật đã chết. 
+Phần dịch dinh dưỡng bên trong đã phân hủy, chỉ còn lại lớp vỏ rỗng hầu như vô giá trị, chỉ dùng làm thức ăn chăn nuôi.",内部の栄養物質が分解され尽くした空っぽの死骸。栄養価値があまりなく、動物の餌として使用されている。,팟버그의 잔해. 내부의 영양물질은 이미 분해되고 빈 껍데기만 남는다. 영양 가치는 극히 낮고 일부 동물의 사료로만 사용할 수 있다.,囓蟲的遺骸，內部的營養物質已降解，只剩下軀體的空殼。營養價值極低，只能作為一些動物的飼料使用。,
+item_material_tear_bitter,泪晶（涩）,Lệ Tinh (Đắng),苦い涙晶,쓴맛 티어,淚晶（澀）,
+item_info_material_tear_bitter,啾呦呦的泪水遇到空气后快速风干，质地与珍珠类似。其口味会随着啾呦呦落泪时的心情变化，这一颗是苦涩的，说明啾呦呦在落泪时情绪十分糟糕。,"Nước mắt Juyoyo khô nhanh khi gặp không khí, tạo thành chất rắn tựa ngọc trai. Hương vị phụ thuộc vào tâm trạng Juyoyo lúc khóc. 
+Viên này có vị đắng, chứng tỏ nó đã vô cùng đau khổ khi rơi lệ.",ジュヨヨの涙は空気に触れると真珠に似た質感の結晶体となる。味はジュヨヨが涙を流したときの感情によって変化する。苦い味は悲しみの証。,쥬요요의 눈물은 공기에 닿으면 빠르게 마르며 질감이 진주와 유사하게 변한다. 그 맛은 쥬요요가 눈물을 흘릴 때의 기분에 따라 변하는데 이건 쓴맛이 나는 거 보니 아마 쥬요요가 눈물을 흘릴 때 기분이 매우 안 좋았다는 것을 나타낸다.,啾呦呦的淚水遇到空氣後快速風乾，質地與珍珠類似。其口味會隨著啾呦呦落淚時的心情變化，這一顆是苦澀的，說明啾呦呦在落淚時情緒非常糟糕。,
+item_material_tear_sweet,泪晶（蜜）,Lệ Tinh (Ngọt),甘い涙晶,단맛 티어,淚晶（蜜）,
+item_info_material_tear_sweet,啾呦呦的泪水遇到空气后快速风干，质地与珍珠类似。其口味会随着啾呦呦落泪时的心情变化，这一颗是甜蜜的，说明啾呦呦在落泪时情绪十分美妙。,"Nước mắt Juyoyo khô nhanh khi gặp không khí, tạo thành chất rắn tựa ngọc trai. Hương vị phụ thuộc vào tâm trạng Juyoyo lúc khóc. 
+Viên này có vị ngọt, chứng tỏ nó đã vô cùng hạnh phúc khi rơi lệ.",ジュヨヨの涙は空気に触れると真珠に似た質感の結晶体となる。味はジュヨヨが涙を流したときの感情によって変化する。甘い味は嬉しさの証。,쥬요요의 눈물은 공기에 닿으면 빠르게 마르며 질감이 진주와 유사하게 변한다. 그 맛은 쥬요요가 눈물을 흘릴 때의 기분에 따라 변하는데 이건 단맛이 나는 거 보니 아마 쥬요요가 눈물을 흘릴 때 기분이 매우 좋았다는 것을 나타낸다.,啾呦呦的淚水遇到空氣後快速風乾，質地與珍珠類似。其口味會隨著啾呦呦落淚時的心情變化，這一顆是甜蜜的，說明啾呦呦在落淚時情緒非常美妙。,
+item_material_gland,月读银,Nguyệt Độc Ngân,銀ツキヨミ,실버 미러문,月讀銀,
+item_info_material_gland,阿尔林铎猛禽胃部的沉淀物，珍贵、可食用、金属质地，沉积颗粒硬度较小的被称作“月读银”。阿尔林铎将这种生物金属视作生物之间对话的象征物，取名“月读”。,Trầm tích quý hiếm có ánh kim và ăn được trong dạ dày loài chim săn mồi Allindo. Người bản địa gọi các hạt nhỏ là Nguyệt Độc Ngân và xem thứ kim loại sinh học này là biểu tượng giao tiếp giữa các loài sinh vật.,アリンド猛禽類の胃の中の沈殿物。貴重な食材の一種で、金属だが食べることができる。硬度によって名称が変わり、低めのものを「銀ツキヨミ」という。アリンドでは生物金属を対話の象徴として認識しており「ツキヨミ」と名付けている。,"알린도 날짐승의 위 안에서 발견된 침전물, 이는 귀중하고 식용 가능하며, 메탈의 특성을 지니고 있다. 그중에서도 강도가 비교적 낮은 것을 ""실버 미러문""이라 부른다. 알린도에서는 이 특별한 물질을 생물 지간의 대화의 상징물로 여기며 ""미러문""이라는 이름을 붙였다.",阿爾林鐸猛禽胃部的沉澱物，珍貴、可食用、金屬質地，沉積顆粒硬度較小的被稱作「月讀銀」。阿爾林鐸將這種生物金屬視作生物之間對話的象徵物，取名「月讀」。,
+item_material_gland_juice,月读金,Nguyệt Độc Kim,金ツキヨミ,골드 미러문,月讀金,
+item_info_material_gland_juice,阿尔林铎猛禽胃部的沉淀物，珍贵、可食用、金属质地，沉积颗粒硬度较大的被称作“月读金”。阿尔林铎将这种生物金属视作生物之间对话的象征物，取名“月读”。,Trầm tích quý hiếm có ánh kim và ăn được trong dạ dày loài chim săn mồi Allindo. Người bản địa gọi các hạt lớn hơn là Nguyệt Độc Kim và xem thứ kim loại sinh học này là biểu tượng giao tiếp giữa các loài sinh vật.,アリンド猛禽類の胃の中の沈殿物。貴重な食材の一種で、金属だが食べることができる。硬度によって名称が変わり、高めのものを「金ツキヨミ」という。アリンドでは生物金属を対話の象徴として認識しており「ツキヨミ」と名付けている。,"알린도 날짐승의 위 안에서 발견된 침전물, 이는 귀중하고 식용 가능하며, 메탈의 특성을 지니고 있다. 그중에서도 강도가 비교적 높은 것을 ""골드 미러문""이라 부른다. 알린도에서는 이 특별한 물질을 생물 지간의 대화의 상징물로 여기며 ""미러문""이라는 이름을 붙였다.",阿爾林鐸猛禽胃部的沉澱物，珍貴、可食用、金屬質地，沉積顆粒硬度較大的被稱作「月讀金」。阿爾林鐸將這種生物金屬視作生物之間對話的象徵物，取名「月讀」。,
+item_material_meat,缇坦米肉,Thịt Titami,ティタミ肉,티타미 고기,緹坦米肉,
+item_info_material_meat,缇坦米肉是阿尔林铎最早出现的肉类食物，是较为珍贵的食材，仅可通过铎金交易获取。,Loại thịt ăn được đầu tiên xuất hiện trên Allindo. Đây là nguyên liệu đắt giá chỉ có thể mua bằng Doron.,アリンド最初の肉類の食材。ドロニウム取引でしか入手できないかなり貴重なもの。,"티타미 고기는 알린도에 최초로 나타난 육류로 귀중한 식재료에 손꼽히며, 도로늄만으로 거래할 수 있다.",緹坦米肉是阿爾林鐸最早出現的肉類食物，是較為珍貴的食材，僅可透過鐸金交易獲取。,
+item_material_moss,壳下苔藓,Rêu Dưới Vỏ,殻付き蘚苔,조개 이끼,殼下苔蘚,
+item_info_material_moss,依附生物表壳生长的喜阴植物，生命力极为旺盛；被采摘于生长初期。,Loài thực vật ưa bóng có sức sống mãnh liệt mọc bám trên vỏ sinh vật. Mẻ Rêu Dưới Vỏ này được hái ở giai đoạn đầu.,日陰を好み、生物の外殻に付着して成長する植物。生命力が強い。通常は生育初期に収穫する。,"생물의 껍데기 위에서 자라며 그늘을 좋아하는 식물로, 생명력이 강하다. 성장 초기 단계에서 수확된다.",依附生物表殼生長的喜陰植物，生命力極為旺盛；被採摘於生長初期。,
+item_material_moss_cluster,大块壳下苔藓,Mảng Rêu Dưới Vỏ,殻付き蘚苔玉,큰 조개 이끼,大塊殼下苔蘚,
+item_info_material_moss_cluster,依附生物表壳生长的喜阴植物，生命力极为旺盛；被采摘于生长中期。,Loài thực vật ưa bóng có sức sống mãnh liệt mọc bám trên vỏ sinh vật. Mảng Rêu Dưới Vỏ này được hái ở giai đoạn trưởng thành hơn.,日陰を好み、生物の外殻に付着して成長する植物。生命力が強い。通常は生育中期に収穫する。,"생물의 껍데기 위에서 자라며 그늘을 좋아하는 식물로, 생명력이 강하다. 성장 중간 단계에서 수확된다.",依附生物表殼生長的喜陰植物，生命力極為旺盛；被採摘於生長中期。,
+item_effect_info_material_cook,烹饪材料,Nguyên liệu nấu ăn,料理用食材,요리 재료,烹飪材料,
+item_effect_info_material_fabricate,制作材料,Nguyên liệu chế tạo,製作用素材,제작 재료,製作材料,
+item_effect_info_potion,战斗消耗品,Vật phẩm tiêu hao chiến đấu,戦闘用消費アイテム,전투 소모품,戰鬥消耗品,
+item_effect_info_curiosity,兑换通币,Có thể bán lấy Doron,売却可能,화폐 교환,兌換通幣,
+item_material_herb_stargrass,流流草,Cỏ Lưu Lưu,浮流草,플로우이드,流流草,
+item_info_material_herb_stargrass,"阿尔林铎植物。
+常生长在水边，花瓣呈颗粒状，在都燃很常见。","Thực vật Allindo. 
+Thường mọc ven nước với cánh hoa dạng hạt nhỏ, rất phổ biến ở Doran.","アリンドの植物。
+粒状の花びらが特徴の水生植物。ドランの至る所に生えている。","알린도의 식물.
+물가에 자라며 꽃잎이 알갱이 모양을 하고 있고 도란 어디에서든 자주 볼 수 있다.","阿爾林鐸植物。
+常生長在水邊，花瓣呈顆粒狀，在都燃很常見。",
+item_material_herb_dandelion,致幻蒲公英,Bồ Công Anh Ảo Giác,幻影タンポポ,크레이버즈 퍼프,致幻蒲公英,
+item_info_material_herb_dandelion,"阿尔林铎植物。
+常见于平原、丘陵地带的多彩植物，形状似羽毛。致幻蒲公英也是阿尔林铎的一种食材，但并不能提供实质的原质补充，只是能让现有原质扩散而造成虚幻的饱腹感，因此得名“致幻”。","Thực vật Allindo. 
+Loài cây nhiều màu sắc có tua như lông vũ, mọc phổ biến ở đồng bằng và đồi núi. Dù được dùng làm nguyên liệu nấu ăn, nó không thực sự bổ sung Nguyên Chất mà chỉ làm tán xạ Nguyên Chất sẵn có trong cơ thể để tạo cảm giác no ảo.","アリンドの植物。
+平野、丘陵地帯などでよく見られる植物。多彩で羽のような形をしている。アリンドの食材として使われているが、原質を拡散させることによって偽りの満腹感が得られるだけで、実際に原質の補充はできないため、「幻影」と名付けられている。","알린도의 식물.
+평원 및 언덕 지대에 흔히 볼 수 있는 색상이 많은 식물로, 깃털 모양을 하고 있다. 크레이버즈 퍼프는 또한 알린도의 식재료 중 하나이지만 실질적인 아스트롬을 보충할 수 없다. 단지 몸에 있는 아스트롬이 확산시켜 포만감이 가득해지는 환각을 만들어 줄 뿐이다. 이로 인해 ""크레이버즈""라는 이름이 붙었다.","阿爾林鐸植物。
+常見於平原、丘陵地帶的多彩植物，形狀似羽毛。致幻蒲公英也是阿爾林鐸的一種食材，但並不能提供實質的原質補充，只是能讓現有原質擴散而造成虛幻的飽腹感，因此得名「致幻」。",
+item_material_mushroom_mushroom,滑伞菇,Nấm Dù Trơn,滑笠茸,미끌미끌 버섯,滑傘菇,
+item_info_material_mushroom_mushroom,"阿尔林铎菌菇。
+常见于避光环境，形状像展开的小伞，表面附着一层黏液，是阿尔林铎较为珍稀的一种食材。","Nấm Allindo. 
+Thường mọc ở nơi khuất sáng, hình dáng như chiếc ô nhỏ phủ lớp dịch nhầy. Nấm Dù Trơn là nguyên liệu khá hiếm trên Allindo.","アリンドのキノコ。
+日の当たらない場所でよく見られる比較的希少な食材。開いた傘のような形をしており、表面は粘液に覆われている。","알린도의 버섯류.
+햇빛이 피하는 환경에서 흔히 볼 수 있다. 펼쳐진 작은 우산 모양을 하고 있으며 표면에 점액이 부착되어 있다. 알린도에서 비교적 희귀한 식재료 중 하나이다.","阿爾林鐸菌菇。
+常見於避光環境，形狀像展開的小傘，表面附著一層黏液，是阿爾林鐸較為珍稀的一種食材。",
+item_material_ore_flourite,萤火石,Đá Huỳnh Quang,蛍火石,플로라이트,螢火石,
+item_info_material_ore_flourite,"阿尔林铎矿物。
+一种野外的发光矿石，质地松软，具有一定的粘合性，常用于装备制造。","Khoáng vật Allindo. 
+Loại quặng mềm phát sáng tìm thấy ngoài tự nhiên, có tính kết dính nên thường dùng trong chế tạo.","アリンドの鉱物。
+野外でよく見かける発光鉱石。柔軟性かつ粘着性があるため、よく装備の製造に使われる。","알린도의 광물.
+야외에서 빛이 나는 광석, 재질이 부드럽고 일정한 점착성이 있어 장비 제조에 많이 사용된다.","阿爾林鐸礦物。
+一種野外的發光礦石，質地鬆軟，具有一定的黏合性，常用於裝備製造。",
+item_material_herb_tumbleweed,甘草球,Cầu Cam Thảo,甘草玉,리커스피어,甘草球,
+item_info_material_herb_tumbleweed,"阿尔林铎植物。 
+甘草球是都燃境内的常见食材，可以风干储存，常被日风港地区的阿尔林铎人种植在家中，供随时采摘。","Thực vật Allindo. 
+Nguyên liệu phổ biến tại Doran, có thể phơi khô bảo quản. Nhiều hộ gia đình ở Cảng Nhật Phong trồng Cầu Cam Thảo ngay tại nhà để ai cũng có thể hái dùng.","アリンドの植物。
+ドランの至る所に生えている一般的な食材。乾燥させて保存できるため、日風港のアリンド人は自宅で栽培することもよくある。","알린도의 식물.
+리커스피어는 도란에서 흔히 볼 수 있는 식재료이고 바람에 말린 후 저장할 수 있다. 윈드워드 포트 지역의 알린도인들은 이를 집에 재배하여 언제든지 따서 사용한다.","阿爾林鐸植物。 
+甘草球是都燃境內的常見食材，可以風乾儲存，常被日風港地區的阿爾林鐸人種植在家中，供隨時採摘。",
+item_material_mushroom_oysterFungi,丛丛蕈,Nấm Tầng,カサムラタケ,층층 버섯,叢叢蕈,
+item_info_material_mushroom_oysterFungi,"阿尔林铎菌菇。
+生长在阴暗环境中，形状像层层叠叠的页岩，是都燃境内常见的一种食材。","Nấm Allindo. 
+Mọc ở nơi râm mát, xếp tầng như phiến đá trầm tích. Đây là nguyên liệu rất phổ biến ở Doran.","アリンドのキノコ。
+ドランの至る所に生えている一般的な食材。岩が重なったような形をしたカサムラタケは、日の当たらない涼しい場所を好む。","알린도의 버섯류.
+어두운 환경에 자라고 층층이 겹쳐져 있는 암석 모양을 하고 도란에서 흔히 볼 수 있는 식재료이다.","阿爾林鐸菌菇。
+生長在陰暗環境中，形狀像層層疊疊的頁岩，是都燃境內常見的一種食材。",
+item_curiosity_fossil,生物化石,Hóa Thạch Sinh Học,生物化石,파슬,生物化石,
+item_info_curiosity_fossil,"阿尔林铎环境中广泛存在的一种化石。
+星尘生物坍缩成星尘时残留的、未被湮灭的部分，成分复杂，可被回收，价值较高。","Loại hóa thạch phổ biến trên Allindo. 
+Là phần Tinh Trần dư thừa từ Sinh Vật Tinh Trần sụp đổ chưa kịp tan biến hoàn toàn, chứa nhiều thành phần tái chế được và bán khá được giá.","アリンドでよく見かける化石。
+アストラモーフが崩壊してアストリスに還る時、消滅せずに残った部分。成分は非常に複雑。回収可能で、非常に価値が高い。","알린도에서 흔히 존재하는 화석이다.
+아스트라몰프가 아스트리스로 붕괴되는 과정에 남은 일부분이며 성분이 매우 복잡하고 회수 가능하며 가치가 비교적 높다.","阿爾林鐸環境中廣泛存在的一種化石。
+星塵生物坍縮成星塵時殘留的、未被湮滅的部分，成分複雜，可被回收，價值較高。",
+item_curiosity_calculus,生物结石,Sỏi Hóa Thạch,生物結石,파슬칩,生物結石,
+item_info_curiosity_calculus,"阿尔林铎环境中广泛存在的一种结石。
+星尘生物坍缩成星尘时残留的、未被湮灭的部分，成分复杂，可被回收，但价值较低。","Loại vật chất hóa đá phổ biến trên Allindo. 
+Là phần Tinh Trần dư thừa từ Sinh Vật Tinh Trần sụp đổ chưa kịp tan biến hoàn toàn; dù tái chế được nhưng giá bán khá thấp.","アリンドでよく見かける結石。
+アストラモーフが崩壊してアストリスに還る時、消滅せずに残った部分。成分は非常に複雑。回収可能だが、あまり価値はない。","알린도에서 흔히 존재하는 결석이다.
+아스트라몰프가 아스트리스로 붕괴되는 과정에 남은 일부분이며 성분이 매우 복잡하고 회수 가능하며 가치가 비교적 낮다.","阿爾林鐸環境中廣泛存在的一種結石。
+星塵生物坍縮成星塵時殘留的、未被湮滅的部分，成分複雜，可被回收，但價值較低。",
+item_curiosity_metal,高密铎,Doronite Đậm Đặc,高密度ドロニウム,덴스 도로나이트,高密鐸,
+item_info_curiosity_metal,"阿尔林铎金属矿物混合物。
+指铎金含量在80%及以上的高纯度混合矿物，能用来提取纯度100%的铎金。高密铎价值较高，经过提炼可以在阿尔林铎作为货币使用。一些武器也会用高密铎锻造，代表使用者的身份。","Quặng chứa kim loại Doronium của Allindo. 
+Doronite Đậm Đặc có hàm lượng Doronium từ 80% trở lên, có thể tinh luyện thành Doronium tinh khiết 100%. Nhờ giá trị cao, sau khi tinh luyện nó có thể dùng làm tiền tệ; một số vũ khí cũng được rèn từ loại quặng này để khẳng định địa vị người dùng.","アリンドの金属鉱物。
+ドロニウム含有量が80％以上の高純度混合鉱物のことを指し、精錬することで純度100％のドロニウムが得られる。非常に価値が高いため、アリンドでは「通貨」として使用されている。武器にも高密度ドロニウムを用いることがあり、それにより使用者の身分が表されている。","알린도의 메탈 광물의 혼합체.
+도로늄 함량이 80% 이상인 순도가 매우 높은 혼합 광물로, 순도 100%의 도로늄을 추출하는 데 사용된다. 덴스 도로나이트는 가치가 비교적 높아 제련한 후 알린도에서 ""화폐""로 사용된다. 일부 무기도 덴스 도로나이트로 제작되어 사용자의 신분을 나타내기도 한다.","阿爾林鐸金屬礦物混合物。
+指鐸金含量在80%及以上的高純度混合礦物，能用來提取純度100%的鐸金。高密鐸價值較高，經過提煉可以在阿爾林鐸作為貨幣使用。一些武器也會用高密鐸鍛造，代表使用者的身份。",
+item_material_ore_metal,中密铎,Doronite Trung Mật,中密度ドロニウム,솔리드 도로나이트,中密鐸,
+item_info_material_ore_metal,"阿尔林铎金属矿物混合物。
+指铎金含量在50%—80%之间，提纯成本较高的一类矿石。它是星尘原质的优良导体，可被快速加工，应用于莱拉键的拼接、制造。","Quặng chứa kim loại Doronium của Allindo. 
+Doronite Trung Mật chứa 50–80% Doronium, chi phí tinh luyện khá cao. Dù vậy, nó dẫn Nguyên Chất rất tốt, dễ gia công và thường dùng để Biên Khắc, chế tạo Khóa Laylah.","アリンドの金属鉱物。
+ドロニウム含有量が50%~80%で、精錬のコストがやや高い鉱石。アストリス原質の伝導体としての適性が高いため、ライラキーの接合や製造によく使用される。","알린도의 메탈 광물의 혼합체.
+도로늄 함량이 50%-80% 사이며, 추출 비용이 비교적 높은 광석이다. 그것은 또한 아스트롬의 우수한 도체로 빠르게 가공할 수 있으며 라일라 키의 조립 및 제작에 사용된다.","阿爾林鐸金屬礦物混合物。
+指鐸金含量在50%~80%之間，提純成本較高的一類礦石。它是星塵原質的優良導體，可被快速加工，應用於萊拉鍵的拼接、製造。",
+meal_metal,月读饸,Bánh Nguyệt Độc,ツキヨミモッチ,미러문말이,月讀餄,
+recipe_metal,食谱：月读饸,Bánh Nguyệt Độc,ツキヨミモッチ,레시피: 미러문말이,食譜：月讀餄,
+recipe_info_metal,"阿尔林铎居民常备的一种干粮。
+月读银生物结构中的块状凝固原质，添加致幻蒲公英后口感松软。食用后，能促进食用者体内原质活性提升，增强其身体敏锐度。
+吃法与地球上的贝类食物类似，肉质柔软，另外，外壳较脆的部分也可以吃。不用提前去腥，这点不错。","Món lương khô người Allindo hay mang theo. 
+Trộn Bồ Công Anh Ảo Giác vào khối Nguyên Chất đông đặc trong Nguyệt Độc Ngân sẽ tạo ra loại bánh mềm xốp. Ăn vào giúp tăng hoạt tính Nguyên Chất và sự nhanh nhạy. 
+Cách ăn giống ngao sò trên Trái Đất, thịt mềm, phần vỏ giòn cũng ăn được. Không có mùi tanh hải sản, điểm này khá ổn.","アリンド人なら誰もが知っている保存食。
+銀ツキヨミを構成する凝縮した原質の塊に幻影タンポポを入れると、ふわふわした食感のツキヨミモッチが出来上がる。原質を活性化させ、反射神経を強化する効力もある。
+臭みがなく、食感は地球の貝類に似て柔らかく、外殻のサクサクとした部分も食べることができる。","알린도 주민들이 항상 갖추고 있는 건식 식량이다.
+실버 미러문 체제 내의 응고된 아스트롬 덩어리에 크레이버즈 퍼프를 첨가하여 식감이 부드럽다. 먹은 후 체내의 아스트롬 활성을 증가하여 신체 감각을 향상시킨다.
+먹는 방법이 지구의 조개와 같고, 육질이 부드러우면서도 비교적 연한 껍질 부분도 먹을 수 있다. 비린내를 제거할 필요가 없어서 먹기에 아주 편리하다.","阿爾林鐸居民常備的一種乾糧。
+月讀銀生物結構中的塊狀凝固原質，添加致幻蒲公英後口感鬆軟。食用後，能促進食用者體內原質活性提升，增強其身體敏銳度。
+吃法與地球上的貝類食物類似，肉質柔軟，另外，外殼較脆的部分也可以吃。不用提前去腥，這點不錯。",
+recipe_effect_info_metal,提升攻击力,Tăng Tấn Công.,攻撃力アップ,공격력이 증가한다.,提升攻擊力,
+recipe_tag_metal,肉质鲜嫩,Mềm và tươi.,新鮮で食感も柔らかい,육질이 부드럽다.,肉質鮮嫩,
+meal_metal_plus,月白霜,Nguyệt Bạch Sương,月白霜,문스노우,月白霜,
+recipe_metal_plus,食谱：月白霜,Nguyệt Bạch Sương,月白霜,레시피: 문스노우,食譜：月白霜,
+recipe_info_metal_plus,"都燃地区的菜品，因为月读金较难获得而较为珍贵。
+当地人习惯将月读金和月读银碾成粉末状，铺在滑伞菇或者蒲公英的表面，让后者吸收并储存，从而较大限度提高食材的利用率。
+甜牛奶的口味，淋在蔬菜上，大体是这个感觉。不过吃完以后会觉得浑身有劲，这点不错。","Món ăn đắt đỏ của vùng Doran vì Nguyệt Độc Kim khá khó kiếm. 
+Người địa phương thường nghiền mịn Nguyệt Độc Kim và Nguyệt Độc Ngân rồi rắc lên Nấm Dù Trơn hoặc Bồ Công Anh Ảo Giác để chúng thấm đẫm bột, tận dụng tối đa nguyên liệu quý. 
+Vị như sữa ngọt rưới lên rau trộn vậy. Nhưng ăn xong thấy người tràn đầy sinh lực, cũng không tệ.","金ツキヨミの入手が難しいため、月白霜はドランではかなり珍しい料理。
+現地の人は金ツキヨミと銀ツキヨミを粉状にして滑笠茸や幻影タンポポに塗り、吸収させて保存することで、食材を最大限に利用している。
+ミルクの味を野菜にまぶした感じ。しかし、食べると全身に力が漲ってくる。","도란 지역에서 진귀한 요리로 손 꼽힌다. 그만큼 획득하기 어려운 골드 미러문이기 때문이다.
+현지인들은 골드 미러문과 실버 미러문을 갈아 미끌미끌 버섯 또는 크레이버즈 퍼프에 뿌려서 흡수하게 하고 식재료의 활용도를 크게 넓힌다.
+달콤한 우유맛 나는 야채와 유사하나 먹은 후 온몸에 힘이 솟아나는 느낌은 아주 좋다.","都燃地區的菜品，因為月讀金較難獲得而較為珍貴。
+當地人習慣將月讀金和月讀銀碾成粉末狀，鋪在滑傘菇或致幻蒲公英的表面，讓後者吸收並儲存，從而較大限度提高食材的利用率。
+甜牛奶的口味，淋在蔬菜上，大概是這個感覺。不過吃完以後會覺得渾身有勁，這點不錯。",
+recipe_effect_info_metal_plus,提升攻击力；精准化解成功后提升攻击力,Tăng ATK. Hóa Giải Chuẩn Xác thành công cũng tăng ATK.,攻撃力アップ；光影協同成功後に攻撃力をアップさせる,공격력이 증가한다. 옵스큐란 매뉴버 성공 후 공격력이 증가한다.,提升攻擊力；光影協同成功後提升攻擊力,
+recipe_tag_metal_plus,一股甜味,Ngọt ngào.,とても甘い,단맛이 난다.,一股甜味,
+meal_metal_plus_mushroom,滑溜溜的月白霜,Nguyệt Bạch Sương Trơn Mượt,つるつる月白霜,미끌미끌한 문스노우,滑溜溜的月白霜,
+recipe_metal_plus_mushroom,食谱：滑溜溜的月白霜,Nguyệt Bạch Sương Trơn Mượt,つるつる月白霜,레시피: 미끌미끌한 문스노우,食譜：滑溜溜的月白霜,
+recipe_info_metal_plus_mushroom,"都燃地区的菜品，因为月读金较难获得而较为珍贵。
+当地人习惯将月读金和月读银碾成粉末状，铺在滑伞菇或者蒲公英的表面，让后者吸收并储存，从而较大限度提高食材的利用率。制作月白霜时，可以使用滑伞菇替代一部分缺失的食材。
+甜牛奶的口味，淋在蔬菜上，大体是这个感觉。不过吃完以后会觉得浑身有劲，这点不错。","Món ăn đắt đỏ của vùng Doran vì Nguyệt Độc Kim khá khó kiếm. 
+Người địa phương thường nghiền mịn Nguyệt Độc Kim và Nguyệt Độc Ngân rồi rắc lên Nấm Dù Trơn hoặc Bồ Công Anh Ảo Giác để tận dụng tối đa nguyên liệu quý. Có thể dùng thêm Nấm Dù Trơn thay cho nguyên liệu còn thiếu. 
+Vị như sữa ngọt rưới lên rau trộn vậy. Nhưng ăn xong thấy người tràn đầy sinh lực, cũng không tệ.","金ツキヨミの入手が難しいため、月白霜はドランではかなり珍しい料理。
+現地の人は金ツキヨミと銀ツキヨミを粉状にして滑笠茸や幻影タンポポに塗り、吸収させて保存することで、食材を最大限に利用している。食材が足りない場合は、滑笠茸を他の食材の替わりに用いてもよい。
+ミルクの味を野菜にまぶした感じ。しかし、食べると全身に力が漲ってくる。","도란 지역에서 진귀한 요리로 손 꼽힌다. 그만큼 획득하기 어려운 골드 미러문이기 때문이다.
+현지인들은 골드 미러문과 실버 미러문을 갈아 미끌미끌 버섯 또는 크레이버즈 퍼프에 뿌려서 흡수하게 하고 식재료의 활용도를 크게 넓힌다. 문스노우를 만들 때, 미끌미끌 버섯으로 일부 없는 식재료를 대체할 수 있다.
+달콤한 우유맛 나는 야채와 유사하나 먹은 후 온몸에 힘이 솟아나는 느낌은 아주 좋다.","都燃地區的菜品，因為月讀金較難獲得而較為珍貴。
+當地人習慣將月讀金和月讀銀碾成粉末狀，鋪在滑傘菇或致幻蒲公英的表面，讓後者吸收並儲存，從而較大限度提高食材的利用率。製作月白霜時，可以使用滑傘菇替代一部分缺失的食材。
+甜牛奶的口味，淋在蔬菜上，大概是這個感覺。不過吃完以後會覺得渾身有勁，這點不錯。",
+recipe_effect_info_metal_plus_mushroom,提升攻击力；精准化解成功后提升攻击力,Tăng ATK. Hóa Giải Chuẩn Xác thành công cũng tăng ATK.,攻撃力アップ；光影協同成功後に攻撃力をアップさせる,공격력이 증가한다. 옵스큐란 매뉴버 성공 후 공격력이 증가한다.,提升攻擊力；光影協同成功後提升攻擊力,
+recipe_tag_metal_plus_mushroom,一股甜味,Ngọt ngào,とても甘い,단맛이 난다.,一股甜味,
+meal_shield,苔藓饭,Cơm Rêu,蘚苔丼,모스덮밥,苔蘚飯,
+recipe_shield,食谱：苔藓饭,Cơm Rêu,蘚苔丼,레시피: 모스덮밥,食譜：苔蘚飯,
+recipe_info_shield,"阿尔林铎居民简单烹饪的前菜。
+苔藓饭中的苔藓和蒲公英是阿尔林铎最常见的食材，能够补充体内原质。
+水煮蔬菜的口感，算比较清爽，但是很难嚼断，可能会卡在牙缝里。","Món khai vị dễ làm của người Allindo. Nguyên liệu gồm Rêu và Bồ Công Anh Ảo Giác rất phổ biến, giúp bổ sung Nguyên Chất. 
+Vị như rau luộc, ăn khá thanh mát. Có điều hơi dai và hay giắt kẽ răng.","アリンドの住民が簡単な調理法で作るサイドディッシュ。
+簡単に手に入る蘚苔と幻影タンポポを材料とし、体内の原質を補充する効果がある。
+野菜はあっさりした味だが、なかなか噛み切れず、歯に挟まる可能性がある。","알린도 주민들이 간단하게 조리한 애피타이저.
+모스덮밥 중의 모스와 크레이버즈 퍼프는 알린도에서 가장 흔한 식재료이고, 체내의 아스트롬을 보충할 수 있다.
+식감이 삶은 야채와 비슷하고 깔끔한 느낌이지만, 씹기가 어렵고 이 사이에 낄 수 있다.","阿爾林鐸居民簡單烹飪的前菜。
+苔蘚飯中的苔蘚和致幻蒲公英是阿爾林鐸最常見的食材，能夠補充體內原質。
+水煮蔬菜的口感，算比較清爽，但是很難嚼斷，可能會卡在牙縫裡。",
+recipe_effect_info_shield,提升防御力等级,Tăng cấp Phòng Thủ.,防御力レベルアップ,방어력 레벨이 증가한다.,提升防禦力等級,
+recipe_tag_shield,清爽耐嚼,"Thanh mát, hơi dai.",あっさりした味で歯ごたえがある,깔끔하지만 씹기가 어렵다.,清爽耐嚼,
+meal_shield_plus,大碗苔藓,Tô Rêu Lớn,蘚苔の和え物,모스라이스(대),大碗苔蘚,
+recipe_shield_plus,食谱：大碗苔藓,Tô Rêu Lớn,蘚苔の和え物,레시피: 모스라이스(대),食譜：大碗苔蘚,
+recipe_info_shield_plus,"阿尔林铎居民精心烹饪的前菜。
+苔藓配合菌类、蒲公英等常见食材，能够补充体内原质。
+竟然出奇地……不错？没有调味剂，全是食材本身的清爽味道。","Món khai vị chế biến công phu của người Allindo. Kết hợp Rêu với các nguyên liệu quen thuộc như nấm và Bồ Công Anh Ảo Giác để bổ sung Nguyên Chất. 
+Tô Rêu Lớn ngon một cách... bất ngờ?! Chẳng cần gia vị gì, hoàn toàn là vị thanh ngọt tự nhiên của nguyên liệu.","アリンドの住民が丹精を込めて作るサイドディッシュ。
+蘚苔やキノコ類、幻影タンポポなど簡単に手に入る食材を材料とし、体内の原質を補充する効果がある。
+案外…悪くない。味付けがなくても、食材本来の爽やかな味わいを楽しめる。","알린도 주민들이 정성 들여 조리한 애피타이저.
+ 이끼와 버섯, 크레이버즈 퍼프 등 가장 흔한 식재료를 사용하였고, 체내의 아스트롬을 보충할 수 있다.
+ 놀랍게도 맛이... 좋다? 조미료를 쓰지 않고, 식재료 본연의 깔끔한 맛을 느낄 수 있다.","阿爾林鐸居民精心烹飪的前菜。
+苔蘚配合菌類、蒲公英等常見食材，能夠補充體內原質。
+竟然出奇地……不錯？沒有調味劑，全是食材本身的清爽味道。",
+recipe_effect_info_shield_plus,提升防御力等级；精准化解失败的情况下仍然有一定比例防御减伤生效,Tăng cấp Phòng Thủ. Vẫn giữ một phần giảm sát thương phòng thủ nếu Hóa Giải Chuẩn Xác thất bại.,防御力レベルアップ；光影協同が失敗した場合も、一定の割合でダメージダウン効果が適用される,방어력 레벨이 증가한다. 옵스큐란 매뉴버에 실패하더라도 일정 비율의 방어 피해 감소 효과가 적용된다.,提升防禦力等級；光影協同失敗的情況下仍然有一定比例防禦減傷效果生效,
+recipe_tag_shield_plus,口感爽滑,"Thanh mát, trơn miệng.",さわやかな味わい,식감이 매끄럽다.,口感爽滑,
+meal_shield_plus_mushroom,滑溜溜的大碗苔藓,Tô Rêu Lớn Trơn Mượt,つるつる蘚苔の和え物,미끌미끌한 모스라이스(대),滑溜溜的大碗苔蘚,
+recipe_shield_plus_mushroom,食谱：滑溜溜的大碗苔藓,Tô Rêu Lớn Trơn Mượt,つるつる蘚苔の和え物,레시피: 미끌미끌한 모스라이스(대),食譜：滑溜溜的大碗苔蘚,
+recipe_info_shield_plus_mushroom,"阿尔林铎居民精心烹饪的前菜。
+苔藓配合菌类、蒲公英等常见食材，能够补充体内原质。制作大碗苔藓时，可以使用滑伞菇替代一部分缺失的食材。
+竟然出奇地……不错？没有调味剂，全是食材本身的清爽味道。","Món khai vị chế biến công phu của người Allindo. Kết hợp Rêu với nấm và Bồ Công Anh Ảo Giác để bổ sung Nguyên Chất; có thể dùng Nấm Dù Trơn thay cho nguyên liệu còn thiếu. 
+Tô Rêu Lớn Trơn Mượt ngon một cách... bất ngờ?! Chẳng cần gia vị gì, hoàn toàn là vị thanh ngọt tự nhiên của nguyên liệu.","アリンドの住民が丹精を込めて作るサイドディッシュ。
+蘚苔やキノコ類、幻影タンポポなど簡単に手に入る食材を材料とし、体内の原質を補充する効果がある。食材が足りない場合は、滑笠茸を他の食材の替わりに用いてもよい。
+……案外いけそう。味付けがなくても、食材本来のさわやかな味わいだけでも楽しめそう。","알린도 주민들이 정성 들여 조리한 애피타이저.
+이끼와 버섯, 크레이버즈 퍼프 등 가장 흔한 식재료를 사용하였고, 체내의 아스트롬을 보충할 수 있다. 모스라이스(대)를 만들 때, 미끌미끌 버섯으로 일부 없는 식재료를 대체할 수 있다.
+놀랍게도 맛이... 좋다? 조미료를 쓰지 않고, 식재료 본연의 깔끔한 맛을 느낄 수 있다.","阿爾林鐸居民精心烹飪的前菜。
+苔蘚配合菌類、蒲公英等常見食材，能夠補充體內原質。製作大碗苔蘚時，可以使用滑傘菇替代一部分缺失的食材。
+竟然出奇地……不錯？沒有調味劑，全是食材本身的清爽味道。",
+recipe_effect_info_shield_plus_mushroom,提升防御力等级；精准化解失败的情况下仍然有一定比例防御减伤生效,Tăng cấp Phòng Thủ. Vẫn giữ một phần giảm sát thương phòng thủ nếu Hóa Giải Chuẩn Xác thất bại.,防御力レベルアップ；光影協同が失敗した場合も、一定の割合でダメージダウン効果が適用される,방어력 레벨이 증가한다. 옵스큐란 매뉴버에 실패하더라도 일정 비율의 방어 피해 감소 효과가 적용된다.,提升防禦力等級；光影協同失敗的情況下仍然有一定比例防禦減傷效果生效,
+recipe_tag_shield_plus_mushroom,口感爽滑,"Thanh mát, trơn miệng.",さわやかな味わい,식감이 매끄럽다.,口感爽滑,
+meal_float,纤纤面,Mì Sợi Mảnh,繊々面,피브로 파스타,纖纖麵,
+recipe_float,食谱：纤纤面,Mì Sợi Mảnh,繊々面,레시피: 피브로 파스타,食譜：纖纖麵,
+recipe_info_float,"阿尔林铎当地常见的一种前菜。
+纤纤面是以纤维种子为主食材，搭配少量的致幻蒲公英拌成的简易面食。
+就是煮面条，完全不配任何酱料，很难咽下去，真难吃！","Món khai vị phổ biến trên Allindo. Mì Sợi Mảnh là món mì đơn giản làm chủ yếu từ Hạt Sợi trộn cùng chút Bồ Công Anh Ảo Giác. 
+Đúng nghĩa mì luộc không một giọt nước sốt, nuốt không nổi. Quá dở!","アリンド人なら誰もが知っているサイドディッシュ。
+メイン食材である繊維種子に幻影タンポポを少し入れて混ぜると簡単に作れる麺料理。
+麺を茹でただけでタレを何も入れてないとは。流石に不味すぎる！","알린도에서 자주 볼 수 있는 애피타이저.
+피브로 파스타는 섬유 씨앗를 주원료로 소량의 크레이버즈 퍼프를 혼합해 만든 간단한 면 요리다.
+그냥 면을 삶아 먹는 거라 어떤 양념도 없고 삼키기도 힘들 정도로 맛이 없다!","阿爾林鐸當地常見的一種前菜。
+纖纖麵是以纖維種子為主要食材，搭配少量的致幻蒲公英拌成的簡易麵食。
+就是煮麵條，完全不配任何醬料，很難嚥下去，真難吃！",
+recipe_effect_info_float,提升稳定性破坏效率,Tăng hiệu suất phá vỡ Độ Ổn Định.,体勢ダメージ効率アップ,균형 피해 효과가 증가한다.,提升穩定性破壞效率,
+recipe_tag_float,真难吃,Quá dở.,不味い,정말 맛이 없다.,真難吃,
+meal_float_plus,纤纤宽面,Mì Sợi Bản To,繊々太面,피브로 칼국수,纖纖寬麵,
+recipe_float_plus,食谱：纤纤宽面,Mì Sợi Bản To,繊々太面,레시피: 피브로 칼국수,食譜：纖纖寬麵,
+recipe_info_float_plus,"阿尔林铎当地常见的一种前菜。
+纤纤宽面是以纤维果实为主食材，搭配少量的致幻蒲公英拌成的简易面食。这道菜与纤纤面采用不同的主食材，但口感类似。
+马马虎虎的宽面，缺少好的汤头或者浇头的面条不值一提。","Món khai vị phổ biến trên Allindo. Mì Sợi Bản To làm chủ yếu từ Quả Sợi trộn cùng chút Bồ Công Anh Ảo Giác. Dù nguyên liệu chính khác nhưng vị cũng na ná Mì Sợi Mảnh. 
+Mì tạm bợ quá mức; ăn mì mà không có nước dùng hay sốt ngon thì chẳng đáng nhắc tới.","アリンド人なら誰もが知っているサイドディッシュ。
+メイン食材である繊維果実に幻影タンポポを少し入れて混ぜると簡単に作れる麺料理。食感は繊々面に似ているが、使用されるメイン食材が違っている。
+おいしいスープが欠けた麺料理など言語両断である。","알린도에서 자주 볼 수 있는 애피타이저.
+피브로 칼국수는 섬유 열매를 주원료로 소량의 크레이버즈 퍼프를 혼합해 만든 간단한 면 요리다. 이 요리는 피브로 파스타와 비슷한 식감을 가졌지만 주원료가 다르다.
+그냥 먹을 만하다. 맛있는 국물이나 양념이 없는 칼국수 같다.","阿爾林鐸當地常見的一種前菜。
+纖纖寬麵是以纖維果實為主食材，搭配少量的致幻蒲公英拌成的簡易麵食。這道菜與纖纖麵採用不同的主食材，但口感類似。
+馬馬虎虎的寬麵，缺少好的湯頭或醬汁配料的麵條不值一提。",
+recipe_effect_info_float_plus,提升稳定性破坏效率；延长满溢时间,Tăng hiệu suất phá vỡ Độ Ổn Định và kéo dài Thời Khắc Bùng Nổ.,体勢ダメージ効率アップ；ボーナスタイム延長,균형 피해 효과가 증가한다. 보너스 타임이 증가한다.,提升穩定性破壞效率；延長滿溢時間,
+recipe_tag_float_plus,也很难吃,Cũng dở tệ.,これも不味い,정말 맛이 없다.,也很難吃,
+meal_float_plus_mushroom,滑溜溜的纤纤宽面,Mì Sợi Bản To Trơn Mượt,つるつる繊々太面,미끌미끌한 피브로 칼국수,滑溜溜的纖纖寬麵,
+recipe_float_plus_mushroom,食谱：滑溜溜的纤纤宽面,Mì Sợi Bản To Trơn Mượt,つるつる繊々太面,레시피: 미끌미끌한 피브로 칼국수,食譜：滑溜溜的纖纖寬麵,
+recipe_info_float_plus_mushroom,"阿尔林铎当地常见的一种前菜。
+滑溜溜的纤纤宽面是以纤维果实为主食材，搭配少量的致幻蒲公英并使用精湛的拌面手法拌成的面食。制作时，可以使用滑伞菇替代一部分缺失的食材。
+马马虎虎的宽面，缺少好的汤头或者浇头的面条不值一提。","Món khai vị phổ biến trên Allindo. Mì Sợi Bản To Trơn Mượt làm từ Quả Sợi, nhào nặn điêu luyện cùng chút Cỏ Lưu Lưu; có thể dùng Nấm Dù Trơn thay cho nguyên liệu còn thiếu. 
+Mì tạm bợ quá mức; ăn mì mà không có nước dùng hay sốt ngon thì chẳng đáng nhắc tới.","アリンド人なら誰もが知っているサイドディッシュ。
+メイン食材である繊維果実に幻影タンポポを少し入れ、丹精込めて作られたサイドディッシュ。食材が足りない場合は、滑笠茸を他の食材の替わりに用いてもよい。
+おいしいスープが欠けた麺料理など言語両断である。","알린도에서 자주 볼 수 있는 애피타이저.
+미끌미끌한 피브로 칼국수는 섬유 열매를 주원료로 소량의 크레이버즈 퍼프를 혼합해 솜씨 좋게 비벼낸 면 요리다. 요리를 만들 때, 미끌미끌 버섯으로 일부 없는 식재료를 대체할 수 있다.
+그냥 먹을 만하다. 맛있는 국물이나 양념이 없는 칼국수 같다.","阿爾林鐸當地常見的一種前菜。
+滑溜溜的纖纖寬麵是以纖維果實為主食材，搭配少量的致幻蒲公英並使用精湛的拌麵手法拌成的麵食。製作時，可以使用滑傘菇替代一部分缺失的食材。
+馬馬虎虎的寬麵，缺少好的湯頭或者澆頭的麵條不值一提。",
+recipe_effect_info_float_plus_mushroom,提升稳定性破坏效率；延长满溢时间,Tăng hiệu suất phá vỡ Độ Ổn Định và kéo dài Thời Khắc Bùng Nổ.,体勢ダメージ効率アップ；ボーナスタイム延長,균형 피해 효과가 증가한다. 보너스 타임이 증가한다.,提升穩定性破壞效率；延長滿溢時間,
+recipe_tag_float_plus_mushroom,非常难吃,Dở kinh khủng.,非常に不味い,너무 맛이 없다.,非常難吃,
+meal_dolphin,苦晶冻,Thạch Lệ Đắng,苦い涙晶ジェリー,쓴맛 티어 푸딩,苦晶凍,
+recipe_dolphin,食谱：苦晶冻,Thạch Lệ Đắng,苦い涙晶ジェリー,레시피: 쓴맛 티어 푸딩,食譜：苦晶凍,
+recipe_info_dolphin,"日风港地区的特色零食。
+止风峭壁中最有特色的生物啾呦呦的苦味泪晶与滑伞菇或者蒲公英结合在一起制成的食物，口感偏苦，但具备一定药效。
+是果冻的口感，味道跟中药一样！把药物包装成零食，这是骗小孩的把戏！","Món ăn vặt đặc trưng của Cảng Nhật Phong, kết hợp Lệ Tinh (Đắng) của loài Juyoyo vùng Vách Lặng Gió cùng Nấm Dù Trơn hoặc Bồ Công Anh Ảo Giác. Hơi đắng nhưng có dược tính. 
+Kết cấu thạch rau câu mà vị như thuốc bắc! Đem thuốc bọc vỏ đồ ăn vặt, định lừa trẻ con đấy à?","日風港のお菓子。
+静寂絶壁特有の生物「ジュヨヨ」が流した苦い涙と滑笠茸や幻影タンポポとの組み合わせで作られたもの。やや苦いが、薬としての効果がある。
+お菓子のような包装とゼリーに似た食感で偽っているが、味は漢方薬に近い。","윈드워드 포트 지역의 독특한 간식.
+윈드스틸 절벽에서 가장 독특한 생물인 쥬요요의 쓴맛 티어와 미끌미끌 버섯 또는 크레이버즈 퍼프를 결합하여 만든 음식이다. 쓴 맛이 나면서 어느 정도의 약효가 있다.
+젤리의 식감이지만 맛은 마치 쓴 약 같다! 간식처럼 포장된 모든 약은 아이들을 속일 때 쓰는 수법이지!","日風港地區的特色零食。
+止風峭壁中最有特色的生物啾呦呦的苦味淚晶與滑傘菇或致幻蒲公英結合在一起製成的食物，口感偏苦，但具備一定藥效。
+是果凍的口感，味道跟中藥一樣！把藥物包裝成零食，這是騙小孩的把戲！",
+recipe_effect_info_dolphin,提升最大生命值,Tăng Sinh Lực tối đa.,最大活性値アップ,최대 활력이 증가한다.,提升最大生命值,
+recipe_tag_dolphin,仿佛吃药,Như uống thuốc.,薬のような味,쓴 약을 먹는 느낌이다!,彷彿吃藥,
+meal_dolphin_plus,蜜晶冻,Thạch Lệ Mật,甘い涙晶ジェリー,단맛 티어 푸딩,蜜晶凍,
+recipe_dolphin_plus,食谱：蜜晶冻,Thạch Lệ Mật,甘い涙晶ジェリー,레시피: 단맛 티어 푸딩,食譜：蜜晶凍,
+recipe_info_dolphin_plus,"日风港地区的特色零食。
+止风峭壁中最有特色的生物啾呦呦的甜味泪晶与滑伞菇或者蒲公英结合在一起制成的食物，口感偏甜，具备一定药效。
+水果味果冻，口味有随机性，比如能吃到类似橘子或者樱桃的味道。","Món ăn vặt đặc trưng của Cảng Nhật Phong, kết hợp Lệ Tinh (Ngọt) của loài Juyoyo vùng Vách Lặng Gió cùng Nấm Dù Trơn hoặc Bồ Công Anh Ảo Giác. Vị ngọt dịu kèm dược tính. 
+Thạch vị trái cây, nhưng hương vị khá ngẫu nhiên — lúc thì giống vị cam, lúc lại ra vị anh đào.","日風港のお菓子。
+静寂絶壁特有の生物「ジュヨヨ」が流した甘い涙と滑笠茸や幻影タンポポとの組み合わせで作られたもの。甘めで、薬としての効果がある。
+フルーツゼリーのように、みかんやチェリーなど様々な味がある。","윈드워드 포트 지역의 독특한 간식.
+윈드스틸 절벽에서 가장 독특한 생물인 쥬요요의 단맛 티어와 미끌미끌 버섯 또는 크레이버즈 퍼프를 결합하여 만든 음식이다. 달콤한 맛이 나면서 어느 정도의 약효가 있다.
+과일 맛 젤리, 맛이 랜덤으로 바뀌며 오렌지나 체리와 같은 비슷한 맛이 난다.","日風港地區的特色零食。
+止風峭壁中最有特色的生物啾呦呦的甜味淚晶與滑傘菇或致幻蒲公英結合在一起製成的食物，口感偏甜，具備一定藥效。
+水果味果凍，口味有隨機性，比如能吃到類似橘子或者櫻桃的味道。",
+recipe_effect_info_dolphin_plus,提升最大生命值；生命值较高时，提升攻击力,Tăng Sinh Lực tối đa. Tăng ATK khi Sinh Lực ở mức cao.,最大活性値アップ；活性値が高い場合、代わりに攻撃力がアップ,"최대 활력이 증가한다. 활력이 비교적 높을 때, 공격력이 증가한다.",提升最大生命值；生命值較高時，提升攻擊力,
+recipe_tag_dolphin_plus,水果味,Vị trái cây.,フルーツ味,과일 맛이다.,水果味,
+meal_earth,风味炒甘草,Cam Thảo Xào Hương Vị,甘草玉の風味炒め,리커스피어 프라이,風味炒甘草,
+recipe_earth,食谱：风味炒甘草,Cam Thảo Xào Hương Vị,甘草玉の風味炒め,레시피: 리커스피어 프라이,食譜：風味炒甘草,
+recipe_info_earth,"日风港地区的特色美食。
+地球人第一次登陆日风港贸易地时，用当地食材甘草球与地球调味剂创造的一道新菜品，深受日风港地区阿尔林铎人的喜爱。这道菜对地球人适应当地干燥缺水的环境有好处。
+难得可以在阿尔林铎吃到辣味的东西，食物对我来说总算有味道了！阿尔林铎人好像也很喜欢，怎么薇³一边吃一边哭呢？（辣哭的）","Đặc sản vùng Cảng Nhật Phong. Khi mới đặt chân tới đây, người Trái Đất đã sáng tạo món này bằng cách nêm gia vị Trái Đất cho Cầu Cam Thảo bản địa. Người Allindo rất thích món này, còn người Trái Đất ăn vào thì dễ thích nghi với khí hậu khô hanh. 
+Cuối cùng cũng được ăn món cay có vị ra hồn trên Allindo! Người bản địa cũng thích lắm, nhưng sao Vi³ vừa ăn vừa khóc thế kia? (Cay quá chăng?)","日風港の美食。
+地球人が初めて日風港貿易地域に上陸した時に、現地の食材である甘草玉を使い地球の調味料で味付けをした料理。アリンド人の胃袋を鷲掴みにした。日風港地域の乾燥した環境にまだ慣れていない地球人にとっても、これはなかなかのものだろう。
+アリンドでこんな辛い料理が食べられるとは！アリンド人も辛い料理が好きなようだが、なぜVi³は泣いているのだろうか。（辛さで涙が溢れている）","윈드워드 포트 지역의 독특한 음식.
+지구인들이 처음으로 윈드워드 포트 무역 지역에 도착했을 때, 현지 식재료인 리커스피어와 지구의 조미료를 사용하여 만든 새로운 요리는 윈드워드 포트 지역의 알린도인들에게 큰 인기를 얻었다. 이 요리는 지구인들이 현지의 건조하고 물이 부족한 환경에 적응하는 데 도움을 주었다.
+알린도에서 매운 음식을 찾는 건 정말 어려운데 드디어 내 입맛에 맞는 음식을 찾았다! 그런데 알린도인들도 좋아하는 것 같다. 왜 비³는 먹으면서 울고 있지? (매워서)","日風港地區的特色美食。
+地球人第一次登陸日風港貿易地時，用當地食材甘草球與地球調味劑創造的一道新菜品，深受日風港地區阿爾林鐸人的喜愛。這道菜對地球人適應當地乾燥缺水的環境有好處。
+難得可以在阿爾林鐸吃到辣味的東西，食物對我來說總算有味道了！阿爾林鐸人好像也很喜歡，怎麼薇³一邊吃一邊哭呢？（辣哭的）",
+recipe_effect_info_earth,少量提升暴击率；雁的额外攻击时机变长,Tăng nhẹ Tỉ Lệ Bạo Kích. Kéo dài thời gian căn nhịp (QTE) cho đòn bổ sung của Yan.,会心率少しアップ；さらに雁の追加攻撃の時間が長くなる,소량의 치명타 확률이 증가한다. 옌의 추가 공격 지속시간이 연장된다.,少量提升暴擊率；雁的額外攻擊時機變長,
+recipe_tag_earth,原汁原味的辣,Cay nồng nguyên bản.,本場の辛さ,본연의 매운맛이다.,原汁原味的辣,
+meal_earth_plus,升级版风味炒甘草,Cam Thảo Xào Hương Vị+,甘草玉の贅沢風味炒め,특제 리커스피어 프라이,升級版風味炒甘草,
+recipe_earth_plus,食谱：升级版风味炒甘草,Cam Thảo Xào Hương Vị+,甘草玉の贅沢風味炒め,레시피: 특제 리커스피어 프라이,食譜：升級版風味炒甘草,
+recipe_info_earth_plus,"为庆祝无畏号升空而特制的纪念菜品。
+为了庆祝无畏号启航，贸易地厨师对风味炒甘草的配方进行了改造。经过改造后，这道菜的味道变得一言难尽……有一股酸味。
+酸味？太难吃了！为什么薇³吃得这么高兴？！她的味觉一直都有大问题！","Món ăn đặc biệt kỷ niệm ngày tàu Dauntless hạ thủy. 
+Đầu bếp Khu Giao Thương đã cải biên công thức Cam Thảo Xào Hương Vị nhân chuyến hải trình đầu tiên của tàu Dauntless. Bản cải biên này có mùi vị khó tả... và chua lè. 
+CHUA Á? Khó nuốt khủng khiếp! Sao Vi³ lại ăn ngon lành thế kia?! Vị giác cô ấy đúng là có vấn đề thật rồi!","ドーントレス号の出航祝い記念料理。
+貿易地域のシェフがドーントレス号の出航祝いに、甘草玉の風味炒めのレシピを改良して作ったもの。しかし改良して完成した料理は……何故か酸味が強い。
+とにかく酸っぱくて……まずい。なぜVi³は嬉しそうに食べているのだろう。味覚がどうかしているとしか思えない……","돈틀리스의 이륙을 기념하여 특별히 제작된 기념 요리.
+돈틀리스의 출항을 축하하기 위해, 무역 지역의 요리사가 리커스피어 프라이 레시피를 개조하였다. 개조 결과, 이 요리의 맛은 말로 표현하기 힘들 정도로... 시큼한 냄새가 났다.
+신맛? 너무 맛이 없다! 비³는 왜 맛있게 먹고 있지?! 그녀의 미각에 무슨 문제가 있는 거 같다!","為慶祝無畏號升空而特製的紀念菜品。
+為了慶祝無畏號啟航，貿易地廚師對風味炒甘草的配方進行了改造。經過改造後，這道菜的味道變得一言難盡......有一股酸味。
+酸味？太難吃了！為什麼薇³吃得這麼高興？！她的味覺一直都有大問題！",
+recipe_effect_info_earth_plus,少量提升暴击率；薇³暴击伤害稳定性提升,Tăng nhẹ Tỉ Lệ Bạo Kích. Giảm biên độ dao động Sát Thương Bạo Kích của Vi³.,会心率少しアップ；さらにVi³の会心ダメージの安定性を上げる,소량의 치명타 확률이 증가한다. 비³의 치명타 피해 균형이 증가한다.,少量提升暴擊率；薇³暴擊傷害穩定性提升,
+recipe_tag_earth_plus,超级酸,Siêu chua.,超すっぱい,신맛이 강하다.,超級酸,
+meal_fire,锈骨棒,Que Xương Gỉ,銹骨棒,러스트바,鏽骨棒,
+recipe_fire,食谱：锈骨棒,Que Xương Gỉ,銹骨棒,레시피: 러스트바,食譜：鏽骨棒,
+recipe_info_fire,"阿尔林铎当地的一种前菜。
+以炭化筋膜为主食材，配合蒲公英调味做成的点心。
+像吃风干的牛腱子，硬但不脆，吃多了牙疼。","Món khai vị bản địa Allindo làm từ Màng Gân Carbon Hóa nêm cùng chút Bồ Công Anh Ảo Giác. 
+Cứ như nhai gân bò phơi khô ấy, cứng mà chẳng giòn, ăn nhiều ê cả răng.","アリンドのサイドディッシュ。
+炭化ファシアに幻影タンポポを入れて作るお菓子のような食べ物。
+食感は干しイカに似ているが、噛み切るのが大変。食べ過ぎると顎が痛くなる。","알린도에서 자주 볼 수 있는 애피타이저.
+탄화된 페시아를 주 식재료로 사용하고, 크레이버즈 퍼프로 맛을 내어 만든 간식이다.
+마치 바람에 말린 육포를 먹는 것 같고, 딱딱하지만 바삭하지 않고 많이 먹으면 치아가 아프다.","阿爾林鐸當地的一種前菜。
+以碳化筋膜為主食材，配合蒲公英調味做成的點心。
+像吃風乾的牛腱，硬但不脆，吃多了牙痛。",
+recipe_effect_info_fire,提升必杀技能量累积效率,Tăng hiệu suất tích tụ năng lượng Tuyệt Kỹ.,ライラエネルギー蓄積効率アップ,라일라 에너지 축적 효율이 증가한다.,提升必殺技能量累積效率,
+recipe_tag_fire,口感硬，费牙,"Cứng, hại răng.",硬いし顎が痛い,식감이 딱딱하고 치아에 좋지 않다.,口感硬，費牙,
+meal_fire_plus,炭化脆片,Bánh Giòn Carbon,炭化クリスプ,채러드 크리스프,碳化脆片,
+recipe_fire_plus,食谱：炭化脆片,Bánh Giòn Carbon,炭化クリスプ,레시피: 채러드 크리스프,食譜：碳化脆片,
+recipe_info_fire_plus,"阿尔林铎当地的一种前菜。
+以炭化筋膜和炭化脆膜为主食材，配合滑伞菇或蒲公英做成的零食。
+和薯片特别像，区别是咬开后会在嘴巴里散掉，有一股好闻的木质香味，能带回地球吗？","Món ăn vặt Allindo làm từ Màng Gân Carbon Hóa và Màng Giòn Carbon Hóa, kết hợp Nấm Dù Trơn hoặc Bồ Công Anh Ảo Giác. 
+Rất giống khoai tây chiên, chỉ khác là cắn vào tan ngay trong miệng kèm hương gỗ thơm dịu. Mang ít về Trái Đất được không nhỉ?","アリンドのサイドディッシュ。
+炭化ファシアと炭化ヒアリンの組み合わせに、滑笠茸や幻影タンポポを混ぜると完成するお菓子の一種。
+ポテトチップスに似ているが、噛むと口の中で溶けてしまう。心を落ち着かせてくれる独特な木の香りがする…これ、地球に持ち帰ってもいいのかな？","알린도에서 자주 볼 수 있는 애피타이저.
+탄화된 페시아와 탄화된 하이알린를 주재료로 미끌미끌 버섯이나 크레이버즈 퍼프와 함께 만든 간식이다.
+감자칩과 매우 유사하지만, 먹으면 입안에서 퍼져나가며, 향긋한 나무 향이 느껴진다. 지구로 가져가면 안 되려나?","阿爾林鐸當地的一種前菜。
+以碳化筋膜和碳化脆膜為主食材，配合滑傘菇或蒲公英做成的零食。
+和洋芋片特別像，區別是咬開後會在嘴巴裡散掉，有一股好聞的木質香味，能帶回地球嗎？",
+recipe_effect_info_fire_plus,提升必杀技能量累积效率；提升必杀技伤害,Tăng hiệu suất tích tụ năng lượng Tuyệt Kỹ và sát thương Tuyệt Kỹ.,ライラエネルギー蓄積効率アップ；アルティメットのダメージアップ,라일라 에너지 축적 효율이 증가한다. 궁극기 피해를 증가한다.,提升必殺技能量累積效率；提升必殺技傷害,
+recipe_tag_fire_plus,酥脆,Giòn tan.,サクサク,바삭바삭하다.,酥脆,
+meal_fire_plus_mushroom,滑溜溜的炭化脆片,Bánh Giòn Carbon Trơn Mượt,つるつる炭化クリスプ,미끌미끌한 채러드 크리스프,滑溜溜的碳化脆片,
+recipe_fire_plus_mushroom,食谱：滑溜溜的炭化脆片,Bánh Giòn Carbon Trơn Mượt,つるつる炭化クリスプ,레시피: 미끌미끌한 채러드 크리스프,食譜：滑溜溜的碳化脆片,
+recipe_info_fire_plus_mushroom,"阿尔林铎当地的一种前菜。
+以炭化筋膜和炭化脆膜为主食材，配合滑伞菇或蒲公英做成的零食。制作炭化脆片时，可以使用滑伞菇替代一部分缺失的食材。
+和薯片特别像，区别是咬开后会在嘴巴里散掉，有一股好闻的木质香味，能带回地球吗？","Món ăn vặt Allindo làm từ Màng Gân Carbon Hóa và Màng Giòn Carbon Hóa, kết hợp Nấm Dù Trơn hoặc Bồ Công Anh Ảo Giác; có thể dùng Nấm Dù Trơn thay cho nguyên liệu còn thiếu. 
+Rất giống khoai tây chiên, chỉ khác là cắn vào tan ngay trong miệng kèm hương gỗ thơm dịu. Mang ít về Trái Đất được không nhỉ?","アリンドのサイドディッシュ。
+炭化ファシアと炭化ヒアリンの組み合わせに、滑笠茸や幻影タンポポを混ぜると完成するお菓子の一種。食材が足りない場合は、滑笠茸を他の食材の替わりに用いてもよい。
+ポテトチップスに似ているが、噛むと口の中で溶けてしまう。心を落ち着かせてくれる独特な木の香りがする…これ、地球に持ち帰ってもいいのかな？","알린도에서 자주 볼 수 있는 애피타이저.
+탄화된 페시아와 탄화된 하이알린를 주재료로 미끌미끌 버섯이나 크레이버즈 퍼프와 함께 만든 간식이다. 채러드 크리스프을 제작할 때, 미끌미끌 버섯으로 일부 없는 식재료를 대체할 수 있다.
+감자칩과 매우 유사하지만, 먹으면 입안에서 퍼져나가며, 향긋한 나무 향이 느껴진다. 지구로 가져가면 안 되려나?","阿爾林鐸當地的一種前菜。
+以碳化筋膜和碳化脆膜為主食材，配合滑傘菇或蒲公英做成的零食。製作碳化脆片時，可以使用滑傘菇替代一部分缺失的食材。
+和洋芋片特別像，區別是咬開後會在嘴巴裡散掉，有一股好聞的木質香味，能帶回地球嗎？",
+recipe_effect_info_fire_plus_mushroom,提升必杀技能量累积效率；提升必杀技伤害,Tăng hiệu suất tích tụ năng lượng Tuyệt Kỹ và sát thương Tuyệt Kỹ.,ライラエネルギー蓄積効率アップ；アルティメットのダメージアップ,라일라 에너지 축적 효율이 증가한다. 궁극기 피해를 증가한다.,提升必殺技能量累積效率；提升必殺技傷害,
+recipe_tag_fire_plus_mushroom,酥脆,Giòn tan.,サクサク,바삭바삭하다.,酥脆,
+meal_aphid_sprayflower,红.袪曲菌,Nấm Trùng Đỏ,赤色のムシソウキン,레드 버기 스택,紅·袪曲菌,
+recipe_aphid_sprayflower,食谱：红.袪曲菌,Nấm Trùng Đỏ,赤色のムシソウキン,레시피: 레드 버기 스택,食譜：紅·袪曲菌,
+recipe_info_aphid_sprayflower,"阿尔林铎当地的一种前菜。
+阿尔林铎广泛存在的丛丛蕈有一定毒性，而啮虫以丛丛蕈作为食物，能够在体内消解这种毒性。阿尔林铎人将啮虫与丛丛蕈放在一起，经过加工做成一种无毒的袪曲菌，用于养分补充。根据啮虫本身蜜、酸、涩不同的味道，结合出来的袪曲菌分为红、黄、蓝三种颜色，有不同用法。
+无论是外形还是口感，都很像地球的虫草，它唯一的优势是量大，不需要高价购买。问题是，它也不好吃啊！","Món khai vị bản địa Allindo. Nấm Tầng mọc khắp nơi có độc nhẹ, nhưng loài Rệp Mật ăn nó lại hóa giải được độc tố trong cơ thể. Người Allindo chế biến chung hai thứ để tạo ra món Nấm Trùng không độc giàu dinh dưỡng. Tùy vị ngọt, chua hay đắng của Rệp Mật mà món ăn chia thành ba màu đỏ, vàng, lam với công dụng khác nhau. 
+Cả hình dáng lẫn vị đều giống đông trùng hạ thảo trên Trái Đất; ưu điểm duy nhất là rẻ và nhiều. Vấn đề là nó chẳng ngon chút nào!","アリンドのサイドディッシュ。
+アリンドでよく見かけるカサムラタケには毒があり、ポットムシはその毒を体内で分解することができる。ポットムシをカサムラタケと一緒に料理することで、毒を消し、さらに栄養のある一品が出来上がる。ポットムシには甘さ、酸っぱさ、苦みの三種類の味があり、それぞれ効果の異なる赤色、黄色、青色の三色の料理が作れる。
+見た目も食感も地球の冬虫夏草にそっくり。地球と違って希少価値がないため、高い値段で購入する必要はないが、美味しくはない。","알린도에서 자주 볼 수 있는 애피타이저.
+알린도에서 흔히 발견되는 층층 버섯은 약간의 독성이 있다. 그러나 팟버그는 층층 버섯을 먹이로 삼아 독을 체내에서 중화시킨다. 알린도인은 팟버그와 층층 버섯을 함께 가공하여 독이 없는 버기 스택으로 만들고 영양 보충용으로 사용한다. 팟버그는 단맛, 신맛, 쓴맛 등 다양한 맛에 따라 분류된 버기 스택은 빨강, 노랑, 파랑 세 가지 색상으로 구분되며 각기 다른 용도로 사용된다.
+생김새와 맛 모두 지구의 동충하초와 비슷하지만 유일한 이점은 양이 많아 비싼 가격에 구입할 필요가 없다는 것이다. 문제는 정말 맛이 없다!","阿爾林鐸當地的一種前菜。
+阿爾林鐸廣泛存在的叢叢蕈有一定毒性，而囓蟲以叢叢蕈作為食物，能夠在體內消解這種毒性。阿爾林鐸人將囓蟲與叢叢蕈放在一起，經過加工做成一種無毒的袪曲菌，用於養分補充。根據囓蟲本身蜜、酸、澀不同的味道，結合出來的袪曲菌分為紅、黃、藍三種顏色，有不同用法。
+無論是外形還是口感，都很像地球的蟲草，它唯一的優勢是量大，不需要高價購買。問題是，它也不好吃啊！",
+recipe_effect_info_aphid_sprayflower,提升采集物的产出效率,Tăng sản lượng vật phẩm thu thập.,採取するアイテムの獲得量アップ,채집에 채집물이 증가한다.,提升採集物的產出效率,
+meal_aphid_loot,黄.袪曲菌,Nấm Trùng Vàng,黄色のムシソウキン,옐로 버기 스택,黃·袪曲菌,
+recipe_aphid_loot,食谱：黄.袪曲菌,Nấm Trùng Vàng,黄色のムシソウキン,레시피: 옐로 버기 스택,食譜：黃·袪曲菌,
+recipe_info_aphid_loot,"阿尔林铎当地的一种前菜。
+阿尔林铎广泛存在的丛丛蕈有一定毒性，而啮虫以丛丛蕈作为食物，能够在体内消解这种毒性。阿尔林铎人将啮虫与丛丛蕈放在一起，经过加工做成一种无毒的袪曲菌，用于养分补充。根据啮虫本身蜜、酸、涩不同的味道，结合出来的袪曲菌分为红、黄、蓝三种颜色，有不同用法。
+无论是外形还是口感，都很像地球的虫草，它唯一的优势是量大，不需要高价购买。问题是，它也不好吃啊！","Món khai vị bản địa Allindo. Nấm Tầng mọc khắp nơi có độc nhẹ, nhưng loài Rệp Mật ăn nó lại hóa giải được độc tố trong cơ thể. Người Allindo chế biến chung hai thứ để tạo ra món Nấm Trùng không độc giàu dinh dưỡng. Tùy vị ngọt, chua hay đắng của Rệp Mật mà món ăn chia thành ba màu đỏ, vàng, lam với công dụng khác nhau. 
+
+Cả hình dáng lẫn vị đều giống đông trùng hạ thảo trên Trái Đất; ưu điểm duy nhất là rẻ và nhiều. Vấn đề là nó chẳng ngon chút nào!","アリンドのサイドディッシュ。
+アリンドでよく見かけるカサムラタケには毒があり、ポットムシはその毒を体内で分解することができる。ポットムシをカサムラタケと一緒に料理することで、毒を消し、さらに栄養のある一品が出来上がる。ポットムシには甘さ、酸っぱさ、苦みの三種類の味があり、それぞれ効果の異なる赤色、黄色、青色の三色の料理が作れる。
+見た目も食感も地球の冬虫夏草にそっくり。地球と違って希少価値がないため、高い値段で購入する必要はないが、美味しくはない。","알린도에서 자주 볼 수 있는 애피타이저.
+알린도에서 흔히 발견되는 층층 버섯은 약간의 독성이 있다. 그러나 팟버그는 층층 버섯을 먹이로 삼아 독을 체내에서 중화시킨다. 알린도인은 팟버그와 층층 버섯을 함께 가공하여 독이 없는 버기 스택으로 만들고 영양 보충용으로 사용한다. 팟버그는 단맛, 신맛, 쓴맛 등 다양한 맛에 따라 분류된 버기 스택은 빨강, 노랑, 파랑 세 가지 색상으로 구분되며 각기 다른 용도로 사용된다.
+생김새와 맛 모두 지구의 동충하초와 비슷하지만 유일한 이점은 양이 많아 비싼 가격에 구입할 필요가 없다는 것이다. 문제는 정말 맛이 없다!","阿爾林鐸當地的一種前菜。
+阿爾林鐸廣泛存在的叢叢蕈有一定毒性，而囓蟲以叢叢蕈作為食物，能夠在體內消解這種毒性。阿爾林鐸人將囓蟲與叢叢蕈放在一起，經過加工做成一種無毒的袪曲菌，用於養分補充。根據囓蟲本身蜜、酸、澀不同的味道，結合出來的袪曲菌分為紅、黃、藍三種顏色，有不同用法。
+無論是外形還是口感，都很像地球的蟲草，它唯一的優勢是量大，不需要高價購買。問題是，它也不好吃啊！",
+recipe_effect_info_aphid_loot,提升通过怪物掉落获取的材料量,Tăng lượng nguyên liệu rơi ra từ quái vật.,戦闘によるアイテムドロップ量アップ,몬스터 처치 후 드롭하는 재료 수량이 증가한다.,提升透過怪物掉落獲取的材料量,
+meal_aphid_sneak,蓝.袪曲菌,Nấm Trùng Lam,青色のムシソウキン,블루 버기 스택,藍·袪曲菌,
+recipe_aphid_sneak,食谱：蓝.袪曲菌,Nấm Trùng Lam,青色のムシソウキン,레시피: 블루 버기 스택,食譜：藍·袪曲菌,
+recipe_info_aphid_sneak,"阿尔林铎当地的一种前菜。
+阿尔林铎广泛存在的丛丛蕈有一定毒性，而啮虫以丛丛蕈作为食物，能够在体内消解这种毒性。阿尔林铎人将啮虫与丛丛蕈放在一起，经过加工做成一种无毒的袪曲菌，用于养分补充。根据啮虫本身蜜、酸、涩不同的味道，结合出来的袪曲菌分为红、黄、蓝三种颜色，有不同用法。
+无论是外形还是口感，都很像地球的虫草，它唯一的优势是量大，不需要高价购买。问题是，它也不好吃啊！","Món khai vị bản địa Allindo. Nấm Tầng mọc khắp nơi có độc nhẹ, nhưng loài Rệp Mật ăn nó lại hóa giải được độc tố trong cơ thể. Người Allindo chế biến chung hai thứ để tạo ra món Nấm Trùng không độc giàu dinh dưỡng. Tùy vị ngọt, chua hay đắng của Rệp Mật mà món ăn chia thành ba màu đỏ, vàng, lam với công dụng khác nhau. 
+Cả hình dáng lẫn vị đều giống đông trùng hạ thảo trên Trái Đất; ưu điểm duy nhất là rẻ và nhiều. Vấn đề là nó chẳng ngon chút nào!","アリンドのサイドディッシュ。
+アリンドでよく見かけるカサムラタケには毒があり、ポットムシはその毒を体内で分解することができる。ポットムシをカサムラタケと一緒に料理することで、毒を消し、さらに栄養のある一品が出来上がる。ポットムシには甘さ、酸っぱさ、苦みの三種類の味があり、それぞれ効果の異なる赤色、黄色、青色の三色の料理が作れる。
+見た目も食感も地球の冬虫夏草にそっくり。地球と違って希少価値がないため、高い値段で購入する必要はないが、美味しくはない。","알린도에서 자주 볼 수 있는 애피타이저.
+알린도에서 흔히 발견되는 층층 버섯은 약간의 독성이 있다. 그러나 팟버그는 층층 버섯을 먹이로 삼아 독을 체내에서 중화시킨다. 알린도인은 팟버그와 층층 버섯을 함께 가공하여 독이 없는 버기 스택으로 만들고 영양 보충용으로 사용한다. 팟버그는 단맛, 신맛, 쓴맛 등 다양한 맛에 따라 분류된 버기 스택은 빨강, 노랑, 파랑 세 가지 색상으로 구분되며 각기 다른 용도로 사용된다.
+생김새와 맛 모두 지구의 동충하초와 비슷하지만 유일한 이점은 양이 많아 비싼 가격에 구입할 필요가 없다는 것이다. 문제는 정말 맛이 없다!","阿爾林鐸當地的一種前菜。
+阿爾林鐸廣泛存在的叢叢蕈有一定毒性，而囓蟲以叢叢蕈作為食物，能夠在體內消解這種毒性。阿爾林鐸人將囓蟲與叢叢蕈放在一起，經過加工做成一種無毒的袪曲菌，用於養分補充。根據囓蟲本身蜜、酸、澀不同的味道，結合出來的袪曲菌分為紅、黃、藍三種顏色，有不同用法。
+無論是外形還是口感，都很像地球的蟲草，它唯一的優勢是量大，不需要高價購買。問題是，它也不好吃啊！",
+recipe_effect_info_aphid_sneak,缩小会被怪物觉察的距离,Thu hẹp tầm phát hiện của quái vật.,敵の警戒距離を短縮,몬스터가 감지하는 거리를 축소시킨다.,縮小會被怪物察覺的距離,
+recipe_tag_aphid,没味道,Nhạt nhẽo.,味がしない,별다른 맛이 없다.,沒味道,
+meal_sat_I,生流流草,Cỏ Lưu Lưu Sống,生浮流草,플로우이드 샐러드,生流流草,
+recipe_sat_I,食谱：生流流草,Cỏ Lưu Lưu Sống,生浮流草,레시피: 플로우이드 샐러드,食譜：生流流草,
+recipe_info_sat_I,"阿尔林铎当地的主食。
+流流草取材方便，做法简单，食用后可以补充体力。
+没有调味剂的水煮蔬菜，口感清爽这点值得肯定。","Món chính bản địa Allindo. Cỏ Lưu Lưu dễ kiếm, dễ làm, ăn vào giúp hồi phục thể lực. 
+Rau luộc không gia vị, nhưng được cái thanh mát đáng khen.","アリンドのメインディッシュ。
+どこでも採れる浮流草が材料で、調理方法も簡単。食べると体力を回復できる。
+調味料を加えない野菜の煮物。素材そのもののさわやかな味わいが口に広がる。","알린도에서 자주 볼 수 있는 메인 요리.
+플로우이드는 채집이 편리하고, 조리 방법이 간단해, 먹은 후 체력을 보충할 수 있다.
+아무 양념도 없는 삶은 채소, 깔끔한 맛이 돋보인다.","阿爾林鐸當地的主食。
+流流草取材方便，做法簡單，食用後可以補充體力。
+沒有調味劑的水煮蔬菜，口感清爽這點值得肯定。",
+recipe_effect_info_sat_I,获得较少量战后回复值,Tăng ít Độ no.,満腹度を小回復する,포만감을 비교적 적게 회복한다.,獲得較少戰後恢復值,
+recipe_tag_sat_I,口感清爽,Thanh mát.,さわやかな味わい,식감이 깔끔하다.,口感清爽,
+meal_sat_I_meat,风干缇坦米肉（含蘸酱）,Thịt Titami Khô (Kèm Sốt Chấm),ティタミの干し肉,말린 티타미 고기 (소스 포함),風乾緹坦米肉（含沾醬）,
+recipe_sat_I_meat,食谱：风干缇坦米肉（含蘸酱）,Thịt Titami Khô (Kèm Sốt Chấm),ティタミの干し肉,레시피: 말린 티타미 고기 (소스 포함),食譜：風乾緹坦米肉（含沾醬）,
+recipe_info_sat_I_meat,"阿尔林铎人的肉类主食。
+缇坦米肉在干燥条件下晾晒一段时间后蘸酱食用，是阿尔林铎人为数不多的肉类食物。
+肉有点柴，口感比较硬，类似于地球上的鸵鸟肉？不如鸡肉好吃。","Một trong số rất ít món chính làm từ thịt trên Allindo. Thịt phơi khô thường ăn kèm sốt chấm. 
+Thịt hơi khô và cứng, khá giống thịt đà điểu trên Trái Đất? Chắc chắn không ngon bằng thịt gà.","アリンドの肉料理。
+ティタミ肉を乾燥させ、一定時間干してからソースに付けた数少ない肉料理のメインディッシュ。
+肉は硬めでパサパサしており、食感は地球のダチョウの肉に近いような。鶏肉の方が断然美味しい。","알린도에서 자주 볼 수 있는 메인 고기 요리.
+티타미 고기는 건조한 환경에서 말린 후 양념에 찍어 먹는 알린도인의 몇 안 되는 고기 요리다.
+식감이 매우 질기고, 지구의 타조 고기와 비슷하지만? 닭고기보다는 못하다.","阿爾林鐸人的肉類主食。
+緹坦米肉在乾燥條件下晾曬一段時間後沾醬食用，是阿爾林鐸人為數不多的肉類食物。
+肉有點柴，口感比較硬，類似於地球上的鴕鳥肉？不如雞肉好吃。",
+recipe_effect_info_sat_I_meat,获得较多战后回复值；提升最大生命值,Tăng khá nhiều Độ no. Tăng Sinh Lực tối đa.,満腹度を大回復する；最大活性値アップ,포만감을 비교적 많이 회복한다. 최대 활력이 증가한다.,獲得較多戰後恢復值；提升最大生命值,
+recipe_tag_sat_I_meat,较硬,Hơi cứng.,肉が硬い,비교적 질기다.,較硬,
+meal_sat_I_plus,滑流流草,Cỏ Lưu Lưu Trộn,滑浮流草,플로우이드 구이,滑流流草,
+recipe_sat_I_plus,食谱：滑流流草,Cỏ Lưu Lưu Trộn,滑浮流草,레시피: 플로우이드 구이,食譜：滑流流草,
+recipe_info_sat_I_plus,"阿尔林铎当地的主食。
+经过高温烹调变得柔软的流流草搭配特殊的拌料制成的食物。
+在烤蔬菜的基础上，增加了拌料。拌料是菜籽油的味道，总体还不错。","Món chính bản địa Allindo. Cỏ Lưu Lưu nấu nhiệt độ cao cho mềm rồi trộn cùng loại sốt đặc biệt. 
+Về cơ bản là rau nướng trộn sốt vị dầu hạt cải. Cũng khá ổn đấy.","アリンドのメインディッシュ。
+高温調理で柔らかくなった浮流草に特殊な調味料を加えて混ぜ合わせた一品。
+焼き野菜をベースに菜種油で風味が加えられている。味はまずまずだ。","알린도에서 자주 볼 수 있는 메인 요리.
+높은 온도의 조리하에 부드러워진 플로우이드를 특별한 소스와 함께 만든 음식이다.
+구운 야채에 소스를 섞은 느낌이다. 소스에는 채소 오일의 풍미를 더해 전체적으로 맛이 괜찮다.","阿爾林鐸當地的主食。
+經過高溫烹調變得柔軟的流流草搭配特殊的拌料製成的食物。
+在烤蔬菜的基礎上，增加了拌料。拌料是菜籽油的味道，總體還不錯。",
+recipe_effect_info_sat_I_plus,获得中等量战后回复值,Tăng vừa Độ no.,満腹度を中回復する,포만감을 중간 정도로 회복한다.,獲得中等量戰後恢復值,
+recipe_tag_sat_I_plus,清新的蔬菜味,Vị rau tươi mát.,あっさりした野菜の味,신선한 야채맛이다.,清新的蔬菜味,
+meal_sat_II,甘草球汤,Súp Cầu Cam Thảo,甘草玉スープ,리커스피어 수프,甘草球湯,
+recipe_sat_II,食谱：甘草球汤,Súp Cầu Cam Thảo,甘草玉スープ,레시피: 리커스피어 수프,食譜：甘草球湯,
+recipe_info_sat_II,"阿尔林铎的主要汤品。
+甘草球取材方便，遇水膨胀，食用这种用水浸泡过的甘草球能产生很强的饱腹感，同时起到补水的效果。
+马马虎虎的汤品。在阿尔林铎水资源不如地球丰富，能喝到汤算一件开心的事。","Món súp phổ biến trên Allindo. Cầu Cam Thảo dễ kiếm và nở ra khi ngâm nước, ăn vào rất chắc bụng lại bổ sung nước. 
+Một bát súp tạm ổn. Trên Allindo vốn hiếm nước hơn Trái Đất, có bát súp nóng húp cũng thấy vui rồi.","アリンドの代表的なスープ料理。
+材料である甘草玉はどこでも採れて、水に触れると膨らむため、スープにして食べると満腹感を得られ、さらに水分の補給にも役立つ。
+味は普通だが、水資源が地球より乏しいアリンドでは、スープが飲めるだけでもありがたい。","알린도에서 자주 볼 수 있는 수프 요리.
+리커스피어는 채집이 편리하고 물을 만나면 부풀어 오른다. 이렇게 물에 불린 리커스피어를 먹으면 강한 포만감을 느낄 수 있으며, 동시에 수분도 보충할 수 있다.
+나쁘지 않은 수프. 수자원이 지구처럼 풍부하지 않은 알린도에서 수프를 먹을 수 있다는 것 자체로도 기분 좋은 일이다.","阿爾林鐸的主要湯品。
+甘草球取材方便，遇水膨脹，食用這種用水浸泡過的甘草球能產生很強的飽腹感，同時起到補水的效果。
+馬馬虎虎的湯品。在阿爾林鐸水資源不如地球豐富，能喝到湯算一件開心的事。",
+recipe_effect_info_sat_II,获得较多战后回复值,Tăng khá nhiều Độ no.,満腹度を大回復する,포만감을 비교적 많이 회복한다.,獲得較多戰後恢復值,
+recipe_tag_sat_II,普通的蔬菜汤,Súp rau bình thường.,普通の野菜スープ,평범한 야채수프이다.,普通的蔬菜湯,
+meal_sat_II_meat,原味缇坦米肉,Thịt Titami Nguyên Vị,ティタミ肉の煮物,오리지널 티타미 고기,原味緹坦米肉,
+recipe_sat_II_meat,食谱：原味缇坦米肉,Thịt Titami Nguyên Vị,ティタミ肉の煮物,레시피: 오리지널 티타미 고기,食譜：原味緹坦米肉,
+recipe_info_sat_II_meat,"阿尔林铎人的肉类主食。
+从缇坦米的腿上切下来的肉经过高温烹煮，尽可能保留了食材原本的味道，是阿尔林铎人为数不多的肉类食物。
+相当于很硬的水煮鸡胸肉，没啥味道。","Một trong số rất ít món chính từ thịt trên Allindo. Thịt đùi Titami cắt lát nấu ở nhiệt độ cao để giữ nguyên hương vị gốc. 
+Cứ như ức gà luộc quá lửa ấy, chẳng có mùi vị gì.","アリンドの肉料理。
+食材の味を活かすために、ティタミのすね肉を高温で煮込んだアリンドの数少ない肉料理。
+煮込んだ鶏胸肉とほぼ同じで、固くて味はあまりない。","알린도에서 자주 볼 수 있는 메인 고기 요리.
+티타미의 다리 부분의 고기를 잘라낸 후 높은 온도로 조리하여 식재료 본연의 맛을 최대한 살리는 것이 특징이고 알린도인의 몇 안 되는 고기 요리다.
+식감이 매우 퍽퍽한 닭 가슴살을 끓인 것 같다. 별다른 맛이 없다.","阿爾林鐸人的肉類主食。
+從緹坦米的腿上切下來的肉經過高溫烹煮，盡可能保留了食材原本的味道，是阿爾林鐸人為數不多的肉類食物。
+相當於很硬的水煮雞胸肉，沒什麼味道。",
+recipe_effect_info_sat_II_meat,获得大量战后回复值；提升最大生命值,Tăng nhiều Độ no. Tăng Sinh Lực tối đa.,満腹度を大回復する；最大活性値アップ,포만감을 대량 회복한다. 최대 활력을 증가한다.,獲得大量戰後恢復值；提升最大生命值,
+recipe_tag_sat_II_meat,偏硬，清淡,"Hơi cứng, nhạt.",固くて味がしない,퍽퍽하지만 맛이 깔끔하다.,偏硬，清淡,
+meal_sat_II_plus,甘草球饼,Bánh Cầu Cam Thảo,甘草玉クリスプ,리커스피어 크리스피,甘草球餅,
+recipe_sat_II_plus,食谱：甘草球饼,Bánh Cầu Cam Thảo,甘草玉クリスプ,레시피: 리커스피어 크리스피,食譜：甘草球餅,
+recipe_info_sat_II_plus,"阿尔林铎当地的主食。
+甘草球取材方便，阿尔林铎人会将它们压制成饼类，方便携带。
+干燥酥脆的烧饼，无功无过，偶尔吃一下还行。","Món chính bản địa Allindo. Cầu Cam Thảo dễ kiếm, được người dân ép thành bánh nướng để tiện mang theo. 
+Bánh nướng khô và giòn, không dở không ngon, thỉnh thoảng ăn đổi bữa cũng được.","アリンドのメインディッシュ。
+アリンドならどこでも採れる甘草玉を持ち歩きやすいクリスプにしたもの。サクサクしたビスケットのような食感で、良くも悪くもないが、たまに食べる分には問題ない。","알린도에서 자주 볼 수 있는 메인 요리.
+리커스피어는 채집이 편리하고 알린도인들은 그것들을 크래커로 압축하여 휴대하기 편하게 만든다.
+바삭바삭한 크래커로 별로 특별한 건 없고 가끔 먹기에 적합하다.","阿爾林鐸當地的主食。
+甘草球取材方便，阿爾林鐸人會將它們壓制成餅類，方便攜帶。
+乾燥酥脆的燒餅，無功無過，偶爾吃一下還行。",
+recipe_effect_info_sat_II_plus,获得大量战后回复值,Tăng nhiều Độ no.,満腹度を大回復する,포만감을 대량 회복한다.,獲得大量戰後恢復值,
+recipe_tag_sat_II_plus,酥脆,Giòn rụm.,サクサク,바삭바삭하다.,酥脆,
+recipe_effect_info_ATK,提升少许<color=#03887d>攻击力</color>,Tăng nhẹ <color=#03887d>ATK</color>.,<color=#03887d>攻撃力</color>小アップ,약간의 <color=#03887d>공격력</color>이 증가한다.,提升少許<color=#03887d>攻擊力</color>,
+recipe_effect_info_ATK_BLOCK,精准化解成功后提升攻击力,Tăng ATK sau khi Hóa Giải Chuẩn Xác thành công.,光影協同成功後に攻撃力をアップさせる,옵스큐란 매뉴버 성공 후 공격력이 증가한다.,光影協同成功後提升攻擊力,
+recipe_effect_info_ATK_PLUS,提升<color=#03887d>攻击力</color>,Tăng <color=#03887d>ATK</color>.,<color=#03887d>攻撃力</color>アップ,<color=#03887d>공격력</color>이 증가한다.,提升<color=#03887d>攻擊力</color>,
+recipe_effect_info_BLACK,雁的额外攻击时机变长,Kéo dài thời gian căn nhịp (QTE) cho đòn bổ sung của Yan.,雁の追加攻撃の時間が長くなる,옌의 추가 공격 지속시간이 연장된다.,雁的額外攻擊時機變長,
+recipe_effect_info_BONUSTIME,提升<color=#03887d>满溢时间</color>,Kéo dài <color=#03887d>Thời Khắc Bùng Nổ</color>.,<color=#03887d>ボーナスタイム</color>延長,<color=#03887d>보너스 타임</color>이 증가한다.,提升<color=#03887d>滿溢時間</color>,
+recipe_effect_info_CHC_MIN,少量提升<color=#03887d>暴击率</color>,Tăng nhẹ <color=#03887d>Tỉ Lệ Bạo Kích</color>.,<color=#03887d>会心率</color>少しアップ,소량의 <color=#03887d>치명타 확률</color>이 증가한다.,少量提升<color=#03887d>暴擊率</color>,
+recipe_effect_info_DEF,提升少许<color=#03887d>防御力</color>,Tăng nhẹ <color=#03887d>DEF</color>.,<color=#03887d>防御力</color>小アップ,약간의 <color=#03887d>방어력</color>이 증가한다.,提升少許<color=#03887d>防禦力</color>,
+recipe_effect_info_DEF_PLUS,提升<color=#03887d>防御力</color>,Tăng <color=#03887d>DEF</color>.,<color=#03887d>防御力</color>アップ,<color=#03887d>방어력</color>이 증가한다.,提升<color=#03887d>防禦力</color>,
+recipe_effect_info_DEF_RET,精准化解失败的情况下仍然有一定比例防御减伤生效,Vẫn giữ lại một phần giảm sát thương phòng thủ khi Hóa Giải Chuẩn Xác thất bại.,光影協同が失敗した場合も、一定の割合でダメージダウン効果が適用される,옵스큐란 매뉴버에 실패하더라도 일정 비율의 방어 피해 감소 효과가 적용된다.,光影協同失敗的情況下仍然有一定比例防禦減傷效果生效,
+recipe_effect_info_HIME,薇³的暴击伤害稳定性提升,Giảm biên độ dao động Sát Thương Bạo Kích của Vi³.,Vi³の会心ダメージの安定性を上げる,비³의 치명타 피해 균형이 증가한다.,薇³的暴擊傷害穩定性提升,
+recipe_effect_info_HP,提升少许<color=#03887d>最大生命值</color>,Tăng nhẹ <color=#03887d>Sinh Lực tối đa</color>.,<color=#03887d>最大活性値</color>小アップ,약간의 <color=#03887d>최대 활력</color>이 증가한다.,提升<color=#03887d>最大生命值</color>,
+recipe_effect_info_HP_ATK,生命值较高时，提升攻击力,Tăng ATK khi Sinh Lực ở mức cao.,活性値が高い場合、攻撃力がアップ,"활력이 비교적 높을 때, 공격력이 증가한다.",生命值較高時，提升攻擊力,
+recipe_effect_info_HP_PLUS,提升<color=#03887d>最大生命值</color>,Tăng <color=#03887d>Sinh Lực tối đa</color>.,<color=#03887d>最大活性値</color>アップ,<color=#03887d>최대 활력</color>이 증가한다.,提升<color=#03887d>最大生命值</color>,
+recipe_effect_info_PEN,提升少许<color=#03887d>稳定性破坏效率</color>,Tăng nhẹ <color=#03887d>Hiệu suất phá vỡ Độ Ổn Định</color>.,<color=#03887d>体勢ダメージ効率</color>小アップ,약간의 <color=#03887d>균형 피해 효과</color>가 증가한다.,提升少許<color=#03887d>穩定性破壞效率</color>,
+recipe_effect_info_PEN_PLUS,提升<color=#03887d>稳定性破坏效率</color>,Tăng <color=#03887d>Hiệu suất phá vỡ Độ Ổn Định</color>.,<color=#03887d>体勢ダメージ効率</color>アップ,<color=#03887d>균형 피해 효과</color>가 증가한다.,提升<color=#03887d>穩定性破壞效率</color>,
+recipe_effect_info_SAT_BIG,获得较多战后回复值,Tăng khá nhiều Độ no.,満腹度を大回復する,포만감을 비교적 많이 회복한다.,獲得較多戰後恢復值,
+recipe_effect_info_SAT_MAX,获得大量战后回复值,Tăng nhiều Độ no.,満腹度を特大回復する,포만감을 대량 회복한다.,獲得大量戰後恢復值,
+recipe_effect_info_SAT_MIN,获得较少量战后回复值,Tăng ít Độ no.,満腹度を小回復する,포만감을 비교적 적게 회복한다.,獲得較少戰後恢復值,
+recipe_effect_info_SAT_SMALL,获得中等量战后回复值,Tăng vừa Độ no.,満腹度を中回復する,포만감을 중간 정도로 회복한다.,獲得中等量戰後恢復值,
+recipe_effect_info_ULT,提升少许<color=#03887d>必杀技能量累积效率</color>,Tăng nhẹ <color=#03887d>Hiệu suất tích năng lượng Tuyệt Kỹ</color>.,<color=#03887d>ライラエネルギー蓄積効率</color>小アップ,약간의 <color=#03887d>라일라 에너지 축적 효율</color>이 증가한다.,提升少許<color=#03887d>必殺技能量累積效率</color>,
+recipe_effect_info_ULT_DMG,提升少许<color=#03887d>必杀技伤害</color>,Tăng nhẹ <color=#03887d>Sát thương Tuyệt Kỹ</color>.,<color=#03887d>アルティメットのダメージ</color>小アップ,약간의 <color=#03887d>궁극기 피해</color>가 증가한다.,提升少許<color=#03887d>必殺技傷害</color>,
+recipe_effect_info_ULT_PLUS,提升<color=#03887d>必杀技能量累积效率</color>,Tăng <color=#03887d>Hiệu suất tích năng lượng Tuyệt Kỹ</color>.,<color=#03887d>ライラエネルギー蓄積効率</color>アップ,<color=#03887d>라일라 에너지 축적 효율</color>이 증가한다.,提升<color=#03887d>必殺技能量累積效率</color>,
+pack_acquisition_humanoid,人型生物掉落,Rơi từ sinh vật dạng người.,人型生物のドロップから獲得,인간형 생물이 드롭,人型生物掉落,
+pack_effect_info,阿尔林铎人随身携带的包裹，里面装有各种补给品。,"Gói đồ người Allindo hay mang bên mình, chứa nhiều vật phẩm tiếp tế.",アリンド人がいつも持ち歩いてるパック。中には様々な補給品が入っている。,"알린도인이 항상 지니고 다니는 보따리, 안에는 다양한 보급품이 들어있다.",阿爾林鐸人隨身攜帶的包裹，裡面裝有各種補給品。,
+pack_food_black,水手.黑衣的食材包,Gói Lương Thực Áo Đen,黒装備の船員の食材パック,검은 옷의 선원의 식재료 가방,水手·黑衣的食材包,
+pack_food_black_alt,流民的食材包,Gói Lương Thực Lưu Vong,流浪者の食材パック,유랑민의 식재료 가방,流民的食材包,
+pack_food_black_elite,召唤师的食材包,Gói Lương Thực Triệu Hồi Sư,召喚士の食材パック,소환사의 식재료 가방,召喚師的食材包,
+pack_food_white,水手.白衣的食材包,Gói Lương Thực Áo Trắng,白装備の船員の食材パック,하얀 옷의 선원의 식재료 가방,水手·白衣的食材包,
+pack_food_white_alt,流民的食材包,Gói Lương Thực Lưu Vong,流浪者の食材パック,유랑민의 식재료 가방,流民的食材包,
+pack_food_white_elite,精英舵手的食材包,Gói Lương Thực Lái Tàu Tinh Nhuệ,精鋭舵手の食材パック,숙련된 조타수의 식재료 가방,精英舵手的食材包,
+pack_info_food_black,打败穿黑衣的水手后，可以从他们身上获得一些食材，这是为了航海而准备的干粮，只能填饱肚子，并不美味。,Đánh bại Thủy Thủ Áo Đen có thể thu được gói lương khô họ chuẩn bị cho chuyến hải trình dài. Chỉ đủ no bụng chứ không ngon lành gì.,黒装備の船員を倒すと獲得できる食材。航海用の乾燥備蓄食のため、腹は満たされるが美味しくはない。,"검은 옷을 입은 선원을 처치하면 그들의 몸에서 항해를 위해 준비한 건식 식량을 얻을 수 있으며, 배부르게 먹을 수는 있지만 맛은 없다.",打敗穿黑衣的水手後，可以從他們身上獲得一些食材，這是為了航海而準備的乾糧，只能填飽肚子，並不美味。,
+pack_info_food_black_alt,为了对抗蚤盒物资贫瘠的环境，流民会在身上藏方便携带的食物。,"Để sống sót giữa môi trường thiếu thốn ở Hộp Bọ Chét, Dân lưu vong thường giấu sẵn lương thực gọn nhẹ bên mình.",資源の乏しいノミ箱で生きていくために、流浪者たちは携帯できる食べ物を服の中に隠している。,플리샤크에서 빈곤한 환경에 생존하기 위해 유랑민들은 몸에 휴대하기 편한 음식을 숨겨 두곤 한다.,為了對抗蚤盒物資貧瘠的環境，流民會在身上藏方便攜帶的食物。,
+pack_info_food_black_elite,打败莱的瞭望员后，能获得一些稀有食材。虽然与美味无关，但有利于增强体质。,Đánh bại trinh sát của Lam sẽ thu được vài nguyên liệu nấu ăn quý. Dù chẳng ngon miệng nhưng rất tốt cho thể lực.,Λの護衛を倒すと獲得できる珍しい食材。美味しくはないが、体を強化する効果がある。,라이의 견시원을 처치하면 희귀한 식재료들을 획득할 수 있다. 맛과는 관련이 없지만 체력을 강화하는 데 큰 도움을 준다.,打敗萊的瞭望員後，能獲得一些稀有食材。雖然與美味無關，但有利於增強體質。,
+pack_info_food_white,打败穿白衣的水手后，可以从他们身上获得一些食材，这是为了航海而准备的干粮，只能填饱肚子，并不美味。,Đánh bại Thủy Thủ Áo Trắng có thể thu được gói lương khô họ chuẩn bị cho chuyến hải trình dài. Chỉ đủ no bụng chứ không ngon lành gì.,白装備の船員を倒すと獲得できる食材。航海用の乾燥備蓄食のため、腹は満たされるが美味しくはない。,"하얀 옷을 입은 선원을 처치하면 그들의 몸에서 항해를 위해 준비한 건식 식량을 얻을 수 있으며, 배부르게 먹을 수는 있지만 맛은 없다.",打敗穿白衣的水手後，可以從他們身上獲得一些食材，這是為了航海而準備的乾糧，只能填飽肚子，並不美味。,
+pack_info_food_white_alt,为了对抗蚤盒物资贫瘠的环境，流民会在身上藏方便携带的食物。,"Để sống sót giữa môi trường thiếu thốn ở Hộp Bọ Chét, Dân lưu vong thường giấu sẵn lương thực gọn nhẹ bên mình.",資源の乏しいノミ箱で生きていくために、流浪者たちは携帯できる食べ物を服の中に隠している。,플리샤크에서 빈곤한 환경에 생존하기 위해 유랑민들은 몸에 휴대하기 편한 음식을 숨겨 두곤 한다.,為了對抗蚤盒物資貧瘠的環境，流民會在身上藏方便攜帶的食物。,
+pack_info_food_white_elite,打败莱的精英舵手后，能获得一些高级食材，搭配简单的调味剂就能做出对于阿尔林铎人来说相当美味的料理。,Đánh bại Lái Tàu Tinh Nhuệ của Lam có thể thu được nguyên liệu cao cấp; chỉ cần thêm chút gia vị là đủ nấu món ngon đúng chuẩn Allindo.,精鋭舵手を倒すと獲得できる高級食材。簡単な調味料で、アリンド基準では美味しい料理を作ることができる。,라이의 숙련된 조타수를 처치하면 여러 고급 식재료를 획득할 수 있다. 간단한 조미료를 사용하여 알린도인에게는 상당히 맛있는 요리를 만들 수 있다.,打敗萊的精英舵手後，能獲得一些高級食材，搭配簡單的調味劑就能做出對於阿爾林鐸人來說相當美味的料理。,
+pack_info_material_black,打败穿黑衣的水手后，可以从他们身上获得一些制作材料，这是他们的战利品？看来他们为航海做了充分准备。,Đánh bại Thủy Thủ Áo Đen có thể thu được số nguyên liệu chế tạo này. Là chiến lợi phẩm của họ sao? Có vẻ họ chuẩn bị rất kỹ cho chuyến đi.,黒装備の船員を倒すと獲得できる素材。どうやらこれは彼らの戦利品のようだ。航海のために十二分の準備をしているらしい。,검은 옷을 입은 선원을 처치하면 그들의 몸에서 제작 재료를 획득할 수 있다. 이건 그들의 전리품? 항해를 위해 충분한 준비를 한 것 같다.,打敗穿黑衣的水手後，可以從他們身上獲得一些製作材料，這是他們的戰利品？看來他們為航海做了充分準備。,
+pack_info_material_black_alt,为了防范蚤盒野生动物侵袭，流民会在身上携带一些制作材料。,"Để phòng thú dữ tấn công tại Hộp Bọ Chét, Dân lưu vong thường mang theo ít nguyên liệu chế tạo bên người.",ノミ箱で野生動物に襲われたときに備えて、流浪者たちがいつも持ち歩いている素材。,플리샤크의 야생 동물 침입 위험에 대비하기 위해 유랑민들은 몸에 제작 재료를 휴대하곤 한다.,為了防範蚤盒野生動物侵襲，流民會在身上攜帶一些製作材料。,
+pack_info_material_black_elite,打败瞭望员后，可以从他们身上获得一些高级制作材料，对我们来说算捡便宜了？,Đánh bại trinh sát có thể thu được nguyên liệu chế tạo cao cấp — coi như chúng ta gặp hên chăng?,見張りの船員を倒すと獲得できる上級素材。なかなかの収穫と言える。,"견시원을 처치한 후, 그들의 몸에서 고급 제작 재료를 획득할 수 있다. 운이 좋은 걸?",打敗瞭望員後，可以從他們身上獲得一些高級製作材料，對我們來說算撿便宜了？,
+pack_info_material_white,打败穿白衣的水手后，可以从他们身上获得一些制作材料，这是他们的战利品？看来他们为航海做了充分准备。,Đánh bại Thủy Thủ Áo Trắng có thể thu được số nguyên liệu chế tạo này. Là chiến lợi phẩm của họ sao? Có vẻ họ chuẩn bị rất kỹ cho chuyến đi.,白装備の船員を倒すと獲得できる素材。どうやらこれは彼らの戦利品のようだ。航海のために十二分の準備をしているらしい。,하얀 옷을 입은 선원을 처치하면 그들의 몸에서 제작 재료를 획득할 수 있다. 이건 그들의 전리품? 항해를 위해 충분한 준비를 한 것 같다.,打敗穿白衣的水手後，可以從他們身上獲得一些製作材料，這是他們的戰利品？看來他們為航海做了充分準備。,
+pack_info_material_white_alt,为了防范蚤盒野生动物侵袭，流民会在身上携带一些制作材料。,"Để phòng thú dữ tấn công tại Hộp Bọ Chét, Dân lưu vong thường mang theo ít nguyên liệu chế tạo bên người.",ノミ箱で野生動物に襲われたときに備えて、流浪者たちがいつも持ち歩いている素材。,플리샤크의 야생 동물 침입 위험에 대비하기 위해 유랑민들은 몸에 제작 재료를 휴대하곤 한다.,為了防範蚤盒野生動物侵襲，流民會在身上攜帶一些製作材料。,
+pack_info_material_white_elite,打败莱的精英舵手后，可以从他们身上获得一些高级制作材料，对我们来说算捡便宜了？,Đánh bại Lái Tàu Tinh Nhuệ của Lam có thể thu được nguyên liệu chế tạo cao cấp — coi như chúng ta gặp hên chăng?,精鋭舵手を倒すと獲得できる上級素材。なかなかの収穫と言える。,라이의 숙련된 조타수를 처치하면 그들의 몸에서 고급 제작 재료를 획득할 수 있다. 운이 좋은 걸?,打敗萊的精英舵手後，可以從他們身上獲得一些高級製作材料，對我們來說算撿便宜了？,
+pack_material_black,水手.黑衣的材料包,Gói Nguyên Liệu Áo Đen,黒装備の船員の素材パック,검은 옷의 선원의 재료 가방,水手·黑衣的材料包,
+pack_material_black_alt,流民的材料包,Gói Nguyên Liệu Lưu Vong,流浪者の素材パック,유랑민의 재료 가방,流民的材料包,
+pack_material_black_elite,召唤师的材料包,Gói Nguyên Liệu Triệu Hồi Sư,召喚士の素材パック,소환사의 재료 가방,召喚師的材料包,
+pack_material_white,水手.白衣的材料包,Gói Nguyên Liệu Áo Trắng,白装備の船員の素材パック,하얀 옷의 선원의 재료 가방,水手·白衣的材料包,
+pack_material_white_alt,流民的材料包,Gói Nguyên Liệu Lưu Vong,流浪者の素材パック,유랑민의 재료 가방,流民的材料包,
+pack_material_white_elite,精英舵手的材料包,Gói Nguyên Liệu Lái Tàu Tinh Nhuệ,精鋭舵手の素材パック,숙련된 조타수의 재료 가방,精英舵手的材料包,
+Scene_Tritris_02,通行键：弗思达比利,Khóa Thông Hành: Vo-Tabil,通行キー：ブォータビル,통행 키: 보-시탭,通行鍵：弗思達比利,
+Scene_Tritris_02_info,"斯达毕的变体莱拉键，代表星尘原质的多变性。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Biến thể của Khóa Laylah Sitab, tượng trưng cho tính biến hóa của Nguyên Chất Tinh Trần. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","シテブの変形ライラキー。アストリスの原質の変動性を表す。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","시탭의 변형된 라일라 키로, 아스트롬의 다양성을 상징한다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","斯達畢的變體萊拉鍵，代表星塵原質的多變性。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Scene_Tritris_03,通行键：佐鲁克,Khóa Thông Hành: Zurq,通行キー：ズウック,통행 키: 즈륵,通行鍵：佐魯克,
+Scene_Tritris_03_info,"乌普劳芬特的变体莱拉键，描述星尘原质从满溢到回归平静的过程。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Biến thể của Khóa Laylah Ubolfaz, mô tả quá trình Nguyên Chất Tinh Trần từ trạng thái tràn đầy trở về tĩnh lặng. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","ユボルファズの変形ライラキー。アストリスの原質が溢れ出してから平静に戻るまでの過程を表す。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","우볼파즈의 변형된 라일라 키로, 아스트롬이 가득 찬 상태에서 평온 상태로 전환하는 과정을 묘사할 수 있다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","烏普勞芬特的變體萊拉鍵，描述星塵原質從滿溢到回歸平靜的過程。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Scene_Tritris_04A,通行键：斯达毕,Khóa Thông Hành: Sitab,通行キー：シテブ,통행 키: 시탭,通行鍵：斯達畢,
+Scene_Tritris_04A_info,"莱拉键的基础键之一，体系中的第一块莱拉键。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Một trong các Khóa Laylah cơ bản và là chiếc khóa đầu tiên của hệ thống. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","基本キーの一種。システム中で一つ目のライラキー。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","라일라 키의 기본 키 중 하나로, 첫 번째 라일라 키이다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","萊拉鍵的基礎鍵之一，體系中的第一塊萊拉鍵。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Scene_Tritris_04C,通行键：费特,Khóa Thông Hành: Fet,通行キー：フェット,통행키: 페트,通行鍵：費特,
+Scene_Tritris_04C_info,莱拉键的基础键之一，代表星尘原质的缺失。 可以作为通行用键被放置在坐标箱中，用于打开机关门。,"Khóa Laylah cơ bản tượng trưng cho sự khiếm khuyết của Nguyên Chất Tinh Trần. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.",ライラキーの中では、アストリスの原質の欠如を表す基本キーの一種。通行キーとしてオプスキューラの中に設置する、扉が開く。,"라일라 키의 기본 키 중 하나로, 아스트롬의 결함을 나타낸다. 통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.",萊拉鍵的基礎鍵之一，代表星塵原質的缺失。 可以作為通行用鍵被放置在座標箱中，用於打開機關門。,
+Scene_Tritris_04D,通行键：因斯特博塞斯,Khóa Thông Hành: Yin-Sitab-Sik,通行キー：インシテブシク,통행 키: 인-시탑-식,通行鍵：因斯特博塞斯,
+Scene_Tritris_04D_info,"斯达毕的变体莱拉键，因为比斯达毕多两角，而被认为是稳定的变相，即非稳定。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Biến thể của Khóa Laylah Sitab. Vì có thêm 2 góc nhọn nên được xem là dị bản của sự ổn định, tức đại diện cho sự bất ổn. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","シテブの変形ライラキー。シテブより角が2つ多いため、常時変化する不安定な存在だと認識されている。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","시탭의 변형된 라일라 키로, 시탭보다 각이 두 개 더 많아 안정적으로 생각될 수 있지만, 실제로는 불안정하다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","斯達畢的變體萊拉鍵，因為比斯達畢多兩角，而被認為是穩定的變相，即非穩定。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Scene_Tritris_05A1,通行键：塔克艾克,Khóa Thông Hành: Tak-Ek,通行キー：タックエック,통행 키: 탁-에크,通行鍵：塔克艾克,
+Scene_Tritris_05A1_info,"斯拜哈娜的变体莱拉键，又名费伦艾克，因其为双键中偏向左侧的一片，得名塔克艾克。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Biến thể của Khóa Laylah Zivva-Hanna, còn gọi là Feron-Ek; Tak-Ek là mảnh nghiêng trái trong cặp khóa đối xứng. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","ジウァハンナの変形ライラキー。またの名をフェロンエックという。左寄りのキーであるため、タックエックの名を持つ。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","지바-한나의 변형된 라일라 키. 다른 이름은 페론-에크, 2개의 키가 왼쪽 부분으로 기울어져 있는 키로 탁-에크라는 이름을 얻었다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","斯拜哈娜的變體萊拉鍵，又名費倫艾克，因其為雙鍵中偏向左側的一片，得名塔克艾克。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Scene_Tritris_05A2,通行键：那赫艾克,Khóa Thông Hành: Nak-Ek,通行キー：ナックエック,통행 키: 낙-에크,通行鍵：那赫艾克,
+Scene_Tritris_05A2_info,"斯拜哈娜的变体莱拉键，又名费伦艾克，因其为双键中偏向右侧的一片，得名那赫艾克。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Biến thể của Khóa Laylah Zivva-Hanna, còn gọi là Feron-Ek; Nak-Ek là mảnh nghiêng phải trong cặp khóa đối xứng. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","ジウァハンナの変形ライラキー。またの名をフェロンエックという。右寄りのキーであるため、ナックエックの名を持つ。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","지바-한나의 변형된 라일라 키. 다른 이름은 페론-에크, 2개의 키가 오른쪽 부분으로 기울어져 있는 키로 낙-에크라는 이름을 얻었다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","斯拜哈娜的變體萊拉鍵，又名費倫艾克，因其為雙鍵中偏向右側的一片，得名那赫艾克。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Scene_Tritris_05A3,通行键：费伦德塞斯,Khóa Thông Hành: Feron-Sik,通行キー：フェロンシク,통행 키: 페론-식,通行鍵：費倫德塞斯,
+Scene_Tritris_05A3_info,"因斯特博塞斯的变体莱拉键，缺少一枚三角，又被命名为“缺尖键”。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Biến thể của Khóa Laylah Yin-Sitab-Sik, thiếu một hình tam giác nên còn gọi là ""khóa khuyết đỉnh"". 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","インシテブシクの変形ライラキー。三角が一枚足りないため、「片羽キー」とも呼ばれている。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","인-시탑-식의 변형된 라일라 키로, 삼각이 1개 부족하여 ""부서진 키""로도 불린다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","因斯特博塞斯的變體萊拉鍵，缺少一枚三角，又被命名為「缺尖鍵」。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Scene_Tritris_06A,通行键：普菲特琼,Khóa Thông Hành: Pafazan,通行キー：パファザン,통행 키: 파파잔,通行鍵：普菲特瓊,
+Scene_Tritris_06A_info,"莱拉键的基础键之一，代表星尘原质的圆满。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Khóa Laylah cơ bản tượng trưng cho sự viên mãn của Nguyên Chất Tinh Trần. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","基本キーの一種。アストリスの原質の円満を表す。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","라일라 키의 기본 키 중 하나로, 아스트롬의 완벽함을 대표한다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","萊拉鍵的基礎鍵之一，代表星塵原質的圓滿。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Scene_Tritris_06B,通行键：乌普劳芬特,Khóa Thông Hành: Ubolfaz,通行キー：ユボルファズ,통행 키: 우볼파즈,通行鍵：烏普勞芬特,
+Scene_Tritris_06B_info,"莱拉键的基础键之一，代表星尘原质满溢的状态。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Khóa Laylah cơ bản tượng trưng cho trạng thái tràn đầy của Nguyên Chất Tinh Trần. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","基本キーの一種。アストリスの原質の充溢を表す。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","라일라 키의 기본 키 중 하나로, 아스트롬 가득 찬 상태를 대표한다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","萊拉鍵的基礎鍵之一，代表星塵原質滿溢的狀態。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Scene_Tritris_06D1,通行键：塔克胥达亨,Khóa Thông Hành: Tak-Sitahyn,通行キー：タックシタフン,통행 키: 탁-시타힌,通行鍵：塔克胥達亨,
+Scene_Tritris_06D1_info,"斯拜塞特的变体莱拉键，又名斯拜胥达亨，因其为双键中偏向左侧的一片，得名塔克胥达亨。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Biến thể của Khóa Laylah Zivva-Satt, còn gọi là Zivva-Sitahyn; Tak-Sitahyn là mảnh nghiêng trái trong cặp khóa đối xứng. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","ジウァサットの変形ライラキー。またの名をジウァシタフンという。左寄りのキーであるため、タックシタフンの名を持つ。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","지바-삿의 변형된 라일라 키. 다른 이름은 지바-시타힌, 2개의 키 중 왼쪽 부분으로 기울어져 있는 키로 탁-시타힌이라는 이름을 얻었다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","斯拜塞特的變體萊拉鍵，又名斯拜胥達亨，因其為雙鍵中偏向左側的一片，得名塔克胥達亨。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Scene_Tritris_06F2,通行键：那赫安曼,Khóa Thông Hành: Nak-Aman,通行キー：ナックアマン,통행 키: 나크-아만,通行鍵：那赫安曼,
+Scene_Tritris_06F2_info,"斯毕格隆的变体莱拉键，又名安曼斯达毕，据说是“最稳定的”。因为向右侧倾斜，得名那赫安曼。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Biến thể của Khóa Laylah Sibikron, còn gọi là Aman-Sitab — tương truyền là dạng ""ổn định nhất"". Nak-Aman là mảnh nghiêng phải. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","シビクロンの変形ライラキー。またの名をアマンシテブという。「最も安定的」と称される。右寄りのキーであるため、ナックアマンの名を持つ。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","시비크론의 변형된 라일라 키. 다른 이름은 아만-시탭, ""가장 안정적인 키""라고 한다. 오른쪽 부분으로 기울어져 있는 키로 나크-아만이라는 이름을 얻었다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","斯畢格隆的變體萊拉鍵，又名安曼斯達畢，據說是「最穩定的」。因為向右側傾斜，得名那赫安曼。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Scene_Tritris_effect_info,通行用键,Khóa Laylah dùng để thông hành,通行用のキー,통행용 키,通行用鍵,
+Scene_Tritris_Key01,伍德键组,Bộ Khóa Vvoden,ブォデンセット,브보덴 세트,伍德鍵組,
+Scene_Tritris_Key01_info,莱拉键作为通行用键使用时，以键组形式使用的特例之一。日风港无畏号首见该特例。,Một ngoại lệ hiếm hoi khi Khóa Laylah dùng làm Khóa Thông Hành ở dạng tổ hợp khóa. Lần đầu phát hiện trên tàu <i>Dauntless</i> tại Cảng Nhật Phong.,ライラキーが通行用として使われる時、セットで使用する特別なキーの一種。日風港のドーントレス号で初めて確認された特例。,라일라 키가 통행용 키로 사용될 때 키 세트 형태로 사용하는 특별한 경우 중 하나다. 윈드워드 포트 돈틀리스에서 이 특별한 경우를 처음 보게 되었다.,萊拉鍵作為通行用鍵使用時，以鍵組形式使用的特例之一。日風港無畏號首見該特例。,
+Scene_Tritris_Key02,安可键组,Bộ Khóa Anchor,エンカーセット,앵커 세트,安可鍵組,
+Scene_Tritris_Key02_info,莱拉键作为通行用键使用时，以键组形式使用的特例之一。日风港无畏号首见该特例。,Một ngoại lệ hiếm hoi khi Khóa Laylah dùng làm Khóa Thông Hành ở dạng tổ hợp khóa. Lần đầu phát hiện trên tàu <i>Dauntless</i> tại Cảng Nhật Phong.,ライラキーが通行用として使われる時、セットで使用する特別なキーの一種。日風港のドーントレス号で初めて確認された特例。,라일라 키가 통행용 키로 사용될 때 키 세트 형태로 사용하는 특별한 경우 중 하나다. 윈드워드 포트 돈틀리스에서 이 특별한 경우를 처음 보게 되었다.,萊拉鍵作為通行用鍵使用時，以鍵組形式使用的特例之一。日風港無畏號首見該特例。,
+Scene_Tritris_06E1,通行键：塔克哈娜,Khóa Thông Hành: Tak-Hanna,通行キー：タックハンナ,통행 키: 탁-한나,通行鍵：塔克哈娜,
+Scene_Tritris_06E1_info,"斯毕格隆的变体莱拉键。斯拜哈娜以单键或对键的形式出现，向左侧倾斜的为塔克哈娜。
+可以作为通行用键被放置在坐标箱中，用于打开机关门。","Biến thể của Khóa Laylah Sibikron. Zivva-Hanna xuất hiện ở dạng đơn hoặc cặp đối xứng; biến thể nghiêng trái gọi là Tak-Hanna. 
+Đặt vào Hộp Tọa Độ làm khóa thông hành để mở cửa cơ quan.","シビクロンの変形ライラキー。シングルキーかペアキーとして出現するジウァハンナの中で、左側に傾くのがタックハンナ。
+通行キーとしてオプスキューラの中に設置すると、扉が開く。","시비크론의 변형된 라일라 키. 지바-한나는 싱글 키 또는 미러링 페어의 형태로 나타난다. 왼쪽으로 기울어진 것은 탁-한나이다.
+통행용 키로 옵스큐라에 넣어 장치를 여는 데 사용된다.","斯畢格隆的變體萊拉鍵。斯拜哈娜以單鍵或對鍵的形式出現，向左側傾斜的為塔克哈娜。
+可以作為通行用鍵被放置在座標箱中，用於打開機關門。",
+Tritris_recipe_effect_info,键位图谱,Bản mẫu Khóa Laylah,ライラキーの図形,키 패턴,鍵位圖譜,
+Tritris_01A_name,比因,Biyn,ビイン,비인,比因,
+Tritris_02A_name,弗思达比利,Vo-Tabil,ブォータビル,보-시탭,弗思達比利,
+Tritris_02A_recipe,图谱：弗思达比利,Bản Mẫu: Vo-Tabil,図形：ブォータビル,패턴: 보-시탭,圖譜：弗思達比利,
+Tritris_02A_info,"阿尔林铎莱拉键。
+斯达毕的变体莱拉键。与斯达毕相比缺少一部分，呈现非稳定的状态，代表星尘原质的状态较为零散而活跃。在实际使用中，弗思达比利的性能弱于其他莱拉键。","Khóa Laylah của Allindo. 
+Biến thể khuyết góc của Sitab nên ở trạng thái bất ổn, tượng trưng cho Nguyên Chất tán xạ nhưng linh hoạt. Hiệu năng thực tế của Vo-Tabil yếu hơn các Khóa Laylah khác.","アリンドのライラキー。
+シテブの変形ライラキー。シテブと比べて一部が欠け、不安定な状態になっている。アストリスの原質の散乱と活発を表す。実際に使用すると、ブォータビルの性能は他のライラキーより劣っている。","알린도 라일라 키.
+시탭의 변형된 라일라 키이다. 시탭과 비교하면 일부가 부족하고 불안정한 상태를 나타내며, 아스트롬의 상태가 흩어져 있고 활발하다. 실제로 사용할 때, 보-시탭이 다른 라일라 키에 비해 성능이 떨어진다.","阿爾林鐸萊拉鍵。
+斯達畢的變體萊拉鍵。與斯達畢相比缺少一部分，呈現非穩定的狀態，代表星塵原質的狀態較為零散而活躍。在實際使用中，弗思達比利的性能弱於其他萊拉鍵。",
+Tritris_04A_name,斯达毕,Sitab,シテブ,시탭,斯達畢,
+Tritris_04A_recipe,图谱：斯达毕,Bản Mẫu: Sitab,図形：シテブ,패턴: 시탭,圖譜：斯達畢,
+Tritris_04A_info,"阿尔林铎莱拉键。
+基础键之一。阿尔林铎出现的第一块莱拉键，代表星尘原质的稳定、恒常。使用该片莱拉键能增强星尘原质循环流动的速率。","Khóa Laylah của Allindo. 
+Khóa Cơ Bản I. Chiếc Khóa Laylah đầu tiên được phát hiện trên Allindo, tượng trưng cho sự ổn định và vĩnh hằng của Nguyên Chất. Giúp tăng tốc độ tuần hoàn của Nguyên Chất Tinh Trần.","アリンドのライラキー。
+基本キーの一種。アリンドに一番最初に現れたライラキーで、アストリスの原質の安定と永久を表す。使用するとアストリスの原質の流れを強化できる。","알린도 라일라 키.
+기본 키 중 첫 번째 키. 알린도에 나타난 첫 번째 라일라 키로, 아스트롬의 안정성과 지속성을 나타낸다. 이 라일라 키를 사용하면 아스트롬의 순환 흐름 속도를 높일 수 있다.","阿爾林鐸萊拉鍵。
+基礎鍵之一。阿爾林鐸出現的第一塊萊拉鍵，代表星塵原質的穩定、恆常。使用該片萊拉鍵能增強星塵原質循環流動的速率。",
+Tritris_04B1_name,塔克格隆,Tak-Kron,タッククロン,타크-크론,塔克格隆,
+Tritris_04B1_recipe,图谱：塔克格隆,Bản Mẫu: Tak-Kron,図形：タッククロン,패턴: 타크-크론,圖譜：塔克格隆,
+Tritris_04B1_info,"阿尔林铎莱拉键。
+基础键之二。塔克格隆本质上是斯毕格隆。斯毕格隆以单键或者对键的形式出现，代表以莱拉为镜面，生命在镜面的两侧，生与死互为镜像。向右倾斜的一片为塔克格隆，利用双方的原质束运动频次的差异增加攻击效果。","Khóa Laylah của Allindo. 
+Khóa Cơ Bản II. Tak-Kron vốn là Sibikron — xuất hiện ở dạng đơn hoặc cặp đối xứng, ví Laylah như tấm gương nơi sự sống và cái chết soi chiếu lẫn nhau. Mảnh nghiêng phải là Tak-Kron, tận dụng chênh lệch tần số Tia Nguyên Chất giữa hai bên để tăng hiệu quả tấn công.","アリンドのライラキー。
+基本キーの一種。タッククロンは本質的にシビクロンと同じで、シングルキーまたはペアキーとして出現する。ライラを鏡とし、生命はその表と裏にあり、生と死は互いの鏡像であることを表す。右側に傾くタッククロンは、双方の原質線の運動の頻度差を利用することで、攻撃の効果を強化できる。","알린도 라일라 키.
+기본 키 중 두 번째 키. 타크-크론은 본질적으로 시비크론이다. 시비크론은 싱글 키 또는 미러링 페어의 형태로 나타나고, 라일라를 거울로 생명이 거울의 양쪽에 위치하며 삶과 죽음은 서로 반사되고 있다. 오른쪽으로 기울어진 부분을 타크-크론이라 하며, 양쪽의 아스트로스펙트의 이동 빈도가 다른 점을 활용하여 공격 효과를 증가시킨다.","阿爾林鐸萊拉鍵。
+基礎鍵之二。塔克格隆本質上是斯畢格隆。斯畢格隆以單鍵或對鍵的形式出現，代表以萊拉為鏡面，生命在鏡面的兩側，生與死互為鏡像。向右傾斜的一片為塔克格隆，利用雙方的原質束運動頻次的差異增加攻擊效果。",
+Tritris_04B2_name,那赫格隆,Nak-Kron,ナッククロン,나크-크론,那赫格隆,
+Tritris_04B2_recipe,图谱：那赫格隆,Bản Mẫu: Nak-Kron,図形：ナッククロン,패턴: 나크-크론,圖譜：那赫格隆,
+Tritris_04B2_info,"阿尔林铎莱拉键。
+基础键之二。那赫格隆本质上是斯毕格隆。斯毕格隆以单键或者对键的形式出现，代表以莱拉为镜面，生命在镜面的两侧，生与死互为镜像。向左倾斜的一片为那赫格隆，该键能增强不同个体使用原质的关联性，对对方原质凝聚造成干扰。","Khóa Laylah của Allindo. 
+Khóa Cơ Bản II. Nak-Kron vốn là Sibikron — xuất hiện ở dạng đơn hoặc cặp đối xứng, ví Laylah như tấm gương nơi sự sống và cái chết soi chiếu lẫn nhau. Mảnh nghiêng trái là Nak-Kron, tăng cường liên kết Nguyên Chất giữa các cá thể để gây nhiễu quá trình ngưng tụ Nguyên Chất của đối thủ.","アリンドのライラキー。
+基本キーの一種。ナッククロンは本質的にシビクロンと同じで、シングルキーまたはペアキーとして出現する。ライラを鏡とし、生命はその表と裏にあり、生と死は互いの鏡像であることを表す。左側に傾くナッククロンは、それぞれの個体が操る原質の関係性を強め、相手の原質の凝縮を妨げることができる。","알린도 라일라 키.
+기본 키 중 두 번째 키. 나크-크론은 본질적으로 시비크론이다. 시비크론은 싱글 키 또는 미러링 페어의 형태로 나타나고, 라일라를 거울로 생명이 거울의 양쪽에 위치하며, 삶과 죽음은 서로 반사되고 있다. 왼쪽으로 기울어진 부분을 나크-크론이라 하며, 이 키는 다른 개체들이 아스트롬을 사용하는 연관성을 강화하며, 상대방의 아스트롬 융합 응집을 방해할 수 있다.","阿爾林鐸萊拉鍵。
+基礎鍵之二。那赫格隆本質上是斯畢格隆。斯畢格隆以單鍵或對鍵的形式出現，代表以萊拉為鏡面，生命在鏡面的兩側，生與死互為鏡像。向左傾斜的一片為那赫格隆，該鍵能增強不同個體使用原質的關聯性，對對方原質凝聚造成干擾。",
+Tritris_04D_name,费特,Fet,フェット,페트,費特,
+Tritris_04D_recipe,图谱：费特,Bản Mẫu: Fet,図形：フェット,패턴: 페트,圖譜：費特,
+Tritris_04D_info,"阿尔林铎莱拉键。
+基础键之三。费特意为星尘原质的缺失，被视作孱弱的表现。然而，也有绝处逢生的意思。使用该片莱拉键能在原质缺损的情况下，以扩散的形式改变现有原质状态。特别是在生命受到重创时，能恢复体能。","Khóa Laylah của Allindo. 
+Khóa Cơ Bản III. Fet biểu thị sự khiếm khuyết của Nguyên Chất, thường bị coi là yếu ớt nhưng cũng mang ý nghĩa vươn lên giữa nghịch cảnh. Khi Nguyên Chất thiếu hụt, Fet phân tán trạng thái hiện có và giúp hồi phục thể lực đặc biệt khi Sinh Lực chịu trọng thương.","アリンドのライラキー。
+基本キーの一種。アストリスの原質の欠乏を意味するフェットは、脆弱の象徴とされてきたが、九死に一生を得るという意味もある。使用すると原質が欠乏した時に、拡散を通して原質の状態を変えることができる。例えば大きなダメージを受けた時は、スタミナの回復ができる。","알린도 라일라 키.
+기본 키 중 세 번째 키. 페트는 아스트롬의 결함을 나타내고 그것이 약해진 상태로 간주된다. 그러나 이것은 생명이 절망적인 상황에서 다시 시작할 수 있는 기회를 의미하기도 한다. 이 라일라 키를 사용하면 아스트롬이 결핍 상태에서 확산 형태로 아스트롬 상태를 변경할 수 있다. 특히 생명에 큰 타격을 입은 경우 체력을 회복할 수 있다.","阿爾林鐸萊拉鍵。
+基礎鍵之三。費特意為星塵原質的缺失，被視作孱弱的表現。然而，也有絕處逢生的意思。使用該片萊拉鍵能在原質缺損的情況下，以擴散的形式改變現有原質狀態。特別是在生命受到嚴重傷害時，能恢復體能。",
+Tritris_06A_name,普菲特琼,Pafazan,パファザン,파파잔,普菲特瓊,
+Tritris_06A_recipe,图谱：普菲特琼,Bản Mẫu: Pafazan,図形：パファザン,패턴: 파파잔,圖譜：普菲特瓊,
+Tritris_06A_info,"阿尔林铎莱拉键。
+基础键之四。普菲特琼意为星尘原质的圆满，代表祝福。使用该片莱拉键能与使用斯达毕产生类似的效果，但两者间有原理上的差异。普菲特琼针对的是原质的凝聚力，它使原质凝结成更为饱满的核心。","Khóa Laylah của Allindo. 
+Khóa Cơ Bản IV. Pafazan biểu thị sự viên mãn của Nguyên Chất và mang ý nghĩa chúc phúc. Hiệu quả tương tự Sitab nhưng khác nguyên lý: Pafazan tác động vào lực kết dính, giúp Nguyên Chất ngưng tụ thành lõi đầy đặn hơn.","アリンドのライラキー。
+基本キーの一種。アストリスの円満を意味するパファザンは、祝福を表している。使用するとシテブと似た効果が得られる。ただしパファザンは原質の凝縮を利用し、より充実したコアを形成する事ができる。","알린도 라일라 키.
+기본 키 중 네 번째 키. 파파잔은 아스트롬의 완벽함을 나타내고, 이는 축복을 대표한다. 이 라일라 키의 효과는 시탭과 유사하지만, 양자의 원리는 차이가 있다. 파파잔은 아스트롬의 융합력에 영향을 주며, 더욱 충만한 코어로 응축된다.","阿爾林鐸萊拉鍵。
+基礎鍵之四。普菲特瓊意為星塵原質的圓滿，代表祝福。使用該片萊拉鍵能與使用斯達畢產生類似的效果，但兩者間有原理上的差異。普菲特瓊針對的是原質的凝聚力，它使原質凝結成更為飽滿的核心。",
+Tritris_06B_name,乌普劳芬特,Ubolfaz,ユボルファズ,우볼파즈,烏普勞芬特,
+Tritris_06B_recipe,图谱：乌普劳芬特,Bản Mẫu: Ubolfaz,図形：ユボルファズ,패턴: 우볼파즈,圖譜：烏普勞芬特,
+Tritris_06B_info,"阿尔林铎莱拉键。
+基础键之五。乌普劳芬特意为星尘原质的满溢，表现为莱拉环的活跃，原质束的充盈。使用该片莱拉键，能在战斗中与莱拉环释放的原质协同，流逝多少，补充多少。","Khóa Laylah của Allindo. 
+Khóa Cơ Bản V. Ubolfaz biểu thị Nguyên Chất tràn đầy, Vòng Laylah hoạt tính cao và Tia Nguyên Chất sung mãn. Giúp phối hợp với Vòng Laylah để bù đắp lại lượng Nguyên Chất hao hụt trong chiến đấu.","アリンドのライラキー。
+基本キーの一種。アストリスの原質の充溢を意味するユボルファズは、ライラリングの活性化と原質線の充足を表している。使用すると戦闘中にライラリングから放出された原質と同調し、消費した分の原質が回復する。","알린도 라일라 키.
+기본 키 중 다섯 번째 키. 우볼파즈는 아스트롬의 가득 찬 상태를 의미하며, 이는 라일라 링의 활발함과 아스트로스펙트의 풀리 차지드로 나타난다. 이 라일라 키를 사용하면, 전투 중에 라일라 링에서 방출한 아스트롬과 조화하여 소모한 만큼 다시 보충된다.","阿爾林鐸萊拉鍵。
+基礎鍵之五。烏普勞芬特意為星塵原質的滿溢，表現為萊拉環的活躍，原質束的充盈。使用該片萊拉鍵，能在戰鬥中與萊拉環釋放的原質協同，流逝多少，補充多少。",
+Tritris_06C_name,因斯特博塞斯,Yin-Sitab-Sik,インシテブシク,인-시탑-식,因斯特博塞斯,
+Tritris_06C_recipe,图谱：因斯特博塞斯,Bản Mẫu: Yin-Sitab-Sik,図形：インシテブシク,패턴: 인-시탑-식,圖譜：因斯特博塞斯,
+Tritris_06C_info,"阿尔林铎莱拉键。
+斯达毕的变体莱拉键。使用该片莱拉键，能在战斗中提升莱拉环对环境中原质的利用率，流逝的原质会在相应的过程中获得补充。","Khóa Laylah của Allindo. 
+Biến thể của Sitab. Giúp nâng cao hiệu suất khai thác Nguyên Chất môi trường của Vòng Laylah trong chiến đấu, bù đắp lại phần Nguyên Chất đã tiêu hao.","アリンドのライラキー。
+シテブの変形ライラキー。使用すると、戦闘中にライラリングの原質利用率を上げ、消費した分の原質をこの過程の中で回復することができる。","알린도 라일라 키.
+시탭의 변형된 라일라 키이다. 이 라일라 키를 사용하면, 전투 중에 라일라 링이 환경 속에서의 아스트롬 활용도를 증가하여, 소모된 아스트롬은 해당 과정에서 보충된다.","阿爾林鐸萊拉鍵。
+斯達畢的變體萊拉鍵。使用該片萊拉鍵，能在戰鬥中提升萊拉環對環境中原質的利用率，流逝的原質會在相應的過程中獲得補充。",
+Tritris_06D1_name,塔克胥达亨,Tak-Sitahyn,タックシタフン,탁-시타힌,塔克胥達亨,
+Tritris_06D1_recipe,图谱：塔克胥达亨,Bản Mẫu: Tak-Sitahyn,図形：タックシタフン,패턴: 탁-시타힌,圖譜：塔克胥達亨,
+Tritris_06D1_info,"阿尔林铎莱拉键。
+斯拜塞特的变体莱拉键。塔克胥达亨本质上是斯拜胥达亨。斯拜胥达亨以单键或对键的形式出现。向左侧倾斜的为塔克胥达亨，该键使用时能催动环境中原质凝聚与流动，针对浮空目标效果甚佳。","Khóa Laylah của Allindo. 
+Biến thể của Zivva-Satt, bản chất là mảnh nghiêng trái của Zivva-Sitahyn (dạng đơn hoặc cặp đối xứng). Thúc đẩy ngưng tụ và lưu chuyển Nguyên Chất môi trường, đặc biệt hiệu quả với mục tiêu Lơ Lửng.","アリンドのライラキー。
+ジウァサットの変形ライラキー。タックシタフンは本質的にジウァシタフンと同じで、シングルキーまたはペアキーとして出現する。左側に傾くのがタックシタフン。使用すると周囲の原質の凝縮と流れを促す効果があるため、対象が漂空状態だと効果が抜群。","알린도 라일라 키.
+지바-삿의 변형된 라일라 키이다. 탁-시타힌은 본질적으로 지바-시타힌이다. 지바-시타힌은 싱글 키 또는 미러링 페어의 형태로 나타난다. 왼쪽으로 기울어진 것은 탁-시타힌이며, 이 키를 사용하면 주변 환경의 아스트롬 융합과 흐름을 유도할 수 있으며, 공중에 떠있는 대상에게 특히 효과가 뛰어나다.","阿爾林鐸萊拉鍵。
+斯拜塞特的變體萊拉鍵。塔克胥達亨本質上是斯拜胥達亨。斯拜胥達亨以單鍵或對鍵的形式出現。向左側傾斜的為塔克胥達亨，該鍵使用時能催動環境中原質凝聚與流動，針對浮空目標效果甚佳。",
+Tritris_06D2_name,那赫胥达亨,Nak-Sitahyn,ナックシタフン,낙-시타힌,那赫胥達亨,
+Tritris_06D2_recipe,图谱：那赫胥达亨,Bản Mẫu: Nak-Sitahyn,図形：ナックシタフン,패턴: 낙-시타힌,圖譜：那赫胥達亨,
+Tritris_06D2_info,"阿尔林铎莱拉键。
+斯拜塞特的变体莱拉键。那赫胥达亨本质上是斯拜胥达亨。斯拜胥达亨以单键或对键的形式出现。向右侧倾斜的为那赫胥达亨，该键使用时能催动环境中原质向直线方向偏移，针对倒地目标效果甚佳。","Khóa Laylah của Allindo. 
+Biến thể của Zivva-Satt, bản chất là mảnh nghiêng phải của Zivva-Sitahyn (dạng đơn hoặc cặp đối xứng). Thúc đẩy dịch chuyển Nguyên Chất môi trường theo phương thẳng đứng, đặc biệt hiệu quả với mục tiêu Ngã Đất.","アリンドのライラキー。
+ジウァサットの変形ライラキー。ナックシタフンは本質的にジウァシタフンと同じで、シングルキーまたはペアキーとして出現する。右側に傾くのがナックシタフン。使用すると周囲の原質を直線方向に偏移させる効果があるため、対象が転倒状態だと効果が抜群。","알린도 라일라 키.
+지바-삿의 변형된 라일라 키이다. 낙-시타힌은 본질적으로 지바-시타힌이다. 지바-시타힌은 싱글 키 또는 미러링 페어의 형태로 나타난다. 오른쪽으로 기울어진 것은 낙-시타힌이며, 이 키를 사용하면 주변 환경의 아스트롬을 직선으로 이동시키고, 넘어진 상태에 있는 대상에게 특히 효과가 뛰어나다.","阿爾林鐸萊拉鍵。
+斯拜塞特的變體萊拉鍵。那赫胥達亨本質上是斯拜胥達亨。斯拜胥達亨以單鍵或對鍵的形式出現。向右側傾斜的為那赫胥達亨，該鍵使用時能催動環境中原質向直線方向偏移，針對倒地目標效果甚佳。",
+Tritris_06E1_name,塔克哈娜,Tak-Hanna,タックハンナ,탁-한나,塔克哈娜,
+Tritris_06E1_recipe,图谱：塔克哈娜,Bản Mẫu: Tak-Hanna,図形：タックハンナ,패턴: 탁-한나,圖譜：塔克哈娜,
+Tritris_06E1_info,"阿尔林铎莱拉键。
+斯毕格隆的变体莱拉键。塔克哈娜本质上是斯拜哈娜。斯拜哈娜以单键或对键的形式出现。向左侧倾斜的为塔克哈娜，该键能先凝聚环境中散溢的原质，再扩散使用。","Khóa Laylah của Allindo. 
+Biến thể của Sibikron, bản chất là mảnh nghiêng trái của Zivva-Hanna (dạng đơn hoặc cặp đối xứng). Giúp ngưng tụ Nguyên Chất tán xạ trong môi trường rồi phân tán lại để sử dụng.","アリンドのライラキー。
+シビクロンの変形ライラキー。タックハンナは本質的にジウァハンナと同じで、シングルキーまたはペアキーとして出現する。左側に傾くタックハンナは、周囲に散らばった原質を一度凝縮させてから、拡散して使用することができる。","알린도 라일라 키.
+시비크론의 변형된 라일라 키이다. 탁-한나는 본질적으로 지바-한나이다. 지바-한나는 싱글 키 또는 미러링 페어의 형태로 나타난다. 왼쪽으로 기울어진 것은 탁-한나이며, 이 키를 사용하면 먼저 환경 중에서 흩어진 아스트롬을 융합한 후 확산시킨다.","阿爾林鐸萊拉鍵。
+斯畢格隆的變體萊拉鍵。塔克哈娜本質上是斯拜哈娜。斯拜哈娜以單鍵或對鍵的形式出現。向左側傾斜的為塔克哈娜，該鍵能先凝聚環境中散溢的原質，再擴散使用。",
+Tritris_06E2_name,那赫哈娜,Nak-Hanna,ナックハンナ,낙-한나,那赫哈娜,
+Tritris_06E2_recipe,图谱：那赫哈娜,Bản Mẫu: Nak-Hanna,図形：ナックハンナ,패턴: 낙-한나,圖譜：那赫哈娜,
+Tritris_06E2_info,"阿尔林铎莱拉键。
+斯毕格隆的变体莱拉键。那赫哈娜本质上是斯拜哈娜。斯拜哈娜以单键或对键的形式出现。向右侧倾斜的为那赫哈娜，该键能凝聚环境中散溢的原质，扩散后补充自身原质束的流失。","Khóa Laylah của Allindo. 
+Biến thể của Sibikron, bản chất là mảnh nghiêng phải của Zivva-Hanna (dạng đơn hoặc cặp đối xứng). Giúp ngưng tụ Nguyên Chất tán xạ trong môi trường rồi phân tán lại để bù đắp Tia Nguyên Chất bị hao hụt.","アリンドのライラキー。
+シビクロンの変形ライラキー。ナックハンナは本質的にジウァハンナと同じで、シングルキーまたはペアキーとして出現する。右側に傾くナックハンナは、周囲に散らばった原質を一度凝縮させてから、拡散し、自身が失った原質線を回復することができる。","알린도 라일라 키.
+시비크론의 변형된 라일라 키이다. 낙-한나는 본질적으로 지바-한나이다. 지바-한나는 싱글 키 또는 미러링 페어의 형태로 나타난다. 오른쪽으로 기울어진 것은 낙-한나이며, 이 키는 먼저 환경 중에서 흩어진 아스트롬을 융합한 후 확산시켜 자신의 아스트로스펙트를 보충할 수 있다.","阿爾林鐸萊拉鍵。
+斯畢格隆的變體萊拉鍵。那赫哈娜本質上是斯拜哈娜。斯拜哈娜以單鍵或對鍵的形式出現。向右側傾斜的為那赫哈娜，該鍵能凝聚環境中散溢的原質，擴散後補充自身原質束的流失。",
+Tritris_06F1_name,塔克安曼,Tak-Aman,タックアマン,타크-아만,塔克安曼,
+Tritris_06F1_recipe,图谱：塔克安曼,Bản Mẫu: Tak-Aman,図形：タックアマン,패턴: 타크-아만,圖譜：塔克安曼,
+Tritris_06F1_info,"阿尔林铎莱拉键。
+斯毕格隆的变体莱拉键。塔克安曼本质上是安曼斯达毕。安曼斯达毕以单键或对键的形式出现。小三角位于梯形右侧的为塔克安曼，可以提升防御技巧，针对敌人进攻成功精准化解能产生额外效果。","Khóa Laylah của Allindo. 
+Biến thể của Sibikron, bản chất là Aman-Sitab có tam giác nhỏ nằm bên phải hình thang. Nâng cao kỹ thuật phòng thủ và tạo hiệu ứng cộng thêm khi Đỡ Đòn / Né Tránh thành công.","アリンドのライラキー。
+シビクロンの変形ライラキー。タックアマンは本質的にアマンシテブと同じで、シングルキーまたはペアキーとして出現する。小さい三角が台形の右側に位置するのがタックアマン。防御の練度を強化し、敵の攻撃に対するブロック/回避が成功した時に追加の効果が得られる。","알린도 라일라 키.
+시비크론의 변형된 라일라 키이다. 타크-아만은 본질적으로 아만-시탭이다. 아만-시탭은 싱글 키 또는 미러링 페어의 형태로 나타난다. 작은 삼각형이 사다리꼴의 오른쪽에 있으면 타크-아만으로, 방어 기술을 향상시키며, 적이 공격 시 워딩 라이트/그림자 회피에 성공할 경우 추가 효과가 발생한다.","阿爾林鐸萊拉鍵。
+斯畢格隆的變體萊拉鍵。塔克安曼本質上是安曼斯達畢。安曼斯達畢以單鍵或對鍵的形式出現。小三角位於梯形右側的為塔克安曼，可以提升防禦技巧，針對敵人進攻成功光影協同能產生額外效果。",
+Tritris_06F2_name,那赫安曼,Nak-Aman,ナックアマン,나크-아만,那赫安曼,
+Tritris_06F2_recipe,图谱：那赫安曼,Bản Mẫu: Nak-Aman,図形：ナックアマン,패턴: 나크-아만,圖譜：那赫安曼,
+Tritris_06F2_info,"阿尔林铎莱拉键。
+斯毕格隆的变体莱拉键。那赫安曼本质上是安曼斯达毕。安曼斯达毕以单键或对键的形式出现。小三角位于梯形左侧的为那赫安曼，可以提升防御技巧，针对敌人进攻成功精准化解能产生额外效果。","Khóa Laylah của Allindo. 
+Biến thể của Sibikron, bản chất là Aman-Sitab có tam giác nhỏ nằm bên trái hình thang. Nâng cao kỹ thuật phòng thủ và tạo hiệu ứng cộng thêm khi Đỡ Đòn / Né Tránh thành công.","アリンドのライラキー。
+シビクロンの変形ライラキー。ナックアマンは本質的にアマンシテブと同じで、シングルキーまたはペアキーとして出現する。小さい三角が台形の左側に位置するのがナックアマン。防御の練度を強化し、敵の攻撃に対するブロック/回避が成功した時に追加の効果が得られる。","알린도 라일라 키.
+시비크론의 변형된 라일라 키이다. 나크-아만은 본질적으로 아만-시탭이다. 아만-시탭은 싱글 키 또는 미러링 페어의 형태로 나타난다. 작은 삼각형이 사다리꼴의 왼쪽에 있으면 나크-아만으로, 방어 기술을 향상시키며, 적이 공격 시 워딩 라이트/그림자 회피에 성공할 경우 추가 효과가 발생한다.","阿爾林鐸萊拉鍵。
+斯畢格隆的變體萊拉鍵。那赫安曼本質上是安曼斯達畢。安曼斯達畢以單鍵或對鍵的形式出現。小三角位於梯形左側的為那赫安曼，可以提升防禦技巧，針對敵人進攻成功光影協同能產生額外效果。",
+Tritris_06G1_name,塔克塞特,Tak-Satt,タックサット,탁-삿,塔克塞特,
+Tritris_06G1_recipe,图谱：塔克塞特,Bản Mẫu: Tak-Satt,図形：タックサット,패턴: 탁-삿,圖譜：塔克塞特,
+Tritris_06G1_info,"阿尔林铎莱拉键。
+斯毕格隆的变体莱拉键。塔克塞特本质上是斯拜塞特。斯拜塞特以单键或对键的形式出现。向左侧倾斜的为塔克塞特。该键使用时能催动环境中原质凝聚与流动，针对浮空目标效果甚佳。","Khóa Laylah của Allindo. 
+Biến thể của Sibikron, bản chất là mảnh nghiêng trái của Zivva-Satt (dạng đơn hoặc cặp đối xứng). Thúc đẩy ngưng tụ và lưu chuyển Nguyên Chất môi trường, đặc biệt hiệu quả với mục tiêu Lơ Lửng.","アリンドのライラキー。
+シビクロンの変形ライラキー。タックサットは本質的にジウァサットと同じで、シングルキーまたはペアキーとして出現する。左側に傾くのがタックサット。使用すると周囲の原質の凝縮と流れを促す効果があるため、対象が漂空状態だと効果が抜群。","알린도 라일라 키.
+시비크론의 변형된 라일라 키이다. 탁-삿은 본질적으로 지바-삿이다. 탁-삿은 싱글 키 또는 미러링 페어의 형태로 나타난다. 왼쪽으로 기울어진 것은 탁-삿이며, 이 키를 사용하면 주변 환경의 아스트롬 융합과 흐름을 유도할 수 있으며, 공중에 떠있는 대상에게 특히 효과가 뛰어나다.","阿爾林鐸萊拉鍵。
+斯畢格隆的變體萊拉鍵。塔克塞特本質上是斯拜塞特。斯拜塞特以單鍵或對鍵的形式出現。向左側傾斜的為塔克塞特。該鍵使用時能催動環境中原質凝聚與流動，針對浮空目標效果甚佳。",
+Tritris_06G2_name,那赫塞特,Nak-Satt,ナックサット,낙-삿,那赫塞特,
+Tritris_06G2_recipe,图谱：那赫塞特,Bản Mẫu: Nak-Satt,図形：ナックサット,패턴: 낙-삿,圖譜：那赫塞特,
+Tritris_06G2_info,"阿尔林铎莱拉键。
+斯毕格隆的变体莱拉键。那赫塞特本质上是斯拜塞特。斯拜塞特以单键或对键的形式出现。向右侧倾斜的为那赫塞特。该键使用时能催动环境中原质向直线方向偏移，针对倒地目标效果甚佳。","Biến thể của Khóa Laylah Sibikron. 
+Bản chất là mảnh nghiêng phải của Zivva-Satt (dạng đơn hoặc cặp đối xứng). Thúc đẩy dịch chuyển Nguyên Chất môi trường theo phương thẳng đứng, đặc biệt hiệu quả với mục tiêu Ngã Đất.","アリンドのライラキー。
+シビクロンの変形ライラキー。ナックサットは本質的にジウァサットと同じで、シングルキーまたはペアキーとして出現する。右側に傾くのがナックサット。使用すると周囲の原質を直線方向に偏移させる効果があるため、対象が転倒状態だと効果が抜群。","알린도 라일라 키.
+시비크론의 변형된 라일라 키이다. 낙-삿은 본질적으로 지바-삿이다. 지바-삿은 싱글 키 또는 미러링 페어의 형태로 나타난다. 오른쪽으로 기울어진 것은 낙-삿이며, 이 키를 사용할 때 주변 환경의 아스트롬을 직선으로 이동시키고, 넘어진 상태에 있는 대상에게 특히 효과가 뛰어나다.","阿爾林鐸萊拉鍵。
+斯畢格隆的變體萊拉鍵。那赫塞特本質上是斯拜塞特。斯拜塞特以單鍵或對鍵的形式出現。向右側傾斜的為那赫塞特。該鍵使用時能催動環境中原質向直線方向偏移，針對倒地目標效果甚佳。",
+Tritris_06H1_name,塔克乌博苏,Tak-Ubolso,タックウボルソ,탁-우볼소,塔克烏博蘇,
+Tritris_06H1_recipe,图谱：塔克乌博苏,Bản Mẫu: Tak-Ubolso,図形：タックウボルソ,패턴: 탁-우볼소,圖譜：塔克烏博蘇,
+Tritris_06H1_info,"阿尔林铎莱拉键。
+斯毕格隆的变体莱拉键。塔克乌博苏本质上是乌博苏西格塞肯。乌博苏西格塞肯以单键或对键的形式出现。向左侧倾斜为塔克乌博苏。该键能增强不同个体使用原质的关联性，利用双方的原质束运动频次的差异增加攻击效果。","Khóa Laylah của Allindo. 
+Biến thể của Sibikron, bản chất là mảnh nghiêng trái của Ubolso-Zikzak (dạng đơn hoặc cặp đối xứng). Tăng cường liên kết Nguyên Chất giữa các cá thể và tận dụng chênh lệch tần số Tia Nguyên Chất để tăng hiệu quả tấn công.","アリンドのライラキー。
+シビクロンの変形ライラキー。タックウボルソは本質的にウボルソシクザクと同じで、シングルキーまたはペアキーとして出現する。左側に傾くタックウボルソは、それぞれの個体が操る原質の関係性を強め、双方の原質線の運動の頻度差を利用することで、攻撃の効果を強化できる。","알린도 라일라 키.
+시비크론의 변형된 라일라 키이다. 탁-우볼소는 본질적으로 우볼소-직작이다. 우볼소-직작은 싱글 키 또는 미러링 페어의 형태로 나타난다. 왼쪽으로 기울어진 부분을 탁-우볼소라 하고, 이 키는 다른 개체들이 아스트롬을 사용하는 연관성을 강화하며, 양쪽의 아스트로스펙트의 이동 빈도가 다른 점을 활용하여 공격 효과를 증가시킨다.","阿爾林鐸萊拉鍵。
+斯畢格隆的變體萊拉鍵。塔克烏博蘇本質上是烏博蘇西格塞肯。烏博蘇西格塞肯以單鍵或對鍵的形式出現。向左側傾斜為塔克烏博蘇。該鍵能增強不同個體使用原質的關聯性，利用雙方的原質束運動頻次的差異增加攻擊效果。",
+Tritris_06H2_name,那赫乌博苏,Nak-Ubolso,ナックウボルソ,낙-우볼소,那赫烏博蘇,
+Tritris_06H2_recipe,图谱：那赫乌博苏,Bản Mẫu: Nak-Ubolso,図形：ナックウボルソ,패턴: 낙-우볼소,圖譜：那赫烏博蘇,
+Tritris_06H2_info,"阿尔林铎莱拉键。
+斯毕格隆的变体莱拉键。那赫乌博苏本质上是乌博苏西格塞肯。乌博苏西格塞肯以单键或对键的形式出现。向右侧倾斜为那赫乌博苏。该键能增强不同个体使用原质的关联性，对对方原质凝聚造成干扰。","Khóa Laylah của Allindo. 
+Biến thể của Sibikron, bản chất là mảnh nghiêng phải của Ubolso-Zikzak (dạng đơn hoặc cặp đối xứng). Tăng cường liên kết Nguyên Chất giữa các cá thể để gây nhiễu quá trình ngưng tụ Nguyên Chất của đối thủ.","アリンドのライラキー。
+シビクロンの変形ライラキー。ナックウボルソは本質的にウボルソシクザクと同じで、シングルキーまたはペアキーとして出現する。右側に傾くナックウボルソは、それぞれの個体が操る原質の関係性を強め、相手の原質の凝縮を妨げられる。","알린도 라일라 키.
+시비크론의 변형된 라일라 키이다. 낙-우볼소는 본질적으로 우볼소-직작이다. 우볼소-직작은 싱글 키 또는 미러링 페어의 형태로 나타난다. 오른쪽으로 기울어진 부분을 낙-우볼소라 하고, 이 키는 다른 개체들이 아스트롬을 사용하는 연관성을 강화하며, 상대방의 아스트롬 융합 응집을 방해할 수 있다.","阿爾林鐸萊拉鍵。
+斯畢格隆的變體萊拉鍵。那赫烏博蘇本質上是烏博蘇西格塞肯。烏博蘇西格塞肯以單鍵或對鍵的形式出現。向右側傾斜為那赫烏博蘇。該鍵能增強不同個體使用原質的關聯性，對對方原質凝聚造成干擾。",
+Tritris_06I1_name,塔克翁格赫,Tak-Ongahe,タックオンガー,탁-옹가헤,塔克翁格赫,
+Tritris_06I1_recipe,图谱：塔克翁格赫,Bản Mẫu: Tak-Ongahe,図形：タックオンガー,패턴: 탁-옹가헤,圖譜：塔克翁格赫,
+Tritris_06I1_info,"阿尔林铎莱拉键。
+斯毕格隆的变体莱拉键。塔克翁格赫本质上是坎特翁格赫。坎特翁格赫以单键或对键的形式出现。小三角位于上方的为塔克翁格赫。该键能先凝聚环境中散溢的原质，再扩散使用。","Khóa Laylah của Allindo. 
+Biến thể của Sibikron, bản chất là Kant-Ongahe có tam giác nhỏ nằm phía trên. Giúp ngưng tụ Nguyên Chất tán xạ trong môi trường rồi phân tán lại để sử dụng.","アリンドのライラキー。
+シビクロンの変形ライラキー。タックオンガーは本質的にカントオンガーと同じで、シングルキーまたはペアキーとして出現する。小さい三角が上に位置するタックオンガーは、周囲に散らばった原質を一度凝縮させてから、拡散して使用することができる。","알린도 라일라 키.
+시비크론의 변형된 라일라 키이다. 탁-옹가헤는 본질적으로 칸트-옹가헤이다. 칸트-옹가헤는 싱글 키 또는 미러링 페어의 형태로 나타난다. 작은 삼각형이 위쪽에 위치하는 것은 탁-옹가헤이며, 이 키를 사용하면 먼저 환경 중에서 흩어진 아스트롬을 융합한 후 확산시킨다.","阿爾林鐸萊拉鍵。
+斯畢格隆的變體萊拉鍵。塔克翁格赫本質上是坎特翁格赫。坎特翁格赫以單鍵或對鍵的形式出現。小三角位於上方的為塔克翁格赫。該鍵能先凝聚環境中散溢的原質，再擴散使用。",
+Tritris_06I2_name,那赫翁格赫,Nak-Ongahe,ナックオンガー,낙-옹가헤,那赫翁格赫,
+Tritris_06I2_recipe,图谱：那赫翁格赫,Bản Mẫu: Nak-Ongahe,図形：ナックオンガー,패턴: 낙-옹가헤,圖譜：那赫翁格赫,
+Tritris_06I2_info,"阿尔林铎莱拉键。
+斯毕格隆的变体莱拉键。那赫翁格赫本质上是坎特翁格赫。坎特翁格赫以单键或对键的形式出现。小三角位于下方的为那赫翁格赫。该键能先凝聚环境中散溢的原质，扩散后补充自身原质束的流失。","Khóa Laylah của Allindo. 
+Biến thể của Sibikron, bản chất là Kant-Ongahe có tam giác nhỏ nằm phía dưới. Giúp ngưng tụ Nguyên Chất tán xạ trong môi trường rồi phân tán lại để bù đắp Tia Nguyên Chất bị hao hụt.","アリンドのライラキー。
+シビクロンの変形ライラキー。ナックオンガーは本質的にカントオンガーと同じで、シングルキーまたはペアキーとして出現する。小さい三角が下に位置するナックオンガーは、周囲に散らばった原質を一度凝縮させてから拡散し、自身が失った原質線を回復することができる。","알린도 라일라 키.
+시비크론의 변형된 라일라 키이다. 낙-옹가헤는 본질적으로 칸트-옹가헤이다. 칸트-옹가헤는 싱글 키 또는 미러링 페어의 형태로 나타난다. 작은 삼각형이 아래쪽에 위치하는 것은 낙-옹가헤이며, 이 키는 먼저 환경 중에서 흩어진 아스트롬을 융합한 후 확산시켜 자신의 아스트로스펙트를 보충할 수 있다.","阿爾林鐸萊拉鍵。
+斯畢格隆的變體萊拉鍵。那赫翁格赫本質上是坎特翁格赫。坎特翁格赫以單鍵或對鍵的形式出現。小三角位於下方的為那赫翁格赫。該鍵能先凝聚環境中散溢的原質，擴散後補充自身原質束的流失。",
+item_dolphin_tear,布雷啾恩蜜晶,Lệ Mật của Brayjon,ブレージョンの甘い涙晶,브레이존 단맛 티어,布雷啾恩蜜晶,
+item_effect_info_dolphin_tear,阿尔林铎占卜道具,Rơi từ một sinh vật Allindo.,アリンドの占い道具,알린도에서 점술에 사용되는 아이템이다.,阿爾林鐸占卜道具,
+item_info_dolphin_tear,啾呦呦的首领布雷啾恩落下的眼泪形成的泪晶，其口味会随着布雷啾恩落泪时的心情变化。这一颗是甜蜜的，说明布雷啾恩在落泪时心怀感恩。布雷啾恩蜜晶如水晶般剔透，投入占卜师的星河盆中，会响起连通过去与未来的乐章。,"Lệ tinh kết tinh từ nước mắt của Brayjon — chúa tể loài Juyoyo. Hương vị thay đổi theo tâm trạng; viên này ngọt ngào chứng tỏ Brayjon đã rơi lệ trong lòng biết ơn. 
+Lệ Mật của Brayjon trong vắt như pha lê; khi thả vào Chậu Ngân Hà của thầy bói, nó ngân vang khúc nhạc kết nối quá khứ với tương lai.",ジュヨヨのボス、ブレージョンの涙から形成した結晶体。味はブレージョンが涙を流したときの感情によって変化する。恩恵の涙の味は甘い。水晶のように透き通っているブレージョンの甘い涙晶を占い師の持つ星辰盆に入れると、過去と未来を繋ぐ旋律が響き始める。,"쥬요요의 리더 브레이존이 흘린 눈물로 형성된 티어의 맛은 그것이 눈물을 흘릴 때의 기분에 따라 변한다. 이건 단맛이 나는 거 보니 브레이존이 눈물을 흘릴 때 감사한 마음을 품고 있었음을 나타낸다. 브레이존 단맛 티어는 수정처럼 맑고 투명하며, 점술사의 은하판에 넣으면 과거와 미래를 연결하는 음악이 울려 퍼진다.",啾呦呦的首領布雷啾恩落下的眼淚形成的淚晶，其口味會隨著布雷啾恩落淚時的心情變化。這一顆是甜蜜的，說明布雷啾恩在落淚時心懷感恩。布雷啾恩蜜晶如水晶般剔透，投入占卜師的星河盆中，會響起連通過去與未來的樂章。,
+item_grateful_tear,感恩蜜晶,Lệ Mật Biết Ơn,恩恵の甘い涙晶,그레이프풀 단맛 티어,感恩蜜晶,
+item_effect_info_grateful_tear,阿尔林铎占卜道具,Đạo cụ chiêm tinh của người Allindo.,アリンドの占い道具,알린도에서 점술에 사용되는 아이템이다.,阿爾林鐸占卜道具,
+item_info_grateful_tear,啾呦呦落下的眼泪形成的泪晶，其口味会随着啾呦呦落泪时的心情变化。这一颗是甜蜜的，说明啾呦呦在落泪时心怀感恩。感恩蜜晶如水晶般剔透，投入占卜师的星河盆中，会响起连通过去与未来的乐章。,"Lệ tinh kết tinh từ nước mắt của Juyoyo. Hương vị thay đổi theo tâm trạng; viên này ngọt ngào chứng tỏ nó đã rơi lệ trong lòng biết ơn. 
+Lệ Mật Biết Ơn trong vắt như pha lê; khi thả vào Chậu Ngân Hà của thầy bói, nó ngân vang khúc nhạc kết nối quá khứ với tương lai.",ジュヨヨの涙から形成した結晶体。味はジュヨヨが涙を流したときの感情によって変化する。恩恵の涙の味は甘い。水晶のように透き通っている恩恵の甘い涙晶を占い師の持つ星辰盆に入れると、過去と未来を繋ぐ旋律が響き始める。,"쥬요요가 흘린 눈물로 형성된 티어의 맛은 그것이 눈물을 흘릴 때의 기분에 따라 변한다. 이건 단맛이 나는 거 보니 쥬요요가 눈물을 흘릴 때 감사한 마음을 품고 있었음을 나타낸다. 그레이프풀 단맛 티어는 수정처럼 맑고 투명하며, 점술사의 은하판에 넣으면 과거와 미래를 연결하는 음악이 울려 퍼진다.",啾呦呦落下的眼淚形成的淚晶，其口味會隨著啾呦呦落淚時的心情變化。這一顆是甜蜜的，說明啾呦呦在落淚時心懷感恩。感恩蜜晶如水晶般剔透，投入占卜師的星河盆中，會響起連通過去與未來的樂章。,

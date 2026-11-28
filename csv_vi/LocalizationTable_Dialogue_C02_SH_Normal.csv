@@ -1,0 +1,95 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+CT_C02_SH_Normal_EnterShip_001,前面就到了。,Ngay phía trước là tới rồi.,もうすぐだね……,거의 다 왔어.,前面就到了。,CT_C02_SH_Normal_EnterShip_001
+CT_C02_SH_Normal_EnterShip_002,进去吧，直面它。,"Vào thôi, trực diện luôn.",突入するぞ。,들어가 봐. 피하지 말고 부딪쳐.,進去吧，直面它。,CT_C02_SH_Normal_EnterShip_002
+CT_C02_SH_Normal_EnterStorage_001,升降梯只能到这里，从边门进入货舱吧。,"Thang máy chỉ đi được tới đây, mình vào khoang hàng bằng cửa bên nhé.","エレベーターはここまでのようだな。
+側面の出入り口から船倉に入ろう。",승강기는 여기까지만 이용할 수 있습니다. 옆문을 통해 화물칸으로 들어가세요.,升降梯只能到這裡，從邊門進入貨艙吧。,CT_C02_SH_Normal_EnterStorage_001
+CT_C02_SH_Normal_EnterStorage_002,巨量的水，就像一个泳池。,"Nhiều nước quá, y như một bể bơi vậy.",まるでプールのようだな。,"물이 엄청 많아, 마치 수영장 같네.",巨量的水，就像一個泳池。,CT_C02_SH_Normal_EnterStorage_002
+CT_C02_SH_Normal_EnterStorage_003,不仅是水，这是含有高密铎的液体。,"Không chỉ là nước đâu, đây là dung dịch chứa Doronite Đậm Đặc.",これはただの水じゃない。高密度ドロニウムを含む液体なんだ。,여기는 물뿐만 아니라 덴스 도로나이트 액체도 섞여 있습니다.,不僅是水，這是含有高密鐸的液體。,CT_C02_SH_Normal_EnterStorage_003
+CT_C02_SH_Normal_EnterStorage_004,只需要几名船员就能运作的货舱，厄⁶的发明。,"Khoang hàng chỉ cần vài thuyền viên là vận hành được, phát minh của Ep⁶ đấy.","わずかな船員で通常運行できる……
+これもEp⁶の発明だ。",적은 선원만으로도 운행할 수 있는 화물칸입니다. 이피⁶ 님께서 발명하신 겁니다.,只需要幾名船員就能運作的貨艙，厄⁶的發明。,CT_C02_SH_Normal_EnterStorage_004
+CT_C02_SH_Normal_EnterStorage_005,能极致高效的运用能量，在地球也很罕见。,"Hiệu suất sử dụng năng lượng cao cực đỉnh, ngay cả trên Trái Đất cũng hiếm thấy.","エネルギーの超効率運用、ですか。
+地球と比べても、非常に珍しいケースですね。",지구에서도 이렇게까지 고효율적으로 에너지를 이용하는 건 드뭅니다.,能極致高效的運用能量，在地球也很罕見。,CT_C02_SH_Normal_EnterStorage_005
+DLG_C02_SH_Normal_EnterStorageNPC_001,嘿，你！说的就是你。,"NÀY, CẬU KIA! Đúng rồi, tôi gọi cậu đấy.",おい、お前！　そう、お前のことだよ！,"어이, 너! 그래 너 말이야.",嘿，你！說的就是你。,DLG_C02_SH_Normal_EnterStorageNPC_001
+DLG_C02_SH_Normal_EnterStorageNPC_002,又跑到这里偷懒？交代的事办完了吗？,Lại chạy ra đây trốn việc à? Chuyện giao làm xong chưa đấy?,"ったく、こんなところで油を売ってやがる。
+仕事の方はどうなってるんだ？",또 여기서 농땡이 부리는 거야? 맡긴 일은 제대로 다 했어?,又跑到這裡偷懶？交代的事辦完了嗎？,DLG_C02_SH_Normal_EnterStorageNPC_002
+DLG_C02_SH_Normal_EnterStorageNPC_003,早就搞定啦，最重要的货物放中间，其他的放两边。,"Xong từ đời nào rồi, hàng quan trọng nhất xếp ở giữa, còn lại xếp hai bên.","とっくに終わってる。
+真ん中にはいちばん重要なやつ、他は隣に置くんだろ？","이미 다 끝냈습니다, 중요 화물은 중간에, 기타 화물은 양쪽에 배치했습니다.",早就搞定啦，最重要的貨物放中間，其他的放兩邊。,DLG_C02_SH_Normal_EnterStorageNPC_003
+DLG_C02_SH_Normal_EnterStorageNPC_004,行吧，等会去休息区来一盘？,"Được rồi, lát nữa ra khu nghỉ làm ván cờ Astra-Do không?",ならいいか。休憩エリアで一局どうだ？,"그래, 휴식실에 가서 한판 어때?",行吧，等下去休息區來一盤？,DLG_C02_SH_Normal_EnterStorageNPC_004
+DLG_C02_SH_Normal_EnterStorageNPC_005,走起！就等你这句话。,Chơi luôn! Chỉ chờ cậu nói câu đấy thôi.,へへ……その言葉を待ってたぜ。,가시죠! 그 말을 기다렸습니다.,走起！就等你這句話。,DLG_C02_SH_Normal_EnterStorageNPC_005
+CT_C02_SH_Normal_MeetRedHood_001,下面就是舰桥了，希望赶上了。,"Bên dưới là đài chỉ huy rồi, hy vọng mình vẫn kịp.",ブリッジはこの下だ……頼む、間に合ってくれ。,"아래가 바로 함교입니다, 늦지 않았으면 좋겠습니다.",下面就是艦橋，希望趕上了。,CT_C02_SH_Normal_MeetRedHood_001
+CT_C02_SH_Normal_MeetRedHood_002,她对无畏号的构造很熟悉……,Cô ấy có vẻ rất rành cấu trúc của tàu Dauntless...,あの女はドーントレス号の構造をよく知っているみたいだな……,그녀는 돈틀리스의 구조에 대해서 잘 알고 있었습니다...,她對無畏號的構造很熟悉……,CT_C02_SH_Normal_MeetRedHood_002
+CT_C02_SH_Normal_MeetRedHood_003,看来，厄⁶留给她的不止乐谱。,Xem ra thứ Ep⁶ để lại cho cô ấy không chỉ có bản nhạc phổ.,"どうやら、Ep⁶先生が彼女に残したのは……
+楽譜だけではないのでしょうね。",보아 하니 이피⁶ 님께서 그녀에게 남기신 건 악보뿐만은 아닌 것 같네요.,看來，厄⁶留給她的不止樂譜。,CT_C02_SH_Normal_MeetRedHood_003
+CT_C02_SH_Normal_MeetRedHood_004,现在只能先相信她了。,Giờ chỉ còn cách tin cô ấy trước thôi.,今はあの女を信じるしかない、か。,지금으로서는 그녀를 믿는 수밖에 없을 것 같네.,現在只能先相信她了。,CT_C02_SH_Normal_MeetRedHood_004
+DLG_C02_SH_Normal_MeetEngine_001,哈哈，哈哈哈哈哈——,"Ha ha, ha ha ha ha—",嘘……そんな……,"하하, 하하 하하─",哈哈，哈哈哈哈哈——,DLG_C02_SH_Normal_MeetEngine_001
+DLG_C02_SH_Normal_MeetEngine_002,零²小姐……,Cô ZERO²...,0²さん……,레이² 씨...,零²小姐……,DLG_C02_SH_Normal_MeetEngine_002
+DLG_C02_SH_Normal_MeetEngine_003,没事，没事，我想到……现在我们要对这艘船做的事，不就和我对风信做的一样吗？,"Không sao, không sao, tôi chỉ chợt nhận ra... việc chúng ta sắp làm với con tàu này chẳng phải y hệt việc tôi từng làm với Hyacinth sao?","……私は……大丈夫です……
+ただ、私達がこれからしようとしていることは……ヒヤシンスにしたことと同じ、ですよね。","아니에요, 괜찮아요. 생각해 보면... 지금 저희들이 이 배에 하려는 일이 제가 히아신스에게 했던 행동과 다를 게 없네요.",沒事，沒事，我想到……現在我們要對這艘船做的事，不就和我對風信做的一樣嗎？,DLG_C02_SH_Normal_MeetEngine_003
+DLG_C02_SH_Normal_MeetEngine_004,我没想过会和厄⁶这样见面。,Tôi không ngờ mình lại gặp lại Ep⁶ trong hoàn cảnh này.,"本当に……こんな形でEp⁶先生と再会するなんて……
+思ってもみなかった……",전 이피⁶ 님을 이런 식으로 뵐 거라고는 생각도 못 했어요.,我沒想過會和厄⁶這樣見面。,DLG_C02_SH_Normal_MeetEngine_004
+DLG_C02_SH_Normal_MeetEngine_005,他教会了我一切，包括遵守规则。,"Ông ấy đã dạy tôi mọi thứ, kể cả việc tuân thủ quy tắc.","先生は私に全てを教えてくれて……
+ルールを厳守することも、なにもかも……",그분께서는 저에게 지켜야 할 규칙을 포함한 모든 것들을 가르쳐 주셨죠.,他教會了我一切，包括遵守規則。,DLG_C02_SH_Normal_MeetEngine_005
+DLG_C02_SH_Normal_MeetEngine_006,现在，他要背叛命运，我则要背叛他，多少有点可笑。,"Giờ đây ông ấy phản bội vận mệnh, còn tôi lại phản bội ông ấy, nghe cũng thật nực cười.","今、先生は運命に逆らおうとしています。私は先生を裏切らなければいけない。
+あまりに、馬鹿げていますよ……こんなの。","지금은 그분께선 운명을 거역하려 하시고, 저는 그분을 거역하려 하니, 참 아이러니하네요.",現在，他要背叛命運，我則要背叛他，多少有點可笑。,DLG_C02_SH_Normal_MeetEngine_006
+DLG_C02_SH_Normal_MeetEngine_007,嘿，这没什么，因为立场不同而分开的事情，多的去了。,"Này, có gì đâu, chuyện vì khác lập trường mà chia đôi ngả xảy ra đầy rẫy ra ấy mà.","あまり気に病むな。
+人にはそれぞれ、違った考えがあるだけだ……","흠, 별거 아니에요. 생각이 서로 달라서 갈라서는 일도 종종 있어요.",嘿，這沒什麼，因為立場不同而分開的事情，多的去了。,DLG_C02_SH_Normal_MeetEngine_007
+DLG_C02_SH_Normal_EngineControl_001,是新同伴？欢迎登陆无畏号。,Đồng đội mới à? Chào mừng lên tàu Dauntless.,あら、新入り？　ドーントレス号へようこそ。,새로운 동료인가요? 돈틀리스에 오신 걸 환영합니다.,是新同伴？歡迎登陸無畏號。,DLG_C02_SH_Normal_EngineControl_001
+DLG_C02_SH_Normal_EngineControl_002,您好，这个蓝色的柱子是干什么的？,"Xin chào, cái cột màu xanh lam này dùng để làm gì thế?",……えーっと、こんにちは！　この青い柱って何に使うんですか？,"안녕하세요, 이 파란 기둥은 어디에 사용하는 건가요?",您好，這個藍色的柱子是幹什麼的？,DLG_C02_SH_Normal_EngineControl_002
+DLG_C02_SH_Normal_EngineControl_003,那位厄⁶的设计，启动后就能在巨大的船舱快速移动。,"Thiết kế của ngài Ep⁶ đấy, kích hoạt nó là có thể di chuyển nhanh trong khoang tàu khổng lồ này.","これはね、なんと！　あのEp⁶の発明よ。
+起動すると船の上で高速移動ができるの。",이피⁶ 님께서 설계하신 겁니다. 사용 시 넓은 선실에서도 빠르게 이동할 수 있답니다.,那位厄⁶的設計，啟動後就能在巨大的船艙快速移動。,DLG_C02_SH_Normal_EngineControl_003
+DLG_C02_SH_Normal_EngineControl_004,来，你们试试。,"Nào, các cô thử đi.",あなたたちもやってみる？,"자, 한번 해보세요.",來，你們試試。,DLG_C02_SH_Normal_EngineControl_004
+BK_C02_SH_Normal_Soldier_001,站住！你们不在莱的邀请名单上。,Đứng lại! Các cô không có tên trong danh sách mời của Lam.,待て！君たちはΛの招待リストに載っていないぞ。,멈춰라! 너희들은 라이 님의 초대 명단에 없잖아.,站住！你們不在萊的邀請名單上。,Group_All_Common_Man_032
+BK_C02_SH_Normal_Soldier_002,先撤退，呼叫增援。,"Rút lui trước đã, gọi tiếp viện!",一度撤退して、援軍を呼ばねば。,"우선 철수하고, 지원을 요청해.",先撤退，呼叫增援。,
+BK_C02_SH_Normal_Soldier_003,擅自闯入莱的房间，你们在图谋什么？,"Tự tiện xông vào phòng của Lam, các ngươi đang mưu đồ gì?",勝手にΛの部屋に入り込んで、一体何を企んでいる？,"허락도 없이 라이 님의 방에 무단으로 침입한다니, 무슨 음모를 꾸미는 거냐!",擅自闖入萊的房間，你們在圖謀什麼？,EM_Mnpc4_Threaten_01_b
+BK_C02_SH_Normal_Soldier_004,就地逮捕。,Bắt giữ tại chỗ!,ここで捕まえてやる。,너희들을 즉시 체포한다!,就地逮捕。,EM_Mnpc4_Angry_01_b
+DLG_C02_SH_Normal_MonsterHunter_001,！！！,!!!,！！！,!!!,！！！,EM_Mnpc3_Suprise_01
+DLG_C02_SH_Normal_MonsterHunter_002,！！！!,!!!!,！！！！,!!!!,！！！,EM_Hero01_Surprise_02
+DLG_C02_SH_Normal_MonsterHunter_003,你上船了。,Anh cũng lên tàu rồi à.,お前もこの船にいたのか。,그쪽도 탔네요.,你上船了。,EM_Hero02_Detest_01_B
+DLG_C02_SH_Normal_MonsterHunter_004,当然了，作为最伟大的怪物猎人，我必将征服全宇宙的魔物！,"Tất nhiên rồi, là Thợ Săn Quái Vật vĩ đại nhất, ta nhất định phải chinh phục mọi ma vật khắp vũ trụ!",当たり前だろう！俺様は最も偉大な怪物ハンターだ。いつか必ず全宇宙の怪物を征服する。,"당연한 소릴, 가장 위대한 몬스터 헌터로서, 나는 꼭 우주 전체의 마물들을 정복할 테다!",當然了，作為最偉大的怪物獵人，我必將征服全宇宙的魔物！,EM_Mnpc3_Proud_01
+DLG_C02_SH_Normal_MonsterHunter_005,咕哩咕？,Gù-ri-gù?,グリグ？,구리구?,咕哩咕？,EM_Hero03_Questioning_01
+DLG_C02_SH_Normal_MonsterHunter_006,哎嘿，锰是薇³小姐的伙伴，怎么能是怪物。,"Khụ, tất nhiên Manganese là bạn đồng hành của cô Vi³, sao có thể là quái vật được.",おっと、勘違いするな！マンガンさんはVi³さんの仲間で、怪物なわけねぇだろう。,"에이, 망가니즈는 비³ 씨의 동료잖아, 어떻게 몬스터겠어.",哎嘿，錳是薇³小姐的夥伴，怎麼能是怪物。,EM_Mnpc3_Smile_01_b
+DLG_C02_SH_Normal_Chef_001,地球来的朋友，对美食的爱让我们再次相遇。,"Những người bạn từ Trái Đất ơi, tình yêu ẩm thực lại đưa chúng ta hội ngộ rồi.",美食に対する愛が、地球より訪れしあなたとあたいを、再び出会わせてくれた。,"지구에서 온 친구, 음식을 사랑하는 마음이 우릴 다시 만나게 해줬네.",地球來的朋友，對美食的愛讓我們再次相遇。,EM_Fnpc4_Smile_01_b
+DLG_C02_SH_Normal_Chef_002,船员有口福了。,Thuyền viên có lộc ăn rồi đây.,船員が羨ましい。,선원들이 먹을 복이 있네.,船員有口福了。,
+DLG_C02_SH_Normal_Chef_003,对了！为了庆祝无畏号启航，我研发了超棒的新品哦。,"À phải rồi! Để mừng tàu Dauntless khởi hành, tôi vừa sáng chế một món mới siêu tuyệt vời đấy.",そうだ！あたいはドーントレス号の出航を祝うために、素敵な新作を考えたんだ。,맞아! 돈틀리스의 출항을 축하하기 위해 내가 정말 맛있는 신메뉴를 개발했어.,對了！為了慶祝無畏號啟航，我研發了超棒的新品哦。,EM_Fnpc4_Happy_01_b
+DLG_C02_SH_Normal_Chef_004,是我最爱的超火辣玛莎拉！,Chính là món Masala Siêu Cay Khoái Khẩu của tôi!,私の大好物の激辛マサラだ！,내가 제일 좋아하는 스파이시 마살라다!,是我最愛的超火辣瑪莎拉！,EM_Hero01_Joy_01_B
+DLG_C02_SH_Normal_Chef_005,我收回刚才的话，还是饿肚子好点。,"Tôi rút lại lời vừa nãy, thà để bụng đói còn hơn.",前言撤回だ……空腹の方がマシだな。,"방금 했던 말 취소할래, 배고픈 게 나은 것 같아.",我收回剛才的話，還是餓肚子好點。,EM_Hero02_Awkward_01_B
+DLG_C02_SH_Normal_SandDolphin_001,布雷啾恩在上，是你们！,"Ôi Brayjon trên cao, là các vị!",ブレージョン様が共におられます……あなたたちでしたか。,"브레이존 님, 당신들은!",布雷啾恩在上，是你們！,EM_Mnpc_Realize_01_B
+DLG_C02_SH_Normal_SandDolphin_002,哇，小啾呦呦也在。,"Oa, mấy bé Juyoyo cũng ở đây nữa.",わーい！ジュヨヨちゃんもいるのね。,"우와, 쥬요요도 있어.",哇，小啾呦呦也在。,EM_Hero01_Naive_01_B
+DLG_C02_SH_Normal_SandDolphin_003,就像那个古老的寓言，把一对动物带上船。,"Giống như câu chuyện ngụ ngôn cổ xưa ấy, mang từng cặp động vật lên tàu.",あの古い寓話のように、船に連れてこられた2匹の動物のようですね。,마치 옛날 동화처럼 한 쌍의 동물을 배에 태우셨네요.,就像那個古老的寓言，把一堆動物帶上船。,EM_Drone1_Acknowledge_01
+DLG_C02_SH_Normal_SandDolphin_004,我想他们也有去外面看看的渴望，对吧？,"Tôi nghĩ chúng cũng khao khát được ra ngoài ngắm nhìn thế giới, đúng không?",彼らも外の世界を見たいという願望があるんじゃないですか？,이 친구들 역시 바깥세상에 대한 갈망이 있지 않겠습니까?,我想他們也有去外面看看的渴望，對吧？,EM_Mnpc_Grateful_01_B
+DLG_C02_SH_Normal_Chess_001,你离我还差得远，放弃吧。,"Cậu còn kém tôi xa lắm, bỏ cuộc đi.",諦めろ。あんたじゃ俺には敵わねぇ。,"날 따라오려면 아직 멀었어, 포기해.",你離我還差得遠，放棄吧。,EM_Mnpc3_Brag_01_b
+DLG_C02_SH_Normal_Chess_002,我从莱那里学了一招新的，等着吧！,"Tôi mới học được một nước cờ mới từ Lam đấy, cứ chờ mà xem!",俺にはΛが教えてくれた新技があるんだ！覚悟しろ！,"나도 라이 님한테 배웠거든, 딱 기다려!",我從萊那裡學了一招新的，等著吧！,EM_Mnpc2_Brag_01_b
+DLG_C02_SH_Normal_Chess_003,嘁，奉陪到底。,"Chậc, sẵn sàng tiếp chiêu.",ほほぅ、気が済むまでやってやろうじゃねぇか。,"칫, 끝까지 가보자.",嘁，奉陪到底。,EM_Mnpc3_Brag_01
+CT_C02_SH_Normal_Poem_001,“哦，船长，我的船长！”,"""Ôi Thuyền trưởng! Thuyền trưởng của tôi ơi!""",「ああ船長！わが船長！」,"""아 선장님! 나의 선장이시여!""",「哦，船長，我的船長！」,
+CT_C02_SH_Normal_Poem_002,“港口已经不远，钟声我已听见，万千人众在欢呼呐喊。”,"""Bến cảng đã gần kề, tiếng chuông tôi đã nghe, muôn người đang reo hò hoan hỉ...""",「港は近づき、鐘の音が聴こえ、群衆は歓喜しています！」,"""섬뜩한 항해는 끝이 났고, 종소리는 들려오고 항구에는 들어가며 사람들은 들떠듭니다.""",「港口已經不遠，鐘聲我已聽見，萬千人眾在歡呼呐喊。」,EM_Fnpc_Worship_01_B
+CT_C02_SH_Normal_Poem_003,惠特曼的名篇，纪念一位领袖的逝去。,"Bài thơ nổi tiếng của Whitman, sáng tác để tưởng niệm một vị lãnh tụ đã khuất.","……これは、あるリーダーの逝去と旅の終わりを謡った
+ウォルト・ホイットマンの名篇です。","휘트먼의 명작입니다, 위대한 지도자의 죽음을 기념하며.",惠特曼的名篇，紀念一位領袖的逝去。,CT_C02_SH_Normal_Poem_003
+CT_C02_SH_Normal_Poem_004,这是莱的心愿吗？,Đây là tâm nguyện của Lam sao?,これはΛの望み……なのでしょうか。,이것이 라이 씨의 소원일까요?,這是萊的心願嗎？,CT_C02_SH_Normal_Poem_004
+CT_C02_SH_Normal_Poem_005,谁知道他。,Ai mà biết hắn nghĩ gì.,……どうだろうな。,누가 알겠어.,誰知道他。,CT_C02_SH_Normal_Poem_005
+DLG_C02_SH_Normal_Mechanics_001,十个，二十个……还有这么多活。,"Mười cái, hai mươi cái... vẫn còn nhiều việc thế này.",10、20……全然終わりそうにねぇじゃねぇかよ……,"10개, 20개... 아직도 저렇게 남았네.",十個，二十個……還有這麼多活。,DLG_C02_SH_Normal_Mechanics_001
+DLG_C02_SH_Normal_Mechanics_002,根本干不完！啊啊啊！,Làm sao mà xuể được! Á Á Á Á!,ちくしょう、終わんねぇー！,도저히 끝낼 수가 없잖아! 아아아!,根本幹不完！啊啊啊！,DLG_C02_SH_Normal_Mechanics_002
+DLG_C02_SH_Normal_Mechanics_003,如果阿尔林铎人也有黑眼圈，他大概长满了。,Nếu người Allindo cũng bị quầng thâm mắt thì chắc cả mặt anh ta đen thui rồi.,……アリンド人にもクマができるとしたら……真っ黒になっていそうだな。,"만약 알린도인에게도 다크서클이란 게 있다면, 아마 저 사람은 다크서클로 가득할 거야.",如果阿爾林鐸人也有黑眼圈，他大概長滿了。,DLG_C02_SH_Normal_Mechanics_003
+DLG_C02_SH_Normal_Mechanics_004,这位先生，您看上去很久没休息了。,"Thưa anh, trông anh có vẻ đã lâu không nghỉ ngơi rồi.",あの……とても疲れているように見えるんだけど……,"선원 아저씨, 휴식이 필요해 보여요.",這位先生，您看上去很久沒休息了。,DLG_C02_SH_Normal_Mechanics_004
+DLG_C02_SH_Normal_Mechanics_005,马上就到起飞时间了，我不能停下来！,"Sắp đến giờ cất cánh rồi, tôi không thể dừng lại được!","もうすぐ出発の時間だ……
+ここでやめるわけにはいかないんだよ！",곧 이륙할 시간이라서 멈출 수가 없어!,馬上就到起飛時間了，我不能停下來！,DLG_C02_SH_Normal_Mechanics_005
+DLG_C02_SH_Normal_Mechanics_006,保重……,Bảo trọng nhé...,あー……身体は大事にな？,몸조심하세요...,保重……,DLG_C02_SH_Normal_Mechanics_006
+DLG_C02_SH_Normal_RedhoodTalkAgain_001,帮我取回《远风》的下半段曲谱，我会回报你们。,"Giúp tôi lấy lại nửa sau bản nhạc phổ <i>Viễn Phong</i>, tôi sẽ hậu tạ các vị.",『遠い風』の後半部分を見つけてほしい。もちろんお礼はするよ。,악보 『산들바람』의 후반부를 찾아 준다면 보답해 드릴게요.,幫我取回《遠風》的下半段曲譜，我會回報你們。,
+CT_C02_SH_Normal_StorageAward_001,货舱中间存放着好东西。,Giữa khoang hàng có cất giấu đồ tốt đấy.,……船倉の中央には大事なものが置かれているようだな。,화물칸 중간에는 좋은 물건들이 보관되어 있습니다.,貨艙中間存放著好東西。,CT_C02_SH_Normal_StorageAward_001
+CT_C02_SH_Normal_StorageAward_002,操作机关就能到达。,Vận hành cơ quan là tới được chỗ đó.,仕掛けを操作すれば入れるはずだ。,장치를 조작하면 도착할 수 있습니다.,操作機關就能到達。,CT_C02_SH_Normal_StorageAward_002
+CT_C02_SH_Normal_StorageAward_003,哇，快试试。,"Oa, mau thử xem nào.",じゃあ、さっそくやってみようよ！,"와, 빨리해봐요.",哇，快試試。,CT_C02_SH_Normal_StorageAward_003
+CT_C02_SH_Normal_StorageAward_004,很好的助力。,Một sự trợ lực rất đáng giá.,なかなか役に立ちそうですね。,좋은 도움 됐어요.,很好的助力。,CT_C02_SH_Normal_StorageAward_004
+CT_C02_SH_Normal_SeePrince_001,在那里！,Ở đằng kia!,あそこだ！,저기야!,在那裡！,EM_Hero05_Expect_01_B
+DLG_C02_SH_Normal_Merchant_001,欢迎来到无畏号唯一的补给站。,Chào mừng tới trạm tiếp tế duy nhất trên tàu <i>Dauntless</i>.,ドーントレス号唯一の補給所へようこそ。,돈틀리스의 유일한 물자 보급소에 오신 것을 환영합니다.,歡迎來到無畏號唯一的補給站。,Group_All_Common_Woman_005
+DLG_C02_SH_Normal_ElevatorIsHere_001,升降梯已经来了哦，不用再按了。,"Thang máy tới rồi mà, khỏi cần bấm nữa đâu.",エレベーターはもう来ているから、押さなくていいよ。,"승강기가 이미 도착했으니, 더 이상 누르지 않으셔도 됩니다.",升降梯已經來了哦，不用再按了。,EM_Hero05_Doubt_01
+DLG_C02_SH_Normal_ElevatorIsHere_002,需要先解开所有的锁才能用那个调用起重台哦。,Phải mở hết toàn bộ khóa mới gọi được cần cẩu cảng đó nhé.,まず、ロックを全部解除しないとクレーンは使えない。,모든 것을 해제해야만 포트 크레인을 사용할 수 있습니다.,需要先解開所有的鎖才能用那個調用起重台哦。,
+DLG_C02_SH_Normal_FriendNPC_001,这位先生，在贸易地，您似乎还有另一位同伴?,"Thưa anh, ở Khu Giao Thương hình như anh còn có một người bạn đồng hành nữa?",あの、貿易地域にもう一人の仲間がいるのでは？,무역 지역에서 또 다른 동료분과 함께 계셨던 것 같은데?,這位先生，在貿易地，您似乎還有另一位同伴？,EM_Hero01_Questioning_01
+DLG_C02_SH_Normal_FriendNPC_002,他是我的至交，可惜并没有登上无畏号。,"Anh ấy là tri kỷ của tôi, tiếc là anh ấy đã chọn không lên tàu <i>Dauntless</i>.",あいつは俺の親友だ。ドーントレス号には乗ってねえが……,그 친구는 제 절친이었어요. 하지만 안타깝게도 돈틀리스에 탑승하지 못했죠.,他是我的至交，可惜並沒有登上無畏號。,
+DLG_C02_SH_Normal_FriendNPC_003,我是一个早已失去故土的人，他不一样。,"Tôi là kẻ đã mất quê hương từ lâu rồi, còn anh ấy thì khác.",俺はとっくに故郷を失っている。でもあいつは違う。,"저는 이미 오래전에 고향을 잃은 사람이지만, 그 친구는 달랐으니까요.",我是一個早已失去故土的人，他不一樣。,EM_Mnpc_Sad_01
+DLG_C02_SH_Normal_PrepareNPC_001,流流草……丛丛蕈……果然准备的还是不够。,Cỏ Lưu Lưu... Nấm Tùng Tùng... quả nhiên vẫn chuẩn bị chưa đủ.,浮流草……カサムラタケ……やはり足りないわ。,플로우이드... 층층 버섯... 역시 준비한 것 만으로는 부족해.,流流草……叢叢蕈……果然準備得還是不夠。,EM_Fnpc3_Sigh_01_b
+DLG_C02_SH_Normal_LazyNPC_001,你问我船上的生活怎么样？,Cô hỏi cuộc sống trên tàu của tôi thế nào à?,船での暮らしはどうって？,배에서의 생활이 어떠냐고?,你問我船上的生活怎麼樣？,
+DLG_C02_SH_Normal_LazyNPC_002,安逸的很！,Thoải mái cực kỳ luôn!,そりゃ快適に決まってるだろ！,아주 편해!,安逸的很！,EM_Mnpc3_Smile_01
+CT_C02_SH_Normal_FinalBattleBounce_001,下面的事情交给薇³，先破坏水平仪。,"Chuyện bên dưới cứ giao cho Vi³, phá hủy bộ cân bằng trước đã.",この先のことはVi³に任せて、まずは水平儀を破壊だ。,아래층의 일은 비³한테 맡기고 우선 스태빌라이저부터 파괴해야 돼.,下面的事情交給薇³，先破壞水平儀。,
+DLG_C02_SH_Normal_JuanRevised_001,你们蚤盒居民，不是和莱理念不合么，怎么也登船了？,"Cư dân Hộp Bọ Chét các anh không phải bất đồng quan điểm với Lam sao, sao anh cũng lên tàu thế?",お前らノミ箱の住民はΛの理念を認めてないんじゃねえのか？なぜ船に乗っているんだ？,"플리샤크의 주민들은 라이 님의 이념과 다르다고 알고 있는데, 왜 배에 올랐습니까?",你們蚤盒居民，不是和萊理念不合嗎？怎麼也登船了？,
+DLG_C02_SH_Normal_JuanRevised_002,我……我当然有自己理由！,Tôi... tôi tất nhiên có lý do của riêng mình!,そ……それは、もちろん自分の理由があるからだよ！,저... 저는 저만의 이유가 있어요!,我……我當然有自己理由！,
+DLG_C02_SH_Normal_JuanRevised_003,再说，莱不是欢迎所有人登船么，我来的时候也没人拦着我。,"Với lại, Lam chào đón tất cả mọi người lên tàu mà, lúc tôi tới cũng chẳng ai cản.",それに、誰でも乗っていいってΛは言っていた。来る時も止められなかったし。,게다가 라이 님은 누구든지 배에 타는 걸 환영한다고 했잖아요. 제가 탔을 때 저를 막는 사람도 없었다고요.,再說，萊不是歡迎所有人登船嗎？我來的時候也沒人攔著我。,
+DLG_C02_SH_Normal_JuanRevised_004,啊，这些不是当下的关键！,"À, mấy chuyện đó đâu phải trọng tâm lúc này!",そんなことよりもっと大事なことがある！,"아, 지금 이게 중요한 게 아니에요!",啊，這些不是當下的關鍵！,

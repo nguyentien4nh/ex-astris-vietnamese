@@ -1,0 +1,116 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+DLG_C02_UM_NPC_MonsterMaterialMerchant_001,尊贵的客人们，本商店提供各类怪物材料，有需要就进来看看吧。,"Thưa quý khách tôn quý, tiệm này chuyên cung cấp đủ loại nguyên liệu quái vật, có nhu cầu mời ghé xem thử nhé.","お客様、寄ってらっしゃい、見てらっしゃい！
+本店には各種怪物素材が揃っておりますよ。","귀한 손님들, 저희 가게에서는 다양한 몬스터 재료를 제공하고 있답니다. 필요하시면 언제든지 들러주세요.",尊貴的客人們，本商店提供各類怪物材料，有需要就進來看看吧。,Group_All_Common_Man_001
+DLG_C02_UM_NormalNPC_MedicalMerchant_001,有效的药材除了能治疗疾病，还能强健体魄，是每位旅者行囊必备之物。,"Dược liệu tốt không chỉ chữa bệnh mà còn bồi bổ thể lực, là thứ không thể thiếu trong hành trang của mọi lữ khách.",貴重な薬材は病気の治療以外にも、体を強化できますし、旅人にとっては不可欠なものです。,효과적인 약재는 질병을 치료할 뿐만 아니라 체력 강화에도 도움이 되니 모든 여행자에게 꼭 필요한 물건이죠.,有效的藥材除了能治療疾病，還能強健體魄，是每位旅者行囊必備之物。,Group_All_Common_Woman_005
+DLG_C02_UM_NormalNPC_MedicalMerchant_002,为庆祝无畏号起飞在即，所有药材都很划算哦——,"Mừng tàu <i>Dauntless</i> sắp cất cánh, mọi loại dược liệu đều đang giảm giá hời lắm—",ドーントレス号出発のお祝いです！　ただいま、すべての薬材が安くお買い求めいただけますよ――,돈틀리스의 출항을 기념하며 모든 약재를 저렴한 가격에 팔고 있답니다─,為慶祝無畏號起飛在即，所有藥材都很划算哦~,Group_All_Common_Woman_006
+DLG_C02_UM_NormalNPC_FoodMerchant_001,吃饱才有力气航海哦，为了即将到来的远航，请认真选购食材吧。,Ăn no mới có sức viễn du chứ! Hãy chọn mua nguyên liệu thượng hạng để chuẩn bị cho chuyến đi sắp tới nào.,出航するために腹ごしらえも必要でしょう。これからの長い旅に備えて、たっぷり食材をご購入ください。,배가 든든해야 항해할 힘이 생기죠. 곧 다가오는 멀고 먼 항해를 위해 식재료를 신중하게 선택하세요.,吃飽才有力氣航海哦，為了即將到來的遠航，請認真選購食材吧。,Group_All_Common_Man_003
+DLG_C02_UM_NormalNPC_FoodMerchant_002,本商店专门提供新鲜食材，看看有没有想要的？,"Tiệm này chuyên bán thực phẩm tươi ngon, xem thử có món nào vừa ý không?",本商店では各種新鮮な食材を取り揃えております。ごゆっくりご覧ください！,저희 가게는 엄선된 식재료만 제공해 드려요. 원하시는 것이 있는지 한번 보시겠어요?,本商店專門提供新鮮食材，看看有沒有想要的？,Group_All_Common_Man_002
+DLG_C02_UM_NormalNPC_EarthMerchant_001,最热闹的时光已然过去，我们仍赞美宇宙居民共享的生活。,"Thời khắc náo nhiệt nhất tuy đã qua, chúng tôi vẫn luôn ca ngợi quãng thời gian từng sẻ chia cùng cư dân vũ trụ.",にぎやかだった時代は遠い昔のことですが、今でもこの宇宙に住むものとして、共有し合う生活の素晴らしさを讃えています。,"가장 왁자지껄했던 시간은 이미 지나갔지만, 여전히 우리는 우주 주민들과 함께하는 생활이 좋아요.",最熱鬧的時光已然過去，我們仍讚美宇宙居民共享的生活。,
+DLG_C02_UM_NormalNPC_EarthMerchant_002,尊贵的客人，假如你依旧怀念蔚蓝色星球带给我们的启迪，将在此找到它留下的踪迹。,"Thưa quý khách, nếu vẫn còn hoài niệm nguồn cảm hứng từ hành tinh xanh biếc ấy, ngài sẽ tìm thấy dấu vết của nó tại đây.",お客様、もしあの青い惑星が私たちにもたらした導きを恋しく思うなら、ここでその痕跡が見つけられるでしょう。,"귀한 손님들, 만약 당신들은 여전히 푸른빛 행성이 준 깨달음을 그리워한다면, 이곳에서 그 흔적을 찾을 수 있을 거예요.",尊貴的客人，假如你依舊懷念蔚藍色星球帶給我們的啟迪，將在此找到它留下的蹤跡。,Group_All_Common_Woman_006
+DLG_C02_UM_NPC_MysterMerchant_001,“百物语，千巧变，万花世界转眼见。”我带来奇迹，只需要打开我的行囊。,"""Trăm chuyện kể, ngàn biến hóa, vạn thế giới hiện ra trong chớp mắt."" Tôi mang tới kỳ tích, chỉ cần mở hành nang ra thôi.",「百の物語があり、千の変化があり、万の世界が一瞬で広がる。」この荷物に奇跡が入っています。早速開けてみましょう。,"“백 가지 이야기, 천 가지 변화, 만 송이 꽃의 세계가 한순간 꽃피우리.” 저는 기적을 가져왔고, 제 가방 안에는 그것을 찾을 수 있습니다.",「百物語，千巧變，萬花世界轉眼見。」我帶來奇蹟，只需要打開我的行囊。,Group_All_Common_Man_001
+DLG_C02_UM_NPC_TritistMerchant_001,旅人要擅长锻造自己的能力，我负责把原材料卖给他们，看看有没有你们需要的吧？,"Lữ khách cần giỏi rèn giũa năng lực bản thân, còn tôi chuyên bán nguyên liệu cho họ, xem thử có thứ các vị cần không?",旅人には常に自分を高める才能が必要です。ここにはあらゆる素材があります。ぜひ見てみてください。,"여행자는 자신의 능력을 갈고닦아야 합니다, 저는 원자재를 팔고 있는데, 혹시 필요한 것이 있는지 한 번 보시겠습니까?",旅人要擅長鍛造自己的能力，我負責把原材料賣給他們，看看有沒有你們需要的吧？,Group_All_Common_Man_003
+DLG_C02_UM_NPC_CasinoBoss_001,我们并不永远需要阳光，在美美睡醒后，抬头见到星空才更加幸福。,"Chúng ta đâu cần ánh dương vĩnh cửu, ngủ một giấc thật ngon rồi ngẩng đầu thấy bầu trời sao mới hạnh phúc hơn nhiều.",いつも太陽が必要というわけではないでしょう。しっかり寝て、目覚めると見える星空により大きな幸せを感じるんです。,"우리는 언제나 햇빛이 필요한 건 아닙니다. 아름다운 잠에서 깬 후, 고개를 들어 하늘을 볼 때 별이 떠 있는 것이 더 행복합니다.",我們並不永遠需要陽光，在美美睡醒後，抬頭見到星空才更加幸福。,
+DLG_C02_UM_NPC_CasinoBoss_002,希望你们在这里玩的开心，各位。,Chúc mọi người chơi vui vẻ ở đây nhé.,皆さんが、楽しい時間を過ごせますように。,여러분들이 여기에서 즐거운 시간을 보내시길 바랍니다.,希望你們在這裡玩得開心，各位。,EM_Mnpc4_Welcome_01
+DLG_C02_UM_NPC_PrinceGuard_001,是从哪里来的客人都没关系，无畏号欢迎所有人的加入。,"Không quan trọng quý khách đến từ đâu, tàu <i>Dauntless</i> chào đón tất cả mọi người gia nhập.",どこから来た方でも構いませんよ。ドーントレス号は乗客を選びません。,어디에서 온 손님이든 상관없이 돈틀리스는 누구든지 환영합니다.,是從哪裡來的客人都沒關係，無畏號歡迎所有人的加入。,EM_Mnpc4_Hello_01
+DLG_C02_UM_NPC_PrinceGuard_002,嗨，我们正在招募海员，考虑一下吗？,"Chào các vị, chúng tôi đang tuyển thuyền viên, có muốn cân nhắc thử không?",こんにちは、現在スタッフ募集中です。興味はありますか？,안녕하세요. 선원을 모집 중인데 관심이 있으신가요?,嗨，我們正在招募海員，考慮一下嗎？,EM_Mnpc4_Confirm_01_b
+DLG_C02_UM_NPC_BlackSoldier_001,还没有到星铎棋室的营业时间，请过阵子再来。,"Tiệm cờ Astra-Do chưa tới giờ mở cửa, xin vui lòng quay lại sau.",アストラ・ド会館は営業時間外です。またあとで来てください。,아직 아스트라-도실의 영업시간이 아닙니다. 나중에 다시 찾아오시길 바랍니다.,還沒有到星鐸棋室的營業時間，請過陣子再來。,Group_All_Common_Man_034
+DLG_C02_UM_NPC_BlackSoldier_002,有人在等你们，不先和她打声招呼吗？,"Có người đang đợi các cô, không qua chào hỏi trước một tiếng à?",誰かが待っているようです。先に声をかけてはどうですか？,누군가 여러분을 기다리고 있습니다. 그녀에게 먼저 인사를 하는 것이 어떻겠습니까?,有人在等你們，不先和他打聲招呼嗎？,EM_Mnpc4_Threaten_01
+DLG_C02_UM_Normal_UMEntrance1_001,听说了吗，无畏号终于要起航了。,"Nghe tin gì chưa, tàu <i>Dauntless</i> cuối cùng cũng sắp khởi hành rồi.",聞いた？　ドーントレス号がついに出航するらしいよ。,들었어? 돈틀리스가 드디어 이륙할 거래.,聽說了嗎，無畏號終於要起航了。,EM_Fnpc_Interesting_01
+DLG_C02_UM_Normal_UMEntrance1_002,那位大人还真是了不起啊。,Vị Hoàng tử đó đúng là phi thường thật.,あの方は本当に素晴らしい人だよ。,그분은 정말 대단하신 것 같아.,那位大人還真是了不起啊。,EM_Mnpc2_Expecting_01
+DLG_C02_UM_Normal_UMEntrance1_003,据说无畏号能住几千人，比整个贸易地还大！,"Nghe nói tàu <i>Dauntless</i> chứa được mấy ngàn người, còn to hơn cả Khu Giao Thương này nữa!",ドーントレス号は何千人も入れるらしいんだ。貿易地域よりもずっと大きいんだって！,"돈틀리스에는 몇천 명이 살 수 있다고 하던데, 무역 지역 전체보다 더 크대!",據說無畏號能住幾千人，比整個貿易地還大！,EM_Mnpc3_Brag_01_b
+DLG_C02_UM_Normal_UMEntranceWalk_001,你们也是来观礼无畏号起航的吗？,Các vị cũng tới dự lễ khởi hành của tàu <i>Dauntless</i> à?,あなたたちもドーントレス号の出航を見に来たのか？,여러분도 돈틀리스의 이륙을 구경하러 오셨나요?,你們也是來觀禮無畏號起航的嗎？,EM_Fnpc2_Happy_01_b
+DLG_C02_UM_Normal_UMEntrance2_001,下定决心了吗？跟我一起上船吧！,Quyết định xong chưa? Lên tàu cùng tôi đi!,もう心の準備はできたか？　俺と一緒に船に乗ろう！,결정했어? 그럼 같이 배에 올라타자!,下定決心了嗎？跟我一起上船吧！,EM_Mnpc3_Confirm_01
+DLG_C02_UM_Normal_UMEntrance2_002,再想想，婆婆年纪大了，没有我她怎么办？,"Để tôi nghĩ thêm đã, bà ngoại lớn tuổi rồi, không có tôi thì bà biết xoay xở thế nào?",考えてみたら……おばあちゃんも年だし、俺がいなかったらどうやって生きていくんだ……？,"잠깐만, 할머니 연세가 많으신데 내가 없으면 어떡하지?",再想想，婆婆年紀大了，沒有我她怎麼辦？,EM_Mnpc2_Worry_01_b
+DLG_C02_UM_Normal_UMEntrance2_003,她会理解的，向着远方起航，这可不是天天有的机会。,"Bà sẽ hiểu thôi, cơ hội ra khơi tới phương xa đâu phải ngày nào cũng có.",きっとわかってくれるさ。遠くまで旅に出るなんて、めったにないチャンスなんだから。,할머니께서도 이해해 주실 거야. 먼 곳으로 항해하는 것은 흔치 않은 기회니까.,她會理解的，向著遠方起航，這可不是天天有的機會。,
+DLG_C02_UM_Normal_InHouse1_001,壳下苔藓、流流草、丛丛蕈……还有，还有……,"Rêu Dưới Vỏ, Cỏ Lưu Lưu, Nấm Tùng Tùng... rồi còn, còn...",殻付き蘚苔、浮流草、カサムラタケ……そして…そうね……,"조개 이끼, 플로우이드, 층층 버섯... 그리고, 또...",殼下苔蘚、流流草、叢叢蕈……還有，還有……,EM_Fnpc2_Thinking_01_b
+DLG_C02_UM_Normal_InHouse1_002,要准备的东西好多，哎呦，累死我了。,"Bao nhiêu thứ phải chuẩn bị, ôi trời ơi, mệt chết mất thôi.",用意しないといけないものが多すぎて……疲れたわ。,"준비할 것들이 너무 많네. 아이고, 힘들어 죽겠어.",要準備的東西好多，唉呦，累死我了。,EM_Fnpc2_Sigh_01
+DLG_C02_UM_Normal_VendingMachine_001,投入10点地球币。,Bỏ vào 10 Xu Trái Đất.,地球コインを10入れる,지구 화폐 10 넣기,投入10點地球幣。,
+DLG_C02_UM_Normal_VendingMachine_002,投入100点地球币。,Bỏ vào 100 Xu Trái Đất.,地球コインを100入れる,지구 화폐 100 넣기,投入100點地球幣。,
+DLG_C02_UM_Normal_VendingMachine_003,不管了，踢一脚再说。,"Kệ đi, đá một cú tính sau.",1回蹴ってみる,"몰라, 일단 발로 차보자.",不管了，踢一腳再說。,
+DLG_C02_UM_Normal_VendingMachine_004,对不起，您的余额为0。,"Xin lỗi, số dư của bạn là 0.",申し訳ありませんが、残高が0です,죄송합니다. 잔액이 0입니다.,對不起，您的餘額為0。,
+DLG_C02_UM_Normal_VendingMachine_005,咔——咚！,CẠCH—BỐP!,ピー、――ドン！,탁─쿵!,咔——咚！,
+DLG_C02_UM_Normal_VendingMachine_006,请选择商品——,Vui lòng chọn sản phẩm—,商品をお選びください——,상품을 선택해 주십시오─,請選擇商品——,
+CT_C02_UM_Normal_LiangSoldier_001,椋说的就是这群人，拦住她们！,"Đúng là đám người Starling nhắc tới rồi, CHẶN CHÚNG LẠI!",リョウが言ったのはこいつらだ。止めろ！,료 님께서 말씀하신 바로 그놈들이다. 저들을 막아!,椋說的就是這群人，攔住他們！,Group_All_Common_Man_034
+CT_C02_UM_Normal_LiangSoldier_002,为了夜的荣光！,Vì vinh quang của Màn Đêm!,夜の栄光のために！,어둠의 영광을 위하여!,為了夜的榮光！,EM_Mnpc3_Angry_01_b
+CT_C02_UM_Normal_LiangSoldier_003,撞到我们算你们倒霉。,Đụng phải bọn ta là xui xẻo cho các ngươi rồi.,俺たちに会っちまったなんて、運が悪いな。,"우리를 만나다니, 운이 정말 없구나.",撞到我們算你們倒楣。,EM_Mnpc3_Threaten_01
+CT_C02_UM_Normal_PrinceSoldier1_001,无畏号即将起航，不能放过一切疑点。,"Tàu <i>Dauntless</i> sắp khởi hành, không được bỏ qua bất kỳ dấu hiệu khả nghi nào.",ドーントレス号はまもなく出航する。不審な点に気づいたら絶対見逃すな。,돈틀리스가 곧 출항한다. 사소한 것도 놓치면 안 된다.,無畏號即將起航，不能放過一切疑點。,EM_Mnpc3_Angry_01_b
+CT_C02_UM_Normal_PrinceSoldier1_002,可疑的外来者，现在停下还来得及。,"Kẻ ngoại lai khả nghi, dừng tay ngay bây giờ vẫn còn kịp.",怪しい侵入者め、今すぐ止まれ。,"거기 수상한 놈들, 아직 늦지 않았으니 이제 그만해.",可疑的外來者，現在停下還來得及。,EM_Mnpc3_Rude_01_b
+CT_C02_UM_Normal_PrinceSoldier1_003,地球人，这不是你该来的地方。,"Người Trái Đất, đây không phải nơi cô nên tới.",地球人、ここはお前のような奴が来るべきところじゃない。,"지구인, 이곳은 당신이 올 곳이 아니야.",地球人，這不是你該來的地方。,EM_Mnpc3_Rude_01
+CT_C02_UM_Normal_PrinceSoldier2_001,莱已经给过你们机会了，离开这里。,"Lam đã cho các cô cơ hội rồi, lập tức rời khỏi đây.",Λはもうチャンスを与えたはずだ。早くここから去れ！,라이 님께서 이미 네놈들에게 기회를 주셨다. 당장 여기서 사라져.,萊已經給過你們機會了，離開這裡。,EM_Mnpc3_Threaten_01
+CT_C02_UM_Normal_PrinceSoldier2_002,日巫女，你阻止不了我们的航海！,"Nhật Vu Nữ, ngươi không ngăn nổi chuyến viễn du của chúng ta đâu!",日ノ巫姫よ、お前には出航は止められん！,"낮의 무녀, 당신은 우리의 항해를 막을 수 없다!",日巫女，你阻止不了我們的航海！,EM_Mnpc2_Angry_01
+CT_C02_UM_Normal_PrinceSoldier2_003,为了无畏号，拦住她们！,"Vì tàu <i>Dauntless</i>, chặn chúng lại!",ドーントレス号のために、やつらを止めるんだ！,"돈틀리스를 위하여, 저들을 막아!",為了無畏號，攔住他們！,Group_All_Common_Man_034
+CT_C02_UM_Normal_Refugee1_001,胆子挺大啊，蚤盒也敢闯。,"Gan to thật đấy, dám mò vào tận Hộp Bọ Chét cơ à.",ノミ箱に入ってくるとは、いい度胸だな。,겁도 없구나. 플리샤크에 발을 들이다니.,膽子挺大啊，蚤盒也敢闖。,EM_Mnpc_Mock_01
+CT_C02_UM_Normal_Refugee1_002,穿得和那个莱一样，他的人吧。,"Ăn mặc giống tên Lam kia, người của hắn đúng không?",Λとかいうやつと同じ格好をしやがって、あいつの仲間か？,라이와 같은 옷을 입은 것 보니 서로 아는 사이인 것 같군.,穿得和那個萊一樣，他的人吧。,EM_Mnpc2_Brag_01_b
+CT_C02_UM_Normal_Refugee1_003,滚开，我们对什么飞什么航没兴趣。,"Cút đi, bọn này chẳng hứng thú với cái chuyến bay vớ vẩn của hắn.",どけ！　なんとか号が出航するなんて興味ねえよ。,저리 비켜. 우리는 비행이든 항해든 관심 없어.,滾開，我們對什麼飛什麼航沒興趣。,Group_All_Common_Man_033
+CT_C02_UM_Normal_Refugee1_004,阿啾，把这些家伙赶走晚上给你加餐。,Chewie! Đuổi cổ lũ này đi rồi tối tao thưởng gấp đôi bữa ăn!,ジョン、こいつらを追い出せたら晩メシは2倍だ！,"아쥬야, 이 녀석들을 쫓아내면 저녁에 더 맛있는 거 줄게.",阿啾，把這些傢伙趕走晚上給你加餐。,EM_Mnpc3_Brag_01_b
+CT_C02_UM_Normal_CaveEnter_001,进入巨型地下洞穴结构，请小心前进。,"Đang tiến vào hệ thống hang ngầm khổng lồ, xin hãy cẩn thận.",巨大な地下洞窟に入りましたね。気を付けて進んでください。,거대한 지하 동굴에 들어가니까 조심히 가야 해.,進入巨型地下洞穴結構，請小心前進。,EM_Drone1_Unhappy_01
+CT_C02_UM_Normal_CaveInside_001,我们来过这里吗？,Chúng ta tới đây rồi phải không?,ここに来たことあるの？,우리 여기 온 적 있어?,我們來過這裡嗎？,EM_Hero01_Uncertain_01
+CT_C02_UM_Normal_CaveInside_002,糟了，迷路了。,"Chết tiệt, lạc đường rồi.",しまった、道に迷ったみたいだ。,"큰일이네, 길을 잃은 것 같아.",糟了，迷路了。,EM_Hero02_Deny_01
+CT_C02_UM_Normal_CaveInside_003,注意环境中的细节，打开新的通路。,Chú ý các chi tiết xung quanh để mở ra lối đi mới.,周りの状況をよく確認して、新しい通路を見つけなければなりません。,주변 환경을 살피면서 새로운 길로 가보자.,注意環境中的細節，打開新的通路。,EM_Drone1_Acknowledge_01
+CT_C02_UM_Normal_CaveDrop_001,呜哇，这地上有陷阱！,"Ối chà, dưới đất có bẫy kìa!",わっ、地面に罠が仕掛けられてるよ！,"으악, 바닥에 함정이 있어!",嗚哇，這地上有陷阱！,EM_Hero01_Frightened_01_B
+CT_C02_UM_Normal_CaveDrop_002,也许是破解迷宫的捷径。,Biết đâu đây là đường tắt để vượt qua mê cung.,この迷路を突破するポイントになるかもしれませんね。,아마도 미궁을 풀기 위한 단서일지도 몰라.,也許是破解迷宮的捷徑。,EM_Drone1_Questioning_01
+CT_C02_UM_Normal_CaveView_001,新的地点。,Địa điểm mới.,初めて来た場所だな。,새로운 장소다.,新的地點。,EM_Hero02_Praise_01
+CT_C02_UM_Normal_CaveView_002,山峦壮阔，可惜没时间多作停留。,"Núi non hùng vĩ quá, tiếc là không có thời gian nán lại lâu.",壮大な山々、素晴らしい景色です。眺める時間は十分ではありませんが。,"산맥이 웅장하게 펼쳐져 있어서 정말 장관이지만, 아쉽게도 오래 머무를 시간이 없어.",山巒壯闊，可惜沒時間多作停留。,EM_Drone1_Confirm_01_B
+CT_C02_UM_Normal_CaveSuccess_001,我有种预感，我们离成功不远了！,Tôi có linh cảm tụi mình sắp thành công rồi!,成功までは、そう遠くないような気がするよ！,우리가 성공에 가까워지고 있다는 생각이 들어!,我有種預感，我們離成功不遠了！,EM_Hero01_Confirm_01
+CT_C02_UM_Normal_CaveSightSeeing_001,贸易地的下方竟深不见底。,Không ngờ lòng đất bên dưới Khu Giao Thương lại sâu không thấy đáy thế này.,まさか貿易地域の地下に、これほど底しれぬ場所があるとは……,무역 지역 아래는 깊게 파여서 끝이 안 보여.,貿易地的下方竟深不見底。,EM_Hero02_Astonished_01
+CT_C02_UM_Normal_CaveSightSeeing_002,“你脚下的地面，是另一個深邃世界的屋顶。”,Mặt đất dưới chân cô chỉ là mái nhà của một thế giới sâu thẳm khác mà thôi.,「あなたが踏んでいる地面は、別の世界の屋根に繋がっている」ですか。,“네 발 밑의 땅은 더 깊은 세계의 지붕.”,「你腳下的地面，是另一個深邃世界的屋頂。」,EM_Drone1_Discover_02
+DLG_C02_UM_Normal_UMOutSide_001,抱歉啦，这批货物已经被预定了。,"Xin lỗi nhé, lô hàng này có người đặt trước mất rồi.",申し訳ないけど、この貨物は他の人が予約しているよ。,"죄송하지만, 이 화물들은 이미 예약이 끝났어요.",抱歉啦，這批貨物已經被預定了。,EM_Fnpc_Regret_01
+DLG_C02_UM_Normal_UMOutSide_002,大家都在为航海准备着，今天也要加油哦！,"Ai nấy đều đang chuẩn bị cho chuyến viễn du, hôm nay cũng cố lên nào!",出航に向けて、みんな準備にも精が出るね。今日も頑張りましょう！,다들 항해를 위해 준비 중이에요. 오늘도 힘내세요!,大家都在為航海準備著，今天也要加油哦！,EM_Fnpc4_Smile_01
+DLG_C02_UM_Normal_VendingMachineStart_001,哇哦，让我猜一猜，这个大盒子是干什么用的？,"Oa, để tôi đoán xem cái hộp to đùng này dùng để làm gì nhé!","あれ、この大きな箱はなに？
+……言わないでね、当ててみせるんだから。","와우, 이 큰 박스는 어디에 쓰는 건지 내가 한번 맞춰볼까?",哇哦，讓我猜一猜，這個大盒子是幹什麼用的？,DLG_C02_UM_Normal_VendingMachineStart_001
+DLG_C02_UM_Normal_VendingMachineStart_002,嗯？很多罐罐……嗯！我知道了！,Ừm? Nhiều lon nước thế... À! Tôi biết rồi!,缶がたくさん……あっ、わかった！,음? 수많은 깡통들... 아하! 알겠다!,嗯？很多罐罐……嗯！我知道了！,DLG_C02_UM_Normal_VendingMachineStart_002
+DLG_C02_UM_Normal_VendingMachineStart_003,是做饭用的！把罐罐扔进去，好吃的料理就出来了，对不对？,"Là máy nấu ăn! Bỏ mấy cái lon vào là ra món ngon ngay, đúng không?",料理を作ってくれるんだ！　缶を入れたら、美味しい料理を作ってくれるの。どう？　当たり？,"요리할 때 쓰는 거구나! 깡통을 던져서 넣으면 맛있는 음식이 나오는 거지, 그렇지?",是做飯用的！把罐罐扔進去，好吃的料理就出來了，對不對？,DLG_C02_UM_Normal_VendingMachineStart_003
+DLG_C02_UM_Normal_VendingMachineStart_004,是卖东西的。,Là máy bán hàng tự động.,これは……「作る」のではなく「売る」ものだ。,파는 물건이야.,是賣東西的。,DLG_C02_UM_Normal_VendingMachineStart_004
+DLG_C02_UM_Normal_VendingMachineStart_005,啊？里面住着一位商人吗？,Hả? Bên trong có ông chủ tiệm sống trong đó à?,え……このなかに商人さんがいるってこと？,아? 안에 상인이 살아?,啊？裡面住著一位商人嗎？,DLG_C02_UM_Normal_VendingMachineStart_005
+DLG_C02_UM_Normal_VendingMachineStart_006,你试了就知道。,Cậu thử đi rồi biết.,やってみればわかる。,직접 해보면 알아.,你試了就知道。,DLG_C02_UM_Normal_VendingMachineStart_006
+DLG_C02_UM_Normal_VendingMachineEnd_001,太好玩了，原来踢一脚才是正确的打开方式！,"Vui quá đi, hóa ra đá một cú mới là cách mở đúng chuẩn!",なるほどね！　蹴ると中身が出てくるってことなんだ！,"너무 재밌다, 사실 그냥 발로 차면 열리는 거였구나!",太好玩了，原來踢一腳才是正確的打開方式！,DLG_C02_UM_Normal_VendingMachineEnd_001
+DLG_C02_UM_Normal_VendingMachineEnd_002,你学得很快。,Cậu học nhanh phết đấy.,……ああ。物わかりがいいな。,빨리 배우네.,你學得很快。,DLG_C02_UM_Normal_VendingMachineEnd_002
+DLG_C02_UM_Normal_VendingMachineEnd_003,薇³小姐，我并不推荐您在地球这样做。,"Cô Vi³, tôi không khuyến khích cô làm thế này trên Trái Đất đâu.",……Vi³さん、このような行為は地球では許されませんよ？,"비³ 씨, 지구에서 이렇게 하는 것을 추천하지는 않습니다.",薇³小姐，我並不推薦您在地球這樣做。,DLG_C02_UM_Normal_VendingMachineEnd_003
+DLG_C02_UM_Normal_VendingMachineEnd_004,滋滋……滋……已损坏。,Rè rè... rè... Thiết bị hư hỏng.,……ザザ……壊れているようだ。,치직... 치... 파손 되었음.,滋滋……滋……已損壞。,
+DLG_C02_UM_Normal_LittleBoy_001,你还真是不死心啊，明明都被拒绝了。,"Nhóc đúng là ngoan cố thật, bị từ chối thẳng thừng rồi mà vẫn chưa chịu bỏ cuộc à?",本当に諦めが悪いんだね。明らかに断られてるっていうのに。,"정말로 끈질기네, 분명 거절당했는데도 말이야.",你還真是不死心啊，明明都被拒絕了。,EM_Mnpc2_Mock_01_b
+DLG_C02_UM_Normal_LittleBoy_002,就是，还折腾什么风利利，就算你跟着上去了能帮什么忙？,"Đúng đấy, còn bày đặt mấy trò Furinrin làm gì, có lên tàu được thì nhóc giúp được ích gì chứ?",そうだ、まだフリリンにこだわったりして……お前が行ったところで、どうやって役に立つっていうんだ？,그러니까 말이야. 푸린린은 또 뭔데? 네가 따라가면 도움이 될 거라고 생각해?,就是，還折騰什麼風利利，就算你跟著上去了能幫什麼忙？,EM_Mnpc3_Mock_01
+DLG_C02_UM_Normal_LittleBoy_003,呜呜……,Hu hu...,うう……,흑흑...,嗚嗚……,EM_Bnpc_Sad_01_B
+DLG_C02_UM_Normal_LittleBoy_004,歇了吧，无畏号不需要你这样小不点。,"Nghỉ đi nhóc, tàu <i>Dauntless</i> không cần một thằng nhóc con như mày đâu.",もう諦めろ。ドーントレス号にはお前のようなチビは必要ないんだ。,"포기해, 돈틀리스는 너 같은 꼬맹이는 필요 없어.",歇了吧，無畏號不需要你這樣小不點。,EM_Mnpc2_Brag_01
+DLG_C02_UM_Normal_LittleBoy_005,天天学你爸爸搞什么发明创造，当心哪天和他一样把自己弄没了喂！,"Đừng có ngày nào cũng bắt chước bố mày bày trò phát minh nữa, cẩn thận có ngày Quy Về giống ông ta đấy!",毎日発明に夢中になってるなんてさ、いつかお前も父親みたいに消えちまうのかもな！,"매일 네 아빠처럼 발명이고 뭐고 하다가, 어느 날 갑자기 똑같이 죽을 수도 있단 말이야!",天天學你爸爸搞什麼發明創造，小心哪天和他一樣把自己弄沒了喂！,EM_Mnpc3_Brag_01
+DLG_C02_UM_Normal_GirlPuzzle_001,姐姐和姐姐，来玩游戏吧！,"Các chị xinh đẹp ơi, lại đây chơi trò chơi với tụi em đi!",お姉ちゃんとお姉ちゃん、遊ぼうよ！,"언니들, 우리 게임할래요?",姐姐和姐姐，來玩遊戲吧！,EM_Gnpc_Interesting_01
+DLG_C02_UM_Normal_GirlPuzzle_002,好呀！是什么呢？,Được luôn! Chơi trò gì thế?,いいよ！　何で遊ぶの？,그래! 무슨 게임인데?,好呀！是什麼呢？,EM_Hero01_Interesting_01
+DLG_C02_UM_Normal_GirlPuzzle_003,黑色的黑变成洞，白色的白铺在底。,"Màu đen hóa thành hố sâu, màu trắng trải rộng bên dưới.",黒は穴になって、白は下に敷くんだよ。,"검은색은 구멍으로 변하고, 흰색은 바닥에 펼쳐진다.",黑色的黑變成洞，白色的白鋪在底。,
+DLG_C02_UM_Normal_GirlPuzzle_004,白花盛放于黑暗，黑雾裹挟住秘藏。,"Hoa trắng nở giữa đêm đen, sương đen giấu kín báu vật.",白い花は暗いところに咲いて、黒い霧の中にお宝があるの。,백화가 어둠 속에 피어나고 흑안개가 비밀을 감싼다.,白花盛放於黑暗，黑霧裹挾住秘藏。,
+DLG_C02_UM_Normal_GirlPuzzle_005,黑暗埋最深神秘，白雪化纯净瑰宝。,"Bóng tối chôn vùi bí ẩn sâu xa, tuyết trắng tan thành ngọc quý tinh khiết.",一番の謎は真っ黒の奥深くに閉じ込められて、白い雪が宝石にかわるんだ。,"어둠은 가장 깊고 신비롭고, 하얀 눈은 순수한 보석으로 변한다.",黑暗埋最深神秘，白雪化純淨瑰寶。,
+DLG_C02_UM_Normal_GirlPuzzle_006,什么黑什么白？,Gì mà đen với trắng thế?,黒？　白？　どういうことだ？,무슨 검은색 흰색?,什麼黑什麼白？,EM_Hero02_Questioning_01_B
+DLG_C02_UM_Normal_GirlPuzzle_007,谜面和谜底都在这里哟。,Câu đố và đáp án đều nằm ở trong đó đấy.,ヒントと答えは全部ここにあるよ。,수수께끼의 문제와 해답이 모두 여기에 다 있어요.,謎面和謎底都在這裡喲~,EM_Gnpc_Brag_01
+DLG_C02_UM_Normal_GirlPuzzle_008,还需要我再讲一遍吗？,Các chị có cần em đọc lại lần nữa không?,もう一度聞くの？,다시 얘기해 줄까요?,還需要我再講一遍嗎？,EM_Gnpc_Confused_01_B
+DLG_C02_UM_Normal_GirlPuzzle_009,再讲一遍谜语,Đọc lại câu đố,もう一度,한 번 더 얘기해 줘.,再講一遍謎語,
+DLG_C02_UM_Normal_GirlPuzzle_010,不用了,Không cần đâu,必要ない,괜찮아.,不用了,
+CT_C02_UM_Normal_ReturnAfterLH_001,咦？许多居民都不见了。,Ủa? Bao nhiêu cư dân biến đâu hết rồi.,変ですね。住民の人数が減りました。,어라? 주민들이 많이 안보이네요.,咦？許多居民都不見了。,EM_Hero04_Regret_01
+CT_C02_UM_Normal_ReturnAfterLH_002,被外星人抓走啦？,Bị người ngoài hành tinh bắt cóc rồi à?,宇宙人にさらわれたとか？,외계인에게 잡혀간 걸까요?,被外星人抓走啦？,EM_Hero01_Questioning_01
+CT_C02_UM_Normal_ReturnAfterLH_003,都上船了。,Họ lên tàu hết rồi.,みんな船に乗ったんだ。,다들 배에 탄 거야.,都上船了。,EM_Hero02_Confirm_01
+CT_C02_UM_Normal_ReturnAfterLH_004,我们也抓紧时间吧。,Chúng ta cũng tranh thủ nhanh lên thôi.,私たちも急ごう。,"그럼, 우리도 서둘러야 해.",我們也把握時間吧。,
+DLG_C02_UM_Normal_BoyReturn_001,你怎么一个人留在这里呀？,Sao cháu lại ở đây một mình thế?,なんで1人でここにいるの？,왜 여기에 혼자 있어?,你怎麼一個人留在這裡呀？,EM_Hero01_Questioning_01
+DLG_C02_UM_Normal_BoyReturn_002,呜呜……天空船……不要我。,Hu hu... Con tàu bầu trời... không nhận cháu.,うう……航空船……僕はいらないって。,흑흑... 배가... 제가 싫대요.,嗚嗚……天空船……不要我。,EM_Bnpc_Sad_01_B
+DLG_C02_UM_Normal_BoyReturn_003,我都听到了哦，你很想飞上天空，但是被大人们拒绝了对吧？,"Chú nghe hết rồi, cháu rất muốn bay lên trời nhưng bị người lớn từ chối đúng không?",知ってるよ。お前も空を飛びたいんだな。でも、大人たちに止められたんだろ？,"내가 아까 다 들었는데, 넌 하늘을 날고 싶은데 어른들이 못 가게 거절한 거지, 맞지?",我都聽到了哦，你很想飛上天空，但是被大人們拒絕了對吧？,
+DLG_C02_UM_Normal_BoyReturn_004,我跟你一样，也被拒绝了。,"Chú cũng giống cháu, cũng bị từ chối đấy.",俺もお前と一緒だ。断られたんだよ。,나도 너랑 같아. 나도 못 가게 거절당했어.,我跟你一樣，也被拒絕了。,EM_Hero05_Sigh_01
+DLG_C02_UM_Normal_BoyReturn_005,欸？叔叔也是吗？,Ơ? Chú cũng bị thế à?,え？　おじさんも？,어? 아저씨도요?,欸？叔叔也是嗎？,EM_Bnpc_Confused_01_B
+DLG_C02_UM_Normal_BoyReturn_006,嗯，不过那艘船启航，会给许多人造成麻烦的。,"Ừ, nhưng con tàu đó mà cất cánh sẽ gây rắc rối cho rất nhiều người.",ああ……でもあの船が旅立ったなら、いろんな人に迷惑がかかるんだ……,"그래, 하지만 그 배가 이륙하면 많은 사람들에게 폐를 끼칠 거야.",嗯，不過那艘船啟航，會給許多人造成麻煩的。,EM_Hero05_Doubt_01
+DLG_C02_UM_Normal_BoyReturn_007,所以我决定自己想更好的办法。,Nên chú quyết định tự nghĩ ra một cách tốt hơn.,だから、いい方法を考えよう。,그래서 나는 스스로 더 좋은 방법을 생각하기로 결정했지.,所以我決定自己想更好的辦法。,EM_Hero05_Confirm_01
+DLG_C02_UM_Normal_BoyReturn_008,好哎，那叔叔想出来了记得告诉我哦。,"Hay quá, bao giờ chú nghĩ ra thì nhớ kể cho cháu nghe với nhé.",わーい！　じゃいい方法が思いついたら教えてね。,진짜요? 아저씨가 생각해 내면 꼭 알려줘야 돼요.,好欸，那叔叔想出來了記得告訴我哦。,EM_Bnpc_Smile_01_B
+DLG_C02_UM_Normal_Kid1_001,你捡的罐子没我的大！,Cái hũ cậu nhặt không to bằng của tớ!,君が拾った缶は、僕のより小っちゃい！,네가 주운 병은 내 것보다 작대요!,你撿的罐子沒我的大！,EM_Bnpc_Smile_01
+DLG_C02_UM_Normal_Kid1_002,呜呜呜…你为什么砸我的罐子！你赔…,Hu hu hu... Sao cậu lại đập vỡ hũ của tớ! Đền đi...,ううう……なんで僕の缶を壊したの！　弁償してよ！,흑흑흑… 내 병 부수지 마! 돌려내...,嗚嗚嗚……你為什麼砸我的罐子！你賠……,EM_Bnpc_Sad_01_B
+DLG_C02_UM_Normal_Kid1_003,哈哈哈~你捡的罐子一敲就碎！,HA HA HA! Cái hũ cậu nhặt gõ nhẹ một cái đã vỡ tan rồi!,あはは！　君の缶は叩いたらすぐ壊れちゃうよ！,하하하~ 네가 주운 병은 발로 차니까 바로 부서진대요!,哈哈哈~你撿的罐子一敲就碎！,EM_Bnpc_Mock_01_B
+DLG_C02_UM_Normal_Kid2_001,你捡的罐子没我的长！,Cái hũ cậu nhặt không cao bằng của tớ!,あなたが拾った缶はあたしのより短い！,네가 주운 병은 내 것보다 짧대요!,你撿的罐子沒我的長！,EM_Gnpc_Smile_01
+DLG_C02_UM_Normal_Kid2_002,咿~咿~咿~…碎了…咿~咿~咿~,Hức... Vỡ mất rồi... hu hu...,わ〜〜壊れた……,으~ 아~ 앙... 부서졌어... 으~ 아~ 앙~,咿~咿~咿~……碎了……咿~咿~咿~,EM_Gnpc_Sad_01_B
+DLG_C02_UM_Normal_Kid3_003,看吧？你捡的罐子中看不中用！,Thấy chưa? Cậu nhặt phải cái hũ đẹp mã mà vô dụng rồi!,ほら、あなたが拾った缶はきれいだけど使えない！,봐봐? 네가 주운 병들은 다 쓸모없는 것들이야!,看吧？你撿的罐子中看不中用！,EM_Gnpc_Brag_01_B
+DLG_C02_SH_Normal_SecondMeetCooker_001,太好吃了！真是谢谢你们！,Ngon tuyệt vời! Cảm ơn các cô nhiều lắm!,とてもおいしいわ！　本当にありがとうございます！,너무 맛있어요! 정말 감사합니다!,太好吃了！真是謝謝你們！,EM_Fnpc3_Worship_01_b
+CT_C02_UM_Normal_InvestigateWatch_001,整五又三分之一大刻，黄月旋转的圈数。,"Đúng năm và một phần ba đại khắc, số vòng quay của Hoàng Nguyệt.",大きな目盛りが5と1/3、それが黄月が回転した数だよ。,오로스가 회전한 횟수가 바로 5와 1/3 큰 눈금이야.,整五又三分之一大刻，黃月旋轉的圈數。,EM_Hero01_Interesting_01_B
+CT_C02_UM_Normal_InvestigateWatch_002,噢，相当于地球的二十年。,"Ồ, tương đương 20 năm Trái Đất.",それは、地球の20年に等しいな。,"오, 지구의 20년 정도인가.",噢，相當於地球的二十年。,EM_Hero02_Interesting_01
+CT_C02_UM_Normal_InvestigateWatch_003,也是莱离开的时间。,Cũng chính là khoảng thời gian Lam rời đi.,そして、Λがいなかった時間――,라이가 떠난 시간이기도 하고.,也是萊離開的時間。,EM_Hero01_Confirm_01_B
+CT_C02_UM_Normal_InvestigateWatch_004,那你岁数比我大呢。,Vậy là cậu nhiều tuổi hơn tôi đấy.,それなら、私より年上か？,"그럼, 네가 나보다 나이가 많네.",那你歲數比我大呢。,EM_Hero02_Interesting_01_B
+CT_C02_UM_Normal_InvestigateCoord_001,日风港开埠史，已记入你的笔记本，雁。,"Lịch sử khai trương Cảng Nhật Phong đã được lưu vào Sổ Ghi Chép của cô rồi, Yan.",日風港開港の歴史については、あなたのノートに書いてありますよ、雁。,"옌, 윈드워드 포트 개항 역사를 네 노트에 기록해놨어.",日風港開埠史，已記入你的筆記，雁。,EM_Drone1_Confirm_01
+DLG_C02_UM_Normal_QuarterMaster_001,接下来的战斗必定很艰险，来看看这些补给品吧。,"Trận chiến sắp tới hẳn sẽ rất cam go, xem qua mấy món đồ tiếp tế này đi.",これからの戦いは厳しくなるだろう。ここで物資を補給していくといい。,곧 험난한 여정이 시작될 것입니다. 필요한 보급품을 구매하세요.,接下來的戰鬥必定很艱險，來看看這些補給品吧。,
+DLG_C02_UM_Normal_QuarterMaster_002,购买,Mua vật phẩm,購入,구매하기,購買,
+DLG_C02_UM_Normal_QuarterMaster_003,再见,Tạm biệt,購入しない,이만 가볼게요.,再見,
+DLG_C02_UM_Normal_PrinceGuardLeave_001,你们想回到贸易地做战斗准备？我可以为你们指条明路。,Các vị muốn quay lại Khu Giao Thương chuẩn bị chiến đấu à? Tôi có thể chỉ đường cho.,貿易地域に戻って準備したいのか？\nそれなら道を教えてやるよ。,무역 지역으로 돌아가 전투에 대비하고 싶다고요? 그렇다면 길을 안내해 드리죠.,你們想回到貿易地做戰鬥準備？我可以為你們指條明路。,
+DLG_C02_UM_Normal_PrinceGuardLeave_002,是的，我们想回到地面上,"Đúng vậy, chúng tôi muốn quay lên mặt đất.",貿易地域に戻る,"네, 지상으로 올라가고 싶어요.",是的，我們想回到地面上,
+DLG_C02_UM_Normal_PrinceGuardLeave_003,不用了，谢谢,"Không cần đâu, cảm ơn.",貿易地域に戻らない,"아니요, 괜찮아요.",不用了，謝謝,
+DLG_C02_UM_Normal_PrinceGuardReturn_001,回到莱的藏身处,Quay về chỗ ẩn náu của Lam,Λの隠れ場所に戻る,라이의 은신처로 돌아가기,回到萊的藏身處,
+DLG_C02_UM_Normal_PrinceGuardReturn_002,离开,Rời đi,会話を終了する,떠나기,離開,

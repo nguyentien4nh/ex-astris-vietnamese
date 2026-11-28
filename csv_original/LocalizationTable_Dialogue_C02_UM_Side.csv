@@ -1,0 +1,126 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+CT_C02_UM_Side01_Welcome_001,星铎棋室现已重新开门迎客，千万不要错过啦！,The Astra-Do parlor is now open again for business. Don't miss us for anything!,"よってらっしゃい、みてらっしゃい！
+アストラ・ド会館の新装開店だよ。お見逃しなく！",아스트라-도실이 재오픈 되었습니다. 절대 놓치지 마세요!,星鐸棋室現已重新開門迎客，千萬不要錯過啦！,EM_Fnpc_Welcome_01
+DLG_C02_UM_Side01_CasinoOwner1_001,各位，欢迎来到日风港最为精彩的地方。,"Welcome to the most exciting place of Port Windward, good people.",みなさん、日風港で最もエキサイティングな場所にようこそ。,윈드워드 포트에서 가장 멋진 곳에 오신 여러분을 환영합니다.,各位，歡迎來到日風港最為精彩的地方。,EM_Mnpc4_Welcome_01
+DLG_C02_UM_Side01_CasinoOwner1_002,这位小姐，您看上去很有星铎棋的天赋。,"You seem to have a knack for Astra-Do, young lady.",そこの、見るからに「アストラ・ド」が上手そうなお嬢さん！,"아가씨, 아스트라-도에 재능이 있으시네요.",這位小姐，您看上去很有星鐸棋的天賦。,EM_Mnpc4_Confirm_01
+DLG_C02_UM_Side01_CasinoOwner1_003,略懂一二。,I just know the rules.,……まあ、それほどでもないが？,조금 할 줄 알아요.,略懂一二。,EM_Hero02_Confirm_01
+DLG_C02_UM_Side01_CasinoOwner1_004,太好了，有位大人高价悬赏棋艺高手，只要完成所有挑战，就能获得前所未有的铎金大奖！,Awesome. A generous master has placed a huge bounty in search of an Astro-Do master. Beat every challenge to win an unprecedented sum of Doron!,謙遜なさらなくても。実は今、アストラ・ドの達人を探していたんですよ。「あるお方」が、すべての挑戦をクリアした者に超高額な褒美……とんでもない量のドロニウムをプレゼントすると！,잘 됐습니다. 안 그래도 어떤 분께서 고가의 현상금을 내걸고 아스트라-도를 잘하는 고수분을 찾고 있습니다. 모든 도전을 완수하면 어마어마한 도로를 얻을 수 있답니다.,太好了，有位大人高價懸賞棋藝高手，只要完成所有挑戰，就能獲得前所未有的鐸金大獎！,EM_Mnpc4_Exaggerate_01_b
+DLG_C02_UM_Side01_CasinoOwner1_005,没兴趣。,Not interested.,……悪いけど、興味がないな。,별 관심 없는데요.,沒興趣。,EM_Hero02_Detest_01_B
+DLG_C02_UM_Side01_CasinoOwner1_006,等等，调查员小姐，我们现在非常缺钱呢！,"WAIT! Lady Investigator, we're really short on money right now!","雁、ちょっと待って！
+……実は今、私たちちょっと金欠なんだよ……！","잠깐만, 조사원 아가씨, 우린 지금 돈이 굉장히 부족하다고!",等等，調查員小姐，我們現在非常缺錢呢！,EM_Hero01_BitterSmile_01
+DLG_C02_UM_Side01_CasinoOwner1_007,好吧，速战速决。,Fine. I don't have all day.,……仕方ないな。手っ取り早く終わらせるか。,"알았어, 빨리하시죠.",好吧，速戰速決。,EM_Hero02_Awkward_01_B
+DLG_C02_UM_Side01_CasinoOwner1_008,很好！共有五场挑战，难度依次递增，第一位擂主就在那边。,Fantastic! There are five challenges of increasing difficulty. Your first challenger is just right there.,それはよかった！　全部で5つのチャレンジがありますが、徐々に難易度が上がります。それでは、最初の相手はあちらにいらっしゃいますから。,"좋습니다! 총 5번의 도전 경기가 진행되며, 난이도는 점차 어려워집니다. 첫 번째 상대는 바로 저쪽에 있습니다.",很好！共有五場挑戰，難度依次遞增，第一位擂主就在那邊。,EM_Mnpc4_Happy_01
+DLG_C02_UM_Side01_Cai1_001,下这边还是下那边，这是一个值得思考的问题。,To place a piece here or there? That is a question worth thinking about.,どこに打つべきか、考えがいがある問題ですね。,"이쪽에 두느냐, 그쪽에 두느냐, 그것이 문제로다.",下這邊還是下那邊，這是一個值得思考的問題。,EM_Mnpc2_Think_01_b
+DLG_C02_UM_Side01_CaiLoose_001,你的思考还不够深入。,You're not thinking hard enough.,あなたの思考はまだまだ浅いですね。,좀 더 생각을 해보세요.,你的思考還不夠深入。,EM_Mnpc2_Sad_01
+CT_C02_UM_Side01_CaiStartGame_001,我接触星铎棋还没多久，但已为它的奥妙着迷。,"I just started playing Astra-Do, but I'm captivated by its wonders.",アストラ・ドに触れてまだ日が浅いですが、素晴らしさに魅了されました……,"아스트라-도를 접한 지 얼마 되지 않았지만, 이미 그 매력에 사로잡혔어요.",我接觸星鐸棋還沒多久，但已為它的奧妙著迷。,EM_Mnpc2_Interesting_01
+CT_C02_UM_Side01_CaiStartGame_002,据说星铎棋来自地球，你也是吗？,They say Astra-Do came from Earth. Are you from Earth as well?,アストラ・ドは地球から伝わってきたものらしいのですが、あなたも地球から来たのですか？,"아스트라-도가 지구에서 온 거라고 하던데, 당신도 그런가요?",據說星鐸棋來自地球，你也是嗎？,EM_Mnpc2_Think_01
+CT_C02_UM_Side01_CaiStartGame_003,不错。,That's right.,悪くないな。,네.,不錯。,EM_Hero02_Confirm_01
+CT_C02_UM_Side01_CaiInGame_001,糟糕！被你发现了弱点。,Oh dear! You found the weakpoint.,おっと、私の弱点を見破られましたね。,아이고! 허점을 드러냈군요.,糟糕！被你發現了弱點。,
+DLG_C02_UM_Side01_YouWenLoose_001,哈！很久没有遇到那么菜的人了。,Hah! I haven't played against such a careless rookie for a while.,ハハ！　こんなに下手くそなやつは久しぶりだぜ。,풋! 이 정도로 실력이 형편없는 사람은 오랜만에 또 보네.,哈！很久沒有遇到那麼菜的人了。,EM_Mnpc3_Brag_01_b
+DLG_C02_UM_Side01_YouWen1_001,有兴趣来下棋吗，赢了那个菜鸟我就做你的对手。,Interested in the game? Beat that loser and you'll get to play against me.,俺様と勝負したいだと？　だったらまずあそこにいる弱虫に勝ってみろ。そしたらチャンスをやってもいいぜ。,나랑 한 판 붙으려고? 저 친구부터 이기고 다시 와.,有興趣來下棋嗎？贏了那個菜鳥我就做你的對手。,EM_Mnpc3_Brag_01
+DLG_C02_UM_Side01_CaiWin1_001,赢了最菜的没什么了不起，有本事和本大爷切磋切磋。,You only defeated the lousiest of the bunch. Play with me if you dare.,弱い者いじめをしたってちっとも面白くねぇからな、俺様が相手になってやろう。,"실력이 없는 사람을 이긴 건 자랑이 아니야, 실력에 자신 있다면 나랑 붙어보던지.",贏了最菜的沒什麼了不起，有本事和本大爺切磋切磋。,EM_Mnpc3_Brag_01_b
+DLG_C02_UM_Side01_CaiWin1_002,嘁，这个地球人不简单，你试了就知道。,Tsk. This Earther is something else entirely. You'll see.,この地球人は只者ではありません。油断大敵ですよ。,"쳇, 이 지구인 쉽지 않아. 해보면 알 거야.",嘁，這個地球人不簡單，你試了就知道。,EM_Mnpc2_Regret_01_b
+DLG_C02_UM_Side01_CaiWin1_003,放马过来。,Let's play.,やれるならやってみろ。,덤벼.,放馬過來。,EM_Hero02_Warning_01
+CT_C02_UM_Side01_YouWenStart_001,下棋这么久，第一次和地球人切磋，真是兴奋！,I've been playing for a while and this my first time against an actual Earther! I'm so excited.,地球人と対局するのは初めてだ、興奮するぜ！,"오랫동안 아스트라-도를 두었지만, 지구인과의 첫 대결이라니 정말 흥분되네!",下棋這麼久，第一次和地球人切磋，真是興奮！,EM_Mnpc3_Happy_01
+CT_C02_UM_Side01_YouWenStart_002,听着地球人，我可不会手下留情！,"Listen up, Earther. I am merciless!",いいか、そこの地球人。俺は手加減しないぞ！,"지구인 잘 들어, 나는 절대 안 봐줄 거야!",聽著地球人，我可不會手下留情！,EM_Mnpc3_Brag_01
+CT_C02_UM_Side01_YouWenInGame_001,切，一点小失误而已，再来！,Tsk. Just a minor slip. Let's keep playing!,チッ、ミスっただけだ！　もう一回！,"쳇, 조금 실수한 거야, 한 판 더 해!",切，一點小失誤而已，再來！,
+CT_C02_UM_Side01_YouWenInGame_002,哈，就是这种手感，接招吧！,Hah! I'm getting in the groove. Take that!,よし、最善手だ……これでどうだ！,"하, 감이 왔어, 받아라!",哈，就是這種手感，接招吧！,EM_Mnpc3_Brag_01_b
+DLG_C02_UM_Side01_YouWenWin1_001,……很久没遇到这么强的人了。,...I haven't met an adversary as good as this for a while.,こんなに強ぇやつは……久しぶりだぜ。,...이렇게 강한 상대는 오랜만이야.,……很久沒遇到這麼強的人了。,EM_Mnpc3_Please_01_b
+DLG_C02_UM_Side01_YouWenWin1_002,来说说“那位大人”，究竟是何方神圣？,"Tell me who that ""generous master"" exactly is.",さっき話してた、「あのお方」とは誰だ？,"전에 말했던 ""그분""은 대체 어디서 오신 분이야?",來說說「那位大人」，究竟是何方神聖？,
+DLG_C02_UM_Side01_YouWenWin1_003,哎，以我的实力连楼上两位双子星都没法打赢，更别提他了。,"Well, I can't even beat the twins upstairs. I'm definitely no match against him.",俺様の実力じゃあ、上にいる2人にも勝てねぇ……ましてやあのお方にはな……,"어휴, 내 실력으로는 위층의 쌍둥이도 못 이기는 데 그분은 말할 것도 없지.",哎，以我的實力連樓上兩位雙子星都沒法打贏，更別提他了。,EM_Mnpc3_Sigh_01
+DLG_C02_UM_Side01_YouWenWin1_004,呵，那就先把你们都击败。,Hmph. I guess I'll have to beat you all first.,そうか、ならお前達から倒せばいいということだな。,"흥, 그럼 너희들부터 처리하면 되겠네.",呵，那就先把你們都打敗。,EM_Hero02_Unhappy_01
+DLG_C02_UM_Side01_ShanStart_001,疾风知劲草，落子无悔棋。,Stormy winds know the hardy grass. A piece placed is a piece to last.,"厳しい試練があってこそ、強さが証明される。
+一度決めたが最後、後戻りをすることはできない。","거센 바람이 불어야 억센 풀임을 알고, 이미 놓은 수에는 후회하지 않으리.",疾風知勁草，落子無悔棋。,
+DLG_C02_UM_Side01_ShanStart_002,阿尔林铎人还会二次创作地球诗歌……少见。,I never expected the Allindish to make creative versions of Earth poetry... A rare sight indeed.,驚きました……まさかアリンド人が地球の名言を知っているとは思いませんでしたよ。,지구에 있는 시를 재창작 하는 알린도인이라... 보기 드무네요.,阿爾林鐸人還會二次創作地球詩歌……少見。,EM_Drone1_Surprise_01
+DLG_C02_UM_Side01_ShanStart_003,呵呵，这是那位大人的爱好。,Haha. It's what that master enjoys.,ふふ、これもあのお方の趣味ですよ。,"호호, 그것이 바로 그분의 언어유희랍니다.",呵呵，這是那位大人的愛好。,EM_Fnpc3_Happy_01_b
+DLG_C02_UM_Side01_ShanStart_004,请问您和那位大人交过手吗？,Have you ever played against the master?,あのお方って人と、手合わせしたことがあるの？,혹시 그분과 대결해 본 적이 있나요?,請問您和那位大人交過手嗎？,EM_Hero01_Uncertain_01
+DLG_C02_UM_Side01_ShanStart_005,必须战胜星铎棋室第一高手才有资格。,Only the one who can defeat the best player in the Astra-Do Parlor is allowed to start such a challenge.,いいえ、残念ながら私にはその資格はありません。,아스트라-도실에 있는 최강자를 이겨야 자격이 주어진답니다.,必須戰勝星鐸棋室第一高手才有資格。,EM_Fnpc3_Regret_01_b
+DLG_C02_UM_Side01_ShanStart_006,不过，我倒是听说那是一位美丽的女士。,But I heard that the master is a beautiful lady.,ですが、美しい女性だと伺ったことがあります。,소문에는 그분께서는 상당한 미인이라고 들었습니다.,不過，我倒是聽說那是一位美麗的女士。,
+CT_C02_UM_Side01_ShanStartGame_001,天下棋艺，唯快不破。,Speed lets me beat all games.,対局は常に、速戦即決が掟です。,아스트라-도에서 오로지 속도가 최고입니다.,天下棋藝，唯快不破。,
+CT_C02_UM_Side01_ShanStartGame_002,棋风如人，你又是何种？,Game reveals character. And what type of character are you?,棋風は人を表す。あなたはどんな人なのでしょうか。,"아스트라-도 대국 전략에서 사람을 알 수 있다고, 그럼 당신은 어떤 사람입니까?",棋風如人，你又是何種？,EM_Fnpc3_Happy_01_b
+CT_C02_UM_Side01_ShanInGame_001,精准而迅速的袭击，我感受到了。,I can feel your precise and rapid strikes.,迅速で正確。私はそう思いました。,"정확하고 빠른 공격, 이런 느낌이라, 알겠습니다.",精準而迅速的襲擊，我感受到了。,
+CT_C02_UM_Side01_ShanInGame_002,你的防御有破绽。,There is a weakness in your defense.,受けてばかりならば、その隙を突きましょう。,당신의 방어에는 허점이 있습니다.,你的防禦有破綻。,EM_Fnpc3_Smile_01_b
+DLG_C02_UM_Side01_ShanWin_001,完美的对战策略，向您致敬。,A perfect battle strategy. You have earned my respect.,完璧な戦略でした。あなたに敬意を表します。,완벽한 전략이었습니다. 존경을 표합니다.,完美的對戰策略，向您致敬。,EM_Fnpc3_Happy_01
+DLG_C02_UM_Side01_ShanWin_002,命运的交战已拉开序幕，去吧。,Fate beckons you to another battle. Go.,運命の戦いが始まりました……行ってください。,운명적인 전투의 막이 이미 열렸습니다. 어서 가보세요.,命運的交戰已拉開序幕，去吧。,
+DLG_C02_UM_Side01_ZhiStart_001,能与地球的来客下棋，我很荣幸。,I am honored to play against a visitor from Earth.,地球から来たお客さんと対局できるなんて、光栄です。,지구에서 오신 분과 이렇게 아스트라-도를 할 수 있다니 영광입니다.,能與地球的來客下棋，我很榮幸。,EM_Fnpc_Smile_01
+DLG_C02_UM_Side01_ZhiStart_002,您对地球的故事很感兴趣吗？,Are you interested in stories from Earth?,地球の話に興味があるの？,지구에 대한 이야기에 관심이 많으신가요?,您對地球的故事很感興趣嗎？,EM_Hero01_Questioning_01
+DLG_C02_UM_Side01_ZhiStart_003,倒不如说，我对地球人类的棋艺非常好奇。毕竟星铎棋就是来自那里。,"More like I'm curious about how humans from Earth play this game. After all, it is the birthplace of Astra-Do.",正確に言うと、私は地球人の棋力に興味があるのです。何せ、地球はアストラ・ドの発祥地ですから。,그것보단 지구인의 보드게임에 대해 관심이 많습니다. 아스트라-도 역시 지구에서 건너왔다고 하더군요.,倒不如說，我對地球人類的棋藝非常好奇。畢竟星鐸棋就是來自那裡。,EM_Fnpc_Confirm_01_B
+DLG_C02_UM_Side01_ZhiStart_004,地球人找乐子的方法很多，可不止下棋一种。,People from Earth engage in a wide range of hobbies. Playing board games is just one of them.,地球には色々な遊びがある……これはその中の1つに過ぎない。,지구에는 보드게임 말고도 다른 여러 게임들이 있어요.,地球人找樂子的方法很多，可不止下棋一種。,EM_Hero02_BitterSmile_01
+DLG_C02_UM_Side01_ZhiStart_005,哦？可惜命运相汇的时光是如此短暂。,Oh? A pity this fateful meeting has to be so short.,ほう……そうなんですね。運命がもたらす時間がもっと長ければいいんですが……,그렇군요? 운명적인 만남의 시간이 이토록 짧을 줄이야.,哦？可惜命運相會的時光是如此短暫。,EM_Fnpc_Confused_01
+CT_C02_UM_Side01_ZhiStartGame_001,世界如棋盘，万象乃棋子。,"The world is the board, and the discs represent every entity.",この盤面は世界、そしてすべてのものは皆コマ……,"세계는 판면과 같고, 만물은 아스트라-도 알이니.",世界如棋盤，萬象乃棋子。,EM_Fnpc_Smile_01
+CT_C02_UM_Side01_ZhiStartGame_002,我是思考的主人，时间的仆从。,I am the master of thought and servant of time.,思考には勝てるが、時の流れには負ける。,"나는 사상의 주인이자, 시간의 종입니다.",我是思考的主人，時間的僕從。,
+CT_C02_UM_Side01_ZhiInGame_001,暂时的退败是最好的蛰伏。,A temporary setback is the best ambush.,逃げて、じっと待つことも時には必要です。,잠깐의 패배는 다시 승리하기 위한 최선의 준비입니다.,暫時的退敗是最好的蟄伏。,EM_Fnpc_Angry_01_B
+CT_C02_UM_Side01_ZhiInGame_002,在我眼前，你的思维无处可逃。,Your thoughts have no where to hide before my gaze.,私の目はあなたの心の中まで見透かせます。,"내 눈앞에서, 당신이 무엇을 하든 빠져나갈 곳이 없어요.",在我眼前，你的思維無處可逃。,
+DLG_C02_UM_Side01_ZhiAgain_001,放慢你的思绪，拥抱可能性的艺术。,Ease your thoughts and embrace the art of possibilities.,思考を緩ませ……可能性の芸術を受け入れなさい。,"조급하게 생각하지 말고, 예술의 가능성을 품어보세요.",放慢你的思緒，擁抱可能性的藝術。,EM_Fnpc_Smile_01
+DLG_C02_UM_Side01_ZhiWin_001,值得尊敬的对手。,A most admirable antagonist.,尊敬に値する相手だ。,존경할 만한 분이네요.,值得尊敬的對手。,
+DLG_C02_UM_Side01_ZhiWin_002,没想到……我还差的很远。,I didn't expect this... The difference between our skills is simply too vast.,負けました……私もまだまだですね。,생각지도 못했습니다... 저는 아직 갈 길이 멀었네요.,沒想到……我還差得很遠。,EM_Fnpc_Regret_01
+DLG_C02_UM_Side01_ZhiWin_003,雁下得非常精彩呢。,Yan played a really exciting game.,雁、すごいね！,옌이 훌륭하게 해냈어.,雁下得非常精彩呢。,EM_Hero01_Smile_01
+DLG_C02_UM_Side01_ZhiWin_004,不，我是说，和那位大人的距离。,No. I was referring to me and the master.,いいえ、私が言っているのはあのお方との差です。,"아뇨, 제 말은 저와 그분의 차이를 얘기하고 있는 겁니다.",不，我是說，和那位大人的距離。,
+DLG_C02_UM_Side01_ZhiWin_005,那究竟是谁？,Who exactly is the master?,あのお方とは一体何者なんだ？,그분은 대체 어떤 분인가요?,那究竟是誰？,EM_Hero02_Uncertain_01_B
+DLG_C02_UM_Side01_ZhiWin_006,一位早慧的少年，他的智慧曾引领我。,A youth of precocious wisdom. He once led me with his great intellect.,1人の、聡明な少年……私はかつて、彼の知恵に導かれたことがあります。,"어릴 적부터 아주 총명하신 분입니다, 그분의 지혜가 저를 이끌어주셨죠.",一位早慧的少年，他的智慧曾引領我。,EM_Fnpc_Thinking_01
+DLG_C02_UM_Side01_ZhiWin_007,咦，和闪的描述居然没有一点相似……,Huh? This is completely different from what Shan told us...,あれ……シャンが言ってた人と全然違うね？,"음, 샨의 묘사와는 거리가 먼 데...",咦，和閃的描述居然沒有一點相似……,EM_Hero01_Uncertain_01_B
+DLG_C02_UM_Side01_CasinoOwner2_001,来自地球的这位小姐，您的棋艺的确使人惊叹。,"Lady from Earth, your expertise in this game is truly astounding.",地球から来たお嬢さん、あなたの腕前は本当に素晴らしい……,지구에서 온 아가씨... 당신의 기술들은 정말이지 감탄을 자아냅니다.,來自地球的這位小姐，您的棋藝的確使人驚嘆。,EM_Mnpc4_Smile_01_b
+DLG_C02_UM_Side01_CasinoOwner2_002,哦？要开启“最终挑战”了？,Oh? Is the final challenge about to start?,もう「最終戦」なのか？,"오? ""마지막 도전""이 시작되는 건가요?",哦？要開啟「最終挑戰」了？,EM_Hero02_Surprise_01
+DLG_C02_UM_Side01_CasinoOwner2_003,它在二楼通道的尽头等待着。如果是您……也许真的可以成功。,It awaits you at the end of the second floor corridor. You... might be the one who can beat the game.,最後のチャレンジは、2階廊下の奥であなたを待っています。お嬢さんなら……クリアできるかもしれません。,2층 통로의 끝에서 기다리고 있습니다. 당신이라면... 정말 성공할지도 모릅니다.,它在二樓通道的盡頭等待著。如果是您……也許真的可以成功。,EM_Mnpc4_Please_01
+DLG_C02_UM_Side01_CasinoOwner2_004,愿莱拉庇佑您。,May Laylah watch over you.,ライラのご加護がありますように。,라일라 님의 가호가 있기를.,願萊拉庇佑您。,
+CT_C02_UM_Side01_ToEnd_001,没想到雁下棋这么厉害！地球人类都这样吗？,"You're such an awesome player, Yan! Does every Earther play as good as you?","雁、ほんとに強いんだね！
+地球人って、もしかしてみんなアストラ・ドが得意なの？",옌이 보드게임을 이렇게 잘 하는 줄은 몰랐어! 지구인들은 다 잘하는 거야?,沒想到雁下棋這麼厲害！地球人類都這樣嗎？,EM_Hero01_Happy_02
+CT_C02_UM_Side01_ToEnd_002,雁的棋艺水平在人类中处于前10%，算是个高手。,"With regard to board game skills, Yan is rated at top 10% amongst humans, making her a master by definition.",雁の腕は全地球人の中でも上位に入ります。達人と言っても過言ではありません。,옌의 보드게임 실력은 상위 10% 정도로 고수라고 볼 수 있습니다.,雁的棋藝水準在人類中處於前10%，算是個高手。,EM_Drone1_Confirm_01_B
+CT_C02_UM_Side01_ToEnd_003,哇，是向厉害的老师学习的吗？,Wow! Did you learn from a really good instructor?,すごい大先生の弟子だったとか？,"와, 실력이 엄청 대단한 선생님께 배운 거야?",哇，是向厲害的老師學習的嗎？,EM_Hero01_Interesting_01
+CT_C02_UM_Side01_ToEnd_004,小时候一位前辈教的，手熟而已。,A teacher taught me when I was just a girl. I just kept practicing.,子供の頃に先輩から教わった……経験を積み重ねれば誰にでもできることだ。,어렸을 때 아는 선배가 가르쳐 줬어. 그래서 익숙했을 뿐이야.,小時候一位前輩教的，手熟而已。,EM_Hero02_Detest_01_B
+CT_C02_UM_Side01_InRoom_001,奇怪，这里好像一个人都没有。,Strange. I don't think there's anyone here.,あれ、ここには誰もいないみたい。,"이상하네, 여기 아무도 없는 거 같아.",奇怪，這裡好像一個人都沒有。,EM_Hero01_Uncertain_01_B
+CT_C02_UM_Side01_InRoom_002,下了一半的棋局……,An unfinished game...,対局が途中で終わっている……,끝나지 않은 아스트라-도…,下了一半的棋局……,EM_Hero02_Uncertain_01_B
+CT_C02_UM_Side01_InRoom_003,我们先到处看看吧，也许那位大人还没到呢。,We should take a look around. Perhaps that master isn't here yet.,ちょっとこの辺、見てみようか。あのお方って人はまだ来てないみたいだし。,"일단 주변을 좀 돌아보자, 아직 안 왔을 수도 있잖아.",我們先到處看看吧，也許那位大人還沒到呢。,
+CT_C02_UM_Side01_Book_001,康斯坦丁·齐奥尔科夫斯基的《在地球之外》。,Outside the Earth by Konstantin Tsiolkovsky.,『地球の外で』――著者はコンスタンチン・ツィオルコフスキーです。,콘스탄틴 치올코프스키의 <지구의 저 너머로>.,康斯坦丁·齊奧爾科夫斯基的《在地球之外》。,EM_Drone1_Confirm_01
+CT_C02_UM_Side01_Book_002,这里也有地球的小说，谁带来的？,A novel from Earth? Who brought it here?,"こんなところに地球の小説が……？
+いったい誰が持ってきたんだ？",여기에도 지구의 소설이 있다고? 누가 갖고 온 거지?,這裡也有地球的小說？誰帶來的……,EM_Hero02_Amaze_01
+CT_C02_UM_Side01_Message_001,通信记录——莱与帕尔·林德。,Message log—Lam and Bohr Lindor.,通信記録――Λ、ボア・リンドル,통신 기록 ─ 라이와 보어 린도.,通訊記錄——萊與帕爾‧林德。,EM_Drone1_Discover_01
+CT_C02_UM_Side01_Message_002,看来莱和那个男人交往甚密。,Lam seems to have a close relationship with Captain Bohr.,どうやら2人は親しい仲だったようだな。,라이 씨랑 보어 단장님은 사이가 가까웠나 봐.,看來萊和帕爾團長交往甚密。,EM_Hero02_Realize_01_B
+CT_C02_UM_Side01_Message_003,不如说，是帕尔团长在莱心中种下了启航的梦想。,Perhaps the Captain planted the dreams of voyaging in the heart of Lam.,むしろ、隊長さんがΛに旅立ちの夢を芽生えさせたんじゃ……,"좀 더 말하자면, 라이에게 항해의 꿈을 심어주신 분이 단장님이야.",不如說，是團長在萊心中種下了啟航的夢想。,
+CT_C02_UM_Side01_Message_004,这一切，原来是二人未完成的残局。,Everything turns out to be an unfinished game played by these two.,まさか、全部あの2人が残した対局だなんて……,이 모든 게 사실 두 사람이 끝을 못 낸 아스트라-도였어.,這一切，原來是二人未完成的殘局。,EM_Hero01_Realize_01_B
+CT_C02_UM_Side01_Message_005,先试着破解它吧。,Let's solve this puzzle first.,まずはこれを攻略してみよう。,어디 한번 풀어나 볼까.,先試著破解它吧。,EM_Hero02_Confirm_01
+CT_C02_UM_Side01_FinalChess_001,据我分析，雁破解这个残局的可能性仅为0.5%。,"From my analysis, Yan has a 0.5% chance of solving this endgame.",私の分析によると、雁の攻略成功率はわずか0.5%です。,"내 분석으로 볼 땐, 옌이 해결할 가능성은 단 0.5% 밖에 안돼.",據我分析，雁破解這個殘局的可能性僅為0.5%。,EM_Drone1_Deny_01
+CT_C02_UM_Side01_FinalChess_002,哦？我会用结果证明你的分析是多么错误。,Oh? I'll use actual results to prove how off your analysis is.,そうか？ ロイの分析が間違っているというのを結果で証明する。,오? 네 분석이 얼마나 잘못됐는지 내가 증명해 줄게.,哦？我會用結果證明你的分析是多麼錯誤。,EM_Hero02_Mock_01_B
+CT_C02_UM_Side01_FinalChessWin_001,恭喜，现在你的水平是人类的前1%。,Congratulations. Your skill has reached the top 1% amongst humans.,おめでとうございます。今の雁のレベルですと、全人類の上位1%になりました。,"축하해, 지금 넌 상위 1%의 실력이야.",恭喜，現在你的水準是人類的前1%。,EM_Drone1_Happy_01
+CT_C02_UM_Side01_FinalChessWin_002,呵，很会为自己的判断失误找补。,Hur. Always finding excuses for your slip in judgment.,ふん……自分の尻拭いをするのが上手だな。,"흥, 판단 실수를 그나마 꽤 잘 포장했네.",呵，很會為自己的判斷失誤找補。,EM_Hero02_Mock_01_B
+DLG_C02_UM_Side01_Final_001,又见面了，地球人。,"We meet again, Earther.",また会ったな、地球人……,"또 만났네, 지구인.",又見面了，地球人。,
+DLG_C02_UM_Side01_Final_002,是你布的局？,You've set this up?,これを用意したのはお前か？,당신이 꾸민 건가요?,是你布的局？,
+DLG_C02_UM_Side01_Final_003,很久以来，我都在寻找可以下完这场棋的人。,I've spent quite a while looking for someone who can complete this endgame for me.,長い間……ずっとこの対局を終わらせることが出来る人物を探していたんだ。,"오래전부터, 난 이 판의 결말을 가려줄 사람을 찾고 있었어.",很久以來，我都在尋找可以下完這場棋的人。,
+DLG_C02_UM_Side01_Final_004,没想到最终还是被一个地球人破解了。,I didn't expect an Earther to solve this puzzle.,まさか……1人の地球人の手によって解き明かされるとはな。,결국 지구인이 이걸 풀어버릴 줄은 몰랐네.,沒想到最終還是被一個地球人破解了。,
+DLG_C02_UM_Side01_Final_005,这是别人留下的，为何你会执着于破解它？,Why are you so obsessed with solving a puzzle that someone else left behind?,他人が残したものだというのに、お前がそこまで拘る理由はなんだ？,다른 사람의 판을 왜 당신이 집착하는 거죠?,這是別人留下的，為何你會執著於破解它？,
+DLG_C02_UM_Side01_Final_006,教我和莱下棋的是同一个人，完成它，是我们共同的夙愿。,Lam and I were taught to play this game by the same teacher. We both wanted to complete it.,私とΛに棋を教えてくれた人だ。これを完成させることこそ、私たちの宿願だった。,"라이와 나에게 아스트라-도를 알려준 사람은 같은 사람이야, 그걸 완성하는 게 우리의 공통된 소원이지.",教我和萊下棋的是同一個人，完成它，是我們共同的夙願。,
+DLG_C02_UM_Side01_Final_007,又是他。,It's him again.,また、あいつか……,또 그분인가.,又是他。,
+DLG_C02_UM_Side01_Final_008,也许这就是地球人所说的“命运”。,"Perhaps this is ""fate"" that Earthers would mention.",これが地球人の言う「運命」なのだろうな。,"어쩌면 이게 바로 지구인들이 말하는 ""운명""일지도.",也許這就是地球人所說的「命運」。,
+DLG_C02_UM_Side01_Final_009,夙愿已经了却，我会给你们承诺的赏金。,My wish is fulfilled. I shall reward you as promised.,長年の宿願が果たされた。約束の報酬をやろう。,"소원은 이미 달성했으니, 약속했던 상금을 줄게.",夙願已經了卻，我會給你們承諾的賞金。,
+DLG_C02_UM_Side01_Final_010,呼——挑战完成。,Phew. Challenge complete.,ふー、チャレンジ成功！,후─도전 완료.,呼~挑戰完成。,
+DLG_C02_UM_Side01_Final_011,命运的线已经相交，这不会是我们最后一次见面。,The threads of fate have met each other. This won't be our last meeting.,運命は交差し始めた……近いうちにまた会うだろう。,"운명의 선은 이미 교차됐어, 이게 우리의 마지막 만남은 아닐 거야.",命運的線已經相交，這不會是我們最後一次見面。,
+CT_C02_UM_Side01_CasinoOwnerMission_001,参加星铎棋室神秘来客的挑战,Challenge the Astra-Do players,アストラ・ド会館で謎の客との決戦に挑む,아스트라-도실에서 이름 모를 손님의 도전에 참여,參加星鐸棋室神秘來客的挑戰,
+CT_C02_UM_Side01_CasinoOwnerMission_002,购买商品,Buy items,購入,상품 구매,購買商品,
+DLG_C02_UM_Side01_ZhiBefore_001,抱歉，还未到交手之时。,Apologies. The time for battle has not come to pass.,申し訳ないが、まだ私達が対局する時ではありません。,"죄송합니다, 아직 때가 아닙니다.",抱歉，還未到交手之時。,
+DLG_C02_UM_Side01_ZhiLoose_001,你的心还不够静。,Your mind has yet to reach serenity.,心が乱れています。,당신의 마음이 아직 불안정합니다.,你的心還不夠靜。,
+DLG_C02_UM_Side01_ZhiOption1_001,开始棋局,Start the game.,対局開始,아스트라-도 시작.,開始棋局,
+DLG_C02_UM_Side01_ZhiOption2_001,关于幕后之人,Who's behind this?,黒幕について,배후에 대해,關於幕後之人,
+DLG_C02_UM_Side01_CaiAfter_001,我会试着破解你的思路。,I will attempt to see through your moves.,あなたの策略を打ち破らせてもらいますよ。,당신의 수들을 곱씹어 보겠습니다.,我會試著破解你的思路。,
+DLG_C02_UM_Side01_YowenAfter_001,哎，没想到菜的人是我自己。,Ugh. Turns out that I'm the loser.,俺様が負けるとは……,"윽, 실력이 형편없는 사람이 나일 줄이야.",哎，沒想到菜的人是我自己。,EM_Mnpc3_Sad_01_b
+CT_C02_UM_Side01_FinalChess_003,一局没下完的棋。,An unfinished game...,まだ対局が終わっていないようですね。,끝내지 못한 아스트라-도.,一局沒下完的棋。,
+DLG_C02_UM_Side02_Start_001,几位勇士，我感应到了澎湃的思潮。,"Good warriors, my senses tingle to the tides of thought.",勇者達よ……私は燃え滾る思いを感じた。,"용사들이여, 들끓고 있는 사상을 난 느낄 수 있지.",幾位勇士，我感應到了澎湃的思潮。,EM_Mnpc3_Proud_01
+DLG_C02_UM_Side02_Start_002,又是你。,You again.,また、お前か……,또 너야.,又是你。,EM_Hero02_Angry_01
+DLG_C02_UM_Side02_Start_003,一个伟大的使命，在召唤所有心怀热血的冒险家！,A great quest calls upon every intrepid soul with a heart for adventure.,"熱き志を持つ冒険者達よ！　
+1つの偉大なる使命の元に集まるのだ！",위대한 사명과 뜨거운 마음을 가진 모험가를 소환한다!,一個偉大的使命，在召喚所有心懷熱血的冒險家！,EM_Mnpc3_Happy_01_b
+DLG_C02_UM_Side02_Start_004,是什么？是什么？,What is it? Tell us!,なになに？　なにが始まるの？,뭐야? 뭐야?,是什麼？是什麼？,EM_Hero01_Expecting_01_B
+DLG_C02_UM_Side02_Start_005,他想让我们免费跑腿。,He wants us to perform an errand pro gratis.,無償で使いっぱしりをしろということだろうな。,우리한테 공짜로 심부름 시키려는 거 같은데.,他想讓我們免費跑腿。,EM_Hero02_Sneer_01
+DLG_C02_UM_Side02_Start_006,在这幽深万丈的巨口之下，有两只被邪恶侵染的魔物。,"Within this massive, bottomless maw lie two monstrosities corrupted by evil.",この深淵の底には、邪悪に染まりし魔物が2体いる……,"고요하게 깊은 이 거대한 입 아래, 악에 물든 마물 두 마리가 있어.",在這幽深萬丈的巨口之下，有兩隻被邪惡侵染的魔物。,EM_Mnpc3_Interesting_01
+DLG_C02_UM_Side02_Start_007,只有最强大的怪物猎人，才敢直面它们！,Only the most powerful predators of abominations can ever hope to take them on!,やつらに立ち向かうことが出来るのは、最強の怪物ハンターだけだ！,오직 강력한 몬스터 헌터만이 그것들을 마주할 수 있지!,只有最強大的怪物獵人，才敢直面它們！,EM_Mnpc3_Angry_01
+DLG_C02_UM_Side02_Start_008,锰，它们肯定没你厉害。,"They're definitely not as good as you are, Manganese.",きっと、マンガンには敵わないけどね。,"망가니즈, 걔네들은 네 상대가 안 돼.",錳，它們肯定沒你厲害。,EM_Hero01_Happy_01
+DLG_C02_UM_Side02_Start_009,咕哩咕！,*COO-REE-COO*!,グゥーグリグゥー！,구리구!,咕哩咕！,EM_Hero03_Threaten_01
+DLG_C02_UM_Side02_Start_010,把他们的角带给我，我会为勇士准备一份惊喜。,Bring their horns to me and I shall have a surprise waiting for the hero who performs the deed.,やつらの角を持って来ることができた勇者には、とびっきりのサプライズを用意している。,그것들의 뿔을 갖고 온다면 용사에게 특별한 선물을 주도록 하지!,把它們的角帶給我，我會為勇士準備一份驚喜。,EM_Mnpc3_Happy_01
+DLG_C02_UM_Side02_End_001,哈！我就说，它们比锰差远了。,Hah! I knew they're no match for Manganese.,へへ！　だから言ったのに、マンガンには敵わないよって。,"하! 내가 말했잖아, 망가니즈한테 상대가 안 돼.",哈！我就說，它們比錳差遠了。,EM_Hero01_Happy_02
+DLG_C02_UM_Side02_End_002,当然了……你那可是远古巨兽。,Of course... That fluff ball of yours is an ancient behemoth.,当たり前だ……！　それは古の巨獣なのだから。,당연하지... 그 친구는 고대의 야수잖아.,當然了……你那可是遠古巨獸。,EM_Mnpc3_Regret_01_b
+DLG_C02_UM_Side02_End_003,惊喜呢？,Where's my surprise?,とびっきりのサプライズって言うのはなんなんだ？,선물은?,驚喜呢？,EM_Hero02_Warning_01
+DLG_C02_UM_Side02_End_004,拿好了，这可是融汇了三种魔物之力的究极美味！,Behold! This is the ultimate delicacy imbued with the power of three monstrosities!,"しっかり持っているんだ！
+この、3体の魔物の力が凝集した極上の一品を！","받아, 이건 세 가지 마물의 힘을 합쳐서 만든 별미 중에 별미야!",拿好了，這可是融匯了三種魔物之力的究極美味！,EM_Mnpc3_Brag_01_b
+DLG_C02_UM_Side01_FinalChessLoose_001,再试一次,Try again,リトライ,다시 해볼까?,再試一次,
+DLG_C02_UM_Side02_StartAfter_001,两只魔物就在地下深处，去吧勇士！,"Two abominations lurk deep underground. Go, my good warriors!","2匹の魔物が地下深くに潜んでいる……
+さあ、行け……勇者よ！",지하 깊숙한 곳에 마물 두 마리가 있어. 용사들이여 가라!,兩隻魔物就在地下深處，去吧勇士！,EM_Mnpc3_Confirm_01
+DLG_C02_UM_Side02_StartBefore_001,勇士姐姐们，债已经还了，放过我吧……,"Please, good warriors! The debt has been paid! Please let me go...",勇者たちよ……借りたものは返したのだから、見逃してもらえないだろうか……,"용사 누님들, 빚은 다 갚았으니 이제 날 좀 놔줘...",勇士姐姐們，債已經還了，放過我吧……,EM_Mnpc3_OhNo_01_b
+DLG_C02_UM_Side02_End_005,试过我的美味秘方了吗？,Have you tried my super secret recipe?,俺の秘伝レシピは試したか？,나의 맛있는 레시피 사용해 봤어?,試過我的美味秘方了嗎？,

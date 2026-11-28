@@ -1,0 +1,39 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+CT_C03_TN_Side3010001_Templars_001,嗯？看那儿！,Oh? Look there!,あそこを見て！,어? 저기 봐봐!,嗯？看那邊！,EM_Hero01_Surprise_02
+CT_C03_TN_Side3010001_Templars_002,刚刚还不在那里的！,It wasn't there just a moment ago!,さっきまで何もなかったのに！,방금까지만 해도 저기에 없었는데!,剛剛還不在那裡的！,
+CT_C03_TN_Side3010001_Templars_003,去看看。,We'll take a look.,行ってみよう。,가보자.,去看看。,
+CT_C03_TN_Side3010001_Templars_004,德特先生……,Mister Deterrent...,ディタさん……,디터 아저씨...,德特先生……,EM_Hero01_Sad_02_B
+CT_C03_TN_Side3010001_Templars_005,就是这里了，曾经的骑士团圣堂，现在的囚笼。,This is it. The place used to be the Order Shrine. It is now a prison.,ここで間違いない。かつての騎士団聖堂……今となってはただの檻でしかない。,여깁니다. 예전에는 기사단의 성당이었지만 지금은 감옥으로 전락되었지요.,就是這裡了，曾經的騎士團聖堂，現在的囚籠。,
+CT_C03_TN_Side3010001_Templars_006,似乎能从这个缺口进去。,This opening seems to offer a way in.,この穴から入れそうです。,이 틈으로 들어갈 수 있을 것 같아요.,似乎能從這個缺口進去。,
+CT_C03_TN_Side3010001_Templars_007,骑士们的英灵栖息于此，不得开启此门,"Do not open these gates, for the heroic spirits of the Knights dwell within.",騎士達の英霊が眠りし地、この扉を開けてはならぬ……,기사들의 영혼이 이곳에 머무르니 출입을 금하노라.,騎士們的英靈棲息於此，不得開啟此門,
+CT_C03_TN_Side3010001_Templars_008,那里的侧门……刚才是关着的吧？,"That side door... It was closed before, right?",あの扉…さっきまで閉まってたような……,저기 옆문... 아까 닫혀 있지 않았어?,那裡的側門……剛才是關著的吧？,EM_Hero01_Questioning_01
+CT_C03_TN_Side3010001_Templars_009,走，进去看看吧。,Let's go in and take a look.,行こう、入ってみないと分からない。,"가자, 들어가 보자.",走，進去看看吧。,EM_Hero02_Confirm_01_B
+CT_C03_TN_Side3010001_Templars_010,嗯？空的？,Hmm? Why is the place empty?,ん？　何もない……？,응? 비었는데?,嗯？空的？,EM_Hero02_Uncertain_01
+CT_C03_TN_Side3010001_Templars_011,走，去祭坛看看。,We should leave and check out the altar.,祭壇の方に行ってみよう。,제단 쪽으로 가보시죠.,走，去祭壇看看。,
+DLG_C03_TN_Side3010001_TalktotheGhost_001,（陌生的低语）,(Mumbling in another language),（微かな声で何かを話している）,(낯선 속삭임),（陌生的低語）,DLG_C03_TN_Main3003002_TalktotheGhost_010
+DLG_C03_TN_Side3010001_TalktotheGhost_002,她说了什么？,What did she say?,なんと言っているんだ？,뭐라고 하는 건가요?,它說了什麼？,EM_Hero02_Doubt_01
+DLG_C03_TN_Side3010001_TalktotheGhost_003,十三骑士团，他们暴走的灰体似乎被囚禁在这座镇上。,It's the Order of the Thirteen. Their symbionts have gone rampant and were imprisoned in this town.,十三騎士団……彼らの灰体が暴走してこの町に囚われているようだな。,"13인의 기사단, 그들의 폭주한 심비온트가 이곳에 갇혀있다고 하는 것 같습니다.",十三騎士團，他們暴走的灰體似乎被囚禁在這座鎮上。,EM_Hero05_Questioning_01
+DLG_C03_TN_Side3010001_TalktotheGhost_004,十三骑士团是……？,The Order of the Thirteen...?,十三騎士団……？,13인의 기사단은...?,十三騎士團是……？,EM_Hero01_Doubt_01_B
+DLG_C03_TN_Side3010001_TalktotheGhost_005,星忠诚的十三位骑士。,The thirteen Knights loyal to Lady Astero.,アステロに忠誠を誓った13名の騎士のことだ。,아스테로 님에게 충성하는 13인의 기사입니다.,星忠誠的十三位騎士。,
+DLG_C03_TN_Side3010001_TalktotheGhost_006,据说这其中，有十二个人在夏塔拉毁灭时殉职了。,People say that twelve of them sacrificed their lives for duty when Shadarra was destroyed.,そのうち12名はシャダラが墜ちたときに亡くなったらしい……,들은 바에 의하면 이 중 12명은 샤다라가 멸망할 때 세상을 떠났다고 합니다.,據說這其中，有十二個人在夏塔拉毀滅時殉職了。,EM_Hero05_Sigh_01
+DLG_C03_TN_Side3010001_TalktotheGhost_007,还有一位，下落不明。,But one of them went missing.,そして最後の1人は行方知れずになっている……,나머지 1명은 행방불명.,還有一位，下落不明。,
+DLG_C03_TN_Side3010001_TalktotheGhost_008,（陌生的低语）,(Mumbling in another language),（微かな声で何かを話している）,(낯선 속삭임),（陌生的低語）,DLG_C03_TN_Main3003002_TalktotheGhost_006
+DLG_C03_TN_Side3010001_TalktotheGhost_009,“远方的倦鸟……回归夜的怀抱……”,"""Worn down by the journey ... the stricken bird returned and embraced the Night...""",「遠方の倦鳥……夜の抱擁に還り……」,"""먼 여정에 지친 새... 밤의 품으로 돌아가네...""",「遠方的倦鳥……回歸夜的懷抱……」,EM_Hero05_Doubt_01
+DLG_C03_TN_Side3010001_TalktotheGhost_010,“再次环绕……不闻鸣唱也不再生长……”,"""It turned around ... and gave no more songs and showed no more life...""",「再び訪れ……鳴き声を聞かず成長が止まり……」,"""다시 맴돌다... 더는 새소리를 듣지 못하고 자라나질 못하네...""",「再次環繞……不聞鳴唱也不再生長……」,
+DLG_C03_TN_Side3010001_TalktotheGhost_011,不闻鸣唱？不再生长？,No more songs? No more life?,鳴き声を聞かず……成長が止まり？,새소리를 듣지 못하고? 자라나질 못하네?,不聞鳴唱？不再生長？,EM_Hero02_Uncertain_01_B
+DLG_C03_TN_Side3010001_TalktotheGhost_012,阿尔林铎常用的一种修辞。,A common euphemism of the Allindish language.,アリンド人がよく使う修辞法の一種です。,알린도에서 자주 사용하는 일종의 표현법이야.,阿爾林鐸常用的一種修辭。,EM_Drone1_Confirm_01
+DLG_C03_TN_Side3010001_TalktotheGhost_013,大概类比地球上死亡的概念。,"It is probably analogous to the concept of ""death"" as understood on Earth.",地球での「死」という概念に近いでしょう。,대충 지구상의 죽음이랑 비슷한 개념이지.,大概類比地球上死亡的概念。,
+DLG_C03_TN_Side3010001_TalktotheGhost_014,所以下落不明的那位骑士回来了？,"So the missing knight came back, right?",行方不明になったっていう騎士さんが帰ってきたってこと？,그래서 행방불명 됐다던 기사는 돌아왔나요?,所以下落不明的那位騎士回來了？,EM_Hero01_Worry_01_B
+DLG_C03_TN_Side3010001_TalktotheGhost_015,等等。,Wait.,待って！,잠시만요.,等等。,EM_Hero04_Astonished_01_B
+DLG_C03_TN_Side3010001_TalktotheGhost_016,它去哪里了！？,Where did it go?!,どこへ！？,어디로 갔죠!?,它去哪裡了！？,
+DLG_C03_TN_Side3010001_TalktotheGhost_017,不见了。,It's gone.,行ってしまった……,안 계셔?,不見了。,EM_Hero02_Alert_01_B
+DLG_C03_TN_Side3010001_TalktotheGhost_018,嗯？他好像留下了一封信,Hmm? I think it left a letter.,ん？　手紙を残していったようだな。,음? 편지를 한통 남긴 것 같습니다.,嗯？他好像留下了一封信,EM_Hero05_Questioning_01
+DLG_C03_TN_Side3010001_TalktotheGhost_019,这是……椋小姐就是第十三位骑士！,Let me see... Lady Starling is the thirteenth knight!,これは……リョウさんが13人目の騎士ってこと？,이건... 료 씨가 13번째의 기사였군요!,這是……椋小姐就是第十三位騎士！,EM_Hero01_Astonished_01_B
+DLG_C03_TN_Side3010001_TalktotheGhost_020,那这么说……,That means...,それは、つまり……,그렇단 말은...,那這麼說……,EM_Hero02_Astonished_01
+DLG_C03_TN_Side3010001_TalktotheGhost_021,不再生长——,...No more life...,もう成長しない――,...자라나질 못하네...,不再生長——,
+DLG_C03_TN_Side3010001_TalktotheGhost_022,！,!,！,!,！,EM_Hero05_Sad_01
+CG_C03_TN_Side3010001_DeteCryForIronMaiden_001,到最后，我什么都留不住。,"In the end, there was nothing I could save.",俺は結局……何も守れなかった。,전 끝까지 아무것도 붙잡지 못한 것 같습니다.,到最後，我什麼都留不住。,
+CG_C03_TN_Side3010001_DeteCryForIronMaiden_002,喂。,Hey.,おい！,이봐.,喂。,
+CG_C03_TN_Side3010001_DeteCryForIronMaiden_003,我们再说说话……？,I wish we could talk again...,なんか言えよ……,우리 얘기 좀 할까...?,我們再說說話……？,
+CG_C03_TN_Side3010001_DeteCryForIronMaiden_004,德特先生……,Mister Deterrent...,ディタさん……,디터 아저씨...,德特先生……,
+CG_C03_TN_Side3010001_DeteCryForIronMaiden_005,走吧，薇小姐，我们还有事要做。,"Let's go, Lady Vi³. Our quest is far from over.",俺は大丈夫だ。行こう、まだやるべきことが残っている。,가시죠. 비³ 씨 저희는 아직 해야 할 일이 남았습니다.,走吧，薇小姐，我們還有事要做。,

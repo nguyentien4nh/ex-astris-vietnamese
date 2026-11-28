@@ -1,0 +1,344 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+guide_AP,行动点,Action Point (AP),AP,행동력,行動值,
+guide_attack,攻击,Attack,攻撃,공격력,攻擊,
+guide_defend,防御与护盾,Defense and Shield,防御とシールド,방어와 보호막,防禦與護盾,
+guide_parry,精准化解,Obscuran Maneuvers,光影協同,옵스큐란 매뉴버,光影協同,
+guide_item,道具使用,Using Items,アイテム使用,아이템 사용,道具使用,
+guide_skillSet,波流与粒象,Wave and Particle,波動と粒子,웨이브와 파티클,波流與粒象,
+guide_perk,星尘与强化,Astrite & Orbitals,アストリスと強化,아스트리스와 강화,星塵與強化,
+guide_skillConfig,技能配置,Skill Setup,スキル配置,스킬 배치,技能配置,
+guide_ultimate,必杀技,Ultimate,アルティメット,궁극기,必殺技,
+guide_stance,稳定性,Balance,体勢値,균형,穩定性,
+guide_inventory,道具栏,Bag,アイテム欄,아이템 창,道具欄,
+guide_cook,烹饪,Cooking,調理,요리,烹飪,
+guide_cookConfig,烹饪,Cooking,調理,요리,烹飪,
+guide_magicUse,熵核：使用,Entropith: Usage,エントロピース：使用,엔트로피스: 사용,熵核：使用,
+guide_magicConfig,熵核：配置,Entropith: Setup,エントロピース：装備,엔트로피스: 장착,熵核：配置,
+guide_rest,休息,Resting,休憩,휴식,休息,
+guide_tritrisReversi,星铎棋,Astra-Do,アストラ・ド,아스트라-도,星鐸棋,
+guide_AP_info_1,发动攻击需要<color=##03887d>消耗行动点</color>,Performing an attack <color=##03887d>costs action points (AP)</color>.,攻撃を行うと<color=##03887d>APを消費する</color>,공격하려면 <color=##03887d>행동력을 소모</color>해야 합니다.,發動攻擊需要<color=##03887d>消耗行動值</color>,
+guide_AP_info_2,未使用的行动点可以累积至下回合，但有一定上限,Unused AP carries over to the next turn but will not exceed Max AP.,未使用のAPは次のターンに繰り越される（上限あり）,사용하지 않은 행동력은 다음 턴까지 누적되지만 한계치가 있습니다.,未使用的行動值可以累積至下回合，但有一定上限,
+guide_AP_info_3,提升<color=##03887d>团队等级</color>可以提升每回合行动点回复数与上限,Upgrade <color=##03887d>party level</color> to recover more AP per turn and increase Max AP.,<color=##03887d>チームレベル</color>が上がるとターン毎に獲得できるAPとその上限が増える,<color=##03887d>파티 레벨</color>을 업그레이드하면 매 턴마다 회복되는 행동력과 최대치가 증가합니다.,提升<color=##03887d>團隊等級</color>可以提升每回合行動值恢復數與上限,
+guide_attack_info_1,我方回合中<color=##03887d>点击角色头像</color>，即可使该角色发动攻击,"In our turn, <color=##03887d>press the character's avatar</color> to have that character perform an attack.",味方のターン中に<color=##03887d>アイコンをタップ</color>するとそのキャラクターで攻撃ができる,나의 턴 중 <color=##03887d>캐릭터 아이콘을 클릭</color>하면 해당 캐릭터가 공격을 발동합니다.,我方回合中<color=##03887d>點擊角色頭像</color>，即可使該角色發動攻擊,
+guide_attack_info_2,再次点击角色头像，即可发动下一个<color=##03887d>连段攻击</color>,Press the character's avatar again to immediately unleash a <color=##03887d>combo attack</color>.,再度アイコンをタップすると<color=##03887d>コンボ攻撃が発動する</color>,캐릭터 아이콘을 다시 클릭하면 다음 <color=##03887d>연속 공격</color>을 발동합니다.,再次點擊角色頭像，即可發動下一個<color=##03887d>連段攻擊</color>,
+guide_defend_info_1,敌方回合中<color=##03887d>点击</color>角色头像，可使角色<color=##03887d>主动防御</color>此次攻击,It's the enemy's turn. <color=##03887d>Press</color> the character's avatar to have the character adopt <color=##03887d>active defense</color> to receive their attacks.,敵のターン中にアイコンを<color=##03887d>タップ</color>すると、そのキャラが攻撃を<color=##03887d>防御</color>する,"적의 턴 중 캐릭터 아이콘을 <color=##03887d>클릭</color>하면, <color=##03887d>직접 방어</color>를 사용하여 공격을 막을 수 있습니다.",敵方回合中<color=##03887d>點擊</color>角色頭像，可使角色<color=##03887d>主動防禦</color>此次攻擊,
+guide_parry_info_1,<color=##03887d>点击</color>角色头像按钮可以进入防御状态，减少受到的伤害,<color=##03887d>Press</color> the character's avatar to enter the Defending state and reduce damage taken.,アイコンを<color=##03887d>タップ</color>すると防御状態に入り、被ダメージがダウン,캐릭터 아이콘을 <color=##03887d>클릭</color>하면 방어 상태로 전환해 받는 피해를 감소합니다.,<color=##03887d>點擊</color>角色頭像按鈕可以進入防禦狀態，減少受到的傷害,
+guide_parry_info_2,在<color=##03887d>防御状态</color>下，观察敌方的动作，在其攻击即将命中时点击<color=##03887d>左侧精准化解按钮</color>，即可化解敌方的攻击，并<color=##03887d>获取优势</color>,"When <color=##03887d>Defending</color> state is active, watch the enemy closely and <color=##03887d>press the Obscuran Maneuver button on the left</color> when the enemy attack is about to hit. This negates the incoming attack and <color=##03887d>grants an advantage</color>.",<color=##03887d>防御状態</color>のとき、敵の攻撃に合わせて<color=##03887d>光影協同アイコン</color>をタイミングよくタップすると、敵の攻撃を無効化でき、<color=##03887d>戦闘を有利に進められる</color>,<color=##03887d>방어 상태</color>에서 적의 패턴에 맞춰 공격받는 동시에 <color=##03887d>왼쪽 옵스큐란 매뉴버 버튼</color>을 클릭하면 적의 공격을 막고 <color=##03887d>유리한 상황을 만들 수 있습니다.</color>,在<color=##03887d>防禦狀態</color>下，觀察敵方的動作，在其攻擊即將命中時點擊<color=##03887d>左側光影協同按鈕</color>，即可化解敵方的攻擊，並<color=##03887d>獲得優勢</color>,
+guide_item_info_1,在战斗中点击左下角按钮打开道具栏,"During combat, pressing the bag button at the bottom left opens the item bar.",戦闘中、アイコンをタップするとアイテム欄が開く,전투 중 왼쪽 하단 버튼을 클릭하면 아이템 창을 열 수 있습니다.,在戰鬥中點擊左下角按鈕打開道具欄,
+guide_item_info_2,将要使用的道具<color=##03887d>拖拽</color>至目标身上,<color=##03887d>Drag</color> any item onto a target to use the item.,アイテムを対象キャラクターに<color=##03887d>ドラッグ</color>すると使用できる,사용할 아이템을 대상에게 <color=##03887d>드래그</color>하여 사용할 수 있습니다.,將要使用的道具<color=##03887d>拖拽</color>至目標身上,
+guide_skillSet_info_1,点击右侧按钮，可以让队伍在<color=##03887d>波流</color>与<color=##03887d>粒象</color>两种状态间切换,Press the button on the right to switch the party between <color=##03887d>Wave</color> and <color=##03887d>Particle</color> states.,アイコンをタップすると、チーム全体の<color=##03887d>波動モード</color>と<color=##03887d>粒子モード</color>の切り替えができる,오른쪽 버튼을 클릭하면 파티를 <color=##03887d>웨이브</color>와 <color=##03887d>파티클</color> 두 가지 상태에서 변경이 가능합니다.,點擊右側按鈕，可以讓隊伍在<color=##03887d>波流</color>與<color=##03887d>粒象</color>兩種狀態間切換,
+guide_skillSet_info_2,两种状态下，角色拥有<color=##03887d>不同</color>的预设技能组，可以根据敌方当前状态发起<color=##03887d>针对性</color>攻击,"In these 2 states, characters will get <color=##03887d>different</color> pre-configured skill sets to unleash attacks that <color=##03887d>deal with</color> the enemy's current status.",2つのモードは<color=##03887d>異なる</color>スキルセットを持つため、敵の状態に<color=##03887d>合わせた攻撃</color>ができる,"두 상태에서 각 캐릭터는 <color=##03887d>다른</color> 스킬 세트를 설정할 수 있으며, 적의 현재 상태에 따라 <color=##03887d>적절한</color> 공격을 발동하세요.",兩種狀態下，角色擁有<color=##03887d>不同</color>的預設技能組，可以根據敵方當下狀態發起<color=##03887d>針對性</color>攻擊,
+guide_perk_info_1,在战斗和探索中收集<color=##03887d>星尘</color>,Explore and defeat enemies to collect <color=##03887d>Astrite</color>.,戦闘や探索をすると<color=##03887d>アストリス</color>を集めることができる,전투와 탐색 중에 <color=##03887d>아스트리스</color>를 수집할 수 있습니다.,在戰鬥和探索中收集<color=##03887d>星塵</color>,
+guide_perk_info_2,在<color=##03887d>同轨界面</color>消耗星尘，可以<color=##03887d>学习新技能</color>，或<color=##03887d>提升角色强度</color>,"Go to the <color=##03887d>Orbitals</color> screen to spend Astrite, <color=##03887d>learn new skills</color>, or <color=##03887d>enhance character stats</color>.",<color=##03887d>同軌画面</color>でアストリスを使用すると<color=##03887d>スキルの習得</color>または<color=##03887d>キャラクターステータスの強化</color>ができる,"<color=##03887d>오비탈 화면</color>에서 아스트리스를 소모하여 <color=##03887d>새로운 스킬</color>을 배우거나, <color=##03887d>캐릭터를 강화</color>할 수 있습니다.",在<color=##03887d>同軌介面</color>消耗星塵，可以<color=##03887d>學習新技能</color>，或<color=##03887d>提升角色強度</color>,
+guide_skillConfig_info_1,在<color=##03887d>技能</color>界面拖动技能图标，可以配置角色的技能连招,Drag and drop skill icons in the <color=##03887d>Skill screen</color> to setup character skill combos.,<color=##03887d>スキル</color>画面でスキルアイコンをドラッグすると、キャラクタースキルを配置できる,<color=##03887d>스킬</color> 화면에서 스킬 아이콘을 드래그하여 캐릭터의 연계 스킬을 설정할 수 있습니다.,在<color=##03887d>技能</color>介面拖動技能圖示，可以配置角色的技能連招,
+guide_skillConfig_info_2,将技能分别配置在<color=##03887d>波流</color>与<color=##03887d>粒象</color>状态下，即可在战斗中使用,Setup skills for the <color=##03887d>Wave</color> and <color=##03887d>Particle</color> states to use them in combat.,<color=##03887d>波動モード</color>と<color=##03887d>粒子モード</color>にスキルアイコンをそれぞれ配置すると、戦闘中に使用できるようになる,스킬을 <color=##03887d>웨이브</color>와 <color=##03887d>파티클</color> 상태에 따라 설정하면 전투 중 사용할 수 있습니다.,將技能分別配置在<color=##03887d>波流</color>與<color=##03887d>粒象</color>狀態下，即可在戰鬥中使用,
+guide_ultimate_info_1,攻击或成功闪避敌方攻击可累积<color=##03887d>必杀技能量</color>,Performing attacks or successful Shadow Shifts that dodge enemy attacks can buildup <color=##03887d>Laylah Surge</color>.,攻撃する、または敵の攻撃を回避すると<color=##03887d>ライラエネルギー</color>が貯まる,공격을 하거나 그림자 회피로 적의 공격을 피하면 <color=##03887d>라일라 에너지</color>를 축적합니다.,攻擊或成功閃避敵方攻擊可累積<color=##03887d>必殺技能量</color>,
+guide_ultimate_info_2,<color=##03887d>拖动</color>到角色头像上可释放相应角色的必杀技,"At full Laylah Surge (the word [Cast] appears), <color=##03887d>drag</color> it to the character's avatar to unleash their ultimate.",キャラクターのアイコンに<color=##03887d>ドラッグ</color>すると、アルティメットを発動して敵に大ダメージを与える,캐릭터 아이콘에 <color=##03887d>드래그</color>하면 해당 캐릭터의 궁극기를 사용합니다.,<color=##1ef6ceff>拖動</color>到角色頭像上可釋放對應角色的必殺技,
+guide_stance_info_1,攻击命中敌方或成功发动招架化解敌方攻击时，可破坏敌方的<color=##03887d>稳定性</color>,Performing a successful hit or successful Warding Light that parries enemy attacks can destroy the enemy's <color=##03887d>Balance</color>.,敵に攻撃する、もしくはブロックが成功して敵からの攻撃を無効化した場合、敵の<color=##03887d>体勢値</color>がダウンする,"공격이 적을 명중하거나 워딩 라이트를 발동하여 적의 공격을 막을 시, 적의 <color=##03887d>균형</color>을 파괴합니다.",攻擊命中敵方或成功發動招架化解敵方攻擊時，可破壞敵方的<color=##03887d>穩定性</color>,
+guide_stance_info_2,当敌方的稳定性被完全破坏时，将进入满溢时间，在满溢时间结束前可以<color=##03887d>不限次数</color>地发动攻击,Completely destroying enemy Balance triggers Hyper Time that lets characters attack the enemy <color=##03887d>endlessly</color> until Hyper Time ends.,敵の体勢値が0になるとボーナスタイムに入り、終了するまで<color=##03887d>何度も</color>敵を攻撃できる,"적의 균형이 완전히 파괴되면 보너스 타임이 적용되며, 보너스 타임이 끝나기 전까지 <color=##03887d>횟수 제한 없이</color> 적을 공격합니다.",當敵方的穩定性被完全破壞時，將進入滿溢時間，在滿溢時間結束前可以<color=##03887d>不限次數</color>地發動攻擊,
+guide_stance_info_3,某些技能命中处于<color=##03887d>特定状态</color>下的敌方时会造成<color=##03887d>额外</color>稳定性破坏，仔细选择合适的技能，<color=##03887d>针对性</color>地发起攻击吧！,Some skills can deal <color=##03887d>additional</color> Balance Damage when hitting enemies affected by <color=##03887d>specific conditions</color>. Choose the right skill and perform attacks that <color=##03887d>deal with</color> the enemy's status!,一部のスキルでは<color=##03887d>特定状態</color>の敵に命中すると<color=##03887d>追加の</color>体勢ダメージを与えられる。<color=##03887d>最適</color>なスキルを選んで戦闘を有利に進めよう,"일부 스킬은 <color=##03887d>특정 상태</color>에 있는 적을 명중할 시 <color=##03887d>추가</color>로 균형 피해를 주며, 스킬을 신중하게 선택하여 <color=##03887d>적절한</color> 공격을 해보세요!",某些技能命中處於<color=##03887d>特定狀態</color>下的敵方時會造成<color=##03887d>額外</color>穩定性破壞，仔細選擇合適的技能，<color=##03887d>針對性</color>地發起攻擊吧！,
+guide_inventory_info_1,在场景中可以打开道具栏确认道具数量,"While exploring, open the Bag to browse items you have.",アイテム欄を開くとアイテムの所持数を確認できる,아이템 창을 열어 아이템 수량을 확인할 수 있습니다.,在場景中可以打開道具欄確認道具數量,
+guide_inventory_info_2,在道具栏界面可以使用补给品恢复状态,Use provisions at the Bag screen to restore Vitality.,アイテム画面ではアイテムを使用し、ステータスを回復できる,아이템 창 화면에서 보급품을 사용해 상태를 회복할 수 있습니다.,在道具欄介面可以使用補給品恢復狀態,
+guide_cook_info_1,烹饪将消耗食材完成对应料理，不同料理能为全员或特定成员提供相应的增益效果,Cooking converts food ingredients into a finished dish. Different dishes offer special buffs for the entire party or a specific character.,食材を消費して調理ができる。できた料理はチーム全体、もしくは特定のキャラにバフを付与する,"요리를 하면 식재료를 소모하여 해당 요리를 만들고, 각기 다른 요리는 모든 파티원 또는 특정 파티원에게 해당하는 버프를 제공합니다.",烹飪將消耗食材完成對應料理，不同料理能為全員或特定成員提供相應的增益效果,
+guide_cook_info_2,不同的料理可以提供不同的增益效果,Dishes offer various buffs,それぞれの料理には異なる効果がある,요리마다 다른 버프를 제공합니다.,不同的料理可以提供不同的增益效果,
+guide_magicUse_info_1,在战斗中，可以点击左侧已装备的熵核进行释放,"During combat, press the equipped Entropith on the left to cast it.",戦闘中、装備済のエントロピースをタップすると発動する,전투 중 왼쪽에 장착된 엔트로피스를 클릭하여 사용할 수 있습니다.,在戰鬥中，可以點擊左側已裝備的熵核進行釋放,
+guide_magicUse_info_2,根据敌方特性与战况选择合适的熵核,Study the enemy's properties and cast the right Entropith.,敵の特性や状態に合わせて適切なエントロピースを選択しよう,적의 특성과 전투 상황에 맞는 엔트로피스를 선택하세요.,根據敵方特性與戰況選擇合適的熵核,
+guide_magicConfig_info_1,在小队界面可以打开熵核的配置面板,Go to the Party screen to open the Entropith setup panel.,チーム画面からエントロピース装備画面を選択,파티 화면에서 엔트로피스 설정 창을 열 수 있습니다.,在小隊介面可以打開熵核的配置面板,
+guide_magicConfig_info_2,通过拖动图标，配置在战斗中所使用的熵核,Drag Entropiths into the slot to use them in combat.,アイコンをドラッグすると、戦闘中に使用するエントロピースを配置できる,아이콘을 드래그하여 전투에 사용할 엔트로피스를 설정하세요.,透過拖動圖示，配置在戰鬥中所使用的熵核,
+guide_rest_info_1,在沸石号、室内或野外场景中均可以休息,Rest at <i>Zeolite</i> (the coach) or indoor/outdoor rest points.,休憩はゼオライト号の中で可能。屋内外でも休憩できる場所がある,"제올라이트, 실내 또는 야외에서 모두 휴식을 취할 수 있습니다.",在沸石號、室內或野外場景中均可以休息,
+guide_rest_info_2,休息可以恢复角色状态，为战斗与探索做好准备,Resting revives and heals characters to full health.,休憩するとキャラクターのステータスが回復する。戦闘や探索に備えて、積極的に利用しよう,충분한 휴식은 캐릭터의 상태를 회복시켜 전투와 탐색에 대비합니다.,休息可以恢復角色狀態，為戰鬥與探索做好準備,
+guide_rest_info_3,场景中的部分敌人与资源也会在休息后重新出现,Resting also respawns some enemies and resources in the area.,敵の一部や資源は休憩後にリセットされ、再び出現する,일부 적과 자원은 캐릭터가 휴식을 취하면 재생성 됩니다.,場景中的部分敵人與資源也會在休息後重新出現,
+guide_cookConfig_info_1,在料理台放入烹饪所需食材，点击开始烹饪按钮完成料理,"Add the required ingredients to the stove, then press the cook button.",必要な食材を調理台にセットし「調理する」をタップすると料理ができる,조리대에 요리할 식재료를 추가하고 요리 시작 버튼을 클릭 시 요리가 완성됩니다.,在料理台放入烹飪所需食材，點擊開始烹飪按鈕完成料理,
+guide_cookConfig_info_2,通过烹饪不同的料理，获得对应的增益效果,Cook different food and enjoy them to get various buffs and Satiety.,料理ごとに異なる効果が得られる,다양한 요리를 완성하여 해당하는 버프를 획득하세요.,透過烹飪不同的料理，獲得對應的增益效果,
+guide_tritrisReversi_01,本方棋子之间的对方棋子会被翻转,Flip opponent's discs between yours,相手のコマを挟むと、裏返すことができる,우리 쪽 알 사이에 있는 상대방 쪽 알은 뒤집힙니다.,我方棋子之間的對方棋子會被翻轉,
+guide_tritrisReversi_02,只能在会让对方棋子翻转的位置上落子,Can only place discs when it flips the opponent's disc,相手のコマを裏返せるマスにしかコマを打てない,상대방 쪽의 알을 뒤집을 수 있는 위치에만 우리 쪽의 알을 놓을 수 있습니다.,只能在會讓對方棋子翻轉的位置上落子,
+guide_tritrisReversi_03,终局时，棋子多的一方获胜,The side with more discs wins,最終的に盤上のコマが多いプレイヤーが勝利となる,"대국 종료 시, 알이 많은 쪽이 승리합니다.",終局時，棋子多的一方獲勝,
+guide_1stbattleAttack01,点击角色头像，进行攻击,Press the avatar to attack,キャラのアイコンをタップして攻撃を発動,캐릭터 아이콘을 클릭하여 공격을 사용하세요.,點選角色頭像，進行攻擊,
+guide_1stbattleDef01,点击角色头像，进入防御状态,Press the avatar to start Defending.,キャラのアイコンをタップして防御状態に入る,캐릭터 아이콘을 클릭하여 방어 상태로 전환하세요.,點選角色頭像，進入防禦狀態,
+guide_1stbattleMeds01,点击打开道具栏,Press to open the item bar.,タップしてアイテム欄を開く,클릭하여 아이템 창을 여세요.,點擊打開道具欄,
+guide_1stbattleMeds02,点击选中补给品,Press to select the provision.,タップしてアイテムを選択,클릭하여 보급품을 선택하세요.,點擊選中補給品,
+guide_1stbattleMeds03,将补给品向上拖至雁处使用,Drag and drop the chosen provision on Yan to use it.,アイテムを雁にドラッグして使用,보급품을 위로 드래그하여 옌에게 사용하세요.,將補給品向上拖至雁處使用,
+guide_1stbattleMeds04,使用补给品不会消耗行动点或致使回合结束，可以再度进行攻击！,Using provisions does not cost AP or end the turn. You can still attack!,アイテムを使用してもAPは消費せず、味方の攻撃ターンも継続する,"보급품 사용은 행동력을 소모하지 않고, 턴 종료가 되지 않으며 다시 공격할 수 있습니다!",使用補給品不會消耗行動值或致使回合結束，可以再度進行攻擊！,
+guide_1stbattleMeds05,在战斗中可以长按这里，主动结束当前回合,Long-pressing this during combat will manually end this turn.,戦闘中にアイコンを長押しするとターンを終了する,전투 중에 여기를 길게 눌러 해당 턴을 종료할 수 있습니다.,在戰鬥中可以長按這裡，主動結束目前回合,
+guide_1stbattleMeds06,点击补给品图标查看详情,Press the provision icon to check its details.,補給品をタップして詳細を確認,보급품 아이콘을 클릭하여 상세 정보를 확인하세요.,點擊補給品圖示查看詳情,
+guide_JoyStick01,在区域内拖动，控制角色移动,Drag in this area to control movement.,操作可能範囲内をスライドすると、キャラの移動ができる,드래그하여 캐릭터를 이동하세요.,在區域內拖動，控制角色移動,
+guide_ItemCase01,点击打开道具栏，查看目前持有的各类道具,Press to open the Bag and view your items.,タップしてアイテム欄を開くと、所持アイテムを確認できる,아이템 창을 열어 현재 보유하고 있는 다양한 아이템을 확인하세요.,點擊打開道具欄，查看目前持有的各類道具,
+guide_SceneAttack01,点击场景攻击按钮，击碎挡住去路的障碍物,Press the Traveling Strike button to smash obstacles blocking the way.,アタックアイコンをタップすると障害物を破壊できる,선제공격 버튼을 클릭하여 통로를 막는 장애물을 파괴하세요.,點擊場景攻擊按鈕，擊碎擋住去路的障礙物,
+guide_Ultra,必杀技能量已就绪，将按钮拖动至对应角色头像，释放必杀技,Laylah Surge is ready. Drag the button to the character's avatar to have that character perform an ultimate.,ライラエネルギーが満タンになったら、アイコンをキャラアイコンにドラッグしてアルティメットを発動できる,라일라 에너지가 축적 완료되었습니다. 버튼을 해당 캐릭터 아이콘 위로 드래그하여 궁극기를 발동하세요.,必殺技能量已就緒，將按鈕拖動至對應角色頭像，釋放必殺技,
+guide_Combo01,薇³先发动攻击能够让小队获得额外的1行动点,"If Vi³ attacks first, the team gains 1 extra AP.",Vi³が先に攻撃をすると、チームは追加で1AP獲得する,비³가 먼저 공격하면 파티는 추가로 행동력 1포인트를 획득합니다.,薇³先發動攻擊能夠讓小隊獲得額外的1行動值,
+guide_Combo02,很好，现在让雁的追击紧随其后,Good. Now let Yan perform a follow-up strike at once.,次は雁に追撃させよう,훌륭해요. 이제 이어서 옌의 추격 공격을 해보세요.,很好，現在讓雁的追擊緊隨其後,
+guide_Combo03,点击战斗详情，查看当前战场中每个单位的详细信息,Press Combat Details to check the information of every unit in the battlefield.,戦闘情報をタップすると、全員の詳細情報を確認できる,전투 정보를 클릭하여 현재 전투에서 각 대상의 상세 정보를 확인하세요.,點擊戰鬥詳情，查看目前戰場中每個單位的詳細資訊,
+guide_Combo04,点击雁的战斗详情，查看雁当前能够使用的技能,Press Yan's Combat Details and see the skills available to her.,雁の戦闘情報をタップすると、現在使用可能なスキルを確認できる,옌의 전투 정보를 클릭하여 현재 사용 가능한 옌의 스킬을 확인하세요.,點擊雁的戰鬥詳情，查看雁目前能夠使用的技能,
+guide_Combo05,上下滑动查看详情,Scroll up and down to read the details.,上下にスクロールすると詳細情報が確認できる,상세 내용을 보려면 위나 아래로 스크롤 하세요.,上下滑動查看詳情,
+guide_Combo06,点击切换当前小队的波流/粒象，可以使用小队的另一套技能组,Press <color=##03887d>Switch</color> to change the team's Wave/Particle state. Switching states lets the party use another set of skills.,タップすると波動/粒子モードの選択が可能、スキルセットのパターンを変更できる,현재 파티의 웨이브/파티클을 클릭한 후 교체하면 파티의 다른 스킬 세트를 사용할 수 있습니다.,點擊切換目前小隊的波流/粒象，可以使用小隊的另一套技能組,
+guide_Combo07,小队当前已选定粒象技能组，可先使用雁的技能击倒幽魂.吸食,Particle state active. The team now uses the Particle skill set. Start with Yan's skill to knockdown the Siphoning Wraith.,粒子モードのスキルセットを選択し、雁のスキルでサイフォンレイスをダウンさせよう,"파티에서 현재 파티클 스킬 세트를 선택했으니, 먼저 옌의 스킬로 흡수하는 유령을 쓰러뜨려 보세요.",小隊目前已選定粒象技能組，可先使用雁的技能擊倒幽魂‧吸食,
+guide_Combo08,很好，现在幽魂.吸食被击倒了，使用薇³的技能对幽魂.吸食进行倒地追击,Great. The Siphoning Wraith has been knocked down. Use Vi³'s skill to perform a downed strike on that Siphoning Wraith.,サイフォンレイスがダウンしたので、Vi³のスキルで転倒追撃をしよう,"훌륭해요. 흡수하는 유령이 쓰러졌으니, 비³의 스킬로 흡수하는 유령에게 넘어진 상태 추격을 사용해 보세요.",很好，現在幽魂‧吸食被擊倒了，使用薇³的技能對幽魂‧吸食進行倒地追擊,
+guide_Combo09,点击敌方的战斗详情，查看当前敌方所使用的技能,Press the enemy's Combat Details to see the skills available to them.,敵の戦闘情報をタップすると、敵が使用するスキルを確認できる,적의 전투 정보를 클릭하여 현재 적이 사용하는 스킬을 확인하세요.,點擊敵方的戰鬥詳情，查看目前敵方所使用的技能,
+guide_Combo10,切记要善用小队进行连击,Try to leverage your team's combo.,チームのコンボ攻撃を有効に使おう,파티의 연타를 잘 활용해야 합니다.,切記要善用小隊進行連擊,
+guide_Combo11,幽魂.吸食会治疗自身，可以利用小队的连击击败它！,The Siphoning Wraith can heal itself. Use the team's combo to defeat it!,サイフォンレイスは自身を回復するスキルを持つ。チームのコンボ攻撃を使用して倒そう,"흡수하는 유령은 스스로 치유할 수 있으니, 파티의 연타로 처치해 보세요!",幽魂‧吸食會治療自身，可以利用小隊的連擊打敗它！,
+guide_Combo12,点击带有下划线的关键词，可以查看关键词详情注释,Press any underlined keywords to see additional details about the keyword.,下線が引かれたキーワードをタップすると、詳細が確認できる,밑줄이 있는 키워드를 클릭하면 키워드 세부 설명을 확인할 수 있습니다.,點擊帶有下劃線的關鍵字，可以查看關鍵字詳情註釋,
+guide_Combo13,薇³完成倒地追击能够再获得1行动点,Vi³ gains 1 more AP when she performs a successful downed strike.,Vi³が転倒追撃を発動すると、追加で1APを獲得する。,비³가 넘어진 상태 추격을 완성하면 추가로 1포인트의 행동력을 획득합니다.,薇³完成倒地追擊能夠再獲得1行動值,
+guide_Combo14,但是，当前所有角色技能槽位中的技能都已释放完毕，无法继续行动,"However, once every skill of every character skill slot has been cast, no more actions can be taken.",ただし、すべてのスキルが発動済みの場合は追加で行動することはできない,하지만 현재 모든 캐릭터의 스킬 슬롯에 있는 스킬을 모두 사용하여 더 이상 행동할 수 없습니다.,但是，目前所有角色技能槽位中的技能都已釋放完畢，無法繼續行動,
+guide_Def01,点击薇³头像，将防御位角色替换为薇³，让她来承受伤害,Press Vi³'s avatar to switch in Vi³ as the defender against the incoming attack.,Vi³のアイコンをタップして、Vi³に攻撃を防御させよう,비³의 아이콘을 클릭하여 방어 위치의 캐릭터를 비³로 교체하고 그녀가 대신 피해를 받도록 하세요.,點擊薇³頭像，將防禦位角色替換為薇³，讓她來承受傷害,
+guide_Def02,就是现在，注意这道闪光，敌方攻击前的瞬间，点击招架！,Now! Watch the flash of light and press Warding Light right before the enemy attack!,タイミングを計って、敵が攻撃してくる瞬間にブロックをタップしよう,지금이에요. 반짝이는 불빛을 주목하세요. 적이 공격을 하는 순간 워딩 라이트를 클릭하세요!,就是現在，注意這道閃光，敵方攻擊前的瞬間，點擊招架！,
+guide_Def03,就是现在，注意这道闪光，敌方攻击前的瞬间，点击闪避！,Now! Watch the flash of light and press Shadow Shift right before the enemy attack!,タイミングを計って、敵が攻撃してくる瞬間に回避をタップしよう,지금이에요. 반짝이는 불빛을 주목하세요. 적이 공격을 하는 순간 그림자 회피를 클릭하세요!,就是現在，注意這道閃光，敵方攻擊前的瞬間，點擊閃避！,
+guide_Reward01,这是敌方的稳定性。如果使用场景攻击主动对敌方发起攻击，则敌方的生命值和稳定性都会减少,This is the enemy's Balance. Performing Traveling Strike on the enemy reduces their Vitality and Balance.,敵には体勢値があり、アタックから戦闘に入ると敵の体勢値と活性値がダウンした状態になる,이것은 적의 균형입니다. 선제공격으로 적을 먼저 공격하면 적의 활력과 균형이 모두 감소합니다.,這是敵方的穩定性。如果使用場景攻擊主動對敵方發起攻擊，則敵方的生命值和穩定性都會減少,
+guide_Reward02,敌方受到攻击，稳定性就会减少,Enemy loses Balance when they get attacked.,敵に攻撃が当たると、体勢値がダウンする,적이 공격받으면 균형이 감소합니다.,敵方受到攻擊，穩定性就會減少,
+guide_Reward03,现在点击框内目标，将攻击目标转换为攻击意图更强的敌方,Press the more aggressive enemy in the box to target it instead.,敵をタップすると、攻撃対象を変更できる。より攻撃意欲の強い敵を攻撃しよう,대상을 클릭하면 공격 목표를 바꿀 수 있습니다.,現在點擊框內目標，將攻擊目標轉換為攻擊意圖更強的敵方,
+guide_Reward04,很好，敌方稳定性被清空了，连续攻击击破敌方吧！,Great. The enemy is completely unbalanced. Keep attacking to defeat them!,敵の体勢値が0になった。連続で攻撃しよう,훌륭해요. 적의 균형이 완전히 사라졌습니다. 연속 공격으로 적을 처치하세요!,很好，敵方穩定性被清空了，連續攻擊擊破敵方吧！,
+guide_Reward05,薇³的招架也能对敌方的稳定性造成伤害,Vi³'s Warding Light can also damage the enemy's Balance.,Vi³がブロックを発動すると敵に体勢ダメージを与える,비³의 워딩 라이트도 적의 균형을 파괴하여 균형 피해를 줍니다.,薇³的招架也能對敵方的穩定性造成傷害,
+guide_SceneAttack02,点击场景攻击按钮，主动进入战斗,Press the Traveling Strike button to manually start combat.,アタックアイコンをタップし、敵に攻撃を与えてから戦闘に入る,선제공격 버튼을 클릭하여 선제 전투에 진입하세요.,點擊場景攻擊按鈕，主動進入戰鬥,
+guide_AP01,攻击会消耗行动点,Performing attacks cost AP.,攻撃を行うとAPを消費する,공격은 행동력을 소모합니다.,攻擊會消耗行動值,
+guide_YDef01,在敌方回合，角色会自动进入防御状态,"During the enemy's turn, your characters will automatically enter the Defending state.",敵のターンになると、自動的に防御状態になる,적의 턴에서 캐릭터는 자동으로 방어 상태로 전환합니다.,在敵方回合，角色會自動進入防禦狀態,
+guide_YDef02,就是现在，注意这道闪光，敌方攻击前的瞬间，点击闪避！,Now! Watch the flash of light and press Shadow Shift right before the enemy attack!,タイミングを計って、敵が攻撃してくる瞬間に回避をタップしよう,지금이에요. 반짝이는 불빛을 주목하세요. 적이 공격을 하는 순간 그림자 회피를 클릭하세요!,就是現在，注意這道閃光，敵方攻擊前的瞬間，點擊閃避！,
+guide_Stance01,现在，薪格森幽魂的稳定性归零了，击破它！,Now! The Zin-Gerzen Wraith is completely unbalanced! Defeat it!,ジングゼンのレイスの体勢値が0になった。,지금 진 거젠 유령의 균형이 0이 되었습니다. 어서 처치하세요!,現在，薪格森幽魂的穩定性歸零了，擊破它！,
+guide_Reward06,在敌方稳定性归零的情况下，进入满溢时间，发动攻击不消耗行动点,Completely unbalancing the enemy starts Hyper Time. Attacks no longer cost AP during Hyper Time.,敵の体勢値が0になるとボーナスタイムに入り、終了するまでAPを消費せずに攻撃できる,적의 균형이 0이 되면 보너스 타임에 들어가고 공격을 할 때 행동력을 소모하지 않습니다.,在敵方穩定性歸零的情況下，進入滿溢時間，發動攻擊不消耗行動值,
+guide_Reward07,连续点击角色头像，击破敌方吧,Keep mashing the character's avatar and defeat the enemy.,キャラのアイコンを連打して、敵を倒そう,캐릭터 아이콘을 연속 클릭하여 적을 처치해 보세요.,連續點擊角色頭像，擊破敵方吧,
+guide_PerkUpgrade_01,点击进入角色领域,Press to enter Character Profile.,タップしてキャラクター画面へ,캐릭터 화면으로 들어가려면 클릭해 보세요.,點擊進入角色領域,
+guide_PerkUpgrade_02,点击查看角色,Press to view the character.,タップしてキャラクターの詳細を確認する,클릭하여 캐릭터에 들어가 보세요.,點擊查看角色,
+guide_PerkUpgrade_03,点击跳转至同轨页面,Press to go to the Orbitals screen.,タップして同軌画面へ,클릭하여 오비탈 화면으로 이동해 보세요.,點擊跳轉至同軌頁面,
+guide_PerkUpgrade_04,点击进入同轨详情,Press to open Orbitals details screen,タップして同軌情報を確認する,클릭하여 오비탈 상세 정보에 들어가 보세요.,點擊進入同軌詳情,
+guide_PerkUpgrade_05,"这里显示了当前持有的星尘数量
+消耗星尘能够激活同轨触点，提升战斗能力","This shows the total Astrites you have. 
+Spend Astrites to activate Orbital Nodes and boost combat performance.",アストリスの所持数が表示され、アストリスを使って同軌ノードを解放するとステータスが強化される,"여기에 현재 보유한 아스트리스가 표시됩니다.
+아스트리스를 소모한 후 오비탈 노드를 활성화하여 전투 능력을 강화하세요.","這裡顯示了目前持有的星塵數量
+消耗星塵能夠啟動同軌觸點，提升戰鬥能力",
+guide_PerkUpgrade_06,"光芒表示有可以激活的同轨触点
+点击查看详情","The blue flame indicates available Orbital Node(s) to activate. 
+Press to check details.","青く光っている同軌ノードは解放可能
+タップすると詳細を確認できる","빛나는 부분은 활성화할 수 있는 오비탈 노드를 표시합니다.
+클릭하여 상세 정보를 확인하세요.","光芒表示有可以啟用的同軌觸點
+點擊查看詳情",
+guide_PerkUpgrade_07,长按激活同轨触点,Long-press to activate the Orbital Node.,長押しして同軌ノードを解放する,길게 눌러 오비탈 노드를 활성화해 보세요.,長按啟用同軌觸點,
+guide_CharacterDetail_01,角色的基本信息显示在这里,This shows the character's basic information.,キャラクターの基本情報が確認できる,캐릭터의 기본 정보는 여기에 표시됩니다.,角色的基本資訊顯示在這裡,
+guide_CharacterDetail_02,点击详情按钮可以展开更详细的信息面板,Press the Details button for more information.,タップして詳細情報を確認する,상세 정보 버튼을 클릭하면 더 자세한 정보 창이 펼쳐집니다.,點擊詳情按鈕可以展開更詳細的資訊面板,
+guide_RVMap_01,"在沸石号中划动屏幕可以移动镜头和改变视角
+也可以利用下方导航按钮快速跳转","While aboard <i>Zeolite</i>, slide the screen to move the camera and change the view. 
+Press the buttons at the bottom to quickly switch to other coach amenities.","ゼオライト号の中で画面上をスライドすると視点変更できる
+下部のナビゲーションからも操作可能","제올라이트에서 화면을 드래그하여 카메라 이동 및 시점 변경이 가능합니다.
+아래의 내비게이션 버튼을 사용하여 빠르게 이동할 수 있습니다.","在沸石號中滑動螢幕可以移動鏡頭和改變視角
+也可以利用下方導航按鈕快速跳轉",
+guide_RVMap_02,"点击相应按钮可以使用沸石号内的设施
+我们先使用导航台设置满汐湖作为此行的目的地","Pressing other buttons lets you use various <i>Zeolite</i> amenities. 
+But we should first use the NAV panel and set Fulltide Lake as the destination of this trip.","ゼオライト号の中では各機能を利用できる
+まずは満汐湖を目的地に設定して移動しよう","해당 버튼을 클릭하면 제올라이트의 시설을 사용할 수 있습니다.
+먼저 내비게이션으로 풀타이드 호수를 이번 여정의 목적지로 설정해 보세요.","點擊對應按鈕可以使用沸石號內的設施
+我們先使用導航台設定滿汐湖作為此行的目的地",
+guide_RVMap_03,点击满汐湖作为目的地,Press Fulltide Lake as the destination.,満汐湖をタップして目的地に設定する,풀타이드 호수를 클릭하여 목적지로 설정해 보세요.,點擊滿汐湖作為目的地,
+guide_RVMap_04,出发！,Let's go!,出発！,출발하세요!,出發！,
+guide_SkillConfig_01,解锁的技能需要配置到相应位置才能在战斗中使用,An unlocked skill must be added to a skill slot before it can be used in combat.,解放したスキルはスロットに配置すると戦闘中に使用可能になる,해제한 스킬을 해당 위치에 장착해야 전투 중에 사용할 수 있습니다.,解鎖的技能需要配置到對應位置才能在戰鬥中使用,
+guide_SkillConfig_02,点击退回到同轨页面,Press to return to the Orbitals screen.,タップして同軌画面に戻る,클릭하여 오비탈 화면으로 돌아가세요.,點擊退回到同軌頁面,
+guide_SkillConfig_03,点击跳转至技能页面,Press to go to the Skills screen.,タップしてスキル画面へ,클릭하여 스킬 화면으로 이동해 보세요.,點擊跳轉至技能頁面,
+guide_SkillConfig_04,点击选取我们刚刚解锁的技能,Press to select the skill we just unlocked.,タップして解放したスキルを選択する,방금 잠금 해제한 스킬을 선택하려면 클릭하세요.,點擊選取我們剛剛解鎖的技能,
+guide_SkillConfig_05,"技能详情显示在这里
+点击带标记的关键词，可以查看详细解释
+点击查看按钮可以播放预览视频","This is the skill details. 
+Press the tagged keywords to check their details. 
+Press the view button to play a skill preview video.","スキルの詳細が確認でき、下線が引かれたキーワードをタップすると詳細が確認できる。
+確認ボタンをタップするとスキル動画の再生ができる","스킬 정보가 여기에 표시됩니다.
+표시된 키워드를 클릭하면 자세한 설명을 볼 수 있습니다.
+살펴보기 버튼을 클릭하여 미리 보기 비디오를 재생할 수 있습니다.","技能詳情顯示在這裡
+點擊帶標記的關鍵字，可以查看詳細解釋
+點擊查看按鈕可以播放預覽影片",
+guide_SkillConfig_06,把技能拖拽进技能槽位完成配置,Drag the skill into the skill slot to finish the setup.,スキルをスロットにドラッグすると配置完了,스킬을 드래그하여 스킬 슬롯에 넣어 장착해 보세요.,把技能拖拽進技能槽位完成配置,
+guide_RVRest_01,点击导航按钮跳转至休息区,Press this to go to the resting area.,ナビボタンから休憩エリアを選択,내비게이션 버튼을 클릭하여 휴식실로 이동해 보세요.,點擊導航按鈕跳轉至休息區,
+guide_RVRest_02,点击使用休息区,Press to use the resting area.,タップして休憩エリアを利用する,클릭하여 휴식실을 사용해 보세요.,點擊使用休息區,
+guide_RVRest_03,点击开始休息,Press to start resting.,タップして休憩する,클릭하여 휴식을 해보세요.,點擊開始休息,
+guide_MagicConfig_01,前往角色领域配置我们刚刚获取的熵核,Go to Character Profile to setup the Entropith we just received.,キャラクター画面で獲得済のエントロピースを装備できる,캐릭터 화면으로 이동하여 방금 획득한 엔트로피스를 장착해 보세요.,前往角色領域配置我們剛剛獲取的熵核,
+guide_MagicConfig_02,点击熵核槽位栏,Press the Entropith slot bar.,エントロピースのスロットをタップする,엔트로피스 슬롯을 클릭하세요.,點擊熵核槽位欄,
+guide_MagicConfig_03,"这里显示了我们当前持有的所有熵核
+在后续冒险中我们还可以获得更多熵核","This shows all the Entropiths we now have. 
+We will find more Entropiths as the adventure progresses.","所持しているエントロピースを確認できる
+冒険を進めると他の種類のエントロピースを獲得できる","여기에 현재 보유한 모든 엔트로피스가 표시됩니다.
+앞으로의 모험에서 더 많은 엔트로피스를 획득할 수 있습니다.","這裡顯示了我們目前持有的所有熵核
+在後續冒險中我們還可以獲得更多熵核",
+guide_MagicConfig_04,熵核可以升级以解锁更强力的效果,Upgrade Entropiths to unlock more powerful effects.,エントロピースを強化するとより強い効果を発揮できるようになる,엔트로피스를 업그레이드하여 더 강력한 효과를 해제할 수 있습니다.,熵核可以升級以解鎖更強力的效果,
+guide_MagicConfig_05,"熵核需要配置在槽位内使用
+最多可以同时装备3个熵核
+战斗内无法配置熵核，请谨慎选择","Entropiths must be placed in a slot to use them. 
+You can equip up to 3 Entropiths at a time. 
+Choose carefully. Entropiths equipped cannot be changed during combat.","エントロピースはスロットに装備すると使用できる
+同時に3つまで装備することができる
+戦闘中はエントロピースを装備できないため、戦闘の前によく考えて装備しよう","엔트로피스를 슬롯에 장착해야만 사용할 수 있습니다.
+최대 3개까지 동시에 장착할 수 있습니다.
+전투 중에는 엔트로피스를 장착할 수 없으니 신중히 선택하세요.","熵核需要配置在槽位內使用
+最多可以同時裝備3個熵核
+戰鬥內無法配置熵核，請謹慎選擇",
+guide_MagicConfig_06,现在把熵核拖动到槽位内完成配置,Drag the Entropith into the slot to complete the setup.,エントロピースをスロットにドラッグして装備完了,이제 엔트로피스를 슬롯에 드래그하여 장착해 보세요.,現在把熵核拖動到槽位內完成配置,
+guide_Interactive_Cook_01,"每次烹饪可以制作一种主食
+主食可以为团队提供战后回复加成
+战斗结束后自动消耗战后回复值为团队成员恢复生命值","Each cooking attempt prepares an entree. 
+Entrees give Satiety to the team. 
+At the end of combat, Satiety is automatically consumed to restore the team's Vitality.","調理の際にメインディッシュを1つだけ選択できる
+メインディッシュはチームの満腹度を上げる
+満腹度は戦闘終了時に自動的に消費され、メンバーの活性値を回復する","매번 요리 시 메인 요리 1개를 획득합니다.
+메인 요리는 파티에 포만감을 제공합니다.
+전투가 끝난 후 포만감이 자동으로 소모되어 파티원의 활력을 회복시킵니다.","每次烹飪可以製作一種主食
+主食可以為團隊提供戰後恢復加成
+戰鬥結束後自動消耗戰後恢復值為團隊成員恢復生命值",
+guide_Interactive_Cook_02,点击选择主食,Press to select entree.,タップしてメインディッシュを選択する,클릭하여 메인 요리를 선택하세요.,點擊選擇主食,
+guide_Interactive_Cook_03,选中食谱,Select the recipe.,レシピを選択する,레시피를 선택하세요.,選中食譜,
+guide_Interactive_Cook_04,点击确认,Press confirm.,タップして確認,추가를 클릭하세요.,點擊確認,
+guide_Interactive_Cook_05,点击返回,Press return.,タップして戻る,돌아가기를 클릭하세요.,點擊返回,
+guide_Interactive_Cook_06,"每次烹饪最多可以制作两种不同的菜肴
+菜肴可以为团队提供战斗增益效果或冒险增益效果","Each cooking attempt can also prepare up to 2 different appetizers.  
+Appetizers offer combat or adventure buffs to the team.","調理の際にサイドディッシュを2つまで選択できる
+サイドディッシュを調理するとバフが付与される
+戦闘と冒険、2種類のバフがある","매번 요리 시 최대 두 가지 요리를 만들 수 있습니다.
+요리는 파티에 전투 버프 혹은 모험 버프를 제공합니다.","每次烹飪最多可以製作兩種不同的菜餚
+菜餚可以為團隊提供戰鬥增益效果或冒險增益效果",
+guide_Interactive_Cook_07,点击选择前菜,Press to select appetizer.,タップしてサイドディッシュを選択する,클릭하여 애피타이저를 선택하세요.,點擊選擇前菜,
+guide_Interactive_Cook_08,"已选择的食谱可提供的效果显示在这里
+效果将持续至下一次休息或进食前","This shows the effects of the selected recipe. 
+Effects last till the next resting or meal.","選択した料理により付与されるバフが表示される
+バフの効果は休憩するか、次に調理を行うときまで持続する","선택한 레시피가 제공할 수 있는 효과가 여기에 표시됩니다.
+이 효과는 다음 휴식이나 식사 전까지 지속됩니다.","已選擇的食譜可提供的效果顯示在這裡
+效果將持續至下一次休息或進食前",
+guide_Interactive_Cook_09,点击按钮开始烹饪,Press the button to start cooking.,ボタンをタップして調理する,버튼을 클릭하여 요리를 시작하세요.,點擊按鈕開始烹飪,
+guide_Interactive_Tritris_01,沸石号上好像有新设施可以使用,<i>Zeolite</i> seems to have a new amenity available.,ゼオライト号に新しい機能が追加された,제올라이트에 새로운 시설을 사용할 수 있습니다.,沸石號上好像有新設施可以使用,
+guide_Interactive_Tritris_02,"零²为我们修复了沸石号上的制造台
+现在可以在沸石号上编刻莱拉键了","ZERO² repaired the workbench aboard <i>Zeolite</i>. 
+We can now braid Laylah-Keys on the coach.",0²がゼオライト号の作業台を修理したため、ゼオライト号でライラキーを製造できるようになった,"레이²가 제올라이트의 제작대를 수리했습니다.
+이제 제올라이트에서 라일라 키를 조각할 수 있습니다.","零²為我們修復了沸石號上的製造台
+現在可以在沸石號上編刻萊拉鍵了",
+guide_Interactive_Tritris_Fabricate_01,"制造台已经识别了新图谱
+未来的冒险中我们将获得更多新图谱",The workbench has identified a new pattern. More will be found as the adventure progresses.,"作業台に新しい図形の読み込みが完了した
+冒険を進めると他の種類の図形を獲得できる","제작대가 새로운 패턴을 확인했습니다.
+앞으로의 모험에서 더 많은 새로운 패턴을 획득할 수 있습니다.","製造台已經識別了新圖譜
+未來的冒險中我們將獲得更多新圖譜",
+guide_Interactive_Tritris_Fabricate_02,点击选择图谱,Press to select pattern.,タップして図形を選択する,클릭하여 패턴을 선택하세요.,點擊選擇圖譜,
+guide_Interactive_Tritris_Fabricate_03,"莱拉键可能提供的所有属性都会在这里列出
+最终编刻的莱拉键将随机获得其中一项属性
+可以点击属性名查看详情",All potential properties of this Laylah-Key are listed here. The Laylah-Key you braid will randomly acquire 1 of these properties. Press the property name for more details.,"ライラキーが付与する効果が表示される
+製造したライラキーは表示された中からランダムで1つ効果を獲得できる
+効果名をタップすると詳細を確認できる","라일라 키가 제공할 수 있는 모든 속성이 여기에 나열됩니다.
+최종 조각된 라일라 키는 랜덤으로 이 중 하나의 속성을 획득하게 됩니다.
+속성 이름을 클릭하여 상세 정보를 확인할 수 있습니다.","萊拉鍵可能提供的所有屬性都會在這裡列出
+最終編刻的萊拉鍵將隨機獲得其中一項屬性
+可以點擊屬性名查看詳情",
+guide_Interactive_Tritris_Fabricate_04,"点击属性图标可以确保编刻的莱拉键必定获得该属性
+但这样也会消耗额外的材料","Pressing a property icon ensures that the braided Laylah-Key acquires the property, but this costs extra materials.","獲得したい効果のアイコンをタップするとその効果を持つライラキーを製造できるが
+追加で素材が消費されるので注意","속성 아이콘을 클릭하면 조각된 라일라 키가 해당 속성을 반드시 획득합니다.
+그러나 이 방법은 추가 자원을 소모합니다.","點擊屬性圖示可以確保編刻的萊拉鍵必定獲得該屬性
+但這樣也會消耗額外的材料",
+guide_Interactive_Tritris_Fabricate_05,点击按钮开始编刻,Press the button to start braiding.,ボタンをタップして製造する,버튼을 클릭하여 조각을 시작하세요.,點擊按鈕開始編刻,
+guide_Interactive_Tritris_Fabricate_06,点击按钮关闭面板,Press the button to close the panel.,ボタンをタップして画面を閉じる,버튼을 클릭하여 창을 닫으세요.,點擊按鈕關閉面板,
+guide_Interactive_Tritris_Fabricate_07,"编刻出的莱拉键需要在角色领域的共轭页面装备才能发挥效果
+也可以从制造台快速跳转至共轭页面","For the braided Laylah-Key to take effect, you must go to Character Profile, open the Conjugate screen, and equip it. You can also skip to the Conjugate screen from the workbench.","製造したライラキーはキャラクターのライラキー画面で装備すると効果が適用される
+作業台からライラキー画面に移動することも可能","조각된 라일라 키는 캐릭터 화면의 콘주게이트 페이지에서 장착해야 효과를 발휘할 수 있습니다.
+제작대에서도 빠르게 콘주게이트 페이지로 이동할 수 있습니다.","編刻出的萊拉鍵需要在角色領域的共軛頁面裝備才能發揮效果
+也可以從製造台快速跳轉至共軛頁面",
+guide_Interactive_Tritris_Fabricate_08,点击跳转至角色领域,Press to go to Character Profile.,タップしてキャラクター画面へ,클릭하여 캐릭터 화면으로 이동해 보세요.,點擊跳轉至角色領域,
+guide_Interactive_Tritris_Fabricate_09,点击进入共轭页面,Press to enter the Conjugate screen.,タップしてライラキー画面へ,클릭하여 콘주게이트 페이지로 들어가 보세요.,點擊進入共軛頁面,
+guide_Interactive_Tritris_Fabricate_10,该页面显示的是当前持有的所有莱拉键,This screen shows all the Laylah-Keys you now have.,所持しているライラキーを確認できる,이 페이지에는 현재 보유한 모든 라일라 키가 표시됩니다.,該頁面顯示的是目前持有的所有萊拉鍵,
+guide_Interactive_Tritris_Fabricate_11,将莱拉键拖入槽位中完成装配,Drag the Laylah-Key into the slot to equip it.,ライラキーをスロットにドラッグして装備完了,라일라 키를 슬롯에 드래그하여 장착하세요.,將萊拉鍵拖入槽位中完成裝配,
+guide_BlueExDef01,注意蓝色的闪光，这类攻击是无法通过闪避躲过的！,Watch the blue flash. Such attacks cannot be dodged by evading!,レッドテヘレットによる青い光を放つ攻撃は回避できない,반짝이는 파란색 불빛을 주목하세요. 이번 붉은 테켈레트의 공격은 그림자 회피로 피할 수 없습니다!,注意藍色的閃光，這類攻擊是無法透過閃避躲過的！,
+guide_BlueExDef02,现在替换为薇³，用招架来应对这次攻击,Switch to Vi³ and use her Warding Light to receive this attack.,Vi³に変更して、攻撃をブロックしよう,이제 비³로 교체한 후 워딩 라이트를 사용하여 이번 공격에 대처하세요.,現在替換為薇³，用招架來應對這次攻擊,
+guide_BlueExDef03,敌方攻击前的瞬间，点击招架！,Press Warding Light just before the enemy attacks!,タイミングを計って、敵が攻撃してくる瞬間にブロックをタップしよう,적이 공격을 사용하는 순간 워딩 라이트를 클릭하세요!,敵方攻擊前的瞬間，點擊招架！,
+guide_BlueExDef04,薇³的招架能应对这一类攻击,Vi³'s Warding Light can deal with such attacks.,この攻撃はVi³のブロックで対応可能,비³의 워딩 라이트는 이런 유형의 공격에 대처할 수 있습니다.,薇³的招架能應對這一類攻擊,
+guide_battleSwitchSkillSet,切换波流/粒象,Wave/Particle Switch,波動/粒子モード,웨이브/파티클 교체,切換波流/粒象,
+guide_battleSwitchSkillSet_info_1,点击屏幕右侧可以切换波流/粒象,Press the button on the right side of the screen to switch between Wave or Particle states.,アイコンをタップすると波動/粒子モードができる,화면 오른쪽을 클릭하여 웨이브/파티클을 교체해 보세요.,點螢幕右側可以切換波流/粒象,
+guide_battleSwitchSkillSet_info_2,切换波流/粒象后可以使用不同的技能,Switching to Wave or Particle states lets you use different sets of skills.,波動/粒子モードを切り替えることによって、2種類のスキルセットを使用することができる,웨이브/파티클을 교체한 후 다른 스킬을 사용할 수 있습니다.,切換波流/粒象後可以使用不同的技能,
+guide_battleCombo,战斗连击,Combat Combo,コンボ攻撃,전투 연타,戰鬥連擊,
+guide_battleCombo_info_1,合理利用技能的特殊效果，获取额外行动点打出连击,Use special effects of skills to get extra AP and unleash combos.,スキルの特殊効果を利用して、追加で獲得したAPを使ってコンボ攻撃を発動しよう,스킬의 특수 효과를 합리적으로 활용하여 추가 행동력을 획득하고 연타를 시도해 보세요.,合理利用技能的特殊效果，獲取額外行動值打出連擊,
+guide_battleCombo_info_2,随时切换波流/粒象来应对战局,Switch Wave/Particle states to handle different combat situations.,波動/粒子モードを使って戦闘しよう,상황에 따라 웨이브/파티클 교체하여 전투에 대처하세요.,隨時切換波流/粒象來應對戰局,
+guide_battleStatus,战斗详情,Combat Details,戦闘情報,전투 상세 정보,戰鬥詳情,
+guide_battleStatus_info_1,点击技能可以查看技能详情,Press the skill to view skill details.,スキルをタップすると詳細情報を確認できる,스킬을 클릭하여 스킬 정보를 확인해 보세요.,點擊技能可以查看技能詳情,
+guide_battleStatus_info_2,技能拥有不同的效果,Skills have different effects.,スキルにはそれぞれ違う効果がある,스킬마다 다양한 효과를 가지고 있습니다.,技能擁有不同的效果,
+guide_battleSkillConfig,角色配招,Skill Setup,スキルの配置,캐릭터 스킬 조합,角色配招,
+guide_battleSkillConfig_info_1,选中并长按新获得的技能,Long-press to pick up skills you acquired.,新しいスキルを長押しする,새로 획득한 스킬을 선택하고 길게 누르세요.,選中並長按新獲得的技能,
+guide_battleSkillConfig_info_2,将新获得的技能拖动至空缺的技能槽位进行装备,Drag and drop the skill to an empty skill slot to equip it.,新しいスキルを空のスロットにドラッグして配置する,새로 획득한 스킬을 비어있는 스킬 슬롯으로 드래그하여 장착하세요.,將新獲得的技能拖動至空缺的技能槽位進行裝備,
+guide_switchMainCharacter,切换主控角色,Main Character,操作キャラ切り替え,메인 캐릭터 교체,切換主控角色,
+guide_switchMainCharacter_info_1,点击进入角色领域，可以切换主控角色,You can enter Character Profile to switch the main character (the one you control during exploration).,タップするとキャラクター画面に移動し、操作キャラクターを変更できる,클릭하여 캐릭터 화면으로 들어가 메인 캐릭터를 교체할 수 있습니다.,點擊進入角色領域，可以切換主控角色,
+guide_switchMainCharacter_info_2,选择主控角色，点击可进行切换,"Select the character, then press the button to switch.",操作したいキャラクターを選択し、タップして変更する,메인 캐릭터를 선택하고 클릭하여 교체하세요.,選擇主控角色，點擊可進行切換,
+guide_switchMainCharacter_info_3,不同角色利用场景攻击主动进战，具有不同效果,Characters have different Traveling Strikes. Manually start combat with different traveling strikes gives different effects.,キャラクターによって異なるアタック効果を持つ,캐릭터마다 선제공격을 사용하여 전투를 시작하면 다양한 효과를 획득할 수 있습니다.,不同角色利用場景攻擊主動進戰，具有不同效果,
+guide_rvRest,休息,Resting,休憩,휴식,休息,
+guide_rvRest_info_1,在沸石号、室内或野外场景中均可以休息,Rest at <i>Zeolite</i> (the coach) or indoor/outdoor rest points.,休憩はゼオライト号の中で可能。屋内外でも休憩できる場所がある,"제올라이트, 실내 또는 야외에서 모두 휴식을 취할 수 있습니다.",在沸石號、室內或野外場景中均可以休息,
+guide_rvRest_info_2,休息可以恢复角色状态，为战斗与探索做好准备,Resting revives and heals characters to full health.,休憩するとキャラクターのステータスが回復する。戦闘や探索に備えて、積極的に利用しよう,충분한 휴식은 캐릭터의 상태를 회복시켜 전투와 탐색에 대비합니다.,休息可以恢復角色狀態，為戰鬥與探索做好準備,
+guide_rvRest_info_3,场景中的部分敌人与资源也会在休息后重新出现,Some enemies and resources in the area will also respawn after resting.,敵の一部や資源は休憩後にリセットされ、再び出現する,일부 적과 자원은 캐릭터가 휴식을 취하면 재생성 됩니다.,場景中的部分敵人與資源也會在休息後重新出現,
+guide_merchant,交易,Trade,取引,거래,交易,
+guide_merchant_info_1,阿尔林铎有各种各样的商人，可以和他们交易,Allindo has many merchants who sell various items.,アリンドにはさまざまな商人がいて、取引をすることができる,알린도에는 다양한 상인들이 있고 그들과 거래할 수 있습니다.,阿爾林鐸有各種各樣的商人，可以和他們交易,
+guide_merchant_info_2,选中想要购买的商品拖动至道具栏即可完成交易,Drag an item into your Bag to purchase it.,購入したい商品を選択し、アイテム欄にドラッグすると取引が完了,구매하고 싶은 상품을 선택하여 아이템 창으로 드래그하면 거래가 완료됩니다.,選中想要購買的商品拖動至道具欄即可完成交易,
+guide_klotskiMove,移动箱型键,Box Switch: Move,ブロックキーの移動,박스 스위치 이동하기,移動箱型鍵,
+guide_klotskiMove_info_1,与<color=##03887d>箱型键</color>交互，可以进入移动界面,Interact with the <color=##03887d>Box Switch</color> to enter box moving mode.,<color=##03887d>ブロックキー</color>の移動ボタンをタップすると移動画面になる,<color=##03887d>박스 스위치</color>와 상호작용하여 이동 페이지에 들어갈 수 있습니다.,與<color=##03887d>箱型鍵</color>互動，可以進入移動介面,
+guide_klotskiMove_info_2,沿着轨道，将箱型键拖拽到指定的槽位,Drag and move the box along the rail to any empty slot.,レールに沿って、ブロックキーを他の台座にドラッグで移動,레일을 따라 박스 스위치를 지정된 슬롯에 드래그하세요.,沿著軌道，將箱型鍵拖拽到指定的槽位,
+guide_klotskiCharge,注能箱型键,Box Switch: Empower,ブロックキーとエネルギー,박스 스위치에 에너지 주입하기,注能箱型鍵,
+guide_klotskiCharge_info_1,带有蓝色荧光的<color=##03887d>箱型键</color>可以被注能,<color=##03887d>Box Switches</color> that emit bluish glows can be empowered.,青く光る<color=##03887d>ブロックキー</color>にはエネルギーが付けられる,파란색 불빛을 띠는 <color=##03887d>박스 스위치</color>에 에너지를 주입할 수 있습니다.,帶有藍色螢光的<color=##03887d>箱型鍵</color>可以被注能,
+guide_klotskiCharge_info_2,注能后的<color=##03887d>箱型键</color>可以用来激活对应的底座，从而解锁对应的机关,An empowered <color=##03887d>Box Switch</color> glows red. Move them to specific slots to unlock target mechanisms.,<color=##03887d>ブロックキー</color>にエネルギーを付けると対応する台座を起動でき、仕掛けを解除できる,에너지가 주입된 <color=##03887d>박스 스위치</color>를 사용하여 해당 받침판을 활성화하고 관련 장치를 해제할 수 있습니다.,注能後的<color=##03887d>箱型鍵</color>可以用來啟動對應的底座，從而解鎖對應的機關,
+guide_tritrisTerminalSolve,通行键拼接,Passage Key: Panels,通行キーの組立,통행 키 맞추기,通行鍵拼接,
+guide_tritrisTerminalSolve_info_1,环境中存在可交互的通行键操作台,Interactive passage key control panels exist in certain areas.,マップ中には通行キーの操作盤が存在する,주변에 상호작용 가능한 통행 키 조작판이 있습니다.,環境中存在可互動的通行鍵操作台,
+guide_tritrisTerminalSolve_info_2,找到散落在环境中的<color=##03887d>莱拉通行键</color>，放置在对应的操作台上完成拼接,"Acquire <color=##03887d>Laylah passage keys</color>, place them on the control panel to complete the pattern and activate a specific mechanism.",冒険の中でマップから<color=##03887d>通行キー</color>を見つけて、操作盤で組み立てよう,주변에 흩어진 <color=##03887d>라일라 통행 키</color>를 찾아 해당 조작판에 놓아 맞추세요.,找到散落在環境中的<color=##03887d>萊拉通行鍵</color>，放置在對應的操作台上完成拼接,
+guide_tritrisTerminalTake,取下通行键,Passage Key: Pick up,通行キーの取り外し,통행 키 제거하기,取下通行鍵,
+guide_tritrisTerminalTake_info_1,环境中存在可交互的通行键操作台,Interactive passage key control panels exist in certain areas.,マップ中には通行キーの操作盤が存在する,주변에 상호작용 가능한 통행 키 조작판이 있습니다.,環境中存在可互動的通行鍵操作台,
+guide_tritrisTerminalTake_info_2,从槽位中取下<color=##03887d>莱拉通行键</color>，关闭交互界面即可自动<color=##03887d>回收</color>莱拉通行键至道具栏,Take the <color=##03887d>Laylah passage key</color> out of the slot and close the interaction screen to <color=##03887d>place</color> the passage key in your Bag.,スロットにある<color=##03887d>通行キー</color>を取り外して画面を閉じると、通行キーは自動的にアイテム欄に<color=##03887d>追加</color>される,"슬롯에서 <color=##03887d>라일라 통행 키</color>를 제거하고, 상호작용 화면을 닫으면 자동으로 라일라 통행 키가 아이템 창에 <color=##03887d>회수</color>됩니다.",從槽位中取下<color=##03887d>萊拉通行鍵</color>，關閉互動介面即可自動<color=##03887d>回收</color>萊拉通行鍵至道具欄,
+guide_battleRedAndBlueParry,精准化解：特殊应对,Enemy Specials,光影協同の活用,옵스큐란 매뉴버: 특수 대응,光影協同：特殊應對,
+guide_battleRedAndBlueParry_info_1,部分敌方拥有特殊种类的攻击,A number of enemies have special attacks.,一部の敵は特殊な攻撃を発動できる,일부 적들은 특수한 공격 방식을 가지고 있습니다.,部分敵方擁有特殊種類的攻擊,
+guide_battleRedAndBlueParry_info_2,只有<color=##03887d>精确</color>采用<color=##03887d>招架</color>或<color=##03887d>闪避</color>，角色才可成功进行<color=##03887d>精准化解</color>,Such attacks must be dealt with <color=##03887d>precision</color> using either <color=##03887d>Warding Light</color> or <color=##03887d>Shadow Shift</color> to achieve a successful <color=##03887d>Obscuran Maneuver</color>.,<color=##03887d>ブロック</color>あるいは<color=##03887d>回避</color>を<color=##03887d>正確に</color>発動すると<color=##03887d>光影協同</color>が成功する,오직 <color=##03887d>정밀한</color> <color=##03887d>워딩 라이트</color> 또는 <color=##03887d>그림자 회피</color>를 사용할 때만 캐릭터가 <color=##03887d>옵스큐란 매뉴버</color>에 성공할 수 있습니다.,只有<color=##03887d>精確</color>採用<color=##03887d>招架</color>或<color=##03887d>閃避</color>，角色才可成功進行<color=##03887d>光影協同</color>,
+guide_battleRedAndBlueParry_needBlue,需要运用招架应对,Can only be dealt with Vi³'s Warding Light,ブロックで対応しよう,워딩 라이트를 사용해 대처가 필요합니다.,需要運用招架應對,
+guide_battleRedAndBlueParry_useBlue,发动招架,Use Warding Light,ブロックを発動する,워딩 라이트 사용하기,發動招架,
+guide_battleRedAndBlueParry_needRed,需要运用闪避应对,Can only be dealt with Yan's Shadow Shift,回避で対応しよう,그림자 회피를 사용해 대처가 필요합니다.,需要運用閃避應對,
+guide_battleRedAndBlueParry_useRed,发动闪避,Use Shadow Shift,回避を発動する,그림자 회피 사용하기,發動閃避,
+guide_battleRedAndBlueParry_switchChar,切换相应角色,Switch to the proper character,キャラクターを変更する,해당 캐릭터 교체하기,切換對應角色,
+guide_monsterTag,敌方属性,Enemy Details,敵の情報,적 속성,敵方屬性,
+guide_monsterTag_info_1,点击进入敌方详情面板,Press the enemy card to open enemy details.,タップして敵の詳細画面へ,클릭하여 적 상세 정보에 들어가세요.,點擊進入敵方詳情面板,
+guide_monsterTag_info_2,观察敌方弱点，使用对应策略可在战局中占据优势,Study the enemy's weakness and use the right strategies to gain a combat advantage.,敵の弱点を把握して戦術を組み立て、戦闘を有利に進めよう,적의 약점을 관찰하고 해당 전략을 사용하여 전투에서 유리한 상황을 만들 수 있습니다.,觀察敵方弱點，使用對應策略可在戰局中佔據優勢,
+guide_passiveSkill,这是角色的被动技能，雁能够在多次行动后获得额外的行动点,This is the character's passive skill. Yan acquires more AP after performing multiple actions.,雁は数ターン後に追加でAPを獲得するパッシブスキルを持つ,캐릭터의 패시브 스킬로 옌이 여러 번 행동한 후 추가 행동력을 획득할 수 있습니다.,這是角色的被動技能，雁能夠在多次行動後獲得額外的行動值,
+guide_ItemUse,使用道具,Use Items,アイテムの使用,아이템 사용,使用道具,
+guide_ItemUse_info_1,在场景中打开道具栏可以使用道具,"While exploring, open the Bag to use items.",アイテム欄を開くとアイテムを使用できる,아이템 창을 열어 아이템을 사용할 수 있습니다.,在場景中打開道具欄可以使用道具,
+guide_ItemUse_info_2,合理使用道具可以让之后的战斗更为有利,Use items smartly to make combat easier.,アイテムを活用して戦闘を有利に進めよう,아이템을 합리적으로 사용하면 이후의 전투가 더 유리해질 수 있습니다.,合理使用道具可以讓之後的戰鬥更為有利,
+guide_Battle_SwitchSkillSet,切换波流/粒象,Wave/Particle Switch,波動/粒子モード,웨이브/파티클 교체,切換波流/粒象,
+guide_Battle_SwitchSkillSet_info_1,点击按钮可以切换角色波流/粒象,Press the button to switch the character's Wave/Particle states.,アイコンをタップして波動/粒子モードを切り替える,버튼을 클릭하여 캐릭터의 웨이브/파티클을 교체하세요.,點擊按鈕可以切換角色波流/粒象,
+guide_Battle_SwitchSkillSet_info_2,根据战况切换波流/粒象，以进行针对性攻击,Switch to Wave or Particle states during combat to deal with enemy statuses.,状況を見て波動/粒子モードのどちらを使用するか決めよう,전투 상황에 따라 웨이브/파티클을 교체하여 적절한 공격을 사용하세요.,根據戰況切換波流/粒象，以進行針對性攻擊,
+guide_Battle_BonusTime,满溢时间,Hyper Time,ボーナスタイム,보너스 타임,滿溢時間,
+guide_Battle_BonusTime_info_1,满溢时间内角色行动不用消耗行动点,Character actions during Hyper Time does not cost any AP.,ボーナスタイムの間、APを消費せずに行動できる,보너스 타임 내에 캐릭터가 행동할 시 행동력을 소모하지 않습니다.,滿溢時間內角色行動不用消耗行動值,
+guide_Battle_BonusTime_info_2,利用满溢时间尽情攻击，为我方赢得胜利！,Use Hyper Time and attack as much as you can to win the fight!,ボーナスタイムを活用して敵を倒そう,보너스 타임을 최대한 이용하여 적을 공격하여 승리를 쟁취해 보세요.,利用滿溢時間盡情攻擊，為我方贏得勝利！,
+guide_Battle_Enter,场景攻击,Traveling Strike,アタック,선제공격,場景攻擊,
+guide_Battle_Enter_info_1,在场景中可以使用场景攻击,You can perform Traveling Strike while exploring.,戦闘開始前にアタックを仕掛けることができる,전투가 시작하기 전에 선제공격을 사용할 수 있습니다.,在場景中可以使用場景攻擊,
+guide_Battle_Enter_info_2,以场景攻击命中敌方，进入战斗时能获得有利局势,Hitting enemies with Traveling Strike gives you a starting advantage when entering combat.,アタックが敵に命中すれば有利な状況で戦闘が開始する,선제공격으로 적을 공격하면 전투를 시작할 때 유리한 상황을 만들 수 있습니다.,以場景攻擊命中敵方，進入戰鬥時能獲得有利局勢,
+guide_Cook_Effect,烹饪效果,Cooking Effects,料理のバフ,요리 효과,烹飪效果,
+guide_Cook_Effect_info_1,烹饪会获得战后回复值和各类增益效果，增益效果会持续到下一次休息或进食前,Cooking buffs last till the team rests or enjoys their next meal.,調理によって満腹度やバフを獲得することができる。バフの効果は休憩するか次に調理を行うまで持続する,"요리는 포만감과 다양한 버프 효과를 얻을 수 있으며, 이 효과는 다음 휴식이나 식사 전까지 지속됩니다.",烹飪會獲得戰後恢復值和各類增益效果，增益效果會持續到下一次休息或進食前,
+guide_Cook_Effect_info_2,战斗结束后自动消耗战后回复值为团队成员恢复生命值,Satiety is auto-consumed at the end of combat to restore the team's Vitality.,満腹度は戦闘終了時に自動的に消費され、メンバーの活性値を回復する,전투가 끝난 후 포만감이 자동으로 소모되어 파티원의 활력을 회복시킵니다.,戰鬥結束後自動消耗戰後恢復值為團隊成員恢復生命值,
+guide_RV_Parts,沸石号,Zeolite,ゼオライト号,제올라이트,沸石號,
+guide_RV_Parts_info_1,沸石号内配置了各种可交互的设备,<i>Zeolite</i> is furnished with various interactive amenities.,ゼオライト号の中ではさまざまな機能を使用できる,제올라이트 내부에는 상호작용 가능한 설비들이 구비되어 있습니다.,沸石號內配置了各種可互動的設備,
+guide_RV_Parts_info_2,切换沸石号内视角来选择想要交互的设备,Switch views to select the onboard amenity to interact with.,ゼオライト号の中で視点変更すると、使用したい機能を選択できる,제올라이트 내부의 시점을 전환하여 상호작용하고 싶은 설비를 선택해 보세요.,切換沸石號內視角來選擇想要互動的設備,
+guide_RV_MapTravel,旅行,Travel,旅行,여행,旅行,
+guide_RV_MapTravel_info_1,点击地图可以进入旅行界面,Press the map to enter the Map screen.,マップをタップすると旅行画面に移動する,지도를 클릭하면 여행 화면으로 들어갈 수 있습니다.,點擊地圖可以進入旅行介面,
+guide_RV_MapTravel_info_2,选择地点开始旅行,Select a location and press the Go button to travel there.,目的地を選択するとそこまで移動できる,장소를 선택하여 여행을 시작해 보세요.,選擇地點開始旅行,
+guide_Tritris_Fabricate,莱拉键编刻,Laylah-Keys: Braid,ライラキーの製造,라일라 키 조각,萊拉鍵編刻,
+guide_Tritris_Fabricate_info_1,沸石号内的莱拉键制造台可以编刻莱拉键,The Laylah-Key workbench onboard <i>Zeolite</i> can be used to braid Laylah-Keys.,ゼオライト号の中のライラキー作業台を使用するとライラキーを製造できる,제올라이트 라일라 키 제작대에서 라일라 키를 조각할 수 있습니다.,沸石號內的萊拉鍵製造台可以編刻萊拉鍵,
+guide_Tritris_Fabricate_info_2,选择想要的图谱进行编刻,You can braid keys using a Laylah-Key pattern you have.,図形を選択してから製造する,원하는 패턴을 선택하여 조각하세요.,選擇想要的圖譜進行編刻,
+guide_Tritris_Equip,莱拉键装配,Laylah-Keys: Equip,ライラキーの装備,라일라 키 장착,萊拉鍵裝配,
+guide_Tritris_Equip_info_1,获得莱拉键后可进行装配,"After braiding/getting a Laylah-Key, it can be equipped at the Conjugate screen (accessible from the Character screen).",獲得したライラキーを装備できる,라일라 키를 획득한 후 장착할 수 있습니다.,獲得萊拉鍵後可進行裝配,
+guide_Tritris_Equip_info_2,不同角色可装配的莱拉键数量不同,Different characters have different Conjugate slots to hold different numbers and/or patterns of Laylah-Keys.,装備可能なライラキーの数はキャラクターによって異なる,캐릭터마다 장착할 수 있는 라일라 키의 수가 다릅니다.,不同角色可裝配的萊拉鍵數量不同,
+guide_TeamSelection,编队,Team Setup,チーム編成,편성,編隊,
+guide_TeamSelection_info_1,选择上阵人员,Select characters to add them to your team.,戦闘メンバーを選択する,출전 캐릭터 선택,選擇上陣人員,
+guide_TeamSelection_info_2,小队最多可以同时上阵3人,The team can have up to 3 characters.,最大3人のチームを編成できる,파티는 최대 3명까지 동시에 출전할 수 있습니다.,小隊最多可以同時上陣3人,
+guide_TritrisReversi,星铎棋,Astra-Do,アストラ・ド,아스트라-도,星鐸棋,
+guide_tritrisReversi_info_1,星铎棋由黑白两方轮流落子。本方棋子之间的对方棋子会被翻转，成为本方棋子,Two players take turns placing light and dark discs.,先手・後手が黒と白のコマを交互に打つ。相手のコマを自分のコマで挟むと、相手のコマを裏返して自分のコマにできる,"아스트라-도는 흑백 양측이 번갈아가며 수를 두고, 우리 쪽 알 사이에 있는 상대방 쪽 알은 뒤집히고 우리 쪽 알로 바뀝니다.",星鐸棋由黑白兩方輪流落子。我方棋子之間的對方棋子會被翻轉，成為我方棋子,
+guide_tritrisReversi_info_2,对局中，只能在会让对方棋子翻转的位置上落子,A disc can only be placed when placing it flips the opponent's disc. Flipping the opponent's discs makes them yours.,相手のコマを裏返せるマスにしかコマを打てない,"대국 중, 상대방 쪽의 알을 뒤집을 수 있는 위치에만 우리 쪽의 알을 놓을 수 있습니다.",對局中，只能在會讓對方棋子翻轉的位置上落子,
+guide_tritrisReversi_info_3,当双方都无法再落子时，对局结束，棋子多的一方获胜,Game ends when no one has any valid moves. The player with more discs wins.,両方ともコマを打てなくなると対局が終了し、盤上のコマが多いプレイヤーの勝利となる,"양측 모두 더 이상 수를 둘 수 없을 때 대국이 종료되며, 알이 많은 쪽이 승리합니다.",當雙方都無法再落子時，對局結束，棋子多的一方獲勝,
+guide_Klotski_Rotate,旋转箱体,Box Switch: Rotate,ブロックの回転,박스 회전,旋轉箱體,
+guide_Klotski_Rotate_info_1,把箱体移动到圆形槽位，并操作机关，可以进行旋转,"Move a box to a circular slot with the text [Rotate], then interact with the machinery to rotate the box.",ブロックを対応する円形の台座に置くと回転する,"박스를 원형 슬롯에 옮기고, 장치를 조작하여 회전시킬 수 있습니다.",把箱體移動到圓形槽位，並操作機關，可以進行旋轉,
+guide_Overkill,额外收益,Overkill,追加ドロップ,추가 수익,額外收益,
+guide_Overkill_info_1,击破怪物时会进入额外收益阶段，累计对怪物造成的溢出伤害,Defeating opponents triggers the Overkill phase where you can deal Overkill Damage to the opponent.,敵を倒したあと、オーバーキルダメージが蓄積する,"몬스터를 처치하면 추가 수익 단계에 들어가며, 몬스터에게 주는 초과 피해를 누적합니다.",擊破怪物時會進入額外收益階段，累計對怪物造成的溢出傷害,
+guide_Overkill_info_2,战斗结束后根据额外收益阶段累计的溢出伤害会有相应的额外奖励,"When combat ends, you will gain bonus rewards based on total Overkill Damage dealt during the Overkill phase.",戦闘終了後、オーバーキルダメージの合計値に応じて追加ドロップを獲得できる,전투가 끝난 후 추가 수익 단계에서 누적된 초과 피해에 따라 해당하는 추가 보상을 획득합니다.,戰鬥結束後根據額外收益階段累計的溢出傷害會有對應的額外獎勵,
+guide_Combo,受击状态与追击,Hitting enemies with statuses and strikes,敵の状態と追撃,피격 상태 및 추격,受擊狀態與追擊,
+guide_Combo_State_info_1,倒地追击：可以延续目标的倒地状态，并回复<color=#03887d>行动点</color>,Downed strike: This extends the downed state of the target and recovers <color=##03887d>AP</color>.,転倒追撃：目標の転倒状態を延長し、自身の<color=##03887d>AP</color>を回復する,"넘어진 상태 추격: 대상의 넘어진 상태를 지속시키고, <color=#03887d>행동력</color>을 회복합니다.",倒地追擊：可以延續目標的倒地狀態，並恢復<color=#03887d>行動值</color>,
+guide_Combo_State_info_2,浮空追击：可以延续目标的浮空状态，回复<color=#03887d>行动点</color>，并使其受到额外伤害,"Aerial strike: This extends the airborne state of the target, recovers <color=##03887d>AP</color>, and deals extra damage to it.",空中追撃：目標の漂空状態を延長し追加ダメージを与え、自身の<color=##03887d>AP</color>を回復する,"공중 추격: 대상을 공중에 떠있는 상태를 지속시키고, <color=#03887d>행동력</color>을 회복하며 추가 피해를 줍니다.",浮空追擊：可以延續目標的浮空狀態，恢復<color=#03887d>行動值</color>，並使其受到額外傷害,
+guide_Combo_State_info_3,击溃：对同一目标连续进行3次<color=#03887d>浮空追击</color>或<color=#03887d>倒地追击</color>后，可击溃目标，使其短时间内受到的伤害大幅提升,"Aerial/Downed break: A target that takes 3 consecutive <color=##03887d>aerial</color>/<color=##03887d>downed</color> strikes suffers aerial/downed break, and takes a lot more damage for a short duration.",撃倒：同じ目標に<color=##03887d>空中追撃</color>または<color=##03887d>転倒追撃</color>を3回連続で与えた場合、目標の体勢値は0になり、短時間被ダメージが大幅にアップする,격파: 같은 대상에게 연속으로 3번의 <color=#03887d>공중 추격</color> 또는 <color=#03887d>넘어진 상태 추격</color>을 사용하면 대상을 격파하여 단기간 내에 받는 피해를 큰 폭으로 증가시킵니다.,擊潰：對同一目標連續進行3次<color=#03887d>浮空追擊</color>或<color=#03887d>倒地追擊</color>後，可擊潰目標，使其短時間內受到的傷害大幅提升,
+guide_Combo_State_normal,通常状态,Normal state,通常状態,보통 상태,通常狀態,
+guide_Combo_State_fly,击飞,Lift,打ち上げ,공중으로 띄우기,擊飛,
+guide_Combo_State_lie,击倒,Knock down,ダウン,쓰러짐,擊倒,
+guide_Combo_State_fly_3,连续3次浮空追击,3 consecutive aerial strikes,空中追撃を3回連続で発動,연속 3번 공중 추격하기,連續3次浮空追擊,
+guide_Combo_State_lie_3,连续3次倒地追击,3 consecutive downed strikes,転倒追撃を3回連続で発動,연속 3번 넘어진 상태 추격하기,連續3次倒地追擊,
+guide_Skill_Newtitle_info_1,查看技能详情,View skill details,スキル情報を確認する,스킬 정보를 확인하세요.,查看技能詳情,
+guide_Cook_Newtitle_info_1,点击烹饪，获得主食/前菜,Press COOK to get an entree/appetizer,調理をタップして料理を入手,요리 시작을 클릭하여 요리를 만들어보세요.,點擊烹飪，獲得主食/前菜,
+guide_Cook_Newtitle_info_2,查看主食/前菜效果,View entree/appetizer effects,メインディッシュ/サイドディッシュの効果を確認する,메인 요리/애피타이저 효과를 확인하세요.,查看主食/前菜效果,
+guide_Cook_Newtitle_info_3,点击进入查看,Press this to view details,タップして確認,클릭하여 확인하세요.,點擊進入查看,
+guide_FuncTag_Newtitle_info_1,道具栏图标,Bag icon,アイテム欄アイコン,아이템 창 아이콘,道具欄圖示,
+guide_magicUse_Newtitle_info_1,点击熵核获取信息,Press the Entropith for more details,エントロピースをタップして確認する,엔트로피스를 클릭하여 정보를 획득하세요.,點擊熵核獲取訊息,
+guide_Map_Newtitle_info_1,选择目的地,Select destination,目的地を選択する,목적지를 선택하세요.,選擇目的地,
+guide_Fabricate_Newtitle_info_1,选择锁定属性,Select stats to lock,ロックしたいステータスを選択する,선택하여 속성을 고정하세요.,選擇鎖定屬性,
+guide_Fabricate_Newtitle_info_2,拖动拼合莱拉键,Drag to braid Laylah-Key,ドラッグしてライラキーを組み合わせる,라일라 키를 드래그하여 맞춰보세요.,拖動拼合萊拉鍵,
+guide_klotskiMove_Newtitle_info_1,将箱体移动至可旋转的底座,Move the box to a rotatable base,ブロックを回転可能な台座に移動する,박스를 회전 가능한 받침판으로 이동시키세요.,將箱體移動至可旋轉的底座,
+guide_common_Skip,点击继续,Press to continue,タップして続ける,계속하기,點擊繼續,

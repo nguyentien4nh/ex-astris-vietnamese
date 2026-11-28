@@ -1,0 +1,67 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+CT_C03_RN_Side01_TalkAboutXin_001,刚才那只……似乎是灰体？,What was that...? Looked like a symbiont.,さっきのあれは……灰体なのだろうか。,방금 저건... 심비온트 같은데?,剛才那隻……似乎是灰體？,EM_Hero02_Astonished_01_B
+CT_C03_RN_Side01_TalkAboutXin_002,据记录，薪格森的石碑会对星尘生物产生辐射。,Our records indicate that the Zin-Gerzen miasma would irradiate the Astramorphs.,記録によると、ジングゼンの石碑はアストラモーフに対して照射するそうです。,기록에 따르면 진 거젠의 스텔라가 아스트라몰프에게 방사선을 만든다고 나와있어.,據記錄，薪格森的石碑會對星塵生物產生輻射。,EM_Drone1_Acknowledge_01
+CT_C03_RN_Side01_TalkAboutXin_003,我会尝试为你解读这些灰体的说辞，雁。,"I'll attempt to interpret the words mentioned by these symbionts, Yan.",そちらの灰体たちの言葉を解読してみましょう。,"심비온트들이 무슨 얘길 하고 있었는지 최대한 해독해 줄게, 옌.",我會嘗試為你解讀這些灰體的說辭，雁。,EM_Drone1_Confirm_01
+CT_C03_RN_Side01_TalkAboutXin_004,好。,Okay.,そうだな。,그래.,好。,EM_Hero02_Confirm_01
+DLG_C03_RN_Side01_Shun_001,你们身上有……他的气息。,I sense his presence ... on you.,あなたたちから彼の気配を感じたの……,여러분의 몸에서... 그의 기운이 느껴지는군요.,你們身上有……他的氣息。,DLG_C03_TN_Main3003002_TalktotheGhost_008
+DLG_C03_RN_Side01_Shun_002,谁？,Who are you?,誰だ？,누구요?,誰？,EM_Hero02_Questioning_01
+DLG_C03_RN_Side01_Shun_003,在都燃，你们是否见过一位没有灰体的人？,Have you seen one who is without a symbiont in Doran?,ドランで、灰体を持たない人を見かけませんでしたか？,도란에서 혹시 심비온트가 없는 사람을 만난 적 있으신가요?,在都燃，你們是否見過一位沒有灰體的人？,DLG_C03_TN_Main3003002_TalktotheGhost_003
+DLG_C03_RN_Side01_Shun_004,是么，抱歉，我想不起他的名字了。,"Is that so? Apologies, I can't recall his name.",そうですか……ごめんなさい。名前がどうしても思い出せないんです。,"그렇군요, 죄송해요. 그의 이름이 생각이 나질 않아요.",是嗎？抱歉，我想不起他的名字了。,DLG_C03_TN_Side3010001_TalktotheGhost_008
+DLG_C03_RN_Side01_Shun_005,或许你们带着他的东西，可以帮我想起一切。,You might have something of his. It may help me remember everything.,もし、彼のものを持っているなら、見せてもらえますか？　何か思い出せるかもしれないから。,혹시 여러분들이 그의 물건을 가지고 있다면 제가 기억을 전부 떠올리는 데 도움이 될지도 모르겠네요.,或許你們帶著他的東西，可以幫我想起一切。,DLG_C03_TN_Main3003002_TalktotheGhost_010
+DLG_C03_RN_Side01_Shun_006,没有他的气息，再看看别的吧。,I can't sense him in this object. Is there something else?,これには気配が感じられません。他にあれば見せてください。,그의 기운이 느껴지지 않네요. 다른 것을 볼 수 있을까요?,沒有他的氣息，再看看別的吧。,DLG_C03_TN_Side3010001_TalktotheGhost_008
+DLG_C03_RN_Side01_Shun_007,……不！,...NO!,ああ……どうして……,...아니야!,……不！,DLG_C03_TN_Main3003002_TalktotheGhost_010
+DLG_C03_RN_Side01_Shun_008,我想见的并不是这样的你！,...I never wanted to see you like this!,こんな姿のあなたに会いたかったわけじゃない……！,...내가 보고 싶은 건 이런 모습의 당신이 아니란 말이야!,我想見的並不是這樣的你！,
+DLG_C03_RN_Side01_Shun_009,你是风信的母亲，赫的……爱人？,"You are Hyacinth's mother, and Hearth's ... wife?",あなたは……ヒヤシンスの母親で、あのハースの妻……なのか？,"당신은 히아신스의 어머니, 하스 씨의... 부인?",你是風信的母親，赫的……愛人？,EM_Hero02_Uncertain_01
+DLG_C03_RN_Side01_Shun_010,抱歉，我失态了。,...Apologies. I was carried away by my emotions.,……ごめんなさい。取り乱してしまって。,"죄송해요, 제가 실례했네요.",抱歉，我失態了。,DLG_C03_TN_Main3003002_TalktotheGhost_006
+DLG_C03_RN_Side01_Shun_011,是的，我与赫诞下风信。,And yes. Hyacinth was a syncreation of Hearth and I.,はい。私はハースと結ばれ、ヒヤシンスを産みました。,"맞아요, 저는 하스와 함께 히아신스를 낳았죠.",是的，我與赫誕下風信。,
+DLG_C03_RN_Side01_Shun_012,原质流速能够达到同频并繁育后代的比例仅有1%。,Only 1% of such cases can achieve Astroflow synchronization high enough to create an offspring.,原質流速が同調したとしても、子供が生まれる確率はわずか1%しかありません。,아스트로 플로우가 동일한 주파수로 자손을 낳을 확률은 1%에 불과합니다.,原質流速能夠達到同頻並繁育後代的比例僅有1%。,EM_Drone1_Discover_01
+DLG_C03_RN_Side01_Shun_013,我答应了赫，要让风信在都燃的阳光下长大。,I promised Hearth that our Hyacinth will grow under the Doranese sun.,ヒヤシンスをドランの日差しの下で育てると……ハースと約束しました。,저는 하스와 약속했어요. 히아신스는 도란의 태양 아래서 키울 거라고.,我答應了赫，要讓風信在都燃的陽光下長大。,
+DLG_C03_RN_Side01_Shun_014,是你让他再次带你穿越薪格森。,You made him bring you across the Zin-Gerzen again.,もう一度ジングゼンに向かわせたのはあなたではないのか。,당신이 그를 부탁해서 다시 진 거젠을 통과하려고 했어요?,是你讓他再次帶你穿越薪格森。,EM_Hero02_Regret_01_B
+DLG_C03_RN_Side01_Shun_015,风信太小了，夏塔拉的环境差点要了她的命。,Hyacinth was too young. The Shadarrish environment almost killed her.,シャダラの環境が……幼いヒヤシンスの命を奪おうとしていました。,히아신스는 너무 어렸어요. 샤다라의 열악한 환경에서 하마터면 목숨을 잃을 뻔했죠.,風信太小了，夏塔拉的環境差點要了她的命。,
+DLG_C03_RN_Side01_Shun_016,她还没有感受过阳光的温度，赫也没有。,She never felt the warmth of sunshine. Neither did Hearth.,太陽の光の暖かさも知らないまま……ハースだってそう……,"그 아이는 진정한 태양의 온도를 느껴보지 못했어요, 하스도 마찬가지고요.",她還沒有感受過陽光的溫度，赫也沒有。,DLG_C03_TN_Side3010001_TalktotheGhost_001
+DLG_C03_RN_Side01_Shun_017,我的一生已不虚此行。,I had lived a fulfilling life.,私はもう、十分――生きました。だから……,저의 삶은 헛되지 않았어요.,我的一生已不虛此行。,
+DLG_C03_RN_Side01_Shun_018,你做了什么？,What did you do?,何をしたんだ？,무엇을 한 거죠?,你做了什麼？,EM_Hero02_Uncertain_01
+DLG_C03_RN_Side01_Shun_019,星尘生命的形态是可以转化的。,Astramorphs are capable of changing their forms.,……アストラモーフの形態は変えられる。,아스트라몰프의 형태는 변환될 수 있어요.,星塵生命的型態是可以轉化的。,
+DLG_C03_RN_Side01_Shun_020,我让自己化作了风信他们突破薪格森的助力。,I transformed myself into a force that propelled Hyacinth through Zin-Gerzen.,私は自らをヒヤシンスに化身させ、彼らがジングゼンを突破するための力となるのだ。,저는 스스로 히아신스가 진 거젠을 돌파할 수 있는 돕는 조력자 노릇을 했죠.,我讓自己化作了風信他們突破薪格森的助力。,DLG_C03_TN_Main3003002_TalktotheGhost_008
+DLG_C03_RN_Side01_Shun_021,值得吗？,Was it worth it?,そこまでする価値があったのか？,그만한 가치가 있었나요?,值得嗎？,EM_Hero02_Doubt_01
+DLG_C03_RN_Side01_Shun_022,赫答应了我，会照看她一生。,Hearth promised me that he'll always watch over her.,ハースが……一生ヒヤシンスの面倒を見ると約束してくれましたから。,하스는 평생 그 아이를 돌봐줄 거라고 저와 약속했어요.,赫答應了我，會照看她一生。,
+DLG_C03_RN_Side01_Shun_023,风信跟你一样，也执着于对星尘生物生命形态的研究。,Hyacinth was like you. She was obsessed about studying the life and forms of Astramorphs.,ヒヤシンスは、アストラモーフの生物形態に関する研究に執念を燃やしていた――あなたと同様に。,히아신스도 당신과 마찬가지로 아스트라몰프의 생명 형태에 대한 연구에 집착했었죠…,風信跟你一樣，也執著於對星塵生物生命型態的研究。,EM_Hero02_Realize_01_B
+DLG_C03_RN_Side01_Shun_024,她还在进行研究？,Is she still carrying out her research?,あの子はまだ研究を続けているのでしょうか。,그 아이는 아직도 연구를 하고 있나요?,她還在進行研究？,DLG_C03_TN_Main3003002_TalktotheGhost_003
+DLG_C03_RN_Side01_Shun_025,她想要自由，对不对。,"She desires freedom, am I right?",きっと自由を求めたのでしょう……,그 아이는 자유를 원한 거죠?,她想要自由，對不對。,
+DLG_C03_RN_Side01_Shun_026,也好，我们各自都完成了想做的事。,Perhaps it was for the best. Both of us achieved something that we wanted to do.,それもいいですね。やりたいことをやり遂げられたのなら。,"좋네요, 우리 모두 각자가 하고 싶은 일들을 다 했네요.",也好，我們各自都完成了想做的事。,
+DLG_C03_RN_Side01_Shun_027,谢谢你的坦诚，地球来客。,"Thank you for your honesty, visitor from Earth.",地球からのお客さん……本当のことを教えてくれて、ありがとう。,솔직하게 말해줘서 고마워요. 지구에서 온 손님.,謝謝你的坦誠，地球來客。,DLG_C03_TN_Main3003002_TalktotheGhost_003
+DLG_C03_RN_Side01_Shun_028,星尘原质构成阿尔林铎生命的根源性研究——,A Research on the Origins of Astrom-based Lifeforms of Allindo—,アストリスの原質を構成するアリンド生命の根源についての研究――,아스트롬이 알린도 생명을 구성하는 근원적 연구에 대해서─,星塵原質構成阿爾林鐸生命的根源性研究——,
+DLG_C03_RN_Side01_Shun_029,很有意思的方向，我想她也许能完成我的未尽之事。,An interesting direction of research. I think she might succeed where I have failed.,面白いテーマだと思います。彼女なら、できるかもしれない。私が終ぞ成し遂げられなかったことを……,아주 흥미로운 방향이에요. 그녀는 제가 끝내지 못한 일을 마저 완성해 줄 수 있을 것 같아요.,很有意思的方向，我想她也許能完成我的未盡之事。,DLG_C03_TN_Main3003002_TalktotheGhost_008
+DLG_C03_RN_Side01_Shun_030,谢谢来自远方的讯息，地球来客。,"Thank you for bringing news from afar, visitor from Earth.",地球からのお客さん……遠い世界の話をしてくれて、ありがとう。,이렇게 먼 곳의 소식까지 전해줘서 고마워요. 지구에서 온 손님.,謝謝來自遠方的訊息，地球來客。,DLG_C03_TN_Main3003002_TalktotheGhost_006
+DLG_C03_RN_Side01_Shun_031,告诉瞬风信的结局,Tell Shun about Hyacinth's end,ヒヤシンスの結末を話す,슌에게 히아신스의 마지막에 대해 얘기해 주기.,告訴瞬風信的結局,
+DLG_C03_RN_Side01_Shun_032,隐瞒真相,Hide the truth,真実を隠す,슌에게 진실을 숨기기.,隱瞞真相,
+DLG_C03_RN_Side01_Shun_033,去前面看看吧。,Keep going ahead and see for yourself.,この先に行ってみて。,앞에 가서 살펴보세요.,去前面看看吧。,
+DLG_C03_RN_Side01_Shun_034,薪格森的亡者饱尝孤独，也许一切都有终结之时。,The dead of Zin-Gerzen have endured loneliness for too long. Perhaps everything will eventually end.,ジングゼンの亡者たちは痛いほどの孤独に苦しんでいる。すべてのものに最後があるように……,"진 거젠의 죽은 자들은 이미 고독을 충분히 느끼고 있어요, 언젠가 모든 것이 끝이 나겠죠.",薪格森的亡者飽嚐孤獨，也許一切都有終結之時。,DLG_C03_TN_Side3010001_TalktotheGhost_008
+DLG_C03_RN_Side01_Shun_035,见过,We met one before,会ったことがある,만난 적 있어요.,見過,
+DLG_C03_RN_Side01_Shun_036,没有见过,Never saw what you said,会ったことがない,만난 적 없어요.,沒有見過,
+DLG_C03_RN_Side01_Wu_001,名字……丢了。,Can't remember ... my name.,名前は……忘れた。,이름을... 까먹었어.,名字……丟了。,DLG_C03_TN_Main3003002_TalktotheGhost_003
+DLG_C03_RN_Side01_Wu_002,你知道我的名字吗？,Do you know my name?,あたしの名前を知ってる？,당신은 제 이름이 뭔지 아시나요?,你知道我的名字嗎？,DLG_C03_TN_Side3010001_TalktotheGhost_008
+DLG_C03_RN_Side01_Wu_003,这不是小鸟的名字。,This is not Birdie's true name.,これはあたしの名前じゃない。,이건 작은 새의 이름이 아니에요.,這不是小鳥的名字。,
+DLG_C03_RN_Side01_Wu_004,雾？……雾！,Wu? ...WU!,ウー？……そうだ、あたしはウーだ！,우?... 우!,霧？……霧！,DLG_C03_TN_Main3003002_TalktotheGhost_010
+DLG_C03_RN_Side01_Wu_005,小鸟被狼群丢进了死亡的海。,The wolves threw birdie into the sea of the dead.,小鳥は狼達に死の海に投げ出された。,작은 새가 늑대 떼에 의해 죽음의 바다에 던져졌지.,小鳥被狼群丟進了死亡的海。,
+DLG_C03_RN_Side01_Wu_006,阴险的恶狼，你怎敢呼喊我的名字！,"How dare you utter my name, you evil wolf!",邪悪な狼め、よくもあたしの名前を気安く呼べたね！,"음흉하고 흉악한 늑대야, 네가 감히 내 이름을 부르는 것이냐!",陰險的惡狼，你怎敢呼喊我的名字！,DLG_C03_TN_Main3003002_TalktotheGhost_001
+DLG_C03_RN_Side01_Wu_007,喜怒无常，情况不妙。,Unexpected and drastic changes in emotion. The situation does not look good.,気をつけてください。情緒が不安定のようです。,감정 기복이 심한 거 같아. 상황이 별로 안 좋아.,喜怒無常，情況不妙。,EM_Drone1_ReadyBattle_01
+DLG_C03_RN_Side01_Wu_008,……这是？蠢货！还是为地球人送死了。,...What is this? STUPID FOOL! She still gave up her life for the Earthers!,これは？……バカな！　結局地球人のために死んだなんて……,...이건? 바보 같은 놈! 지구인을 위해 죽다니.,……這是？蠢貨！還是為地球人送死了。,
+DLG_C03_RN_Side01_Wu_009,什么？,What?,なんだって？,응?,什麼？,EM_Hero02_Uncertain_01
+DLG_C03_RN_Side01_Wu_010,你的右臂，是由她的生命铸就，不会不知道吧？,Your right arm was created with her life. Don't you know that?,まさか、自分の右腕が彼女の命でできていること、あんたは知らないっていうの？,당신의 오른팔 말이야. 그녀의 목숨으로 만들어진 걸 모르고 있는 건 아니겠지?,你的右臂，是由她的生命鑄就，不會不知道吧？,
+DLG_C03_RN_Side01_Wu_011,雁，我们该走了。,"We need to leave, Yan.",雁、そろそろ行かなければなりません。,"옌, 갈 때 됐어.",雁，我們該走了。,EM_Drone1_Surprise_01
+DLG_C03_RN_Side01_Wu_012,“我想看看地球的风景”，蠢得无可救药！,"""I wanna see what Earth is like!"" The imbecile had it coming!",「地球の風景を見てみたい」だなんて…アホくさい。,"""지구의 풍경을 보고 싶어."" 라니 정말로 어리석기 짝이 없군!",「我想看看地球的風景」，蠢得無可救藥！,DLG_C03_TN_Main3003002_TalktotheGhost_008
+DLG_C03_RN_Side01_Wu_013,我早就对她说了，地球人只会将她撕成碎片。,I already told her so. The Earthers only wanted to tear her to pieces.,今に地球人に谷底に突き落とされるよって、何度も忠告したのに……,난 일찍이 그녀에게 말해줬어. 지구인들이 널 갈기갈기 찢어놓을 거라고 말이야.,我早就對她說了，地球人只會將她撕成碎片。,
+DLG_C03_RN_Side01_Wu_014,第十一调查团穿越薪格森时，到底发生了什么？,What happened when Investigation Team 11 passed through the Zin-Gerzen?,第11調査隊がジングゼンを抜けたとき、一体何があったんだ？,제11조사단이 진 거젠을 통과할 때 도대체 무슨 일이 있던 거죠?,第十一調查團穿越薪格森時，到底發生了什麼？,EM_Hero02_Astonished_01
+DLG_C03_RN_Side01_Wu_015,哼，我不想让那个蠢货白白送死，就使了点小把戏。,"Hmph. I didn't want the little halfwit to give up her life for nothing, so I played a little trick.",あのバカを無駄死にさせたくないから、ちょっとした小細工をしただけ。,"흥, 난 그 바보 녀석이 헛되게 죽는 게 싫어서 약간 손을 썼지.",哼！我不想讓那個蠢貨白白送死，就使了點小把戲。,DLG_C03_TN_Main3003002_TalktotheGhost_010
+DLG_C03_RN_Side01_Wu_016,地球人把我们关在甲板上，浓雾使我意识模糊。,That's why the Earthers locked us away on the decks and the thick fog dulled my senses.,地球人はあたしたちを甲板上に閉じ込めたんだ。あたしも霧のせいで気を失った。,지구인들이 우리를 갑판 위에 가두어 놓는 바람에 안개에 내 의식은 흐려졌지.,地球人把我們關在甲板上，濃霧使我意識模糊。,
+DLG_C03_RN_Side01_Wu_017,等我再次醒来，已经掉到了这该死的地方。,"When I regained consciousness, I realized that I fell into this terrible place.",再び目が覚めた時には、もうここにいたんだ。,그리고 다시 정신을 차렸을 때는 이미 이 빌어먹을 곳에 떨어져 버렸지.,等我再次醒來，已經掉到了這該死的地方。,
+DLG_C03_RN_Side01_Wu_018,雁，我并不推荐你在这里……,"Yan, I do not recommend staying at this location...",雁、今はそれを考えるべきではないでしょう……,"옌, 여기에 계속 있는 거 추천하지 않아...",雁，我並不推薦你在這裡……,EM_Drone1_Unhappy_01
+DLG_C03_RN_Side01_Wu_019,已经不重要了，现在我只想结束时间的酷刑。,It doesn't matter anymore. I just want out from this painful prison of time.,そんなことはもうどうでもいい、ただ時の檻から解放されたいだけだから。,"더 이상 중요하지 않아, 그저 시간의 고문을 끝내고 싶을 뿐이야.",已經不重要了，現在我只想結束時間的酷刑。,DLG_C03_TN_Side3010001_TalktotheGhost_008
+DLG_C03_RN_Side01_Wu_020,我会帮你，也是帮她。,"I will help you, and help her as well.",手を貸すよ。あなたのためだけではなく、彼女のためにも。,난 당신도 돕고 그녀도 도울 거예요.,我會幫你，也是幫她。,EM_Hero02_Confirm_01_B
+DLG_C03_RN_Side01_Wu_021,地球人，记得你的诺言。,"Remember your promise, Earther.",地球人、今した約束を、くれぐれも忘れないように。,"지구인, 네가 한 약속을 잊지 마.",地球人，記得你的諾言。,DLG_C03_TN_Main3003002_TalktotheGhost_003
+DLG_C03_RN_Side01_Wu_022,星铎棋室的棋手：闪,Shan from the Astra-Do parlor,アストラ・ド会館のプレイヤ――シャン,아스트라-도실의 바둑 기사: 샨,星鐸棋室的棋手：閃,
+DLG_C03_RN_Side01_Wu_023,与第十一调查团同行的少女：雾,Wu who joined Investigation Team 11,第11調査隊と共に行動する少女――ウー,제11조사단과 동행한 소녀: 우,與第十一調查團同行的少女：霧,
+DLG_C03_RN_Side01_Wu_024,贸易地的情报商：¹十,Trade Zone intel dealer: ¹Ish,貿易地域の情報商人――¹Ish,무역 지역의 정보 브로커: ¹이쉬,貿易地的情報商：¹十,
+CT_C03_RN_Side01_FollowDog_001,那是...一只狗？,Is that ... a dog?,あれは……犬？,저건... 강아지?,那是……一隻狗？,EM_Hero02_Amaze_01
+CT_C03_RN_Side01_FollowDog_002,雁，薪格森里不会有狗。,"Yan, there are no dogs in Zin-Gerzen.",雁、ジングゼンに犬はいませんよ。,"옌, 진 거젠에는 강아지가 없어.",雁，薪格森裡不會有狗。,EM_Drone1_Deny_01

@@ -1,0 +1,243 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+magic_90010_upgrade_1,命中具有<color=#03887d>稳固</color>特性的敌方单位时，该单位受到的稳定性伤害提升，持续至本回合结束,Đánh trúng kẻ địch có đặc tính <color=#03887d>Vững chắc</color> khiến chúng chịu thêm sát thương Độ Ổn Định đến hết lượt này.,<color=#03887d>堅固</color>特性の敵に命中すると、ターン終了まで敵の受ける体勢ダメージがアップする,"<color=#03887d>스테이블</color> 특성을 가지고 있는 적을 명중할 시, 대상이 받는 균형 피해가 증가하고 턴 종료까지 지속됩니다.",命中具有<color=#03887d>穩固</color>特性的敵方單位時，該單位受到的穩定性傷害提升，持續至本回合結束,
+magic_90010_upgrade_2,使用熵核后，罗意恢复中等电力,"Sau khi dùng Lõi Entropy, Roy hồi lượng điện năng trung bình.",エントロピースを使用すると、ロイの電力が中回復する,엔트로피스 사용 후 로이가 일정량의 전력을 회복합니다.,使用熵核後，羅意恢復中等電力,
+magic_90010_upgrade_3,命中处于<color=#03887d>倒地状态</color>的敌方单位时，额外造成大量伤害与大量稳定性伤害,Đánh trúng kẻ địch đang <color=#03887d>Ngã Đất</color> gây thêm sát thương lớn và sát thương Độ Ổn Định lớn.,<color=#03887d>転倒状態</color>の敵に命中すると、追加で大ダメージと体勢ダメージ大を与える,"<color=#03887d>넘어진 상태</color>의 적을 명중할 시, 추가로 대량의 피해와 대량의 균형 피해를 줍니다.",命中處於<color=#03887d>倒地狀態</color>的敵方單位時，額外造成大量傷害與大量穩定性傷害,
+magic_90020_upgrade_1,命中处于<color=#03887d>浮空状态</color>的敌方单位时，该单位受到的伤害提升，持续至本回合结束,Đánh trúng kẻ địch đang <color=#03887d>Lơ Lửng</color> khiến chúng chịu thêm sát thương đến hết lượt này.,<color=#03887d>漂空状態</color>の敵に命中すると、ターン終了まで敵の被ダメージがアップする,"<color=#03887d>공중에 떠있는 상태</color>의 적을 명중할 시, 대상이 받는 피해가 증가하고 턴 종료까지 지속됩니다.",命中處於<color=#03887d>浮空狀態</color>的敵方單位時，該單位受到的傷害提升，持續至本回合結束,
+magic_90020_upgrade_2,每命中一个敌方单位，罗意恢复少量电力,Mỗi kẻ địch trúng đòn giúp Roy hồi lượng nhỏ điện năng.,敵に命中するたびに、ロイの電力が小回復する,매 한 명의 적을 명중할 때마다 로이가 소량의 전력을 회복합니다.,每命中一個敵方單位，羅意恢復少量電力,
+magic_90020_upgrade_3,攻击范围增大,Tăng phạm vi tác động.,攻撃範囲拡大,공격 범위가 확장됩니다.,攻擊範圍增大,
+magic_90030_upgrade_1,命中具有<color=#03887d>导体</color>特性的敌方单位时，该单位受到的伤害提升，持续至本回合结束,Đánh trúng kẻ địch có đặc tính <color=#03887d>Dẫn điện</color> khiến chúng chịu thêm sát thương đến hết lượt này.,<color=#03887d>導体</color>特性の敵に命中すると、ターン終了まで敵の被ダメージがアップする,"<color=#03887d>도체</color> 특성을 가지고 있는 적을 명중할 시, 대상이 받는 피해가 증가하고 턴 종료까지 지속됩니다.",命中具有<color=#03887d>導體</color>特性的敵方單位時，該單位受到的傷害提升，持續至本回合結束,
+magic_90030_upgrade_2,使用熵核后，罗意恢复中等电力,"Sau khi dùng Lõi Entropy, Roy hồi lượng điện năng trung bình.",エントロピースを使用すると、ロイの電力が中回復する,엔트로피스 사용 후 로이가 일정량의 전력을 회복합니다.,使用熵核後，羅意恢復中等電力,
+magic_90030_upgrade_3,雷击会在具有<color=#03887d>导体</color>特性的敌方单位间形成闪电链，额外造成中等伤害与中等稳定性伤害,"Sét tạo chuỗi phóng điện giữa các kẻ địch <color=#03887d>Dẫn điện</color>, gây thêm sát thương và sát thương Độ Ổn Định trung bình.",雷撃は<color=#03887d>導体</color>特性の敵の間にサンダーチェインを形成し、追加で中ダメージと体勢ダメージ中を与える,"번개는 <color=#03887d>도체</color> 특성을 가진 적들 사이에서 연쇄 번개를 형성하고, 추가로 일정량의 피해와 일정량의 균형 피해를 줍니다.",雷擊會在具有<color=#03887d>導體</color>特性的敵方單位間形成閃電鏈，額外造成中等傷害與中等穩定性傷害,
+magic_90040_upgrade_1,对处于<color=#03887d>倒地状态</color>或[keyword=buffDescription_211204 text=#buff_211204#]状态的敌方单位，额外造成大量稳定性伤害,Gây thêm sát thương Độ Ổn Định lớn lên kẻ địch đang <color=#03887d>Ngã Đất</color> hoặc có trạng thái [keyword=buffDescription_211204 text=#buff_211204#].,<color=#03887d>転倒状態</color>または[keyword=buffDescription_211204 text=#buff_211204#]の敵に命中すると、追加で体勢ダメージ大を与える,<color=#03887d>넘어진 상태</color> 혹은 [keyword=buffDescription_211204 text=#buff_211204#] 상태의 적에게 추가로 대량의 균형 피해를 줍니다.,對處於<color=#03887d>倒地狀態</color>或[keyword=buffDescription_211204 text=#buff_211204#]狀態的敵方單位，額外造成大量穩定性傷害,
+magic_90040_upgrade_2,每命中一个敌方单位，罗意恢复少量电力,Mỗi kẻ địch trúng đòn giúp Roy hồi lượng nhỏ điện năng.,敵に命中するたびに、ロイの電力が小回復する,매 한 명의 적을 명중할 때마다 로이가 소량의 전력을 회복합니다.,每命中一個敵方單位，羅意恢復少量電力,
+magic_90040_upgrade_3,震弦能够[keyword=skill_keyword_HitDown text=击倒]敌方,Chấn Huyền có thể [keyword=skill_keyword_HitDown text=Đánh Ngã] kẻ địch.,震動は敵を[keyword=skill_keyword_HitDown text=ダウン]させる,컨커션은 적을 [keyword=skill_keyword_HitDown text=쓰러짐]으로 만듭니다.,震弦能夠[keyword=skill_keyword_HitDown text=擊倒]敵方,
+magic_90050_upgrade_1,命中处于<color=#03887d>倒地状态</color>的敌方单位时，额外造成中等伤害与中等稳定性伤害,Đánh trúng kẻ địch đang <color=#03887d>Ngã Đất</color> gây thêm sát thương và sát thương Độ Ổn Định trung bình.,<color=#03887d>転倒状態</color>の敵に命中すると、追加で中ダメージと体勢ダメージ中を与える,"<color=#03887d>넘어진 상태</color>의 적을 명중할 시, 추가로 일정량의 피해와 일정량의 균형 피해를 줍니다.",命中處於<color=#03887d>倒地狀態</color>的敵方單位時，額外造成中等傷害與中等穩定性傷害,
+magic_90050_upgrade_2,每遭受一次雷击，短时间内少量提升敌方受到的伤害，该效果可叠加,"Mỗi lần trúng sét, kẻ địch chịu thêm một lượng nhỏ sát thương trong thời gian ngắn. Hiệu ứng có thể cộng dồn.",敵は雷撃を受けるたびに短時間被ダメージが小アップ。この効果は重ね掛け可能,적이 매번 번개 피해를 받을 때마다 짧은 시간 동안 받는 피해가 약간 증가합니다. 해당 효과는 중첩됩니다.,每遭受一次雷擊，短時間內少量提升敵方受到的傷害，該效果可疊加,
+magic_90050_upgrade_3,雷击次数翻倍,Nhân đôi số lần giáng sét.,雷撃の回数が2倍になる,번개 공격 횟수가 두 배로 증가합니다.,雷擊次數翻倍,
+magic_90060_upgrade_1,命中具有<color=#03887d>易燃</color>特性的敌方单位时，该单位受到的稳定性伤害提升，持续至本回合结束,Đánh trúng kẻ địch có đặc tính <color=#03887d>Dễ cháy</color> khiến chúng chịu thêm sát thương Độ Ổn Định đến hết lượt này.,<color=#03887d>可燃</color>特性の敵に命中すると、ターン終了まで敵の受ける体勢ダメージがアップする,"<color=#03887d>가연성</color> 특성을 가지고 있는 적을 명중할 시, 대상이 받는 균형 피해가 증가하고 턴 종료까지 지속됩니다.",命中具有<color=#03887d>易燃</color>特性的敵方單位時，該單位受到的穩定性傷害提升，持續至本回合結束,
+magic_90060_upgrade_2,使用熵核后，罗意恢复中等电力,"Sau khi dùng Lõi Entropy, Roy hồi lượng điện năng trung bình.",エントロピースを使用すると、ロイの電力が中回復する,엔트로피스 사용 후 로이가 일정량의 전력을 회복합니다.,使用熵核後，羅意恢復中等電力,
+magic_90060_upgrade_3,额外产生4次爆炸,Tạo thêm 4 vụ nổ.,追加で4回爆発する,추가로 4회의 폭발이 발생합니다.,額外產生4次爆炸,
+magic_90070_upgrade_1,命中处于<color=#03887d>浮空状态</color>的敌方单位时，额外造成中等伤害与中等稳定性伤害,Đánh trúng kẻ địch đang <color=#03887d>Lơ Lửng</color> gây thêm sát thương và sát thương Độ Ổn Định trung bình.,<color=#03887d>漂空状態</color>の敵に命中すると、追加で中ダメージと体勢ダメージ中を与える,"<color=#03887d>공중에 떠있는 상태</color>의 적을 명중할 시, 추가로 일정량의 피해와 일정량의 균형 피해를 줍니다.",命中處於<color=#03887d>浮空狀態</color>的敵方單位時，額外造成中等傷害與中等穩定性傷害,
+magic_90070_upgrade_2,命中具有<color=#03887d>易燃</color>特性的敌方单位时，额外造成中等伤害与中等稳定性伤害,Đánh trúng kẻ địch có đặc tính <color=#03887d>Dễ cháy</color> gây thêm sát thương và sát thương Độ Ổn Định trung bình.,<color=#03887d>可燃</color>特性の敵に命中すると、追加で中ダメージと体勢ダメージ中を与える,"<color=#03887d>가연성</color> 특성을 가진 적을 명중할 시, 추가로 일정량의 피해와 일정량의 균형 피해를 줍니다.",命中具有<color=#03887d>易燃</color>特性的敵方單位時，額外造成中等傷害與中等穩定性傷害,
+magic_90070_upgrade_3,风火能够[keyword=skill_keyword_Gather text=聚拢]敌方,Vân Hỏa có thể [keyword=skill_keyword_Gather text=Gom Mục Tiêu].,風火は敵を[keyword=skill_keyword_Gather text=集合]させる,폭풍은 적들을 한 곳에 [keyword=skill_keyword_Gather text=끌어모으기]를 할 수 있습니다.,風火能夠[keyword=skill_keyword_Gather text=聚集]敵方,
+magic_90080_upgrade_1,命中处于<color=#03887d>浮空状态</color>的敌方单位时，额外造成中等伤害与中等稳定性伤害,Đánh trúng kẻ địch đang <color=#03887d>Lơ Lửng</color> gây thêm sát thương và sát thương Độ Ổn Định trung bình.,<color=#03887d>漂空状態</color>の敵に命中すると、追加で中ダメージと体勢ダメージ中を与える,"<color=#03887d>공중에 떠있는 상태</color>의 적을 명중할 시, 추가로 일정량의 피해와 일정량의 균형 피해를 줍니다.",命中處於<color=#03887d>浮空狀態</color>的敵方單位時，額外造成中等傷害與中等穩定性傷害,
+magic_90080_upgrade_2,命中处于<color=#03887d>浮空状态</color>的敌方单位时，该单位被[keyword=skill_keyword_HitFly text=击飞],Đánh trúng kẻ địch đang <color=#03887d>Lơ Lửng</color> sẽ [keyword=skill_keyword_HitFly text=Hất Tung] chúng.,<color=#03887d>漂空状態</color>の敵に命中すると、敵を[keyword=skill_keyword_HitFly text=打ち上げ]る,"<color=#03887d>공중에 떠있는 상태</color>의 적을 명중할 시, 대상을 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 합니다.",命中處於<color=#03887d>浮空狀態</color>的敵方單位時，該單位被[keyword=skill_keyword_HitFly text=擊飛],
+magic_90080_upgrade_3,效果范围扩大,Tăng phạm vi tác động.,効果範囲拡大,효과 범위가 확대됩니다.,效果範圍擴大,
+magic_90090_upgrade_1,被[keyword=skill_keyword_HitFly text=击飞]的敌方单位会与其他单位相撞，持续造成额外伤害,"Kẻ địch bị [keyword=skill_keyword_HitFly text=Hất Tung] sẽ va chạm với đơn vị khác, gây thêm sát thương liên tục.",[keyword=skill_keyword_HitFly text=打ち上げ]られた敵は他の敵とぶつかり、追加で持続ダメージを与える,[keyword=skill_keyword_HitFly text=공중으로 띄우기]를 한 적은 다른 대상과 부딪혀 지속적인 추가 피해를 줍니다.,被[keyword=skill_keyword_HitFly text=擊飛]的敵方單位會與其他單位相撞，持續造成額外傷害,
+magic_90090_upgrade_2,被[keyword=skill_keyword_HitFly text=击飞]的敌方暂时获得<color=#03887d>易燃</color>特性,Kẻ địch bị [keyword=skill_keyword_HitFly text=Hất Tung] tạm thời nhận đặc tính <color=#03887d>Dễ cháy</color>.,[keyword=skill_keyword_HitFly text=打ち上げ]られた敵は暫くの間<color=#03887d>可燃</color>特性を獲得する,[keyword=skill_keyword_HitFly text=공중으로 띄우기]를 한 대상은 잠시 동안 <color=#03887d>가연성</color> 특성을 획득합니다.,被[keyword=skill_keyword_HitFly text=擊飛]的敵方暫時獲得<color=#03887d>易燃</color>特性,
+magic_90090_upgrade_3,持续时间延长1倍,Nhân đôi thời lượng hiệu ứng.,持続時間が2倍になる,지속 시간이 배로 늘어납니다.,持續時間延長1倍,
+magic_90100_upgrade_1,命中具有<color=#03887d>稳固</color>特性的敌方单位时，额外造成中等伤害与中等稳定性伤害,Đánh trúng kẻ địch có đặc tính <color=#03887d>Vững chắc</color> gây thêm sát thương và sát thương Độ Ổn Định trung bình.,<color=#03887d>堅固</color>特性の敵に命中すると、追加で中ダメージと体勢ダメージ中を与える,"<color=#03887d>스테이블</color> 특성을 가진 적을 명중할 시, 추가로 일정량의 피해와 일정량의 균형 피해를 줍니다.",命中具有<color=#03887d>穩固</color>特性的敵方單位時，額外造成中等傷害與中等穩定性傷害,
+magic_90100_upgrade_2,命中处于<color=#03887d>倒地状态</color>的敌方单位时，立即[keyword=skill_keyword_Smash text=击溃]敌方,Đánh trúng kẻ địch đang <color=#03887d>Ngã Đất</color> lập tức [keyword=skill_keyword_HitFly text=Phá Vỡ] chúng.,<color=#03887d>転倒状態</color>の敵に命中すると、直ちに敵の[keyword=skill_keyword_Smash text=体勢値を0にする],"<color=#03887d>넘어진 상태</color>의 적을 명중할 시, 적을 [keyword=skill_keyword_Smash text=격파]합니다.",命中處於<color=#03887d>倒地狀態</color>的敵方單位時，立即[keyword=skill_keyword_Smash text=擊潰]敵方,
+magic_90100_upgrade_3,效果范围扩大,Tăng phạm vi tác động.,効果範囲拡大,효과 범위가 확대됩니다.,效果範圍擴大,
+magic_90110_upgrade_1,被命中的敌方单位暂时获得<color=#03887d>导体</color>特性,Kẻ địch trúng đòn tạm thời nhận đặc tính <color=#03887d>Dẫn điện</color>.,命中した場合、敵は暫くの間<color=#03887d>導体</color>特性を獲得する,명중한 적은 잠시 동안 <color=#03887d>도체</color> 특성을 획득합니다.,被命中的敵方單位暫時獲得<color=#03887d>導體</color>特性,
+magic_90110_upgrade_2,每命中一个敌方，罗意恢复少量电力,Mỗi kẻ địch trúng đòn giúp Roy hồi lượng nhỏ điện năng.,敵に命中するたびに、ロイの電力が小回復する,매 한 명의 적을 명중할 때마다 로이가 소량의 전력을 회복합니다.,每命中一個敵方，羅意恢復少量電力,
+magic_90110_upgrade_3,"雷场的电波合拢时，额外造成中等伤害
+命中具有<color=#03887d>导体</color>特性的敌方单位时，额外造成大量稳定性伤害",Gây thêm sát thương trung bình khi sóng Lôi Trường khép lại. Đánh trúng kẻ địch <color=#03887d>Dẫn điện</color> gây thêm sát thương Độ Ổn Định lớn.,"雷場の電波が合わさると、追加で中ダメージを与える
+<color=#03887d>導体</color>特性の敵に命中すると、追加で体勢ダメージ大を与える","전기장의 전파가 합쳐질 때, 추가로 일정량의 피해를 줍니다.
+<color=#03887d>도체</color> 특성을 가진 적을 명중할 시, 추가로 대량의 균형 피해를 줍니다.","雷場的電波合攏時，額外造成中等傷害
+命中具有<color=#03887d>導體</color>特性的敵方單位時，額外造成大量穩定性傷害",
+magic_90111_upgrade_1,弹药爆炸能[keyword=skill_keyword_HitDown text=击倒]敌方,Vụ nổ Đạn Lõi có thể [keyword=skill_keyword_HitDown text=Đánh Ngã] kẻ địch.,弾丸が爆発すると敵を[keyword=skill_keyword_HitDown text=ダウン]させる,터트리기는 적을 [keyword=skill_keyword_HitDown text=쓰러짐]으로 만듭니다.,彈藥爆炸能[keyword=skill_keyword_HitDown text=擊倒]敵方,
+magic_90111_upgrade_2,每颗弹药能额外造成大量伤害与大量稳定性伤害,Mỗi Đạn Lõi gây thêm sát thương lớn và sát thương Độ Ổn Định lớn.,1つの弾丸につき追加で大ダメージと体勢ダメージ大を与える,매 1개의 탄약은 추가로 대량의 피해와 대량의 균형 피해를 줍니다.,每顆彈藥能額外造成大量傷害與大量穩定性傷害,
+magic_90111_upgrade_3,从第3颗弹药开始，有一定概率生成新的弹药，每多出一颗弹药则此概率减半。最多生成6颗弹药。,"Từ Đạn Lõi thứ 3 trở đi có xác suất sinh thêm Đạn Lõi mới, xác suất giảm một nửa sau mỗi viên sinh thêm. Tối đa 6 Đạn Lõi.",3つ目の弾丸から、一定の確率で新しい弾丸が形成される。新しい弾丸が現れるたびに、形成される確率は半分になる。最大6つまで形成される,"세 번째 탄약부터는 새로운 탄약이 일정 확률로 생성되면, 추가될 때마다 이 확률은 절반으로 줄어듭니다. 최대 6개의 탄약이 생성됩니다.",從第3顆彈藥開始，有一定機率生成新的彈藥，每多出一顆彈藥則此機率減半。最多生成6顆彈藥。,
+magic_90990_upgrade_1,我方角色受到的伤害额外降低30%,Toàn đội giảm thêm -30% sát thương phải chịu.,味方キャラクターの被ダメージが追加で-30%,파티원이 받는 피해가 추가로 30% 감소합니다.,我方角色受到的傷害額外降低30%,
+magic_90990_upgrade_2,使用熵核后，罗意恢复大量电力,"Sau khi dùng Lõi Entropy, Roy hồi lượng lớn điện năng.",エントロピースを使用すると、ロイの電力が大回復する,엔트로피스 사용 후 로이는 대량의 전력을 회복합니다.,使用熵核後，羅意恢復大量電力,
+magic_90990_upgrade_3,使用熵核后，我方角色在本回合内精准化解成功时，该角色恢复少量生命值,"Sau khi dùng Lõi Entropy, trong lượt này thành viên Hóa Giải Chuẩn Xác thành công sẽ hồi lượng nhỏ Sinh Lực.",エントロピースを使用すると、味方キャラクターはターン終了まで光影協同が成功した時、活性値が小回復する,"엔트로피스 사용 후 파티원이 해당 턴 동안 옵스큐란 매뉴버를 성공할 시, 해당 캐릭터는 소량의 활력을 회복합니다.",使用熵核後，我方角色在本回合內光影協同成功時，該角色恢復少量生命值,
+magic_90991_upgrade_1,对于生命值低于50%的我方角色，恢复的生命值额外提升50%,Thành viên có Sinh Lực dưới 50% nhận thêm +50% hiệu quả hồi Sinh Lực.,活性値が50%より低い味方キャラクターは、回復する活性値が追加で+50%,활력이 50% 미만인 파티원의 활력 회복이 추가로 50% 증가합니다.,對於生命值低於50%的我方角色，恢復的生命值額外提升50%,
+magic_90991_upgrade_2,我方角色受到的伤害降低，持续至当前回合结束,Toàn đội giảm sát thương phải chịu đến hết lượt hiện tại.,ターン終了まで味方キャラクターの被ダメージがダウンする,"파티원이 받는 피해가 감소하며, 턴 종료까지 지속됩니다.",我方角色受到的傷害降低，持續至目前回合結束,
+magic_90991_upgrade_3,[keyword=buffDescription_9012011 text=拮抗反应]的持续时间降低50%,Giảm 50% thời lượng [keyword=buffDescription_9012011 text=Phản Ứng Đối Kháng].,[keyword=buffDescription_9012011 text=拒絶反応]の持続時間-50%,[keyword=buffDescription_9012011 text=억제 반응]의 지속 시간이 50% 감소합니다.,[keyword=buffDescription_9012011 text=拮抗反應]的持續時間降低50%,
+magic_WindBlade_Name,熵核·乱刃,Lõi Entropy: Loạn Nhẫn,エントロピース・乱舞,엔트로피스·난무,熵核·亂刃,
+magic_WindBlade_Info,在熵核中混入多种气体，使熵核内的原质在释放瞬间推动各个方向的气流，在一定范围内形成各个方向的风，像无形的刀。,"Pha trộn nhiều loại khí vào Lõi Entropy để khi giải phóng, Nguyên Chất đẩy luồng khí tỏa ra mọi hướng trong phạm vi như những lưỡi dao vô hình.",エントロピースに複数の気体を加え、発動する瞬間にエントロピース内の原質を使って気流を四方に吹き出すことで、一定範囲内の全方向に刃のような風を巻き起こす。,"엔트로피스에 여러 가지 기체를 섞은 후, 엔트로피스 내에서 아스트롬이 방출되는 순간 여러 방향으로 공기를 밀어내어 일정 범위 내에서 마치 보이지 않는 칼과 같은 바람들을 만들어 냅니다.",在熵核中混入多種氣體，使熵核內的原質在釋放瞬間推動各個方向的氣流，在一定範圍內形成各個方向的風，像無形的刀。,
+magic_WindBlade_Context,针对<color=#03887d>浮空</color>敌方,Khắc chế địch <color=#03887d>Lơ Lửng</color>.,<color=#03887d>漂空</color>状態の敵の場合,<color=#03887d>공중에 떠있는</color> 적에게 적용됩니다.,針對<color=#03887d>浮空</color>敵方,
+magic_WindBlade_Effect,"对敌方造成中等伤害与少量稳定性伤害
+命中处于<color=#03887d>浮空状态</color>的敌方单位时，额外造成极大量稳定性伤害
+消耗1层罗意的电力","Gây sát thương trung bình và sát thương Độ Ổn Định nhỏ lên địch. 
+Đánh trúng địch đang <color=#03887d>Lơ Lửng</color> gây thêm sát thương Độ Ổn Định cực lớn. 
+Tiêu hao: 1 vạch điện năng","敵に中ダメージと体勢ダメージ小を与える
+<color=#03887d>漂空状態</color>の敵に命中すると、追加で体勢ダメージ極大を与える
+ロイの電力を1ゲージ消費する","적에게 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>공중에 떠있는 상태</color>의 적을 명중할 시, 추가로 극대량의 균형 피해를 줍니다.
+로이의 전력 1층을 소모합니다.","對敵方造成中等傷害與少量穩定性傷害
+命中處於<color=#03887d>浮空狀態</color>的敵方單位時，額外造成極大量穩定性傷害
+消耗1層羅意的電力",
+magic_Tornado_Name,熵核·悬风,Lõi Entropy: Huyền Phong,エントロピース・竜巻,엔트로피스·토네이도,熵核·懸風,
+magic_Tornado_Info,在熵核中混入多种气体，并加入特定的旋涡轨道，使熵核内的原质在释放瞬间产生的风在空中持续攻击敌方。,"Pha trộn nhiều loại khí cùng rãnh xoáy đặc biệt vào Lõi Entropy, giúp luồng gió từ Nguyên Chất xoay tại chỗ trên không để tấn công địch liên tục.",エントロピースに複数の気体を加えることで特定の軌道を生み出し、原質を放つ瞬間に吹き出した風で敵に連続攻撃を与える。,"엔트로피스에 여러 가지 기체를 섞은 후, 특정 소용돌이 레일을 추가하여 엔트로피스 내에서 아스트롬이 방출하는 순간에 형성된 바람으로 공중에서 적에게 지속적인 공격을 발동합니다.",在熵核中混入多種氣體，並加入特定的漩渦軌道，使熵核內的原質在釋放瞬間產生的風在空中持續攻擊敵方。,
+magic_Tornado_Context,针对<color=#03887d>浮空</color>敌方；能够[keyword=skill_keyword_HitFly text=击飞]敌方,Khắc chế địch <color=#03887d>Lơ Lửng</color>; có thể [keyword=skill_keyword_HitFly text=Hất Tung] địch.,<color=#03887d>漂空</color>状態の敵の場合；敵を[keyword=skill_keyword_HitFly text=打ち上げ]ることができる,<color=#03887d>공중에 떠있는</color> 적에게 적용됩니다. 적을 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 합니다.,針對<color=#03887d>浮空</color>敵方；能夠[keyword=skill_keyword_HitFly text=擊飛]敵方,
+magic_Tornado_Effect,"持续[keyword=skill_keyword_HitFly text=击飞]敌方，对敌方造成中等伤害与少量稳定性伤害
+命中处于<color=#03887d>浮空状态</color>的敌方单位时，额外造成极大量稳定性伤害
+消耗2层罗意的电力","Liên tục [keyword=skill_keyword_HitFly text=Hất Tung] địch, gây sát thương trung bình và sát thương Độ Ổn Định nhỏ. 
+Đánh trúng địch đang <color=#03887d>Lơ Lửng</color> gây thêm sát thương Độ Ổn Định cực lớn. 
+Tiêu hao: 2 vạch điện năng","敵を持続的に[keyword=skill_keyword_HitFly text=打ち上げ]て、敵に中ダメージと体勢ダメージ小を与える
+<color=#03887d>漂空状態</color>の敵に命中すると、追加で体勢ダメージ極大を与える
+ロイの電力を2ゲージ消費する","계속해서 적을 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 하며, 적에게 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>공중에 떠있는 상태</color>의 적을 명중할 시, 추가로 극대량의 균형 피해를 줍니다.
+로이의 전력 2층을 소모합니다.","持續[keyword=skill_keyword_HitFly text=擊飛]敵方，對敵方造成中等傷害與少量穩定性傷害
+命中處於<color=#03887d>浮空狀態</color>的敵方單位時，額外造成極大量穩定性傷害
+消耗2層羅意的電力",
+magic_Thunder_Name,熵核·强雷,Lõi Entropy: Cường Lôi,エントロピース・天雷,엔트로피스·번개,熵核·強雷,
+magic_Thunder_Info,在熵核中添加磁性物质，使熵核内的原质相互碰撞摩擦产生雷电效果。,Thêm vật liệu từ tính vào Lõi Entropy để Nguyên Chất bên trong va chạm ma sát tạo ra hiệu ứng sấm sét.,エントロピースに磁性物質を加え、原質をぶつけ合わせて雷電効果を起こす。,엔트로피스에 자성 물질을 추가하여 엔트로피스 내에서 아스트롬이 서로 충돌하며 마찰로 인해 번개를 생성합니다.,在熵核中添加磁性物質，使熵核內的原質相互碰撞摩擦產生雷電效果。,
+magic_Thunder_Context,针对<color=#03887d>导体</color>敌方,Khắc chế địch <color=#03887d>Dẫn điện</color>.,<color=#03887d>導体</color>特性の敵の場合,<color=#03887d>도체</color> 특성을 가진 적에게 적용됩니다.,針對<color=#03887d>導體</color>敵方,
+magic_Thunder_Effect,"对敌方造成中等伤害与少量稳定性伤害
+命中具有<color=#03887d>导体</color>特性的敌方单位时，额外造成极大量稳定性伤害
+消耗1层罗意的电力","Gây sát thương trung bình và sát thương Độ Ổn Định nhỏ lên địch. 
+Đánh trúng địch <color=#03887d>Dẫn điện</color> gây thêm sát thương Độ Ổn Định cực lớn. 
+Tiêu hao: 1 vạch điện năng","敵に中ダメージと体勢ダメージ小を与える
+<color=#03887d>導体</color>特性の敵に命中すると、追加で体勢ダメージ極大を与える
+ロイの電力を1ゲージ消費する","적에게 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>도체</color> 특성을 가진 적을 명중할 시, 추가로 극대량의 균형 피해를 줍니다.
+로이의 전력 1층을 소모합니다.","對敵方造成中等傷害與少量穩定性傷害
+命中具有<color=#03887d>導體</color>特性的敵方單位時，額外造成極大量穩定性傷害
+消耗1層羅意的電力",
+magic_Shield_Name,熵核·光屏,Lõi Entropy: Quang Bình,エントロピース・守護,엔트로피스·배리어,熵核·光屏,
+magic_Shield_Info,在熵核中添加铎金，使熵核内的原质在释放瞬间形成天然护盾。,Thêm Doronium vào Lõi Entropy để Nguyên Chất lập tức kết thành lớp khiên tự nhiên ngay khi giải phóng.,エントロピースにドロニウムを加え、原質を放つ瞬間、天然のシールドになる。,"엔트로피스에 도로늄을 추가하여, 엔트로피스 내에서 아스트롬이 방출하는 순간에 실드를 형성합니다.",在熵核中添加鐸金，使熵核內的原質在釋放瞬間形成天然護盾。,
+magic_Shield_Context,抵御高额伤害,Chặn lượng sát thương lớn.,大ダメージを防ぐ,대량의 피해를 방어합니다.,抵禦高額傷害,
+magic_Shield_Effect,"生成防护盾保护我方，使我方角色受到的伤害降低30%，并消耗所有的剩余行动点，每1行动点额外使我方角色受到的伤害降低20%，持续至本回合结束
+消耗2层罗意的电力","Tiêu hao toàn bộ AP còn lại để tạo khiên giảm -30% sát thương toàn đội phải chịu; mỗi 1 AP tiêu hao giảm thêm -20% sát thương. Duy trì đến hết lượt này. 
+Tiêu hao: 2 vạch điện năng","防御シールドを形成し味方を保護する。味方キャラクターの被ダメージ-30%、残りのAPを全て消費する。1APにつき味方キャラクターの被ダメージがターン終了時まで追加で-20%。
+ロイの電力を2ゲージ消費する","실드를 생성하여 파티원을 보호하며, 파티원이 받는 피해를 30% 감소시킵니다. 또한 모든 행동력을 소모하고, 행동력 1포인트마다 파티원이 받는 피해를 추가로 20% 감소시키고 턴 종료까지 지속됩니다. 
+로이의 전력 2층을 소모합니다.","生成防護盾保護我方，使我方角色受到的傷害降低30%，並消耗所有的剩餘行動值，每1行動值額外使我方角色受到的傷害降低20%，持續至本回合結束
+消耗2層羅意的電力",
+magic_LightningVortex_Name,熵核·雷场,Lõi Entropy: Lôi Trường,エントロピース・雷場,엔트로피스·전기장,熵核·雷場,
+magic_LightningVortex_Info,在熵核中混入铎金和磁性物质，使熵核内的原质在释放瞬间产生固定的雷场。,Pha trộn Doronium và vật liệu từ tính vào Lõi Entropy để Nguyên Chất lập tức tạo thành điện trường cố định khi giải phóng.,エントロピースにドロニウムと磁性物質を加え、原質を放つ瞬間に固定雷場を形成する。,"엔트로피스에 도로늄과 자성 물질을 섞은 후, 엔트로피스 내에서 아스트롬이 방출하는 순간 고정된 전기장을 생성합니다.",在熵核中混入鐸金和磁性物質，使熵核內的原質在釋放瞬間產生固定的雷場。,
+magic_LightningVortex_Context,针对<color=#03887d>导体</color>敌方,Khắc chế địch <color=#03887d>Dẫn điện</color>.,<color=#03887d>導体</color>特性の敵の場合,<color=#03887d>도체</color> 특성을 가진 적에게 적용됩니다.,針對<color=#03887d>導體</color>敵方,
+magic_LightningVortex_Effect,"对<color=#03887d>大范围</color>内敌方造成中等伤害与少量稳定性伤害
+命中具有<color=#03887d>导体</color>特性的敌方单位时，额外造成极大量稳定性伤害，并在失效前[keyword=skill_keyword_Gather text=聚拢]范围内的敌方
+消耗2层罗意的电力","Gây sát thương trung bình và sát thương Độ Ổn Định nhỏ lên địch trong <color=#03887d>phạm vi lớn</color>. 
+Đánh trúng địch <color=#03887d>Dẫn điện</color> gây thêm sát thương Độ Ổn Định cực lớn và [keyword=skill_keyword_Gather text=Gom Mục Tiêu] trong phạm vi trước khi tan biến. 
+Tiêu hao: 2 vạch điện năng","<color=#03887d>広範囲</color>の敵に中ダメージと体勢ダメージ小を与える
+<color=#03887d>導体</color>特性の敵に命中すると、追加で体勢ダメージ極大を与える。さらに、失効する前に範囲内の敵を[keyword=skill_keyword_Gather text=集合]させる
+ロイの電力を2ゲージ消費する","<color=#03887d>광범위</color> 내의 적에게 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>도체</color> 특성을 가진 적을 명중할 시, 추가로 극대량의 균형 피해를 주고, 범위 내의 적들을 한 곳에 [keyword=skill_keyword_Gather text=끌어모으기]를 할 수 있습니다.
+로이의 전력 2층을 소모합니다.","對<color=#03887d>大範圍</color>內敵方造成中等傷害與少量穩定性傷害
+命中具有<color=#03887d>導體</color>特性的敵方單位時，額外造成極大量穩定性傷害，並在失效前[keyword=skill_keyword_Gather text=聚集]範圍內的敵方
+消耗2層羅意的電力",
+magic_Lightning_Chain_Name,熵核·三段雷,Lõi Entropy: Tam Đoạn Lôi,エントロピース・三段雷,엔트로피스·3단 번개,熵核·三段雷,
+magic_Lightning_Chain_Info,在熵核中混入磁性物质，并加入三条掣电电轨，在触发一道雷击时，另两道雷击跟随释放。,"Pha trộn vật liệu từ tính cùng 3 rãnh dẫn điện trong Lõi Entropy; khi một tia sét kích phát, hai tia nữa lập tức giáng theo.",エントロピースに磁性物質を加え、電光軌道を3つ設置する。どれか1つでも雷撃が発動した場合、他の2つも発動する。,"엔트로피스에 자성 물질을 섞은 후, 3개의 전기 레일을 추가하여 1개의 번개가 방출될 때 추가로 2개의 번개가 함께 방출됩니다.",在熵核中混入磁性物質，並加入三條掣電電軌，在觸發一道雷擊時，另兩道雷擊跟隨釋放。,
+magic_Lightning_Chain_Context,针对<color=#03887d>大范围</color>内<color=#03887d>导体</color>敌方,Khắc chế địch <color=#03887d>Dẫn điện</color> trong <color=#03887d>phạm vi lớn</color>.,<color=#03887d>広範囲</color>の<color=#03887d>導体</color>特性の敵の場合,<color=#03887d>광범위</color> 내의 <color=#03887d>도체</color> 특성을 가진 적에게 적용됩니다.,針對<color=#03887d>大範圍</color>內<color=#03887d>導體</color>敵方,
+magic_Lightning_Chain_Effect,"对<color=#03887d>大范围</color>内的敌方进行3次雷击，造成中等伤害与少量稳定性伤害
+命中具有<color=#03887d>导体</color>特性的敌方单位时，额外造成极大量稳定性伤害
+消耗2层罗意的电力","Giáng 3 tia sét xuống kẻ địch trong <color=#03887d>phạm vi lớn</color>, gây sát thương trung bình và sát thương Độ Ổn Định nhỏ. 
+Đánh trúng địch <color=#03887d>Dẫn điện</color> gây thêm sát thương Độ Ổn Định cực lớn. 
+Tiêu hao: 2 vạch điện năng.","<color=#03887d>広範囲</color>の敵に雷撃を3回与え、中ダメージと体勢ダメージ小を与える
+<color=#03887d>導体</color>特性の敵に命中すると、追加で体勢ダメージ極大を与える
+ロイの電力を2ゲージ消費する","<color=#03887d>광범위</color> 내의 적에게 3개의 번개를 방출하여 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>도체</color> 특성을 가진 적을 명중할 시, 추가로 극대량의 균형 피해를 줍니다.
+로이의 전력 2층을 소모합니다.","對<color=#03887d>大範圍</color>內的敵方進行3次雷擊，造成中等傷害與少量穩定性傷害
+命中具有<color=#03887d>導體</color>特性的敵方單位時，額外造成極大量穩定性傷害
+消耗2層羅意的電力",
+magic_Impact_Name,熵核·冲击,Lõi Entropy: Xung Kích,エントロピース・衝撃,엔트로피스·임팩트,熵核·衝擊,
+magic_Impact_Info,在熵核中添加锥形轨道，使熵核内的原质在释放瞬间朝着规定方向移动，在环境中产生一个锥形波。,"Lắp rãnh hình nón vào Lõi Entropy để Nguyên Chất phóng theo hướng định sẵn, tạo thành sóng xung kích hình nón.",エントロピースに錐体軌道を設置し、原質を放つ瞬間に既定の方向に移動させ、錐体衝撃波を起こす。,"엔트로피스에 원뿔형 레일을 추가하여 엔트로피스 내에서 아스트롬이 방출하는 순간 지정된 방향으로 움직이게 하고, 환경 내에서 원뿔형 웨이브를 생성합니다.",在熵核中添加錐形軌道，使熵核內的原質在釋放瞬間朝著規定方向移動，在環境中產生一個錐形波。,
+magic_Impact_Context,针对<color=#03887d>稳固</color>敌方,Khắc chế địch <color=#03887d>Vững chắc</color>.,<color=#03887d>堅固</color>特性の敵の場合,<color=#03887d>스테이블</color> 특성을 가진 적에게 적용됩니다.,針對<color=#03887d>穩固</color>敵方,
+magic_Impact_Effect,"对敌方造成中等伤害与少量稳定性伤害
+命中具有<color=#03887d>稳固</color>特性的敌方时，额外造成极大量稳定性伤害
+消耗1层罗意的电力","Gây sát thương trung bình và sát thương Độ Ổn Định nhỏ lên địch. 
+Đánh trúng địch <color=#03887d>Vững chắc</color> gây thêm sát thương Độ Ổn Định cực lớn. 
+Tiêu hao: 1 vạch điện năng","敵に中ダメージと体勢ダメージ小を与える
+<color=#03887d>堅固</color>特性の敵に命中すると、追加で体勢ダメージ極大を与える
+ロイの電力を1ゲージ消費する","적에게 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>스테이블</color> 특성을 가진 적을 명중할 시, 추가로 극대량의 균형 피해를 줍니다.
+로이의 전력 1층을 소모합니다.","對敵方造成中等傷害與少量穩定性傷害
+命中具有<color=#03887d>穩固</color>特性的敵方時，額外造成極大量穩定性傷害
+消耗1層羅意的電力",
+magic_Hesh_Name,熵核·强击,Lõi Entropy: Cường Kích,エントロピース・空爆,엔트로피스·스마이트,熵核·強擊,
+magic_Hesh_Info,在熵核中添加铎金，使熵核内的原质在释放瞬间形成冲击波，将敌方击倒。,Thêm Doronium vào Lõi Entropy để Nguyên Chất lập tức tạo sóng xung kích đánh ngã kẻ địch khi giải phóng.,エントロピースにドロニウムを加え、原質を放つ瞬間に衝撃波を起こし、敵をダウンさせる。,"엔트로피스에 도로늄을 추가하여, 엔트로피스 내에서 아스트롬이 방출하는 순간에 충격파를 형성하여 적을 쓰러짐으로 만듭니다.",在熵核中添加鐸金，使熵核內的原質在釋放瞬間形成衝擊波，將敵方擊倒。,
+magic_Hesh_Context,针对<color=#03887d>稳固</color>敌方；能够[keyword=skill_keyword_HitDown text=击倒]敌方,Khắc chế địch <color=#03887d>Vững chắc</color>; có thể [keyword=skill_keyword_HitDown text=Đánh Ngã] địch.,<color=#03887d>堅固</color>特性の敵の場合；敵を[keyword=skill_keyword_HitDown text=ダウン]させる,<color=#03887d>스테이블</color> 특성을 가진 적에게 적용됩니다. 적을 [keyword=skill_keyword_HitDown text=쓰러짐]으로 만듭니다.,針對<color=#03887d>穩固</color>敵方；能夠[keyword=skill_keyword_HitDown text=擊倒]敵方,
+magic_Hesh_Effect,"在空中释放能够[keyword=skill_keyword_HitDown text=击倒]敌方的冲击波，对敌方造成中等伤害与少量稳定性伤害
+命中具有<color=#03887d>稳固</color>特性的敌方单位时，额外造成极大量稳定性伤害
+消耗1层罗意的电力","Giải phóng sóng xung kích từ trên không để [keyword=skill_keyword_HitDown text=Đánh Ngã] địch, gây sát thương trung bình và sát thương Độ Ổn Định nhỏ. 
+Đánh trúng địch <color=#03887d>Vững chắc</color> gây thêm sát thương Độ Ổn Định cực lớn. 
+Tiêu hao: 1 vạch điện năng","空から衝撃波を放ち敵を[keyword=skill_keyword_HitDown text=ダウン]させ、敵に中ダメージと体勢ダメージ小を与える
+<color=#03887d>堅固</color>特性の敵に命中すると、追加で体勢ダメージ極大を与える
+ロイの電力を1ゲージ消費する","공중에서 적을 [keyword=skill_keyword_HitDown text=쓰러짐]으로 만들 수 있는 충격파를 방출하여 적에게 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>스테이블</color> 특성을 가진 적을 명중할 시, 추가로 극대량의 균형 피해를 줍니다.
+로이의 전력 1층을 소모합니다.","在空中釋放能夠[keyword=skill_keyword_HitDown text=擊倒]敵方的衝擊波，對敵方造成中等傷害與少量穩定性傷害
+命中具有<color=#03887d>穩固</color>特性的敵方單位時，額外造成極大量穩定性傷害
+消耗1層羅意的電力",
+magic_FireStorm_Name,熵核·云火,Lõi Entropy: Vân Hỏa,エントロピース・風火,엔트로피스·이그네어스,熵核·雲火,
+magic_FireStorm_Info,在熵核中混入易燃物质，并加入多条易燃轨道，使熵核内的原质在释放瞬间形成多个小型火焰团。,"Pha trộn chất dễ cháy cùng nhiều rãnh dẫn lửa vào Lõi Entropy, giúp Nguyên Chất tức thì sinh ra hàng loạt cầu lửa nhỏ khi giải phóng.",エントロピースに可燃物質を加え、複数の可燃軌道を設置する。原質を放つと幾つかの小さな火玉を形成する。,"엔트로피스에 가연성 물질을 섞은 후, 여러 가연성 레일을 추가하여 엔트로피스 내에서 아스트롬이 방출하는 순간에 여러 개의 작은 화염 덩어리를 형성합니다.",在熵核中混入易燃物質，並加入多條易燃軌道，使熵核內的原質在釋放瞬間形成多個小型火焰團。,
+magic_FireStorm_Context,针对<color=#03887d>大范围</color>内<color=#03887d>易燃</color>敌方,Khắc chế địch <color=#03887d>Dễ cháy</color> trong <color=#03887d>phạm vi lớn</color>.,<color=#03887d>広範囲</color>の<color=#03887d>可燃</color>特性の敵の場合,<color=#03887d>광범위</color> 내의 <color=#03887d>가연성</color> 특성을 가진 적에게 적용됩니다.,針對<color=#03887d>大範圍</color>內<color=#03887d>易燃</color>敵方,
+magic_FireStorm_Effect,"生成多个小型火焰团，对<color=#03887d>大范围</color>内的敌方造成中等伤害与少量稳定性伤害
+命中具有<color=#03887d>易燃</color>特性的敌方单位时，额外造成极大量稳定性伤害
+消耗3层罗意的电力","Tạo nhiều cầu lửa nhỏ gây sát thương trung bình và sát thương Độ Ổn Định nhỏ lên địch trong <color=#03887d>phạm vi lớn</color>. 
+Đánh trúng địch <color=#03887d>Dễ cháy</color> gây thêm sát thương cực lớn. 
+Tiêu hao: 3 vạch điện năng","幾つかの小さな火玉を放ち、<color=#03887d>広範囲</color>の敵に中ダメージと体勢ダメージ小を与える
+<color=#03887d>可燃</color>特性の敵に命中すると、追加で体勢ダメージ極大を与える
+ロイの電力を3ゲージ消費する","여러 개의 작은 화염 덩어리를 형성하여 <color=#03887d>광범위</color> 내의 적에게 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>가연성</color> 특성을 가진 적을 명중할 시, 추가로 극대량의 균형 피해를 줍니다.
+로이의 전력 3층을 소모합니다.","生成多個小型火焰團，對<color=#03887d>大範圍</color>內的敵方造成中等傷害與少量穩定性傷害
+命中具有<color=#03887d>易燃</color>特性的敵方單位時，額外造成極大量穩定性傷害
+消耗3層羅意的電力",
+magic_Earthquake_Name,熵核·震弦,Lõi Entropy: Chấn Huyền,エントロピース・震動,엔트로피스·컨커션,熵核·震弦,
+magic_Earthquake_Info,冲击与强雷两种熵核的混合体。在平稳状态下，熵核内原质自由流动。在释放时，冲击熵核推动强雷熵核产生巨大的震动效果。,"Hợp thể giữa Lõi Entropy: Xung Kích và Cường Lôi. Ở trạng thái ổn định Nguyên Chất lưu chuyển tự do; khi giải phóng, Xung Kích đẩy Cường Lôi tạo chấn động dữ dội.",衝撃と天雷のエントロピースの混合体。安定状態の場合はエントロピース内の原質は自由に流れているが、放たれると天雷のエントロピースの効果も発動し、強い震動を引き起こす。,"임팩트와 번개의 두 가지 엔트로피스의 혼합체입니다. 평온한 상태에서 엔트로피스 내의 아스트롬은 자유롭게 흐르며, 방출될 때 임팩트 엔트로피스는 번개 엔트로피스를 촉진시켜 커다란 진동을 일으킵니다.",衝擊與強雷兩種熵核的混合體。在平穩狀態下，熵核內原質自由流動。在釋放時，衝擊熵核推動強雷熵核產生巨大的震動效果。,
+magic_Earthquake_Context,针对<color=#03887d>极大范围</color>内<color=#03887d>稳固</color>敌方和处于[keyword=buffDescription_211204 text=#buff_211204#]状态的敌方,Khắc chế địch <color=#03887d>Vững chắc</color> trong <color=#03887d>phạm vi cực lớn</color> và địch có trạng thái [keyword=buffDescription_211204 text=#buff_211204#].,<color=#03887d>極めて広範囲</color>の<color=#03887d>堅固</color>特性の敵と[keyword=buffDescription_211204 text=#buff_211204#]状態の敵の場合,<color=#03887d>매우 큰 범위</color> 내의 <color=#03887d>스테이블</color>의 적과 [keyword=buffDescription_211204 text=#buff_211204#] 상태의 적에게 적용됩니다.,針對<color=#03887d>極大範圍</color>內<color=#03887d>穩固</color>敵方和處於[keyword=buffDescription_211204 text=#buff_211204#]狀態的敵方,
+magic_Earthquake_Effect,"震动大地，对<color=#03887d>极大范围</color>的敌方造成中等伤害与少量稳定性伤害
+命中具有<color=#03887d>稳固</color>特性的敌方单位时，额外造成极大量稳定性伤害
+解除敌方的[keyword=buffDescription_211204 text=#buff_211204#]状态
+消耗2层罗意的电力","Rung chuyển mặt đất, gây sát thương trung bình và sát thương Độ Ổn Định nhỏ lên địch trong <color=#03887d>phạm vi cực lớn</color>. 
+Đánh trúng địch <color=#03887d>Vững chắc</color> gây thêm sát thương Độ Ổn Định cực lớn. 
+Gỡ bỏ trạng thái [keyword=buffDescription_211204 text=#buff_211204#] khỏi địch. 
+Tiêu hao: 2 vạch điện năng","大地を揺らし、<color=#03887d>極めて広範囲</color>の敵に中ダメージと体勢ダメージ小を与える
+<color=#03887d>堅固</color>特性の敵に命中すると、追加で体勢ダメージ極大を与える
+敵の[keyword=buffDescription_211204 text=#buff_211204#]状態を解除する
+ロイの電力を2ゲージ消費する","대지를 진동시켜 <color=#03887d>매우 큰 범위</color> 내의 적에게 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>스테이블</color> 특성을 가진 적을 명중할 시, 추가로 극대량의 균형 피해를 줍니다.
+적의 [keyword=buffDescription_211204 text=#buff_211204#] 상태를 해제합니다.
+로이의 전력 2층을 소모합니다.","震動大地，對<color=#03887d>極大範圍</color>的敵方造成中等傷害與少量穩定性傷害
+命中具有<color=#03887d>穩固</color>特性的敵方單位時，額外造成極大量穩定性傷害
+解除敵方的[keyword=buffDescription_211204 text=#buff_211204#]狀態
+消耗2層羅意的電力",
+magic_Cyclone_Name,熵核·强风,Lõi Entropy: Cuồng Phong,エントロピース・疾風,엔트로피스·강풍,熵核·強風,
+magic_Cyclone_Info,将熵核中的原质极度压缩，使熵核内的原质在释放瞬间产生强大的原质流。,Nén cực độ Nguyên Chất trong Lõi Entropy để tạo thành Dòng Nguyên Chất mãnh liệt ngay khoảnh khắc giải phóng.,外部からの衝撃により圧縮された原質を一瞬で放ち、強力な原質流を引き起こす。,"엔트로피스 내의 아스트롬을 극도로 압축하여, 엔트로피스 내에서 아스트롬이 방출하는 순간에 강력한 아스트롬 웨이브가 생성됩니다.",將熵核中的原質極度壓縮，使熵核內的原質在釋放瞬間產生強大的原質流。,
+magic_Cyclone_Context,针对<color=#03887d>浮空</color>敌方；能够[keyword=skill_keyword_HitFly text=击飞]敌方,Khắc chế địch <color=#03887d>Lơ Lửng</color>; có thể [keyword=skill_keyword_HitFly text=Hất Tung] địch.,<color=#03887d>漂空</color>状態の敵の場合；敵を[keyword=skill_keyword_HitFly text=打ち上げ]ることができる,<color=#03887d>공중에 떠있는</color> 적에게 적용됩니다. 적을 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 합니다.,針對<color=#03887d>浮空</color>敵方；能夠[keyword=skill_keyword_HitFly text=擊飛]敵方,
+magic_Cyclone_Effect,"向前方吹起强风，[keyword=skill_keyword_HitFly text=击飞]敌方，对敌方造成中等伤害与少量稳定性伤害
+命中处于<color=#03887d>浮空状态</color>的敌方单位时，额外造成极大量稳定性伤害
+消耗1层罗意的电力","Thổi luồng gió mạnh về trước để [keyword=skill_keyword_HitFly text=Hất Tung] địch, gây sát thương trung bình và sát thương Độ Ổn Định nhỏ. 
+Đánh trúng địch đang <color=#03887d>Lơ Lửng</color> gây thêm sát thương Độ Ổn Định cực lớn. 
+Tiêu hao: 1 vạch điện năng","前方に強風を起こし、敵を[keyword=skill_keyword_HitFly text=打ち上げ]る。敵に中ダメージと体勢ダメージ小を与える
+<color=#03887d>漂空状態</color>の敵に命中すると、追加で体勢ダメージ極大を与える
+ロイの電力を1ゲージ消費する","앞쪽에 강풍을 일으켜 적을 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 하며, 적에게 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>공중에 떠있는 상태</color>의 적을 명중할 시, 추가로 극대량의 균형 피해를 줍니다.
+로이의 전력 1층을 소모합니다.","向前方吹起強風，[keyword=skill_keyword_HitFly text=擊飛]敵方，對敵方造成中等傷害與少量穩定性傷害
+命中處於<color=#03887d>浮空狀態</color>的敵方單位時，額外造成極大量穩定性傷害
+消耗1層羅意的電力",
+magic_Burst_Name,熵核·强焰,Lõi Entropy: Cường Diễm,エントロピース・火焔,엔트로피스·강렬한 화염,熵核·強焰,
+magic_Burst_Info,在熵核中添加易燃物质，使熵核内的原质在释放瞬间相互碰撞摩擦产生火焰效果。,Thêm chất dễ cháy vào Lõi Entropy để Nguyên Chất va chạm ma sát tạo hiệu ứng bùng cháy khi giải phóng.,エントロピースに可燃物質を加え、原質をぶつけ合わせて火焔効果を起こす。,"엔트로피스에 가연성 물질을 첨가하여, 엔트로피스 내에서 아스트롬이 방출하는 순간에 마찰로 인해 화염을 생성합니다.",在熵核中添加易燃物質，使熵核內的原質在釋放瞬間相互碰撞摩擦產生火焰效果。,
+magic_Burst_Context,针对<color=#03887d>易燃</color>敌方；能够[keyword=skill_keyword_HitFly text=击飞]敌方,Khắc chế địch <color=#03887d>Dễ cháy</color>; có thể [keyword=skill_keyword_HitFly text=Hất Tung] địch.,<color=#03887d>可燃</color>状態の敵の場合；敵を[keyword=skill_keyword_HitFly text=打ち上げ]ることができる,<color=#03887d>가연성</color> 특성을 가진 적에게 적용됩니다. 적을 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 합니다.,針對<color=#03887d>易燃</color>敵方；能夠[keyword=skill_keyword_HitFly text=擊飛]敵方,
+magic_Burst_Effect,"从地面爆发火焰冲击波，[keyword=skill_keyword_HitFly text=击飞]敌方，对敌方造成中等伤害与少量稳定性伤害
+命中具有<color=#03887d>易燃</color>特性的敌方单位时，额外造成极大量稳定性伤害
+消耗1层罗意的电力","Kích nổ sóng xung kích lửa từ mặt đất để [keyword=skill_keyword_HitFly text=Hất Tung] địch, gây sát thương trung bình và sát thương Độ Ổn Định nhỏ. 
+Đánh trúng địch <color=#03887d>Dễ cháy</color> gây thêm sát thương Độ Ổn Định cực lớn. 
+Tiêu hao: 1 vạch điện năng","地面から火炎衝撃波を放ち、敵を[keyword=skill_keyword_HitFly text=打ち上げ]ることで敵に中ダメージと体勢ダメージ小を与える
+<color=#03887d>可燃</color>特性の敵に命中すると、追加で体勢ダメージ極大を与える
+ロイの電力を1ゲージ消費する","지면으로부터 화염 충격파가 발생하여 적을 [keyword=skill_keyword_HitFly text=공중으로 띄우기]를 하고, 적에게 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>가연성</color> 특성을 가진 적을 명중할 시, 추가로 극대량의 균형 피해를 줍니다.
+로이의 전력 1층을 소모합니다.","從地面爆發火焰衝擊波，[keyword=skill_keyword_HitFly text=擊飛]敵方，對敵方造成中等傷害與少量穩定性傷害
+命中具有<color=#03887d>易燃</color>特性的敵方單位時，額外造成極大量穩定性傷害
+消耗1層羅意的電力",
+magic_Heal_Name,熵核·回潮,Lõi Entropy: Hồi Triều,エントロピース・回流,엔트로피스·회복,熵核·回潮,
+magic_Heal_Info,在熵核中添加自由原质，使熵核内的原质在释放瞬间产生大量自由原质以此补充身体缺失的原质，以达到活性恢复效果，但是机体在修复后一段时间内会对类似的效果产生[keyword=buffDescription_9012011 text=拮抗反应]。,"Thêm Nguyên Chất tự do vào Lõi Entropy để bù đắp phần Nguyên Chất hao hụt và phục hồi Sinh Lực. Tuy nhiên, cơ thể sau khi phục hồi sẽ tạm thời sinh [keyword=buffDescription_9012011 text=Phản Ứng Đối Kháng] với hiệu ứng tương tự.",エントロピースに原質を加えることで、元の原質を放つと体に不足している原質を補充し、活性値を回復できる。回復後、しばらく同様の効果に対して[keyword=buffDescription_9012011 text=拒絶反応]が起きる。,"엔트로피스에 자유 아스트롬을 추가하여, 엔트로피스 내에서 아스트롬이 방출하는 순간에 대량의 자유 아스트롬을 생성하고 손실된 아스트롬을 보충하여 활력을 회복할 수 있지만, 기계가 회복한 후, 일정한 시간 동안 유사한 효과는 [keyword=buffDescription_9012011 text=억제 반응]이 일어납니다.",在熵核中添加自由原質，使熵核內的原質在釋放瞬間產生大量自由原質以此補充身體缺失的原質，以達到活性恢復效果，但是機體在修復後一段時間內會對類似的效果產生[keyword=buffDescription_9012011 text=拮抗反應]。,
+magic_Heal_Context,恢复生命值,Hồi phục Sinh Lực.,活性値回復,활력을 회복합니다.,恢復生命值,
+magic_Heal_Effect,"恢复我方角色20%的生命值，随后8回合内，受[keyword=buffDescription_9012011 text=拮抗反应]影响，通过该种熵核获取的生命值降低70%
+消耗1层罗意的电力","Hồi 20% Sinh Lực cho các thành viên, nhưng gắn [keyword=buffDescription_9012011 text=Phản Ứng Đối Kháng] trong 8 lượt khiến lượng Sinh Lực hồi từ Lõi Entropy này giảm 70%. 
+Tiêu hao: 1 vạch điện năng","味方キャラクターの活性値を20%回復させる。このあと8ターンの間、[keyword=buffDescription_9012011 text=拒絶反応]の影響を受け、このエントロピースから獲得する活性値-70%
+ロイの電力を1ゲージ消費する","파티원의 활력을 20% 회복하고, 8턴 동안 [keyword=buffDescription_9012011 text=억제 반응]의 영향을 받아 해당 엔트로피스를 통해 얻은 활력이 70% 감소합니다.
+로이의 전력 1층을 소모합니다.","恢復我方角色20%的生命值，隨後8回合內，受[keyword=buffDescription_9012011 text=拮抗反應]影響，透過該種熵核獲取的生命值降低70%
+消耗1層羅意的電力",
+magic_Meteor_Name,熵核·镏丸,Lõi Entropy: Lưu Hoàn,エントロピース・榴弾,엔트로피스·클러스터,熵核·鎦丸,
+magic_Meteor_Info,在熵核中添加凝胶与天然矿物，使熵核内的原质在释放瞬间能够迅速凝聚，释放出小型弹药，在地面制造连续爆炸的效果。,"Thêm Gel và khoáng vật tự nhiên vào Lõi Entropy để Nguyên Chất ngưng tụ tức thì thành Đạn Lõi, gây nổ liên hoàn khi chạm đất.",エントロピースにゲルと天然鉱物を加えることで、原質は素早く鉱物を寄せ集めて小型の弾丸を形成し、連続で爆発させる。,"엔트로피스에 젤과 자연 광물을 추가하여, 엔트로피스 내에서 아스트롬이 방출하는 순간에 빠르게 응집하여 작은 탄약들을 만들어내고 지면에서 연속적인 폭발을 일으킵니다.",在熵核中添加凝膠與天然礦物，使熵核內的原質在釋放瞬間能夠迅速凝聚，釋放出小型彈藥，在地面製造連續爆炸的效果。,
+magic_Meteor_Context,针对<color=#03887d>稳固</color>敌方和<color=#03887d>易燃</color>敌方,Khắc chế địch <color=#03887d>Vững chắc</color> và/hoặc <color=#03887d>Dễ cháy</color>.,<color=#03887d>堅固</color>特性の敵と<color=#03887d>可燃</color>特性の敵の場合,<color=#03887d>스테이블</color>과 <color=#03887d>가연성</color> 특성을 가진 적에게 적용됩니다.,針對<color=#03887d>穩固</color>敵方和<color=#03887d>易燃</color>敵方,
+magic_Meteor_Effect,"生成3颗弹药
+每颗弹药对全场造成中等伤害与少量稳定性伤害
+命中具有<color=#03887d>稳固</color>或<color=#03887d>易燃</color>特性的敌方单位时，额外造成极大量稳定性伤害
+消耗3层罗意的电力","Tạo 3 Đạn Lõi. 
+Mỗi Đạn Lõi gây sát thương trung bình và sát thương Độ Ổn Định nhỏ lên toàn chiến trường. 
+Đánh trúng địch <color=#03887d>Vững chắc</color> hoặc <color=#03887d>Dễ cháy</color> gây thêm sát thương Độ Ổn Định cực lớn. 
+Tiêu hao: 3 vạch điện năng","弾丸を3つ形成する
+1つの弾丸につき全員に中ダメージと体勢ダメージ小を与える
+<color=#03887d>堅固</color>または<color=#03887d>可燃</color>特性の敵に命中すると、追加で体勢ダメージ極大を与える
+ロイの電力を3ゲージ消費する","3개의 탄약을 생성합니다.
+한 개의 탄약마다 적에게 일정량의 피해와 소량의 균형 피해를 줍니다.
+<color=#03887d>스테이블</color> 또는 <color=#03887d>가연성</color> 특성을 가진 적을 명중할 시, 추가로 극대량의 균형 피해를 줍니다.
+로이의 전력 3층을 소모합니다.","生成3顆彈藥
+每顆彈藥對全場造成中等傷害與少量穩定性傷害
+命中具有<color=#03887d>穩固</color>或<color=#03887d>易燃</color>特性的敵方單位時，額外造成極大量穩定性傷害
+消耗3層羅意的電力",

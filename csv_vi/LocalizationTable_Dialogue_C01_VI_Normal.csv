@@ -1,0 +1,441 @@
+﻿key,Chinese,English,Japanese,Korean,ChineseTraditional,Audio
+DLG_C01_VI_Normal_BackValleyEntrance_001,几位请留步！,Xin dừng bước một chút!,お待ち下さい！,거기 멈추세요!,幾位請留步！,
+DLG_C01_VI_Normal_BackValleyEntrance_002,后山有怪物在游荡，很危险，请不要擅闯。,"Núi sau đang có quái vật lảng vảng, nguy hiểm lắm, đừng tự tiện xông vào.",裏山には化け物がうろついてるんですよ。危ないので、無闇に入らないでください。,뒷산에는 몬스터들이 돌아다니고 있어서 매우 위험합니다. 함부로 들어가지 마세요.,後山有怪物在遊蕩，很危險，請不要擅闖。,EM_Mnpc2_Suprise_01
+DLG_C01_VI_Normal_BackValleyEntrance_003,是零²小姐让你们去的？,Là cô ZERO² nhờ hai cô tới sao?,0²さんの指示ですか？,레이² 님이 가라고 하셨다고요?,是零²小姐讓你們去的？,EM_Mnpc2_Realize_01_b
+DLG_C01_VI_Normal_BackValleyEntrance_004,那好吧，请务必小心行事。,"Vậy thì được, xin nhớ hết sức cẩn thận.",なら仕方ないですね。くれぐれも気をつけてください。,알겠습니다. 그럼 조심하세요.,那好吧，請務必小心行事。,
+CT_C01_VI_Normal_Artist_001,你见过他吗？没有？……啊，那你呢？,"Anh có thấy cậu ấy không? Không à?... À, thế còn cô?",彼を見かけたことはありますか？　そうですか……あ、あなたは？,"그를 만난 적이 있나요? 없다고요?... 아, 그럼 당신은요?",你見過他嗎？沒有？……啊，那你呢？,EM_Mnpc_Worry_01
+DLG_C01_VI_Normal_Artist_001,见过谁？,Thấy ai cơ?,彼って？,누구를 말하는 건가요?,見過誰？,EM_Hero02_Questioning_01
+DLG_C01_VI_Normal_Artist_002,一个神神秘秘的艺术家，啊，他是坐列车来的。,"Một nghệ sĩ bí ẩn ấy, à, cậu ấy cũng đi tàu hỏa tới đây.",秘密主義の芸術家です。そうそう、確か列車で来てたはずだが。,"신비한 아티스트요. 아, 그는 열차를 타고 왔어요.",一個神神秘秘的藝術家，啊，他是坐列車來的。,EM_Mnpc_Suprise_01
+DLG_C01_VI_Normal_Artist_003,见过,Có gặp,会ったことがある,만난 적 있어요.,見過,
+DLG_C01_VI_Normal_Artist_004,终于，终于！,"Cuối cùng, cuối cùng cũng có tin!",やっと手掛かりが……！,"드디어, 드디어!",終於，終於！,EM_Mnpc_Smile_01
+DLG_C01_VI_Normal_Artist_005,那这位朋友，他和列车都没事吧？,Vậy người bạn đó và chuyến tàu đều bình an cả chứ?,ところで、彼も列車も無事ですよね？,그럼 그와 열차는 모두 무사한가요?,那這位朋友，他和列車都沒事吧？,
+DLG_C01_VI_Normal_Artist_006,没见过,Chưa gặp,会ったことがない,만난 적 없어요.,沒見過,
+DLG_C01_VI_Normal_Artist_007,没事的，我再问问。,"Không sao, tôi đi hỏi thêm quanh đây vậy.",分かりました。他をあたってみます。,"괜찮아요, 다른 분한테 물어볼게요.",沒事的，我再問問。,EM_Mnpc_Sigh_01_B
+DLG_C01_VI_Normal_Artist_008,那辆车上的人一个个的都不见了，不会真的出事了吧。,"Người trên chuyến tàu đó lần lượt mất tăm hết cả, chẳng lẽ thực sự gặp chuyện rồi sao.",あの列車に乗っていた人々が次々にいなくなっているのです。まさか彼の身にも何か……,기차 안의 모든 사람들이 하나둘씩 사라져 버렸어요. 정말로 무슨 일이 생긴 걸까요?,那輛車上的人一個個的都不見了，不會真的出事了吧。,
+DLG_C01_VI_Normal_Artist_009,告诉他列车的事故,Kể cho anh ta về vụ tai nạn tàu,列車事故のことを伝える,열차에서 발생한 사고에 대해 알려주기.,告訴他列車的事故,
+DLG_C01_VI_Normal_Artist_010,哎，我就知道……,"Chà, tôi biết ngay mà...",やはり、そうですか……,"이런, 그럴 줄 알았어요...",哎，我就知道……,EM_Mnpc_Sad_01
+DLG_C01_VI_Normal_Artist_011,真是可惜了，再也见不到他的新作了。,"Tiếc thật đấy, từ nay chẳng còn được thấy tác phẩm mới của cậu ấy nữa.",なんてことだ。もう彼の作品が見れなくなるなんて。,정말 아쉽네요. 그의 새로운 작품을 더 이상 볼 수 없겠네요.,真是可惜了，再也見不到他的新作了。,
+DLG_C01_VI_Normal_Artist_012,谢谢，许多人的亲友都在那辆车上，我必须告诉更多人。,"Cảm ơn hai cô. Nhiều người có bạn bè, người thân trên chuyến tàu đó, tôi phải đi báo cho mọi người biết.",事故のことを教えて頂き、ありがとうございます。他の方の知り合いにも伝えに行かないと。,감사합니다. 그 열차에는 많은 사람들의 친구나 가족들이 타고 있었어요. 더 많은 사람들에게 이 사실을 알려야겠어요.,謝謝，許多人的親友都在那輛車上，我必須告訴更多人。,EM_Mnpc_Grateful_01
+DLG_C01_VI_Normal_Artist_013,隐瞒真相,Giấu kín sự thật,真実を隠す,진실을 숨기기.,隱瞞真相,
+DLG_C01_VI_Normal_Artist_014,嗯，所以他只是不见了，啊，或者躲起来了。,"Ừm, vậy có lẽ cậu ấy chỉ lạc đâu đó, hoặc trốn đi sáng tác rồi.",そうですか。では彼は行方不明あるいは自分で身を隠したということですかね。,"그럼, 그가 그냥 사라진 걸까요, 아니면 어딘가에 숨어있는 걸까요?",嗯，所以他只是不見了，啊，或者躲起來了。,EM_Mnpc_Realize_01
+DLG_C01_VI_Normal_Artist_015,还是谢谢你们，我会继续打听的。,"Dù sao cũng cảm ơn hai cô, tôi sẽ tiếp tục hỏi thăm xem sao.",ありがとうございます。引き続き他をあたってみますね。,"그래도 감사합니다, 저도 계속 알아볼게요.",還是謝謝你們，我會繼續打聽的。,EM_Mnpc_Grateful_01
+CT_C01_VI_Normal_AboutTrain_001,听我说，整辆车都翻了，大家不必再等了！,"Mọi người nghe đây, cả chuyến tàu bị lật rồi, không cần đứng chờ nữa đâu!",聞け、皆の者！　列車は事故に遭い、搭乗者全員が遭難してしまった。だからもう……ここで待つ必要はない！,"여러분, 제 말 좀 들어보세요. 열차가 전복됐답니다. 다들 더 이상 기다릴 필요 없어요!",聽我說，整輛車都翻了，大家不必再等了！,EM_Mnpc_Brag_01
+DLG_C01_VI_Normal_AboutTrain_001,风暴真的来了……,Cơn Bão thật sự tới rồi...,本当に暴風が……,스톰이 정말로 왔네요...,風暴真的來了……,EM_Mnpc2_Regret_01
+DLG_C01_VI_Normal_AboutTrain_002,哎呀，这下好了，我要去买一屋子风利利享用。,"Ôi trời, thôi thế thì tôi đi mua nguyên một nhà Furinrin về ăn cho đã đời.",おお、これは助かる。フリリンがたっぷり買えるな。,"오, 좋았어. 지금 가서 푸린린을 잔뜩 사 와야지.",哎呀，這下好了，我要去買一屋子風利利享用。,EM_Mnpc4_Suprise_01
+DLG_C01_VI_Normal_AboutTrain_003,是你们！谢谢你们带来的消息。,Là hai cô! Cảm ơn vì đã mang tin về cho chúng tôi.,あなたたち！　情報、感謝します。,여러분! 소식을 전해줘서 감사합니다.,是你們！謝謝你們帶來的消息。,
+DLG_C01_VI_Normal_AboutTrain_004,你们似乎并不伤心？,Trông mọi người có vẻ không buồn lắm nhỉ?,あまり悲しんでいないようだが……,당신들은 슬프지 않나요?,你們似乎並不傷心？,EM_Hero02_Questioning_01
+DLG_C01_VI_Normal_AboutTrain_005,我那位好友他曾说……,Người bạn thân kia của tôi từng nói...,かつて友人が言っていました……,제 친구가 예전에 이런 말을 했었죠...,我那位好友他曾說……,EM_Mnpc_Think_01
+DLG_C01_VI_Normal_AboutTrain_006,“莱拉欢笑时生命诞生，哭泣时风暴掀起。”,"""Khi Laylah mỉm cười, sự sống ra đời; khi Người rơi lệ, Cơn Bão nổi lên.""",「ライラが笑えば命が生まれ、涙が暴風を呼び起こす」,"""라일라 님이 웃음으로 생명이 탄생하고, 울음에선 스톰을 불러온다.""",「萊拉歡笑時生命誕生，哭泣時風暴掀起。」,
+DLG_C01_VI_Normal_AboutTrain_007,这就是阿尔林铎的命运，顺其自然。,"Đó là số mệnh của Allindo, đành thuận theo tự nhiên thôi.",これがアリンドの運命。運命の流れには逆らえませんから。,이것이 바로 알린도의 운명. 자연스럽게 받아들여야죠.,這就是阿爾林鐸的命運，順其自然。,EM_Mnpc_Sigh_01
+DLG_C01_VI_Normal_AboutTrain_008,哦，你们来了。,"Ồ, hai cô tới rồi.",おっと、来たんですね。,"오호, 당신들 오셨군요.",哦，你們來了。,
+DLG_C01_VI_Normal_AboutTrain_009,我的朋友却没回来。,Nhưng bạn tôi vẫn chưa quay về.,友人はまだ帰って来てないのに。,그나저나 제 친구는 안 돌아왔네요.,我的朋友卻沒回來。,EM_Mnpc_Sad_01
+DLG_C01_VI_Normal_VillageEntrance_001,外来者？满汐湖欢迎你，朋友。,"Người phương xa à? Hồ Mãn Tịch chào đón cô, người bạn.",外から来たのか？　ようこそ満汐湖へ、歓迎するぜ。,외지인? 풀타이드 호수에 온 것을 환영해요. 친구들.,外來者？滿汐湖歡迎你，朋友。,EM_Mnpc_Hello_01
+CT_C01_VI_Normal_MnJoin_001,咕哩咕！,GÙ-RI-GÙ!,グリーグリーグー,구리구!,咕哩咕！,EM_Hero03_Happy_02
+CT_C01_VI_Normal_MnJoin_002,锰说它吃得饱饱的，可以加入战斗咯。,"Manganese bảo nó ăn no căng rồi, sẵn sàng tham chiến luôn.",マンガンがお腹いっぱい食べたから戦えるって。,망가니즈가 배부르게 먹어서 전투에 참여할 수 있대.,錳說牠吃得飽飽的，可以加入戰鬥咯。,EM_Hero01_Confirm_01
+DLG_C01_VI_Normal_WorryGirl_001,这位先生的朋友好像不见了，很着急。,"Anh kia hình như bị lạc mất bạn, trông sốt ruột lắm.",この人、友人がいなくなったみたいで、たいぶ焦ってるようね。,이분의 친구가 사라진 것 같다고 굉장히 걱정하고 있어요.,這位先生的朋友好像不見了，很著急。,EM_Fnpc_Sigh_01
+CT_C01_VI_Normal_Butterflydance_001,……这些特赫莱特在干什么？,...Lũ Trygonyte này đang làm gì thế?,……このテヘレットたちは何を？,...테켈레트들이 뭐하고 있는거야?,……這些特赫萊特在幹什麼？,EM_Hero02_Uncertain_01
+CT_C01_VI_Normal_Butterflydance_002,看起来像在跳舞，节拍整齐，一二三四。,"Trông cứ như đang nhảy múa vậy, nhịp đều tăm tắp: một, hai, ba, bốn.",こんなに足並みが揃っているなんて、まるで踊っているようですね。,"춤을 추고 있는 거 같아. 박자도 매우 규칙적으로, 하나, 둘, 셋, 넷.",看起來像在跳舞，節拍整齊，一二三四。,
+CT_C01_VI_Normal_Butterflydance_003,哈哈哈……不是哦，我猜，它们在交流。,"Hahaha... không phải đâu, mình đoán chúng đang giao tiếp với nhau đấy.",ふふ、違うよ！　あれは多分、会話をしているんだと思うよ。,하하하... 아니야. 내 추측으로는 서로 의사소통을 하고 있는 거 같아.,哈哈哈……不是哦，我猜，牠們在交流。,EM_Hero01_Interesting_01
+CT_C01_VI_Normal_Butterflydance_004,它们周围的原质在流动，并且连结在一起。,Nguyên Chất quanh chúng đang luân chuyển và liên kết với nhau.,この子たちの周りで漂ってる原質が流れながら繋がっていくのね。,저들 주위에 아스트롬이 흐르면서 함께 연결돼 있어.,牠們周圍的原質在流動，並且連結在一起。,
+DLG_C01_VI_Normal_Merchant_001,抱歉啦，列车上的补给没有按时到达，现在的商品只有这些了。,"Xin lỗi nhé, hàng tiếp tế trên tàu không tới kịp nên giờ tôi chỉ còn từng này món thôi.",すみませんね。列車で届くはずだった補給がトラブっちゃって、今はこんなものしかないんだ。,죄송합니다. 열차로 올 예정이던 물품들이 제때 도착하지 않아서 지금 판매 가능한 물건은 이게 전부랍니다.,抱歉啦，列車上的補給沒有按時到達，現在的商品只有這些了。,EM_Mnpc_Sigh_01
+dialogue_c01_VI_BL_03_012,你们好啊，尊贵的客人。,"Xin chào, những vị khách quý.",どうも。キレイなお嬢ちゃんたち。,어서 오세요. 손님.,你們好啊，尊貴的客人。,EM_Mnpc_Smile_01_B
+dialogue_c01_VI_BL_03_013,在世界各地旅行的我，和恰好来到此的你们，这样的相遇正是命运的指引。,Kẻ lữ hành chu du khắp thế gian như tôi gặp gỡ hai vị vừa đặt chân tới đây — cuộc hội ngộ này chính là sự an bài của định mệnh.,世界中を旅して回る俺、そしてちょうどここにやって来たお嬢ちゃんたち。この出会いはまさしく運命の導きだ。,"전 세계를 누비며 여행하는 제가 때마침 당신들을 만났으니, 운명이 맺어준 만남이 아닐까 싶습니다.",在世界各地旅行的我，和恰好來到此的你們，這樣的相遇正是命運的指引。,
+dialogue_c01_VI_BL_03_014,而命运……就在这个银河水瓶中！,Và định mệnh... nằm ngay trong chiếc Bình Thủy Ngân Hà này!,そして運命は……この「銀河の瓶」の中で流れている。,그리고 운명은... 바로 이 은하수 물병 속에 있지요!,而命運……就在這個銀河水瓶中！,EM_Mnpc_Brag_01_B
+dialogue_c01_VI_BL_03_015,看！这光洁圆润的瓶身！其中承载的星光来自古老的银河！,Hãy nhìn thân bình bóng mượt tròn đầy này đi! Ánh sao bên trong đến từ dải ngân hà cổ xưa nhất!,見ろ！　この煌めき！　この中にある星光は、古の銀河からやってきた！,자 보세요! 광채가 빛나는 병! 오래된 은하에서 온 별빛입니다!,看！這光潔圓潤的瓶身！其中承載的星光來自古老的銀河！,
+dialogue_c01_VI_BL_03_016,只要注入你的能量，让水纹流淌，也许就能从中看到你的命运——,"Chỉ cần truyền năng lượng khiến mặt nước gợn sóng, biết đâu cô sẽ nhìn thấy vận mệnh của chính mình—",この瓶にエネルギーを注ぎ込み、星光が流れれば、お嬢ちゃんの運命を見ることもできる…かもーー,당신의 에너지를 주입하기만 하면 수면의 파동을 통해 당신의 운명을 볼 수 있을지도 모릅니다─,只要注入你的能量，讓水紋流淌，也許就能從中看到你的命運——,EM_Mnpc_Worship_01
+dialogue_c01_VI_BL_03_017,也许？,"""Biết đâu"" à?",かも……？,설마?,也許？,EM_Hero02_Questioning_01_B
+dialogue_c01_VI_BL_03_018,没错，银河水瓶是阿尔林铎至高无上的宝物，不是谁都能够令它运转的。,"Đúng vậy, Bình Thủy Ngân Hà là chí bảo tối thượng của Allindo, đâu phải ai cũng vận hành được nó.",ああ。このアリンドにおいて、「銀河の瓶」は至上の宝物だ。選ばれし者の願いにのみ、応えてくれるのさ。,"맞습니다, 이 은하수 물병은 알린도의 매우 귀중한 보물로서 아무나 사용할 수는 없지요.",沒錯，銀河水瓶是阿爾林鐸至高無上的寶物，不是誰都能夠令它運轉的。,EM_Mnpc_Proud_01_B
+dialogue_c01_VI_BL_03_019,只要缴纳一笔钱，就可以获得一次触摸它的机会。,Chỉ cần trả một khoản nhỏ là có cơ hội chạm vào báu vật này một lần.,選ばれし者になるかどうかは……お嬢ちゃんの「誠意」次第だけどね。,약간의 돈을 지불하시면 만질 기회는 드립니다.,只要繳納一筆錢，就可以獲得一次觸摸它的機會。,
+dialogue_c01_VI_BL_03_020,听起来和地球上那些不太高明的骗术如出一辙。,Nghe giống hệt mấy trò lừa đảo vụng về trên Trái Đất.,まるで地球での子供騙しだな。,지구의 뻔한 사기꾼들 수법이랑 별다를 게 없네.,聽起來和地球上那些不太高明的騙術如出一轍。,EM_Hero02_Sneer_01
+dialogue_c01_VI_BL_03_021,你应该不至于上当吧，薇³？,"Khoan đã, Vi³, cậu không mắc lừa đấy chứ?",騙されるわけがないだろう、Vi³ーー,"비³, 너는 저런 거에 안 속지?",你應該不至於上當吧，薇³？,
+dialogue_c01_VI_BL_03_022,好想要……,Mình muốn chạm thử quá...,ほしい……,해보고 싶어...,好想要……,EM_Hero01_Expecting_01_B
+dialogue_c01_VI_BL_03_023,……什么？,...Cái gì cơ?,な……なに？,...뭐라고?,……什麼？,
+dialogue_c01_VI_BL_03_024,等等，如果是您身上的这些铎金，这样纯度的铎金，只要一小块，就足够用来交换了。,"Khoan đã, nếu là thứ Doronium trên người cô — với độ tinh khiết cỡ này thì chỉ một mảnh nhỏ thôi cũng đủ trao đổi rồi.",おや。お嬢ちゃんが持っているドロニウム、純度がかなり高いね。このドロニウムなら、ほんの小さな一塊で交換してあげるよ。,"잠시만요. 당신들이 가지고 있는 그 도로늄 중, 이러한 순도를 갖고 있는 도로늄이라면, 작은 조각 하나 만으로 충분히 거래할 수 있습니다.",等等，如果是您身上的這些鐸金，這樣純度的鐸金，只要一小塊，就足夠用來交換了。,EM_Mnpc_Happy_01
+dialogue_c01_VI_BL_03_025,喂喂，你不会是认真的吧？这些铎金是你的武器啊。,"Này, cậu không định làm thật đấy chứ? Mảnh Doronium đó là vũ khí của cậu đấy.",本気か？　このドロニウムは武器ではないのか……？,"어이어이, 진심이야? 이 도로늄이 네 무기잖아.",喂喂，你不會是認真的吧？這些鐸金是你的武器啊。,
+dialogue_c01_VI_BL_03_026,请拿去吧，商人先生。,"Xin mời nhận lấy, thưa thương nhân.",どうぞ、商人さん。,"여기 가져가세요, 상인님.",請拿去吧，商人先生。,EM_Hero01_Confirm_01
+dialogue_c01_VI_BL_03_027,非常感谢，我收下了。,"Đa tạ, tôi xin nhận.",毎度あり～。,감사합니다. 그럼 잘 받겠습니다.,非常感謝，我收下了。,
+dialogue_c01_VI_BL_03_028,水瓶就交给您了。,Chiếc bình xin nhường cô chạm vào.,ほら。この瓶をどうぞ。,물병을 드리지요.,水瓶就交給您了。,
+dialogue_c01_VI_BL_03_029,是预言……,Là lời tiên tri...,予言だ……,예언에 따르면...,是預言……,EM_Mnpc_Worship_01_B
+dialogue_c01_VI_BL_03_030,“天将晴朗”。,"""Trời sẽ quang đãng.""",「天は晴れる」,"""날은 곧 갤 것이고""",「天將晴朗」。,
+dialogue_c01_VI_BL_03_031,“钱将复来”。,"""Của cải sẽ quay về.""",「金は戻る」,"""금전은 다시 채워지리""",「錢將復來」。,
+dialogue_c01_VI_BL_03_032,“黑色的岩”。,"""Hòn đá màu đen.""",「黒き岩」,"""검은색의 바위""",「黑色的岩」。,
+dialogue_c01_VI_BL_03_033,“再见”……,"""Tạm biệt""...",「また会おう」……,"""다시 만나는""...",「再見」……,
+dialogue_c01_VI_BL_03_034,很震撼，我还是第一次见到一次触发四句预言的人……,"Thật... thật chấn động, đây là lần đầu tiên tôi thấy một người kích hoạt cùng lúc bốn câu tiên tri...",驚いたぜ。予言が4つもでた人は初めてだぞ。,정말 놀랍군요. 저에게 한 번에 4마디 예언을 이끌어 낸 사람은 처음 봅니다.,很震撼，我還是第一次見到一次觸發四句預言的人……,EM_Mnpc_Worry_01_B
+dialogue_c01_VI_BL_03_035,等等，客人，您的铎金请拿回去吧。,"Khoan đã, thưa khách quý, xin nhận lại mảnh Doronium của cô đi.",待ちな、お嬢ちゃん。このドロニウムは返すよ。,"잠시만요, 손님. 이 도로늄은 돌려드리지요.",等等，客人，您的鐸金請拿回去吧。,
+dialogue_c01_VI_BL_03_036,诶？可以吗？,Ơ? Được thật sao?,えっ？いいの？,에? 괜찮겠어요?,欸？可以嗎？,EM_Hero01_Surprise_01
+dialogue_c01_VI_BL_03_037,当然，毕竟预言上说了，“钱将复来”，想必这也是对我的指示吧。,"Tất nhiên rồi, lời tiên tri chẳng phải đã nói ""Của cải sẽ quay về"" sao — chắc hẳn cũng là lời nhắn dành cho tôi đấy.",もちろんとも。予言にあるだろう。「金は戻る」って。俺に対しての予言かもしれないしな。,"괜찮습니다. 예언에도 말했듯이 “금전은 다시 채워지리”, 이건 저에게 내린 예언이 아닐까요.",當然，畢竟預言上說了，「錢將復來」，想必這也是對我的指示吧。,EM_Mnpc_Smile_01_B
+dialogue_c01_VI_TA_STm_QU_001,"""神秘的物品""","""Món đồ bí ẩn""",「謎のアイテム」,“신비한 물건”,「神秘的物品」,
+dialogue_c01_VI_TA_STm_QU_002,神秘商店,Cửa hàng bí ẩn,謎のショップ,신비상점,神秘商店,
+dialogue_c01_VI_TA_STm_QU_003,噢，是你！,"Ồ, là cô đấy à!",おっ、君か！,"오, 당신이군요!",噢，是你！,EM_Mnpc_Happy_01
+dialogue_c01_VI_TA_STm_QU_004,悄悄跟你说噢，我这里刚到了一批——,"Nói nhỏ cho cô biết nhé, tôi vừa về một lô hàng—",ここだけの話だ。最近、新商品が入ってきたんだよ。,당신에게만 몰래 얘기하는 거에요. 저에게 방금 도착한─,悄悄跟你說噢，我這裡剛到了一批——,
+dialogue_c01_VI_TA_STm_QU_005,实用的东西。,Toàn đồ cực kỳ thực dụng.,かなり実用的な物だ。,실용성이 좋은 물건들이 있어요.,實用的東西。,
+dialogue_c01_VI_TA_STm_QU_006,要不要看看？,Có muốn xem thử không?,見るかい？,한번 보실래요?,要不要看看？,
+dialogue_c01_VI_TA_STm_QU_007,只对你有折扣噢。,Giảm giá đặc biệt chỉ dành riêng cho cô thôi đấy.,君だけには特別にサービスするよ。,특별히 당신한테만 싸게 해드릴게요.,只對你有折扣噢。,EM_Mnpc_Brag_01
+dialogue_c01_VI_TA_STm_QU_008,不要说出去，以后还有更多宝贝呢。,"Đừng kể ai nghe nhé, sau này còn nhiều bảo bối nữa cơ.",内緒だからな。これからも、もっといいものが入ってくるぞ。,다른 사람한텐 말하지 마세요. 다음에는 더 좋은 물건들이 있답니다.,不要說出去，以後還有更多寶貝呢。,
+DLG_C01_VI_Normal_O2Talked1_001,这场风暴发生得太过突然，研究所的一切需要重新规划。,"Cơn Bão ập đến quá đột ngột, mọi thứ ở Viện Nghiên Cứu đều phải sắp xếp lại từ đầu.",あまりにも突然の暴風でしたから、研究所も色々と見直しをしないといけませんね。,"이번 스톰은 너무 갑작스럽게 왔어요, 연구소의 모든 것들을 다시 계획해야 해요.",這場風暴發生得太過突然，研究所的一切需要重新規劃。,EM_Hero04_Regret_01_B
+DLG_C01_VI_Normal_O2Talked1_002,诱导仪就在仓库二楼，那里已经被发狂的野兽占据，请务必小心。,"Máy dụ nằm ở tầng hai nhà kho, nhưng nơi đó đã bị thú hoang phát cuồng chiếm đóng, nhớ hết sức cẩn thận.",ルアーは倉庫の二階に置いてあります。しかし、今は暴走した敵に占拠されていて……どうか気をつけてください。,유도기는 창고의 2층에 있어요. 거기는 이미 광폭한 야수들로 가득하니 조심하세요.,誘導儀就在倉庫二樓，那裡已經被發狂的野獸佔據，請務必小心。,
+DLG_C01_VI_Normal_O2Talked2_001,风暴过后，大量动物死亡，幸存的那些也变得躁动不安。,"Sau Cơn Bão rất nhiều sinh vật đã chết, những con sống sót cũng trở nên kích động bất thường.",荒れ狂う暴風は、たくさんの動物の命を奪いました。生きている生物も不安でいっぱいです。,"스톰이 지나가고 나서, 수많은 동물이 죽었고 살아남은 동물들도 굉장히 초조하고 불안해하고 있어요.",風暴過後，大量動物死亡，倖存的那些也變得躁動不安。,
+DLG_C01_VI_Normal_O2Talked2_002,薇³……也许，我是说也许——你要做的那件事……,"Vi³... có lẽ, tôi chỉ nói là có lẽ thôi—việc mà cô sắp làm...",Vi³……もしも、もしもですよ。あなたがしようとしている事が……,"비³ 씨... 혹시, 제 말은 혹시─ 당신이 하려고 하는 일이...",薇³……也許，我是說也許——你要做的那件事……,EM_Hero04_Sad_01_B
+DLG_C01_VI_Normal_O2Talked2_003,不，没什么……你们去吧，路上小心。,"Không, không có gì... Hai cô đi đi, dọc đường cẩn thận.",いいえ、何でもありません……どうか気をつけて行ってきてください。,"아니에요, 아무것도 아니에요... 어서 가보세요, 몸조심하세요.",不，沒什麼……你們去吧，路上小心。,EM_Hero04_Unhappy_01
+DLG_C01_VI_Normal_O2Talked3_001,对不起……我一直将风信的事瞒着大家。,Xin lỗi... tôi vẫn luôn giấu mọi người chuyện của Hyacinth.,それと……ヒヤシンスのこと、ずっと黙っていて申し訳ありません。,죄송해요... 히아신스에 관한 일을 여러분에게 계속 숨기고 있었어요.,對不起……我一直將風信的事瞞著大家。,
+DLG_C01_VI_Normal_O2Talked3_002,我以为能靠自己解决一切，可事情已经越来越失控……,"Tôi cứ nghĩ mình tự giải quyết được hết, nhưng mọi chuyện càng lúc càng mất kiểm soát...",私ひとりで何とかできると思ってましたが、事態が急変し、どんどん私の手に負えなくなってしまって……,"저 혼자서도 해결할 수 있을 거라 생각했는데, 상황이 점점 더 통제하기 힘들어졌어요...",我以為能靠自己解決一切，可事情已經越來越失控……,EM_Hero04_Regret_01_B
+DLG_C01_VI_Normal_O2Talked3_003,还好，有你们的帮助，我想平静的满汐湖会回来的。,"May mà có hai cô giúp sức, tôi tin sự bình yên sẽ sớm trở lại với Hồ Mãn Tịch.",あなたたちが来てくれたことで、きっとこの満汐湖にもまた平和が訪れると信じています。,"다행히 여러분의 도움으로, 평온한 풀타이드 호수로 돌아갈 거라고 생각해요.",還好，有你們的幫助，我想平靜的滿汐湖會回來的。,
+DLG_C01_VI_Normal_O2Talked3_004,请先去后山修复诱导仪吧，时间紧迫。,"Nhờ hai cô lên núi sau sửa máy dụ trước nhé, thời gian gấp rút lắm rồi.",時間がありません。まずはルアーの修復のため、裏山へ向かってください。,우선 뒷산에 가서 유도기를 복구하세요. 시간이 없어요.,請先去後山修復誘導儀吧，時間緊迫。,
+DLG_C01_VI_Normal_O2Talked4_001,“在回环往复的交界，振翅高飞。”,"""Nơi giao điểm của vòng tuần hoàn, dang cánh bay cao.""",「輪廻転生の境目で羽ばたけ」,"""끊임없이 순환되는 경계에서 날개를 펴고 높은 곳으로 날아올라.""",「在回環往復的交界，振翅高飛。」,
+DLG_C01_VI_Normal_O2Talked4_002,“被死亡裹挟的洪流，冲破空域。”,"""Xuyên qua cơn lũ cuốn theo tử vong, phá tan bầu trời.""",「死をもたらす嵐を突き破れ」,"""죽음으로 사로잡힌 거센 파도 속에서 하늘을 뚫으리라.""",「被死亡裹挾的洪流，衝破空域。」,
+DLG_C01_VI_Normal_O2Talked4_003,我仍未弄明白风信口中的这一切，但我们的时间已所剩无几。,"Tôi vẫn chưa hiểu hết ý nghĩa những lời Hyacinth để lại, nhưng thời gian của chúng ta chẳng còn bao nhiêu.",ヒヤシンスが言っていた言葉。その意味はまだ分かりませんが、私たちに残された時間も後わずかです。,"전 아직 히아신스가 말한 것들을 전부 이해하진 못했지만, 우리에게 남은 시간이 얼마 없어요.",我仍未弄明白風信口中的這一切，但我們的時間已所剩無幾。,EM_Hero04_Questioning_01_B
+DLG_C01_VI_Normal_O2Talked4_004,薇³，或许你的旅途中也有我在追寻的答案。,"Vi³, có lẽ chuyến hành trình của cô cũng ẩn chứa câu trả lời mà tôi đang tìm kiếm.",あなたたちと旅を共にすることで、私も……探していた何かを見つけられるかもしれません。,"비³ 씨, 어쩌면 당신의 여정 속에 제가 원하는 해답이 있을지도 몰라요.",薇³，或許你的旅途中也有我在追尋的答案。,
+dialogue_c01_VI_TA_REb_01_002,这里正在进行很重要的实验，请不要随意靠近。,"Nơi đây đang tiến hành thí nghiệm cực kỳ quan trọng, xin đừng tùy tiện lại gần.",ここはとても重要な実験が行われている場所です。勝手に近づかないでください。,"여기는 현재 매우 중요한 실험이 진행 중이니, 방해하지 말아주세요.",這裡正在進行很重要的實驗，請不要隨意靠近。,EM_Fnpc2_Threaten_01_b
+DLG_C01_VI_Normal_FindResearcher_001,请问，你们是乘坐列车来到满汐湖的吗？,"Xin hỏi, hai cô có đi trên chuyến tàu tới Hồ Mãn Tịch không?",あなたたち、列車で満汐湖に来られたのですか？,"혹시, 당신들도 열차를 타고 풀타이드 호수에 오신건가요?",請問，你們是乘坐列車來到滿汐湖的嗎？,EM_Fnpc2_Hello_01_b
+DLG_C01_VI_Normal_FindResearcher_002,没错呢。,Đúng vậy.,はい、そうです！,맞아요.,沒錯呢。,
+DLG_C01_VI_Normal_FindResearcher_003,在车上有见到一位研究员吗？,Trên tàu hai cô có gặp một nữ nghiên cứu viên không?,その列車で研究員らしい人を見かけませんでした？,열차 안에서 연구원을 보셨나요?,在車上有見到一位研究員嗎？,
+DLG_C01_VI_Normal_FindResearcher_004,前辈她带着一箱菌子，非常热情的性格。,"Đó là tiền bối của tôi, chị ấy rất nhiệt tình và mang theo một thùng nấm.",その先輩は、すごく親切な方で、今回はキノコをたくさん持って帰るって。,선배님은 버섯이 든 박스를 들고 계셨고 매우 열정적인 성격을 지닌 분이에요.,前輩她帶著一箱菌子，非常熱情的性格。,EM_Fnpc2_Confirm_01
+DLG_C01_VI_Normal_FindResearcher_005,见过,Có gặp,会ったことがある,만난 적 있어요.,見過,
+DLG_C01_VI_Normal_FindResearcher_006,太好了！她一直没回研究所，我还怕是风暴让列车误点了。,"Tốt quá! Chị ấy mãi chưa về Viện Nghiên Cứu, tôi cứ sợ Cơn Bão làm tàu bị trễ.",よかった！　ずっと研究所に戻ってこないから、暴風のせいで列車が遅れたのかと思ってました。,"다행이네요! 지금까지 연구소에 돌아오시지 않아서, 전 스톰 때문에 열차가 취소될까 봐 걱정했거든요.",太好了！她一直沒回研究所，我還怕是風暴讓列車誤點了。,EM_Fnpc2_Grateful_01
+DLG_C01_VI_Normal_FindResearcher_007,没见过,Chưa gặp,会ったことがない,만난 적 없어요.,沒見過,
+DLG_C01_VI_Normal_FindResearcher_008,哦，是这样啊。,"Ồ, vậy sao.",そうですか。会わなかったのですね。,"아, 그렇군요.",哦，是這樣啊。,EM_Fnpc2_Sad_01
+DLG_C01_VI_Normal_FindResearcher_009,你们顺利到了满汐湖，所以列车没事吧？,"Nhưng hai cô tới được Hồ Mãn Tịch bình an rồi, chắc chuyến tàu không sao chứ?",けどあなたたちがこうして満汐湖に無事に着いたのですから、列車もきっと無事ですよね？,"당신들도 이렇게 풀타이드 호수에 도착한 거 보면, 열차는 문제 없는 거겠죠?",你們順利到了滿汐湖，所以列車沒事吧？,
+DLG_C01_VI_Normal_FindResearcher_010,告诉她列车的事故,Kể cho cô ấy về vụ tai nạn tàu,列車事故のことを伝える,열차에서 발생한 사고에 대해 알려주기.,告訴她列車的事故,
+DLG_C01_VI_Normal_FindResearcher_011,什么？风暴掀翻了整辆列车？,Gì cơ? Cơn Bão đã lật úp cả chuyến tàu sao?,何ですって？暴風のせいで列車が事故に？,네? 스톰에 열차가 전복됐다고요?,什麼？風暴掀翻了整輛列車？,EM_Fnpc2_Suprise_01_b
+DLG_C01_VI_Normal_FindResearcher_012,抱歉……是这样。,Xin lỗi... đúng là như vậy.,うん……言いにくいんだけど……,유감스럽지만... 그렇게 됐어요.,抱歉……是這樣。,
+DLG_C01_VI_Normal_FindResearcher_013,前辈……以后我只能独自研究那个课题了。,Tiền bối... từ nay tôi chỉ còn cách tự mình nghiên cứu đề tài đó thôi.,先輩……これから私はひとりであの課題に取り組まなければいけないということですか。,선배님... 앞으로는 그 주제를 저 혼자서 연구해야겠네요.,前輩……以後我只能獨自研究那個課題了。,EM_Fnpc2_Sigh_01_b
+DLG_C01_VI_Normal_FindResearcher_014,告诉她那位研究员会回来的,Nói rằng nữ nghiên cứu viên đó sẽ quay về,あの研究員は戻ってくると伝える,연구원이 돌아올거라고 알려주기.,告訴她那位研究員會回來的,
+DLG_C01_VI_Normal_FindResearcher_015,好，我会在这里一直等着前辈，谢谢。,"Vâng, tôi sẽ luôn ở đây đợi tiền bối quay về. Cảm ơn hai cô.",そうですよね！　先輩を信じて、帰りを待ちます。,"알겠어요, 여기에서 계속 선배님을 기다리겠어요. 감사합니다.",好，我會在這裡一直等著前輩，謝謝。,EM_Fnpc2_Grateful_01_b
+DLG_C01_VI_Normal_FindResearcher_016,前辈和那些美味的菌子，我都很想念。,Tôi nhớ tiền bối và cả mấy cây nấm ngon lành của chị ấy nữa.,先輩と美味しそうなキノコたち、全てが恋しいです。,선배님과 그 맛있는 버섯까지 둘 다 그립네요.,前輩和那些美味的菌子，我都很想念。,EM_Fnpc2_Sad_01
+DLG_C01_VI_Normal_AboutStorm_001,风暴已经来临，薇³小姐，一切都拜托你了。,"Cơn Bão đã tới rồi, cô Vi³, mọi thứ đều trông cậy vào cô.",暴風が来ましたね。Vi³さん、すべてはあなたに託しました。,"이미 스톰이 왔어요, 비³ 씨, 뒷일은 당신에게 맡길게요.",風暴已經來臨，薇³小姐，一切都拜託你了。,
+DLG_C01_VI_Normal_AboutStorm_002,我会尽力的。,Tôi sẽ dốc hết sức.,全力を尽くすよ。,저도 최선을 다할 거예요.,我會盡力的。,EM_Hero01_Confirm_01_B
+DLG_C01_VI_Normal_AboutStorm_003,我有个疑问，风暴是这个星球的自然现象吗？,Tôi có một thắc mắc: Cơn Bão có phải hiện tượng tự nhiên của hành tinh này không?,ひとつ質問がある。暴風というのは、この惑星の自然現象なのだろうか。,"궁금한 게 있는데, 스톰은 이 행성의 자연 현상인가요?",我有個疑問，風暴是這個星球的自然現象嗎？,EM_Hero02_Uncertain_01
+DLG_C01_VI_Normal_AboutStorm_004,并不是，它的成因远比我们已掌握的资料更复杂。,"Không hẳn, nguyên nhân hình thành nó phức tạp hơn nhiều so với dữ liệu chúng tôi hiện nắm giữ.",違います。暴風の原理は、我々が把握しているよりも遥かに複雑なものなのです。,아닙니다. 그 원인은 이미 우리가 알고 있는 정보 보다 훨씬 더 복잡합니다.,並不是，它的成因遠比我們已掌握的資料更複雜。,
+DLG_C01_VI_Normal_AboutStorm_005,调查员小姐，我们最终一定会知道答案的。,"Thưa Cô điều tra viên, cuối cùng chúng ta nhất định sẽ tìm ra câu trả lời.",調査員さん、その答えはーーいずれわかるよ。,"조사원 아가씨, 우린 결국엔 그 해답을 얻게 될 거야.",調查員小姐，我們最終一定會知道答案的。,
+dialogue_c01_VI_BL_04_027,零²总是把所有的责任都压在自己身上。,ZERO² lúc nào cũng ôm hết mọi trách nhiệm lên vai một mình.,0²はいつも一人ですべてを背負おうとするのです。,레이² 님은 늘 모든 책임을 혼자 짊어지시려고 하시죠.,零²總是把所有的責任都壓在自己身上。,EM_Mnpc_Worry_01
+dialogue_c01_VI_BL_04_028,我很担心她……,Tôi lo cho cô ấy quá...,だから、とても心配なんです。,레이² 님이 늘 걱정입니다.,我很擔心她……,
+story_c01_vi_t23001,……,......,……,...,……,
+story_c01_vi_t23002,哎……知道吗？太聪明的人通常会过得很辛苦。,Chà... cô biết không? Người thông minh quá thường sống rất vất vả.,はぁ……知ってましたか？　賢すぎる人って、実は大変なんですよ。,음... 그거 아세요? 너무 똑똑한 사람들은 보통은 힘들게 살아간다는걸요.,哎……知道嗎？太聰明的人通常會過得很辛苦。,EM_Mnpc_Worry_01_B
+story_c01_vi_t23003,因为他们的脑子总是先于周围的情况行动，诞生出一些绝妙的想法。,"Vì đầu óc họ luôn chạy nhanh hơn thực tại xung quanh, liên tục nảy ra những ý tưởng tuyệt vời.",周りの状況が変わる前に、常に頭の中で色々考えて、しかもどんどん素晴らしいアイディアが出てくるんです。,그들의 머리는 항상 주변 상황보다 먼저 반응하며 뛰어난 아이디어를 만들어내죠.,因為他們的腦子總是先於周圍的情況行動，誕生出一些絕妙的想法。,
+story_c01_vi_t23004,但现实里，这样的想法总是很难实现。,"Nhưng ngoài đời thực, những ý tưởng đó lại khó mà thành hiện thực.",しかし、なかなか実現させることができないんですよ。そのアイデアを。,하지만 현실에서는 이러한 아이디어를 실현시키기가 어렵습니다.,但現實裡，這樣的想法總是很難實現。,
+story_c01_vi_t23005,这种时候，大脑就会觉得孤独。,"Những lúc như vậy, bộ não sẽ cảm thấy cô đơn.",その時に孤独を感じるのです。,"이럴 때마다, 두뇌는 심한 외로움을 느끼게 됩니다.",這種時候，大腦就會覺得孤獨。,
+story_c01_vi_t23006,哎……现在我就感到如此。,[Thở dài] ...Bây giờ tôi đang có đúng cảm giác đó đấy.,はぁ……今の私はもまさにその通りで。,어휴... 제가 지금 바로 그런 느낌이에요.,哎……現在我就感到如此。,
+story_c01_vi_t24001,我的孤独无处可去，我的大脑仍在运转。,"Nỗi cô đơn chẳng biết đi đâu, mà đầu óc tôi vẫn cứ xoay vòng không nghỉ.",孤独は行き場を失っているのに、頭は考えることをやめないんですよ。,"저의 이 외로움을 달래줄 곳은 없고, 제 두뇌는 아직도 움직이고 있어요.",我的孤獨無處可去，我的大腦仍在運轉。,EM_Mnpc_Worry_01
+story_c01_vi_t24002,一定还有办法的，只要我再想一想……,"Chắc chắn vẫn còn cách, chỉ cần tôi nghĩ kỹ thêm chút nữa...",きっと他に手はある。もっとちゃんと考えれば……,반드시 해결책이 있을 거예요. 다시 한번 생각해 보면...,一定還有辦法的，只要我再想一想……,
+story_c01_vi_t4001,诱导仪就放在靠近后门的地方——那边的露台可以眺望满汐奇点。,Máy dụ đặt ngay gần cửa sau — từ ban công đằng đó có thể nhìn thẳng ra Kỳ Điểm Mãn Tịch.,裏口辺りのテラスから満汐特異点が見えます。ルアーはその近くに置いてあります。,유도기가 뒷문 근처에 있어요─ 저쪽 테라스에서 풀타이드 싱귤래리티를 내다볼 수 있어요.,誘導儀就放在靠近後門的地方——那邊的露台可以眺望滿汐奇點。,
+story_c01_vi_t4002,特赫莱特对着满汐奇点的方向跳着奇怪的舞蹈，好像在庆祝什么东西的诞生……,"Lũ Trygonyte đang hướng về phía Kỳ Điểm Mãn Tịch nhảy điệu múa kỳ lạ, cứ như đang ăn mừng thứ gì đó sắp ra đời...",テヘレットが満汐特異点に向かって変な踊りをしてますね。何かの誕生を祝ってるように見えますが……,"테켈레트들이 풀타이드 싱귤래리티가 있는 쪽을 향해 이상한 춤을 추고 있었는데, 마치 무언가의 탄생을 축하하는 것 같았어요...",特赫萊特對著滿汐奇點的方向跳著奇怪的舞蹈，好像在慶祝什麼東西的誕生……,EM_Mnpc_Grateful_01
+dialogue_c01_VI_BL_06_001,是你们啊……或许你们现在有空吗？,Là hai cô à... hiện giờ hai cô có rảnh không?,あなたたち……丁度よかった。今、手は空いてますか？,당신들이군요... 혹시 지금 바쁘신가요?,是你們啊……或許你們現在有空嗎？,EM_Fnpc3_Hello_01
+dialogue_c01_VI_BL_06_002,大家都很忙抽不开身。,Mọi người ở đây ai cũng bận tối mắt tối mũi cả.,ここのみんなは忙しくてなかなか手が離せないのです。,지금 모두 너무 바빠 다른 일을 할 수가 없어요.,大家都很忙抽不開身。,
+dialogue_c01_VI_BL_06_003,怎么了？,Có chuyện gì vậy?,どうしたの？,무슨 일이시죠?,怎麼了？,EM_Hero01_Questioning_01_B
+dialogue_c01_VI_BL_06_004,在隧道后的山丘里，有我们急需的萤火石。,Ở ngọn đồi sau đường hầm có Đá Huỳnh Quang mà chúng tôi đang cần gấp.,トンネルを抜けた丘に、私たちが必要としている蛍火石があります。,터널 뒤편의 언덕에 저희에게 급히 필요한 플로라이트가 있어요.,在隧道後的山丘裡，有我們急需的螢火石。,
+dialogue_c01_VI_BL_06_005,请问能帮一下我们去挖掘一些回来吗？,Hai cô có thể giúp chúng tôi đi đào ít về không?,突然ですが、少し掘ってきてもらえませんか？,저희를 대신해서 채굴해 주시면 안 될까요?,請問能幫一下我們去挖掘一些回來嗎？,
+dialogue_c01_VI_BL_06_006,研究所的请求，我们有义务帮忙的。,Yêu cầu của Viện Nghiên Cứu thì chúng tôi có nghĩa vụ giúp đỡ.,研究所の頼みなら仕方ないね。,연구소의 부탁이라면 저희가 당연히 도와야죠.,研究所的請求，我們有義務幫忙的。,
+dialogue_c01_VI_BL_06_007,就交给我们吧。,Cứ giao cho chúng tôi.,私たちに任せて。,저희한테 맡겨주세요.,就交給我們吧。,EM_Hero01_Confirm_01
+DLG_C01_VI_Normal_FlouriteFinish_001,感谢你们，把这些萤火石作为介质，可以产生许多有意思的变化。,Cảm ơn hai cô rất nhiều. Dùng Đá Huỳnh Quang làm môi chất sẽ tạo ra được rất nhiều biến đổi thú vị.,ありがとうございます。この蛍火石を触媒にすると、いろいろ面白いものが見られますよ。,감사합니다. 플로라이트를 매체로 사용하면 여러 가지 흥미로운 변화를 일으킬 수 있어요.,感謝你們，把這些螢火石作為介質，可以產生許多有意思的變化。,EM_Fnpc3_Grateful_01_b
+DLG_C01_VI_Normal_FlouriteFinish_002,嗯嗯，之后遇到的话，全部捡起来吧！,"Ừm ừm, sau này thấy thì cứ nhặt hết nhé!",ふむふむ。つまりこれを見かけたら全部拾えばいいってことね！,"네, 나중에 보게 되면 전부 다 주워야겠어요!",嗯嗯，之後遇到的話，全部撿起來吧！,
+dialogue_c01_VI_TA_REc_02_001,哎……撤出满汐奇点时太过匆忙，有好多东西都没来得及带出来。,"Chà... lúc rút khỏi Kỳ Điểm Mãn Tịch gấp gáp quá, bỏ lại bao nhiêu là đồ.",はあ……満汐特異点から慌てて出てきたせいで、ほとんどの物を置いてきてしまったわ……,아... 풀타이드 싱귤래리티에서 너무 갑자기 철수하는 바람에 나머지 물건들을 미처 가지고 나오지 못했어요.,哎……撤出滿汐奇點時太過匆忙，有好多東西都沒來得及帶出來。,EM_Fnpc3_Sigh_01_b
+dialogue_c01_VI_TA_REc_02_002,要跟零²汇报这件事才行……,Phải báo chuyện này với ZERO² mới được...,0²に報告しないと……,레이² 님께 보고드려야 하는데...,要跟零²匯報這件事才行……,
+dialogue_c01_VI_TA_REc_01_001,呼……研究所里储备的材料不多了。,Phù... nguyên liệu dự trữ trong Viện Nghiên Cứu sắp cạn rồi.,ふう……研究所の予備材料が足りなくなってきました。,후...연구소에 수집한 재료가 많지 않네요.,呼……研究所裡儲備的材料不多了。,
+dialogue_c01_VI_TA_REc_01_002,得想办法补给才行。,Phải tìm cách bổ sung mới được.,補給が必要です。,보충할 방법을 찾아야 해요.,得想辦法補給才行。,
+dialogue_c01_VI_TA_REc_03_001,我们十分需要那些萤火石。,Chúng tôi rất cần số Đá Huỳnh Quang đó.,私たちにとってはあの蛍火石がとても重要なんです。,저희는 플로라이트가 급히 필요해요.,我們非常需要那些螢火石。,
+dialogue_c01_VI_TA_REc_03_002,如果可以的话请尽快。,Nếu được thì xin giúp nhanh một chút nhé.,できる限り早く持ってきてくれると助かります。,괜찮으시다면 되도록 빨리 찾아주세요.,如果可以的話請儘快。,EM_Fnpc3_Grateful_01_b
+dialogue_c01_VI_TA_REc_04_001,石头，石头……,"Đá, đá...",蛍火石、蛍火石……,"플로라이트를, 플로라이트를...",石頭，石頭……,
+dialogue_c01_VI_TA_REc_04_002,这样就可以了！,Như vậy là đủ rồi!,これで大丈夫！,이렇게 하면 될 거예요!,這樣就可以了！,EM_Fnpc3_Interesting_01_b
+dialogue_c01_VI_TA_REc_05_002,我们在这里的研究也要告一段落了。,Công việc nghiên cứu của chúng tôi ở đây cũng sắp khép lại.,ここでの研究も一段落つきました。,여기서의 저희 연구도 일단락될 거예요.,我們在這裡的研究也要告一段落了。,
+dialogue_c01_VI_TA_REc_05_003,那么，说再见吧。,Vậy thì nói lời tạm biệt thôi.,ここでお別れですね。,"그럼, 이만 인사를 드려야 할 거 같네요.",那麼，說再見吧。,EM_Fnpc3_Happy_01_b
+dialogue_c01_VI_TA_REc_05_004,不久我们也会离开了。,Chẳng bao lâu nữa chúng tôi cũng sẽ rời đi.,私たちも近いうちにここを離れるつもりです。,저희도 곧 철수할 거예요.,不久我們也會離開了。,
+dialogue_c01_VI_TA_LAb_02_001,啊？是你们啊。,À? Là hai cô à.,奇遇だね、お二人さん。,아? 당신들이군요.,啊？是你們啊。,EM_Mnpc3_Hello_01
+dialogue_c01_VI_TA_LAb_02_002,那个人跟我讲，顺着湖水的水流可以到达海洋。,Người đó bảo tôi rằng xuôi theo dòng nước hồ này có thể ra tới đại dương.,あの人が教えてくれたんだ。湖の水流に沿っていくと、海にたどり着けるって。,저 사람이 말하길 이 호수의 물줄기를 따라가면 바다까지 갈 수 있다더군요.,那個人跟我講，順著湖水的水流可以到達海洋。,
+dialogue_c01_VI_TA_LAb_02_003,喂，地球人。,"Này, người Trái Đất.",そこの地球人。,"저기, 지구인.",喂，地球人。,
+dialogue_c01_VI_TA_LAb_02_004,地球那边的人，会对着这样广袤的世界沉思吗？,Người bên Trái Đất có hay trầm tư khi đứng trước thế giới bao la thế này không?,地球の人たちは、この広い世界について、深く考えることはあるかい？,지구인들은 이런 광활한 세계에 대해 깊이 생각할까요?,地球那邊的人，會對著這樣廣袤的世界沉思嗎？,EM_Mnpc3_Think_01
+dialogue_c01_VI_TA_LAb_02_005,地球人现在对着木星沉思。,Người Trái Đất giờ đang trầm tư trước Sao Mộc rồi.,地球人たちは今、木星について考えているようですね。,지구인들은 현재 목성에 대해 깊이 생각하고 있어요.,地球人現在對著木星沉思。,
+DLG_C01_VI_Normal_StreetWalker_001,之前的货物都是列车送来的，这次怎么还不来呢。,"Trước đây hàng hóa đều do tàu hỏa chở tới, sao lần này mãi chưa thấy đến nhỉ.",今までは列車が荷物を運んでくれていたのよ。でも今回はなかなか来ないわね。,"이전에 도착한 화물은 모두 열차로 왔는데, 왜 이번에는 아직 안 오죠?",之前的貨物都是列車送來的，這次怎麼還不來呢。,EM_Fnpc2_Thinking_01
+dialogue_c01_VI_TA_LAa_01_001,这是我们都燃极其罕见的大湖。,Đây là hồ lớn cực kỳ hiếm hoi ở Doran.,これはこのドランでも稀に見る大きな湖なのよ。,이곳은 도란에서 보기 드문 큰 호수입니다.,這是我們都燃極其罕見的大湖。,
+dialogue_c01_VI_TA_LAa_01_002,在我们的星球，水资源是极其难得的。,"Trên hành tinh chúng tôi, tài nguyên nước vô cùng quý giá.",私たちの星では、水はとっても貴重な資源なんだから。,우리 행성에선 수자원을 얻기가 매우 힘듭니다.,在我們的星球，水資源是極其難得的。,
+dialogue_c01_VI_TA_SQUSa_01_001,村子被野生动物袭击以后，我们也不敢再一个人去村子外面了。,"Từ khi làng bị thú hoang tấn công, chẳng ai dám một mình ra khỏi làng nữa.",村が野獣どもに襲われて以来、一人で村の外に行くのをやめたんだ。,마을이 야생동물의 습격을 받은 후에는 그 누구도 외부로 나가지 않았습니다.,村子被野生動物襲擊以後，我們也不敢再一個人去村子外面了。,EM_Mnpc2_Worry_01_b
+dialogue_c01_VI_TA_SQUSa_01_002,很麻烦啊，连出去透透气都不行。,"Phiền thật đấy, ngay cả ra ngoài hít thở chút không khí cũng không được.",つらいわよ。村の外の新鮮な空気を吸うこともできないなんて。,"엄청 답답해요, 바람도 쐬지 못하고.",很麻煩啊，連出去透透氣都不行。,EM_Fnpc3_Regret_01_b
+dialogue_c01_VI_TA_SQUSa_01_003,这些麻烦事早点结了才好。,Mong mấy rắc rối này sớm chấm dứt cho rồi.,本当に迷惑だよ。早く解決するといいけど。,이런 생활이 빨리 끝났으면 좋겠어요.,這些麻煩事早點結了才好。,
+dialogue_c01_VI_TA_ENTS_02_001,有位从贸易地赶来的朋友说那艘飞船就要起航了。,Có người bạn từ Khu Giao Thương về bảo con tàu bay kia sắp nhổ neo rồi.,貿易地域から来た知り合いに聞いたよ。あの飛行船、もうすぐ出航するんだってね。,무역 지역에서 온 친구가 말하길 배가 곧 이륙한다고 했어요.,有位從貿易地趕來的朋友說那艘飛船就要起航了。,
+dialogue_c01_VI_TA_ENTS_02_002,真的？那也就意味着…有生之年我也能去看一眼夏塔拉了。,Thật sao? Nghĩa là... trong đời này tôi cũng có cơ hội ghé thăm Shadarra một lần.,ほんとか？　それじゃあつまり……俺もこの目でシャダラを見ることができるんだな。,정말요? 그렇다면... 저도 죽기 전에 샤다라를 볼 수 있겠네요.,真的？那也就意味著……有生之年我也能去看一眼夏塔拉了。,EM_Mnpc2_Realize_01
+dialogue_c01_VI_TA_ENTS_02_003,还记得吗？地球人到来后，都燃人建成了日风港。,"Còn nhớ không? Sau khi người Trái Đất tới, người Doran đã dựng nên Cảng Nhật Phong.",覚えてる？　ドラン人が日風港を築いたのは、地球人が来たあとのことよ。,기억나세요? 지구인이 이곳에 온 뒤에 도란인들은 윈드워드 포트를 건설했어요.,還記得嗎？地球人到來後，都燃人建成了日風港。,
+dialogue_c01_VI_TA_ENTS_02_004,嗯……这位地球来的小姐，你说这一切，是否都是莱拉的指引呢。,"Ừm... thưa cô gái từ Trái Đất, cô có nghĩ tất cả những điều này đều là sự dẫn lối của Laylah không?",そうだな……これもすべてライラの導き。地球から来たお嬢ちゃんもそう思わないか？,"음... 지구에서 온 아가씨, 이 모든 것은 혹시 라일라의 인도가 아닐까요?",嗯……這位地球來的小姐，你說這一切，是否都是萊拉的指引呢。,
+dialogue_c01_VI_TA_ENTS_01_004,嗯？那位黑头发的姑娘，好像不是我们这的人吧。,Hửm? Cô gái tóc đen kia trông không giống người vùng này nhỉ.,ん？　そこの黒髪のお嬢さん、ここの人間じゃないようだが。,응? 저기 검은 머리 여자분은 저희 쪽 사람이 아닌 것 같아요.,嗯？那位黑頭髮的姑娘，好像不是我們這的人吧。,
+dialogue_c01_VI_TA_ENTS_01_005,嗯？这位黑头发的姑娘，好像不是我们这的人吧。,Hửm? Cô gái tóc đen này trông không giống người vùng này nhỉ.,ん？　この黒髪のお嬢さん、ここの人間じゃないようだが。,응? 저기 검은 머리 여자분은 저희 쪽 사람이 아닌 것 같아요.,嗯？這位黑頭髮的姑娘，好像不是我們這的人吧。,
+dialogue_c01_VI_TA_ENTS_01_006,看上去……像是个夏塔拉人？,Nhìn qua... giống người Shadarra à?,見た感じ……シャダラの人間？,보아하니... 샤다라인 이신가요?,看上去……像是個夏塔拉人？,
+dialogue_c01_VI_TA_ENTS_01_007,在我们这，夏塔拉人很少见的。,Ở chỗ chúng tôi ít khi thấy người Shadarra lắm.,シャダラ人はここではめったに見かけないんだよ。,저희는 샤다라인을 만날 기회가 적어요.,在我們這，夏塔拉人很少見的。,EM_Fnpc_Happy_01_B
+dialogue_c01_VI_TA_ENTS_01_008,不过研究团好像有个女孩，她父亲是夏塔拉来的。,Nhưng trong đoàn nghiên cứu hình như có một cô gái có cha đến từ Shadarra đấy.,でも確か研究所に、父親がシャダラ出身だって話してた女の子がいたぞ。,하지만 연구팀 중에도 여자분이 계시는데 그분의 아버님도 샤다라인 이라고 하셨어요.,不過研究團好像有個女孩，她父親是夏塔拉來的。,
+dialogue_c01_VI_TA_ENT_02_001,风利利？,Furinrin?,フリリン？,푸린린?,風利利？,
+dialogue_c01_VI_TA_ENT_02_002,好像是有什么东西飞过去了。,Hình như vừa có thứ gì bay ngang qua.,確かに何かが飛んでいったみたいだけど……,뭔가 날아간 것 같아요.,好像是有什麼東西飛過去了。,
+dialogue_c01_VI_TA_ENT_02_003,在……往……忘了。,Ở... hướng về... quên mất tiêu rồi.,えーっと、あっちだったかな……思い出せない。,저...저쪽...까먹었어요.,在……往……忘了。,EM_Fnpc_Confused_01
+dialogue_c01_VI_TA_ENT_01_001,风暴、灾难、地球人，这三者总是如影随形。,"Cơn Bão, thảm họa và người Trái Đất — ba thứ này lúc nào cũng đi liền với nhau.",地球人は災いを呼び込み、暴風を引き起こす。,"스톰, 재앙, 지구인, 이 셋은 늘 그림자처럼 같이 있네요.",風暴、災難、地球人，這三者總是如影隨形。,EM_Fnpc_Sad_01
+dialogue_c01_VI_TA_ENT_01_002,希望你们的旅程有所不同。,Hy vọng chuyến hành trình của các cô sẽ khác đi.,あなたたちの旅がこれまでと違うことを願うわ。,여러분들의 여정이 특별하기를 바라요.,希望你們的旅程有所不同。,
+dialogue_c01_VI_TA_WTb_02_001,满汐湖旅馆，请进！,"Nhà trọ Hồ Mãn Tịch, mời vào!",満汐ホテルへようこそ。どうぞ中にお入りください！,어서 오세요! 풀타이드 호수 호텔입니다.,滿汐湖旅館，請進！,EM_Mnpc_Hello_01_B
+dialogue_c01_VI_TA_WTa_02_001,来得正好！现在旅馆营业了噢。,Tới đúng lúc lắm! Nhà trọ vừa mở cửa đón khách rồi đấy.,いいタイミングにお越しいただきました！現在営業中ですよ。,정말 잘 오셨습니다! 정상 영업합니다.,來得正好！現在旅館營業了噢。,EM_Fnpc_Hello_01_B
+dialogue_c01_VI_TA_WTa_02_002,请进吧。,Xin mời vào.,どうぞお入りください。,들어오세요.,請進吧。,
+dialogue_c01_VI_TA_WTa_02_003,点菜做菜都可以的。,Gọi món hay tự nấu đều được cả.,当ホテルでは注文することも、ご自身で料理をすることも、どちらも可能となっております。,"음식 주문, 음식 만들기 모두 가능합니다.",點菜做菜都可以的。,
+dialogue_c01_VI_TA_WTa_01_001,满汐湖旅馆！欢迎光临！,Nhà trọ Hồ Mãn Tịch! Hoan nghênh quý khách!,いらっしゃいませ！ようこそ満汐ホテルへ！,어서 오세요! 풀타이드 호수 호텔입니다.,滿汐湖旅館！歡迎光臨！,EM_Fnpc_Smile_01
+dialogue_c01_VI_ACT0901,欢迎光临，这里是满汐旅馆。,"Hoan nghênh quý khách, đây là Nhà trọ Hồ Mãn Tịch.",ようこそ！　満汐ホテルへ！,어서 오세요! 이곳은 풀타이드 호수 호텔입니다.,歡迎光臨，這裡是滿汐旅館。,EM_Fnpc2_Hello_01
+dialogue_c01_VI_ACT0902,请问你们有什么需要？,Hai cô cần gì nào?,ご用件は？,무엇을 도와드릴까요?,請問你們有什麼需要？,
+story_c01_vi_d4018,购买,Mua vật phẩm,購入,구매하기,購買,
+story_c01_vi_d4019,请随意选购吧。,Xin cứ tự nhiên lựa chọn.,ゆっくりお選びくださいね。,마음껏 골라보세요.,請隨意選購吧。,EM_Fnpc2_Confirm_01
+story_c01_vi_d4020,再见,Tạm biệt,さようなら,이만 가볼게요.,再見,
+story_c01_vi_d4021,随时再来哦。,Lúc nào rảnh lại ghé nhé.,またいつでもいらしてね！,언제든 또 오세요.,隨時再來哦~,EM_Fnpc2_Happy_01_b
+dialogue_c01_VI_BL_05_ST001,新的食谱,Công thức mới,新たなレシピ,신메뉴,新的食譜,
+dialogue_c01_VI_BL_05_001,嗨，老板！你有什么拿手好菜吗？,Chào ông chủ! Ông có món tủ nào ngon nhất không?,こんにちは。オーナーさん！　おすすめ料理はある？,여기요! 사장님! 제일 맛있는 메뉴가 뭔가요?,嗨，老闆！你有什麼拿手好菜嗎？,
+dialogue_c01_VI_BL_05_003,有倒是有，不过……,"Có thì có đấy, nhưng mà...",あるはあるけど……,"있긴 한데요, 그게...",有倒是有，不過……,
+dialogue_c01_VI_BL_05_045,不过我们店里的大块壳下苔藓用完了。,Nhưng tiệm tôi vừa hết sạch Mảng Rêu Dưới Vỏ rồi.,実は、店にあった殻付き蘚苔玉を使い切ってしまって。,저희 가게의 큰 조개 이끼가 다 떨어졌어요.,不過我們店裡的大塊殼下苔蘚用完了。,EM_Fnpc2_Sad_01
+dialogue_c01_VI_BL_05_046,那种只生长在足够长寿的娜杰拉壳下的，比特赫莱特翅膀还要大的苔藓。,"Loại rêu chỉ mọc dưới vỏ mấy con Najara đủ lâu năm, mảng lớn hơn cả cánh Trygonyte ấy.",長く生きているナジェラの殻の中でしか採れない、テヘレットの翼より大きな蘚苔でね。,"오래 산 나자라 껍데기에서만 자라고, 크기는 테켈레트의 날개보다 큰 이끼여야 해요.",那種只生長在足夠長壽的娜杰拉殼下的，比特赫萊特翅膀還要大的苔蘚。,
+dialogue_c01_VI_BL_05_015,沿着公路向前，隧道后面的山丘里应该能找到。,"Cứ đi dọc đường lớn về phía trước, vùng đồi sau đường hầm chắc sẽ tìm thấy.",道なりに進んでいって、トンネルを抜けた丘のあたりにあるはずなんだけど……,"도로를 따라가면, 터널 뒤 산언덕에서 찾을 수 있을 거예요.",沿著公路向前，隧道後面的山丘裡應該能找到。,
+dialogue_c01_VI_BL_05_007,所以……,Vậy nên...,つまり……,그래서...,所以……,
+dialogue_c01_VI_BL_05_008,又得我去跑路？,Lại đến lượt tôi chạy việc vặt à?,また採りに行って欲しいと……？,또 나보고 갔다오라고?,又得我去跑路？,EM_Hero02_Angry_01
+dialogue_c01_VI_BL_05_009,绝对值得跑一趟。,Chắc chắn xứng công đi một chuyến đấy.,採りに行く価値は絶対にある料理よ。,다녀오신 걸 후회하지 않으실 거예요.,絕對值得跑一趟。,EM_Fnpc2_Brag_01_b
+dialogue_c01_VI_BL_05_047,但是要怎么判断娜杰拉的年纪呢？它们看起来都差不多……,Nhưng làm sao biết con Najara nào đủ lâu năm? Trông chúng cứ giống nhau cả...,でも、ナジェラの年齢って、どうやって分かるの？見た目はほぼ同じだけど……,그런데 어떻게 오랜 산 나자라를 분별하죠? 보기엔 비슷비슷한 것 같은데...,但是要怎麼判斷娜杰拉的年紀呢？牠們看起來都差不多……,EM_Hero01_Uncertain_01
+dialogue_c01_VI_BL_05_048,不不不，不是的。在一个地区生活了很长时间的娜杰拉，它的外壳会根据周围环境发生改变。,"Không đâu, không phải thế. Najara sống ở một vùng đủ lâu thì lớp vỏ sẽ biến đổi theo môi trường xung quanh.",いえ、それがそうでもないの。一つの地区に長い間生息したナジェラは、殻が環境によって変わっていくのよ。,아니에요. 특정 지역에서 오랜 시간을 살아온 나자라의 껍데기는 주변 환경에 따라 변할 거예요.,不不不，不是的。在一個地區生活了很長時間的娜杰拉，牠的外殼會根據周圍環境發生改變。,
+dialogue_c01_VI_BL_05_049,换句话说，越长寿的娜杰拉，它的甲壳也会越特别。,"Nói cách khác, Najara càng sống lâu thì lớp vỏ càng đặc biệt.",つまり長く生きているナジェラほど、殻も特徴的になるってわけ。,"다시 말해서, 오래 산 나자라일수록 그 껍데기는 더 특별해지죠.",換句話說，越長壽的娜杰拉，牠的甲殼也會越特別。,
+dialogue_c01_VI_BL_05_050,只要你们看到它，一眼就会认出来的。,Hễ thấy là hai cô nhận ra ngay lập tức.,まあ、実際に会ったらすぐ分かるよ。,만나면 한눈에 알아볼 수 있을 거예요.,只要你們看到牠，一眼就會認出來的。,
+dialogue_c01_VI_BL_05_051,原来如此。如果顺路的话，我们就找找看吧。,Ra là vậy. Nếu tiện đường thì tụi mình tìm thử xem.,なるほど。じゃあ、見かけたら採ってくるね。,그렇군요. 그럼 가는 길에 한번 찾아볼게요.,原來如此。如果順路的話，我們就找找看吧。,EM_Hero01_Realize_01
+dialogue_c01_VI_BL_05_018,哼……,Hừ...,ふん……,흥...,哼……,EM_Hero02_Mock_01
+dialogue_c01_VI_BL_05_019,话说，好像研究所那边的研究员也在寻找能去山丘的人手。,"À mà, hình như nghiên cứu viên bên Viện Nghiên Cứu cũng đang tìm người lên đồi làm giúp việc đấy.",ところで、研究所のほうでも丘に行ける人を探しているみたいだよ。,듣기로는 연구소에서도 언덕에 갈 사람을 찾고 있는 모양이에요.,話說，好像研究所那邊的研究員也在尋找能去山丘的人手。,
+dialogue_c01_VI_BL_05_020,如果方便的话，正好可以去问问，说不定可以帮上忙。,"Nếu tiện thì hai cô ghé hỏi thử xem, biết đâu giúp được họ.",あそこの研究員さんにも聞いて見たらどう？　何かわかるかもしれないよ。,괜찮다면 가서 물어보는 것도 좋을 것 같아요. 도움이 될지도 몰라요.,如果方便的話，正好可以去問問，說不定可以幫上忙。,
+dialogue_c01_VI_BL_05_025,对，是的，就是这样。,"Đúng, đúng rồi, chính là thứ này.",そうそう、これこれ。,"맞아요, 이거예요.",對，是的，就是這樣。,EM_Fnpc2_Confirm_01
+dialogue_c01_VI_BL_05_026,这样就能做大碗苔藓了。,Vậy là nấu được món Tô Rêu Lớn rồi.,これで蘚苔の和え物を作れるよ。,이렇게 하면 모스라이스(대)를 만들 수 있어요.,這樣就能做大碗苔蘚了。,
+dialogue_c01_VI_BL_05_030,说起来，你们也真是厉害啊。,Mà công nhận hai cô giỏi thật đấy.,あなたたちって、本当にすごいのね。,그러고 보니 두 분 엄청 대단하세요.,說起來，你們也真是厲害啊。,
+dialogue_c01_VI_BL_05_031,以往我们出去采集食材的时候，那些娜杰拉基本上算是最难缠的怪物了。,"Trước kia tụi tôi đi hái nguyên liệu, đám Najara gần như là lũ quái vật khó nhằn nhất.",昔、皆で食材集めに行ったとき、ナジェラは本当に手強かったからね。,예전에 저희가 직접 재료를 구하러 갔을 때 그 나자라들이 가장 까다로운 몬스터였거든요.,以往我們出去採集食材的時候，那些娜杰拉基本上算是最難纏的怪物了。,
+dialogue_c01_VI_BL_05_032,你还会战斗？,Ông cũng biết đánh nhau à?,オーナーも戦えるのか？,전투도 할 줄 아세요?,你還會戰鬥？,EM_Hero02_Uncertain_01
+dialogue_c01_VI_BL_05_033,当年我还不是个厨子的时候，也是在战胜过好多凶猛的娜杰拉噢。,"Hồi xưa trước khi làm đầu bếp, tôi cũng từng hạ khối con Najara hung dữ đấy nhé.",もちろんよ。まだ料理人じゃなかった頃はね、かなりの数のナジェラを倒したよ。,"예전에 저도 요리사가 아닌 시절, 사나운 나자라들을 많이 잡았었죠.",當年我還不是個廚子的時候，也是在戰勝過好多兇猛的娜杰拉噢。,EM_Fnpc2_Brag_01
+dialogue_c01_VI_BL_05_034,悄悄地靠近它们，在它们呼吸的间隔中，抓住它们外壳打开的瞬间……,"Lặng lẽ áp sát chúng, canh đúng nhịp thở lúc lớp vỏ hé mở...",こっそり近づいて、呼吸の間隔を測って、外殻が開く一瞬を狙うの。,조용히 그들에게 다가가 숨 쉬는 간격을 포착해 껍데기가 아주 잠시 열리는 순간에...,悄悄地靠近牠們，在牠們呼吸的間隔中，抓住牠們外殼打開的瞬間……,
+dialogue_c01_VI_BL_05_035,用武器刺入它们脆弱的内部，从而得到新鲜而美味的食物原材料。,Đâm thẳng vũ khí vào phần thịt mềm bên trong là thu ngay nguyên liệu tươi ngon.,その一瞬を逃さずに、脆い内部に武器を差し込むだけ。それで終わり。新鮮かつ美味しい食材の獲得ってわけ。,무기를 사용해 그들의 연약한 내부를 공격하면 신선하고 맛있는 식재료를 얻을 수 있죠.,用武器刺入牠們脆弱的內部，從而得到新鮮而美味的食物原材料。,
+dialogue_c01_VI_BL_05_036,人送外号——,Thiên hạ từng gọi tôi là—,人呼んでーー,그 당시 제 칭호는─,人送外號——,
+dialogue_c01_VI_BL_05_037,壳下鬼手。,Quỷ Thủ Bóc Vỏ.,ナジェラハンターっ！,데몬 셸러.,殼下鬼手。,EM_Fnpc2_Brag_01_b
+dialogue_c01_VI_BL_05_038,……,......,……,...,……,EM_Hero02_Awkward_01
+dialogue_c01_VI_BL_05_039,帅耶！嗝。,Ngầu quá! Ợ.,かっこいい！,완전 멋있어요! 꺼억.,帥耶！嗝。,EM_Hero01_Laugh_01_B
+dialogue_c01_VI_BL_05_040,耶！,Chuẩn luôn!,でしょ！,후후!,耶！,EM_Fnpc2_Happy_01
+dialogue_c01_VI_BL_05_041,当年店里听我吹牛的女孩们也这么讲噢！,Hồi đó mấy cô gái nghe tôi khoác lác trong quán cũng khen y hệt thế đấy!,私の武勇伝を聞いた子たちは、皆んな口を揃えてそう言うよ！,당시 가게에서 내 무용담을 들은 여자들도 그랬었죠!,當年店裡聽我吹牛的女孩們也這麼講噢！,
+dialogue_c01_VI_TA_HNb_02_001,你见过帕斯卡了吗？他以前去过日风港，对地球机械有些研究。,Cô gặp Pascal chưa? Cậu ấy từng ở Cảng Nhật Phong nên rất rành máy móc Trái Đất.,パスカルにはもう会いましたか？　彼は以前、日風港に行っていたから、地球の機械にも詳しいんです。,파스칼 씨를 만났나요? 그는 예전에 윈드워드 포트에 간 적이 있어서 지구의 기계에 대해 연구한 적이 있어요.,你見過帕斯卡了嗎？他以前去過日風港，對地球機械有些研究。,EM_Fnpc4_Confused_01_b
+dialogue_c01_VI_TA_HNb_02_002,我们邀请他在满汐奇点参与了矿车的设计。,Chúng tôi từng mời cậu ấy tham gia thiết kế xe mỏ ở Kỳ Điểm Mãn Tịch.,満汐特異点の鉱車を設計する時も手伝ってもらってたし,저희는 전에 그를 초대해서 풀타이드 싱귤래리티에 있는 광차 설계를 같이 한 적이 있어요.,我們邀請他在滿汐奇點參與了礦車的設計。,
+dialogue_c01_VI_TA_HNb_02_003,研究团来了以后，帕斯卡也和他们合作，帮他们做过不少东西。,"Sau khi đoàn nghiên cứu tới, Pascal cũng hợp tác chế tạo cho họ khối thứ.",研究員たちがきてからも、色々と協力してくれています。,연구팀이 왔을 때 파스칼 씨는 그 사람들과 협력하여 많은 일들을 도와주었죠.,研究團來了以後，帕斯卡也和他們合作，幫他們做過不少東西。,
+dialogue_c01_VI_TA_HNb_02_004,可以说现在的研究团也离不开他。,Có thể nói giờ đoàn nghiên cứu không thể thiếu cậu ấy được.,今の研究員たちにとっても、パスカルは欠かせないでしょう。,지금의 연구팀은 그가 없으면 안 된다고 할 수 있겠네요.,可以說現在的研究團也離不開他。,EM_Fnpc4_Interesting_01_b
+dialogue_c01_VI_TA_HNb_01_001,满汐湖有两种颜色的树叶，一种紫色，一种金色。,"Lá cây ở Hồ Mãn Tịch có hai màu: một màu tím, một màu vàng kim.",満汐湖には、金色と紫色の二色の葉があります。,풀타이드 호수에는 보라색과 금색 두 가지 종류의 나뭇잎이 있어요.,滿汐湖有兩種顏色的樹葉，一種紫色，一種金色。,EM_Fnpc4_Thinking_01_b
+dialogue_c01_VI_TA_HNb_01_002,我想找一片金紫相间的叶子。,Tôi đang muốn tìm một chiếc lá vừa tím vừa vàng kim.,私は、金と紫の二色を併せ持つ葉を見てみたいんです。,저는 금보라색 잎을 찾고 싶어요.,我想找一片金紫相間的葉子。,
+dialogue_c01_VI_TA_HNb_01_003,你觉得我会找到吗？,Cô nghĩ tôi có tìm được không?,探せば見つけられると思いますか？,제가 찾을 수 있을까요?,你覺得我會找到嗎？,EM_Fnpc4_Confirm_01_b
+dialogue_c01_VI_TA_HNb_03_001,带走一片紫叶吧，旅人。,"Mang theo một chiếc lá tím đi, người lữ hành.",紫色の葉を一枚持って行ってください。旅人さん。,"여행자님, 보라색 잎사귀 하나 가져가세요.",帶走一片紫葉吧，旅人。,
+dialogue_c01_VI_TA_HNb_03_002,这种叶子放在眼前，可以看到深紫色宇宙中的光。,"Đưa chiếc lá này lên trước mắt, cô sẽ thấy ánh sáng giữa vũ trụ tím thẫm.",この葉を目の前に置くと、深紫の宇宙にある光が見えます。,이 잎을 눈 앞에 놓으면 짙은 보라색 우주의 빛을 볼 수 있답니다.,這種葉子放在眼前，可以看到深紫色宇宙中的光。,EM_Fnpc4_Interesting_01
+dialogue_c01_VI_TA_HNb_03_003,感谢你们对我们的帮助。,Cảm ơn hai cô đã giúp đỡ chúng tôi.,私たちにお力添えいただき、ありがとうございます。,도와주셔서 감사합니다.,感謝你們對我們的幫助。,
+dialogue_c01_VI_TA_EXI_01_001,嗯？这位黄头发的姑娘，我是不是以前见过你？,"Hửm? Cô gái tóc vàng này, chúng ta từng gặp nhau trước đây chưa nhỉ?",あれ？そこの金髪のお嬢さん、どこかで会ったことが？,"음? 거기 노란 머리의 여성분, 우리 예전에 만난 적이 있나요?",嗯？這位黃頭髮的姑娘，我是不是以前見過你？,EM_Fnpc_Interesting_01_B
+dialogue_c01_VI_TA_EXI_01_002,没有吗？奇怪……我记得前几年也有长得很像你的人来过我们村子。,Chưa à? Lạ thật... tôi nhớ mấy năm trước cũng có người trông giống hệt cô ghé qua làng chúng tôi.,会ったことがない？おかしいね……数年前あなたとそっくりな人がここに来たことがあると思ったんだけど。,없나요? 이상하네요... 몇 년 전에도 당신을 닮은 사람이 우리 마을에 왔었던 것 같은데.,沒有嗎？奇怪……我記得前幾年也有長得很像你的人來過我們村子。,
+dialogue_c01_VI_TA_EXI_01_003,那可能是我记错了吧，别在意。,"Chắc tôi nhớ nhầm thôi, đừng để tâm.",私の気のせいかもしれない。ごめんなさいね。,아마도 제가 잘못 기억하고 있나 보네요. 신경 쓰지 마세요.,那可能是我記錯了吧，別在意。,EM_Fnpc_Sad_01_B
+dialogue_c01_VI_TA_EXI_01_004,嗯？那位黄头发的姑娘，我是不是以前见过你？,"Ừm? Cô gái tóc vàng đằng kia, hình như trước đây tôi từng gặp cô rồi thì phải?",あれ？そこの金髪のお嬢さん、どこかで会ったことが？,"음? 거기 노란 머리의 여성분, 우리 예전에 만난 적이 있나요?",嗯？那位黃頭髮的姑娘，我是不是以前見過你？,EM_Fnpc_Interesting_01_B
+story_c01_vi_t29001,……,......,……,...,……,
+story_c01_vi_t29002,怎么了？不是要去弄吃的吗？,Sao thế? Không phải hai người định đi nấu đồ ăn à?,どうした。食べ物を探しに行くんじゃなかったのか？,뭐해? 요리하러 안 가?,怎麼了？不是要去弄吃的嗎？,
+story_c01_vi_t30001,快去吧，我在这里等你们。,"Đi nhanh lên đi, tôi đợi ở đây.",早く行ってこい。ここで待ってるから。,빨리 갔다 와. 여기서 기다릴게.,快去吧，我在這裡等你們。,
+story_c01_vi_t1001,正好，我也吃饱了。,"Đúng lúc lắm, tôi cũng vừa ăn no rồi.",ちょうどお腹いっぱいで、体を動かしたいところだったんだ。,딱 좋아. 나도 배부르다.,正好，我也吃飽了。,
+story_c01_vi_t1002,你们的车是停在村口吧。我会过去拿的，你就放心去工作吧。,"Xe mô-tô của hai người đỗ ở đầu làng phải không? Tôi sẽ qua đó lấy, cô cứ yên tâm làm việc đi.",モーターレイ、村の入り口に止めてるんだろ。俺が取りに行くから、心配すんな。,차는 마을 입구에 있겠지? 내가 가서 가져올 테니 걱정 말고 일 봐.,你們的車是停在村口吧。我會過去拿的，你就放心去工作吧。,
+story_c01_vi_t2001,不用担心你的车，只要不是致命的问题，我都能修好。,"Đừng lo cho chiếc xe, miễn không phải hỏng hóc nghiêm trọng thì tôi đều sửa được hết.",完全にぶっ壊れてなければ、俺の腕なら絶対直せるよ。,차는 걱정하지 마. 심각한 문제만 아니라면 웬만한 건 다 고칠 수 있어.,不用擔心你的車，只要不是致命的問題，我都能修好。,
+story_c01_vi_t2002,在这件事上我可是专家。,Mấy chuyện này tôi là chuyên gia đấy.,俺の腕前を信じろ。,나도 나름 이 분야에서는 전문가라고.,在這件事上我可是專家。,
+dialogue_c01_VI_TA_BARSc_01_001,你给我留点，怎么全让你给吃了。,"Chừa cho tôi một ít chứ, sao cậu ăn sạch hết rồi.",おい、俺の分も残せよ。てめえ一人で食べ過ぎだろう！？,"내 거도 남겨주지, 어떻게 혼자 다 먹냐.",你給我留點，怎麼全被你給吃了。,
+dialogue_c01_VI_TA_BARSc_01_002,你做菜的时候就开始吃了。,Lúc nấu cậu đã ăn vụng từ đầu rồi còn gì.,お前は作っている時からずっとつまみ食いしてただろう。,넌 요리하면서 먹었잖아.,你做菜的時候就開始吃了。,
+dialogue_c01_VI_TA_BARSc_01_003,想干一架是吧。,Muốn đánh nhau à?,なんだ、文句あんのか。,한판 붙자고?,想幹一架是吧。,EM_Mnpc_Angry_01_B
+dialogue_c01_VI_TA_BARSc_01_004,来啊。,Nhào vô.,やってやろうじゃねえか。,덤벼.,來啊。,
+dialogue_c01_VI_TA_BARSc_01_005,嘿，你们。蒲公英吃多了吧。,Này mấy đứa. Ăn quá nhiều Bồ Công Anh Ảo Giác rồi hả?,ちょっとあなたたち。タンポポの食べ過ぎよ。,"후후, 너희들. 크레이버즈 퍼프를 많이 먹었나 보구나?",嘿，你們。蒲公英吃多了吧。,EM_Fnpc_Angry_01
+dialogue_c01_VI_TA_BARSc_01_006,要不要我揍你们一顿啊？,Hay để tôi nện cho mấy đứa một trận nhé?,私の店で揉め事を起こすんじゃない！,그럼 내 손맛도 좀 볼래?,要不要我揍你們一頓啊？,
+dialogue_c01_VI_TA_BARSb_01_001,还要多长时间才能把野兽都赶走啊？老缩在村子里也不是个办法……,Còn phải mất bao lâu nữa mới đuổi hết được lũ thú đi đây? Cứ trốn mãi trong làng thế này không phải cách...,野獣どもを全部追い払うのにあとどれぐらいかかる？　いつまでも村に引きこもるわけにもいかないし……,도대체 얼마나 더 지나야 야수들을 다 쫓아낼 수 있을까요? 마을 안에 숨어지내는 것만이 정답은 아닌데 말이죠...,還要多長時間才能把野獸都趕走啊？老縮在村子裡也不是個辦法……,
+dialogue_c01_VI_TA_BARSb_01_002,我听说零²其实挺会对付野兽的，最开始的野兽都是她赶走的。,"Tôi nghe nói ZERO² giỏi đối phó với thú hoang lắm, đám đầu tiên cũng do cô ấy đuổi đi đấy.",そういえば、0²は野獣退治の専門家らしいわ。最初に現れた野獣たちも彼女が追い払ったのよ。,"듣기로는 레이² 님이 야수들을 잘 다룬다고 하더군요, 처음에는 레이² 님께서 그 동물들을 다 내쫓았대요.",我聽說零²其實挺會對付野獸的，最開始的野獸都是她趕走的。,
+dialogue_c01_VI_TA_BARSb_01_003,不过她泡在研究所里很久了，也不知道在做什么。,"Nhưng cô ấy cứ ru rú trong viện nghiên cứu mãi, chẳng biết đang làm gì nữa.",でも彼女は長い間研究所から出て来なくて、中で何をしているのかもさっぱりわからない。,"하지만 그분이 연구소에 오래 계시면서, 뭘 하려는 건지 도저히 모르겠네요.",不過她泡在研究所裡很久了，也不知道在做什麼。,
+dialogue_c01_VI_TA_BARSb_01_004,有可能是在琢磨对抗兽害的办法吧！毕竟这种事情没人遇到过啊。,Chắc đang nghĩ cách dẹp nạn thú dữ đấy! Dù sao trước giờ có ai gặp chuyện thế này bao giờ đâu.,狂暴化した野獣たちを追い払う方法を探しているかもしれないな。だって、こんなことは前代未聞だし。,아마 이번 야수 재해를 대응하는 방법을 찾고 계신 거겠죠! 이런 일이 모두에게 처음 겪는 일이니까요.,有可能是在琢磨對抗獸害的辦法吧！畢竟這種事情沒人遇到過啊。,
+dialogue_c01_VI_TA_BARSa_01_001,唉，你们是从车站那边过来的吧？那里的动物是不是也变得很反常？,"Chà, hai người đi từ phía nhà ga qua đây phải không? Động vật ở đó cũng trở nên bất thường à?",ちょっと、君たち駅から来たのよね？　そこの動物たちにも異常が起きてたって本当？,"어, 역에서 오신 분들이죠? 혹시 거기 동물들도 이상한 행동을 보이던가요?",唉，你們是從車站那邊過來的吧？那裡的動物是不是也變得很反常？,EM_Fnpc_Worry_01_B
+dialogue_c01_VI_TA_BARSa_01_002,发生了这种事，车站的那位老站长不知道怎么样了……,"Xảy ra chuyện thế này, không biết ông Trưởng ga già ở nhà ga ra sao rồi...",こんなことが起きてしまうなんて。駅長のお爺さんが心配だわ。,"이런 일들이 벌어졌는데, 역에 계시는 역장님께 무슨 일이 생긴 건 아닌지...",發生了這種事，車站的那位老站長不知道怎麼樣了……,
+dialogue_c01_VI_TA_BARSa_01_003,哦，他没事？那就行。,"Ồ, ông ấy không sao à? Thế thì tốt rồi.",え？無事だったの？　それはよかった。,네? 무사하시다고요? 그럼 다행이에요.,哦，他沒事？那就行。,
+dialogue_c01_VI_TA_BARSa_01_004,没事就好，没有了站长的车站，真不知道要怎么运转呀。,"Không sao là mừng rồi, nhà ga mà thiếu Trưởng ga thì chẳng biết vận hành thế nào nữa.",駅長さんがいなくなったら、この駅はどうなることか。本当に無事で何よりだわ。,"괜찮으시다니 참 다행이네요, 역장님도 안 계시는 역을 어떻게 운영해야 할지 모르겠네요.",沒事就好，沒有了站長的車站，真不知道要怎麼運轉呀。,
+dialogue_c01_VI_BL_02_022,噢，村外的来客，你们好啊。,"Ồ, chào những vị khách từ ngoài làng tới.",あら。よそからのお客様。どうもこんにちは。,"안녕하세요, 외지에서 오신 손님들이죠.",噢，村外的來客，你們好啊。,EM_Fnpc_Hello_01
+dialogue_c01_VI_BL_02_023,在空中摇曳的风利利，风力越大，味道就会越甜美。,"Furinrin đung đưa giữa không trung, gió thổi càng mạnh thì vị càng ngọt.",空を舞うフリリンはね、受ける風が強いほど味が甘くなるのですよ。,바람을 맞으면서 자란 푸린린은 바람이 많이 불면 불수록 그 맛은 더 달콤해진답니다.,在空中搖曳的風利利，風力越大，味道就會越甜美。,
+dialogue_c01_VI_BL_02_024,现在的风力还不够，请稍后再来吧。,"Giờ gió vẫn chưa đủ mạnh, xin hãy quay lại sau nhé.",今は風がまだ弱いから、もう少し経ってからまたいらしてください。,"아직 바람이 충분하지 않아요, 나중에 다시 찾아와 주세요.",現在的風力還不夠，請稍後再來吧。,
+dialogue_c01_VI_BL_02_031,再过一阵子，这批风利利就会完全成熟。,Đợi thêm một lát nữa là lứa Furinrin này sẽ chín hẳn.,あと数日経てば、こちらのフリリンたちも完熟しますから。,조금 더 지나면 이 푸린린들이 완전히 다 자라게 될 거예요.,再過一陣子，這批風利利就會完全成熟。,
+dialogue_c01_VI_BL_02_001,糟了！我们种在这里的那些风利利！,Nguy rồi! Đám Furinrin chúng tôi nuôi ở đây!,大変です！ここで飼っていたフリリンが！,큰일이야! 우리가 이곳에 심어 놓은 푸린린들이!,糟了！我們種在這裡的那些風利利！,EM_Fnpc_Sad_01_B
+dialogue_c01_VI_BL_02_002,之前它们都还在的，现在它们不见了……,"Lúc nãy chúng vẫn còn ở đây mà, giờ biến đâu mất hết rồi...",半日前まではちゃんとここにいたのに、今見に来たらどこにもいなくて……,방금까지만 해도 여기에 있었는데 지금은 사라져버렸어요...,之前牠們都還在的，現在牠們不見了……,
+dialogue_c01_VI_BL_02_003,不知道从哪里冲出来的特赫莱特，撞断了绑着它们的网。,"Chẳng biết con Trygonyte từ đâu lao tới, húc đứt cả lưới giữ chúng rồi.",急に現れたテヘレットが、フリリンを包んでいた網袋を突き破ってしまったようで。,어디서 나타났는지 테켈레트가 그것들을 묶어 뒀던 그물을 끊어버렸어요.,不知道從哪裡衝出來的特赫萊特，撞斷了綁著牠們的網。,
+dialogue_c01_VI_BL_02_004,我必须看着剩下的风利利，暂时无法走开。路过的好心人，可以帮我把它们找回来吗？,"Tôi phải trông chừng đám Furinrin còn lại nên chưa rời đi được. Người tốt bụng đi ngang qua ơi, có thể giúp tôi tìm lại chúng không?",私は残りのフリリンたちのためにも、ここを離れられません。突然のお願いで申し訳ないのですが、どうかフリリンたちを見つけて、連れ戻してくれませんか？,전 남아 있는 푸린린들을 지켜야 돼서 떠날 수 없어요. 괜찮으시다면 혹시 저를 도와 푸린린들을 되찾아주시면 안 될까요?,我必須看著剩下的風利利，暫時無法走開。路過的好心人，可以幫我把牠們找回來嗎？,EM_Fnpc_Grateful_01_B
+dialogue_c01_VI_BL_02_019,找到那些风利利了吗？,Đã tìm thấy đám Furinrin đó chưa?,フリリンは見つかりましたか？,푸린린들을 다 찾았나요?,找到那些風利利了嗎？,
+dialogue_c01_VI_BL_02_020,它们的体重很轻，一定是被风吹走了。,"Chúng nhẹ bẫng à, chắc chắn bị gió thổi bay đi rồi.",あの子たちはとても軽いから、風に吹き飛ばされたのかもしれないわ。,푸린린들은 몸이 무척 가벼워서 분명 바람에 날아갔을 거예요.,牠們的體重很輕，一定是被風吹走了。,
+dialogue_c01_VI_BL_02_021,请在高处找找看吧！,Hãy thử tìm ở những chỗ cao xem sao!,高いところを探してみてください。,높은 곳에 올라가서 찾아보세요!,請在高處找找看吧！,
+dialogue_c01_VI_BL_02_005,没问题，交给我们吧。,"Không vấn đề gì, cứ để chúng tôi lo.",大丈夫、私たちに任せて。,"문제없어요, 저희한테 맡겨주세요.",沒問題，交給我們吧。,EM_Hero01_Confirm_01
+dialogue_c01_VI_BL_02_006,找到了。,Tìm thấy rồi.,あ、いたいた。,찾았다!,找到了。,EM_Hero01_Happy_01
+dialogue_c01_VI_BL_02_007,看来还没来得及飞远呢。,Xem ra chúng vẫn chưa kịp bay đi xa.,そんなに遠くまで飛んで行ってなくてよかった！,생각보다 멀리는 못 갔네.,看來還沒來得及飛遠呢。,
+dialogue_c01_VI_BL_02_008,这是第二只了吧？,Đây là con thứ hai rồi nhỉ?,これで二匹目だよね？,이걸로 두 마리 째인가?,這是第二隻了吧？,
+dialogue_c01_VI_BL_02_009,哎呀……看来剩下的是找不回来了。,Ôi chao... xem ra đám còn lại không tìm lại được nữa rồi.,でも……残りは無理みたい。,어휴... 나머지는 못 찾을 거 같은데...,哎呀……看來剩下的是找不回來了。,
+dialogue_c01_VI_NPC_0701,嗯……风利利们会飞到哪里去呢？,Ừm... đám Furinrin sẽ bay đi đâu được nhỉ?,うーん……フリリンたちはどこへ飛んでったんだろ？,음... 푸린린들이 도대체 어디로 날아간거야?,嗯……風利利們會飛到哪裡去呢？,
+dialogue_c01_VI_NPC_0702,经过我的扫描，这些生物的重量不会超过100克。,"Qua dữ liệu quét của tôi, trọng lượng của loài sinh vật này không quá 100 gam.",スキャンしたところ、このフリリンたちの体重は、みな100グラム以下のようです。,스캔 결과 푸린린의 체중은 대략 100g을 초과하지 않는 것으로 확인됩니다.,經過我的掃描，這些生物的重量不會超過100克。,
+dialogue_c01_VI_NPC_0703,结合今天的风向和风速，它们很有可能落在……,"Kết hợp với hướng gió và tốc độ gió hôm nay, rất có khả năng chúng sẽ đáp xuống...",本日の風向きと風速から予測すると、フリリンたちがいる可能性が最も高い場所は……,현재 풍향과 풍속을 대입하여 측정한 결과 푸린린은 아마도...,結合今天的風向和風速，牠們很有可能落在……,
+dialogue_c01_VI_NPC_0704,高的地方。,Những chỗ cao.,高所だ。,높은 곳이겠지.,高的地方。,
+dialogue_c01_VI_NPC_0705,没错，正是这样。,"Đúng vậy, chính xác là thế.",正解、その通りです。,"맞아, 그거야.",沒錯，正是這樣。,
+dialogue_c01_VI_BL_02_010,你好，我们找到了三只走丢的风利利。,"Chào ông, chúng tôi đã tìm thấy ba con Furinrin đi lạc.",飛んでっちゃったフリリン、3匹見つけてきたよ。,안녕하세요. 푸린린 3마리를 찾았어요.,你好，我們找到了三隻走丟的風利利。,
+dialogue_c01_VI_BL_02_011,不过其它的……,Nhưng những con khác thì...,でもほかは……,하지만 나머지는...,不過其他的……,EM_Hero01_BitterSmile_01
+dialogue_c01_VI_BL_02_012,其它的都跑了。,Những con khác bay mất hết rồi.,全て連れて帰れなくて、すまない。,나머지는 다 도망가 버렸어요.,其他的都跑了。,
+dialogue_c01_VI_BL_02_013,啊……,À...,はあ……,아...,啊……,EM_Fnpc_Suprise_01
+dialogue_c01_VI_BL_02_014,没关系，本来就没指望能找到多少，非常感谢你们。,"Không sao đâu, vốn dĩ tôi cũng chẳng hy vọng tìm lại được nhiều, cảm ơn hai người rất nhiều.",大丈夫です。元々全部戻って来るとは思っていなかったので。本当にありがとうございます。,괜찮아요. 그렇게 큰 기대도 별로 안 했는데 그래도 이렇게 찾아주신 것만으로도 감사합니다.,沒關係，本來就沒指望能找到多少，非常感謝你們。,EM_Fnpc_Grateful_01
+dialogue_c01_VI_BL_02_015,另外，我这里长期供应新鲜的风利利。,"Ngoài ra, chỗ tôi lúc nào cũng có sẵn Furinrin tươi ngon đấy.",それと、新鮮なフリリンをお求めでしたら、いつでも私の所に来てくださいね。,그리고 저는 여기서 계속 신선한 푸린린을 제공하고 있어요.,另外，我這裡長期供應新鮮的風利利。,
+dialogue_c01_VI_BL_02_025,对了，现在就给你们一只吧。,"À phải rồi, tặng hai người một con ngay bây giờ nhé.",そうだ、一匹サービスしますね。どうぞ。,"맞다, 지금 바로 한 마리 드릴게요.",對了，現在就給你們一隻吧。,
+dialogue_c01_VI_BL_02_026,啊，谢谢！,"Á, cảm ơn ông!",うわ、ありがとう！,"와, 감사합니다!",啊，謝謝！,EM_Hero01_Happy_03_B
+dialogue_c01_VI_BL_02_027,喂，你在做什么……,"Này, cô đang làm gì thế...",Vi³、何をしている……,"야야, 너 뭐하냐...",喂，你在做什麼……,EM_Hero02_Warning_01_B
+dialogue_c01_VI_BL_02_028,我在品尝它。,Tôi đang nếm thử nó.,味見してみないと。,맛보고 있잖아.,我在品嚐牠。,
+dialogue_c01_VI_BL_02_029,嗯，嗯！很甜，很新鲜！,"Ưm, ưm! Ngọt quá, tươi quá đi!",うんうん！ 確かに甘くて新鮮な味だね！,"음, 음! 엄청 달콤하고, 신선해!",嗯，嗯！很甜，很新鮮！,EM_Hero01_Chuckle_01_B
+dialogue_c01_VI_BL_02_030,……,......,……,...,……,EM_Hero02_Awkward_01_B
+dialogue_c01_VI_BL_02_018,新鲜的风利利，新鲜的风利利。,"Furinrin tươi ngon đây, Furinrin tươi ngon đây!",新鮮なフリリン、新鮮なフリリン。,"신선한 푸린린, 신선한 푸린린.",新鮮的風利利，新鮮的風利利。,EM_Fnpc_Worship_01
+dialogue_c01_VI_TA_STj_03_001,其实，如果能变成风利利那样也挺不错的。,"Thật ra, nếu có thể biến thành Furinrin cũng tuyệt phết đấy chứ.",正直いうと、フリリンに生まれ変わるのも悪くないですね。,사실 푸린린처럼 변하는 것도 나쁘지 않다고 생각해요.,其實，如果能變成風利利那樣也蠻不錯的。,
+dialogue_c01_VI_TA_STj_03_002,可以得到像是在梦里拥有过的失重一般的感觉。,Sẽ được tận hưởng cảm giác không trọng lượng như trong mơ ấy.,夢の中でしか体験したことがない、無重力の状態でいられますから。,꿈속에서만 느꼈던 둥둥 떠다니는 느낌을 받을 수 있잖아요.,可以得到像是在夢裡擁有過的失重一般的感覺。,
+dialogue_c01_VI_TA_STj_03_003,不过但愿不会落地之后被吃掉吧。,Chỉ mong lúc đáp xuống đừng bị ai ăn thịt là được.,でも地面に落ちた時、食べられてしまうっていうのはさすがに嫌ですけど。,다만 땅에 떨어져서 먹히지 않는다면 말이죠.,不過但願不會落地之後被吃掉吧。,
+dialogue_c01_VI_TA_SQUSb_01_001,你们说，天上的那只大家伙到底是什么？,"Mọi người nói xem, cái con khổng lồ trên trời kia rốt cuộc là thứ gì thế?",なあ、あの空飛ぶでっかいやつは一体なんだ？,하늘 위에 날아다니는 큰 것은 무엇이었을까요?,你們說，天上的那隻大傢伙到底是什麼？,EM_Mnpc_Sigh_01
+dialogue_c01_VI_TA_SQUSb_01_002,肯定来者不善呐，满汐奇点的老研究所就是被它撞坏了……,"Chắc chắn chẳng phải điềm lành gì đâu, viện nghiên cứu cũ ở Kỳ Điểm Mãn Tịch bị nó đâm sập đấy...",いいものじゃないってことは確かね。満汐特異点の旧研究所もあれに破壊されたし……,분명 상냥한 존재는 아닌 거 같아요. 풀타이드 싱귤래리티의 옛 연구소가 그것에 부딪혀서 망가졌으니까요...,肯定來者不善呐，滿汐奇點的老研究所就是被牠撞壞了……,
+dialogue_c01_VI_TA_SQUSb_01_003,可我还听说，零²一直拖着不肯处理它，难道是要活捉？,"Nhưng tôi còn nghe nói ZERO² cứ lần lữa không chịu xử lý nó, chẳng lẽ định bắt sống à?",けど0²はあれをずっと生かしてるんだろ？ もしかして生け捕りしようとしているのか？,"그나저나 듣자 하니 레이² 님이 계속 시간을 끌고 처리하지 않고 있다던데, 설마 생포하려는 걸까요?",可我還聽說，零²一直拖著不肯處理牠，難道是要活捉？,
+dialogue_c01_VI_TA_SQUSb_01_004,怕不是为了研究命都不要咯。,Chắc vì nghiên cứu mà bất chấp cả mạng sống rồi.,たかが研究のために死ぬ気なのかね。あの人は。,아무래도 연구를 위해서 목숨까지 바치려는 것 같네요.,怕不是為了研究命都不要咯。,
+dialogue_c01_VI_TA_LAM_01_001,这是我们这个国度——,Đây là cánh buồm của đất nước chúng ta—,これはこの国のーー,이건 우리 나라의─,這是我們這個國度——,
+dialogue_c01_VI_TA_LAM_01_002,第一名拓荒者留下的船帆。,Do người khai hoang đầu tiên để lại.,最初の開拓者が残した帆でございます。,최초의 개척자께서 남기신 돛입니다.,第一名拓荒者留下的船帆。,
+dialogue_c01_VI_TA_LAM_01_003,我们没有星空。,Chúng ta không có bầu trời sao.,我々には星空がありません。,우리에겐 별하늘이 없다.,我們沒有星空。,
+dialogue_c01_VI_TA_LAM_01_004,可我们追逐星空。,Nhưng chúng ta vẫn đuổi theo những vì sao.,しかし我々は常に星空を追い続けています。,그렇기에 우린 별하늘을 찾아야 한다.,可我們追逐星空。,
+dialogue_c01_VI_TA_LAM_01_005,不要忘记抬头，寻找真正的星空。,"Đừng quên ngẩng đầu lên, đi tìm bầu trời sao thực sự.",見上げることを忘れないでください。きっと真の星空を見つけられます。,고개를 들어 진정한 별하늘을 찾아라.,不要忘記抬頭，尋找真正的星空。,
+dialogue_c01_VI_TA_LAM_01_006,探索者的箴言。,Châm ngôn của những nhà thám hiểm.,これは開拓者たちの箴言でございます。,탐험자들의 교훈입니다.,探索者的箴言。,
+dialogue_c01_VI_TA_SCESa_01_001,这么多动物，居然聚在一起伤人，以前从来没发生过这种事啊。,"Bao nhiêu động vật tụ tập lại hại người thế này, trước giờ chưa từng xảy ra chuyện như vậy bao giờ.",こんなに大量の動物が集まって人を襲うなんて……聞いたこともないぞ。,"이렇게 많은 동물들이 집단으로 사람을 공격하다니, 전에는 없었던 일이에요.",這麼多動物，居然聚在一起傷人，以前從來沒發生過這種事啊。,EM_Fnpc2_Worry_01
+dialogue_c01_VI_TA_SCESa_01_002,像是娜杰拉，那可是特别温和的小动物，我以前还养过一只呢。,"Như loài Najara ấy, vốn là sinh vật nhỏ hiền lành lắm, trước đây tôi còn từng nuôi một con.",ナジェラなんて元々は優しい小動物よ。昔飼ってたから分かるけど、こんなことをするはずがない。,나자라는 정말 온순한 동물이에요. 전 예전에 한 마리 키웠었어요.,像是娜杰拉，那可是特別溫和的小動物，我以前還養過一隻呢。,
+dialogue_c01_VI_TA_SCESa_01_003,听研究团的朋友说，有一个别有用心的家伙在操纵这些动物。,"Nghe bạn tôi trong đoàn nghiên cứu bảo, có kẻ có mưu đồ xấu đang thao túng đám động vật này.",何かの目的のために動物たちを操ってる者がいるって、研究所にいる知り合いから聞いたぜ。,연구팀에 있는 친구한테 얘기를 들었는데 누군가 악의적으로 이 동물들을 조종하고 있다고 했어요.,聽研究團的朋友說，有一個別有用心的傢伙在操縱這些動物。,
+dialogue_c01_VI_TA_SCESa_01_004,好像是为了……培养一只特别大的怪物！,Hình như là để... nuôi một con quái vật cực kỳ to lớn!,たしか……化け物を育てるとかなんとかで。,아마도... 엄청 큰 몬스터를 키우려는 것 같아요!,好像是為了……培養一隻特別大的怪物！,EM_Mnpc_Worship_01
+dialogue_c01_VI_TA_SCESa_01_005,就像是天上经常出现的那只？,Giống cái con hay xuất hiện trên bầu trời kia à?,よく空を飛んでるあれ？,하늘에서 자주 나타나는 그것처럼?,就像是天上經常出現的那隻？,EM_Fnpc_Confused_01_B
+dialogue_c01_VI_TA_SCESa_01_006,对对对，就像是那个……啊……,"Đúng đúng đúng, chính là cái con đó... á...",そうそう、あんな感じの……おっと……,"네, 맞아요. 그것처럼 말이에요... 아...",對對對，就像是那個……啊……,EM_Mnpc_Confirm_01_B
+dialogue_c01_VI_TA_SCESa_01_007,……,......,……,...,……,EM_Fnpc_Suprise_01_B
+dialogue_c01_VI_TA_LAc_01_001,总感觉湖里有点东西……,Cứ có cảm giác dưới hồ có thứ gì đó...,なんか、湖の中に何かがあるような気がしますね……,아무래도 호수 속에 뭔가 있는 것 같아요...,總感覺湖裡有點東西……,EM_Fnpc3_Thinking_01_b
+dialogue_c01_VI_TA_LAc_01_002,以前有云的时候，村子外面那个湖会泛开奇怪的光芒。,"Trước đây mỗi khi trời nhiều mây, cái hồ ngoài làng lại tỏa ra thứ ánh sáng kỳ lạ.",昔は、雲が集まると、村の外にある湖から不思議な光が現れていたのです。,"예전에 구름이 자욱하게 낀 적이 있는데, 그때 마을 밖에 있는 호수에서 이상한 빛을 띠곤 했어요.",以前有雲的時候，村子外面那個湖會泛開奇怪的光芒。,
+dialogue_c01_VI_TA_LAc_01_003,那种光和特赫莱特翅膀上的光看起来一模一样。,Thứ ánh sáng đó trông y hệt ánh sáng trên cánh của Trygonyte.,あの光は、テヘレットの翼から出る光とそっくりなのです。,그 빛은 마치 테켈레트의 날개에 있는 빛과 흡사했죠.,那種光和特赫萊特翅膀上的光看起來一模一樣。,EM_Fnpc3_Interesting_01_b
+dialogue_c01_VI_TA_LAc_01_004,是挺漂亮，没错。就是总让人感觉有些不舒服。,Đẹp thì đẹp thật đấy. Nhưng cứ khiến người ta thấy bất an thế nào ấy.,綺麗といえば綺麗ですが、少し不気味な感じもします。,아름답기는 정말 아름다웠죠. 하지만 느낌은 싸했습니다.,是挺漂亮，沒錯。就是總讓人感覺有些不舒服。,
+dialogue_c01_VI_TA_LAc_01_005,唉，感觉这几天光点都变得有些刺眼了，怎么回事呢？,"Chà, mấy hôm nay mấy đốm sáng đó có vẻ chói mắt hơn hẳn, không biết có chuyện gì nhỉ?",それに最近、あの光は以前より眩しくなった気がします。どうしてでしょうね。,"어휴. 요 며칠 빛이 눈부시게 변한 거 같은데, 어떻게 된 일일까요?",唉，感覺這幾天光點都變得有些刺眼了，怎麼回事呢？,EM_Fnpc3_Confused_01_b
+dialogue_c01_VI_TA_FISa_01_001,你们也喜欢看湖吗？,Hai người cũng thích ngắm hồ à?,君たちも湖を眺めるのが好きなのか？,당신들도 호수를 보는 것을 좋아하시나요?,你們也喜歡看湖嗎？,EM_Mnpc3_Interesting_01_b
+dialogue_c01_VI_TA_FISa_01_002,据说，莱拉的情绪牵引着潮汐的涨落，生命就在这一涨一落中降生。,"Người ta nói cảm xúc của Laylah dẫn dắt thủy triều lên xuống, và sự sống ra đời giữa nhịp lên xuống ấy.",潮の満ち引きはライラの感情と連動してるって言われているんだ。生命もその過程で生まれ落ちるんだとよ。,"듣자 하니, 라일라 님의 감정에 따라 밀물과 썰물을 만들고 생명은 그 변화 속에서 탄생한대요.",據說，萊拉的情緒牽引著潮汐的漲落，生命就在這一漲一落中降生。,
+dialogue_c01_VI_TA_FISa_01_003,这与地球的物种起源理论颇为相似。,Điều này khá giống với thuyết nguồn gốc các loài trên Trái Đất.,それは地球の種の起源とよく似ていますね。,마치 지구의 생명체 기원 이론과 꽤 유사하네.,這與地球的物種起源理論頗為相似。,EM_Drone1_Discover_01
+dialogue_c01_VI_TA_FISb_01_001,湖水从山的那边直流入海。,Nước hồ chảy thẳng qua bên kia núi rồi đổ ra biển.,湖は山の向こうで海と合流します。,호수 물은 산 저편에서 바로 바다로 흐른답니다.,湖水從山的那邊直流入海。,
+dialogue_c01_VI_TA_FISb_01_002,可能你们很难相信，在大陆的尽头，是我们不曾探索过的广袤海洋。,"Có thể hai người khó tin, nhưng ở tận cùng lục địa này là một đại dương bao la mà chúng tôi chưa từng khám phá.",あなたたちにとっては信じがたい事かもしれませんが、この大陸の果てに、まだ私たちが踏み入れていない広い海が存在しています。,아마도 여러분은 믿기 힘들겠지만 대륙의 끝에는 우리가 아직 탐험하지 못한 광활한 바다가 펼쳐져 있어요.,可能你們很難相信，在大陸的盡頭，是我們不曾探索過的廣袤海洋。,
+dialogue_c01_VI_TA_FISb_01_003,那里的太阳烧灼了所有的船帆。,Mặt trời ở nơi đó đã thiêu rụi mọi cánh buồm.,そこの太陽が全ての船の帆を焼き焦がしたのです。,그곳의 태양은 모든 돛을 태워버렸죠.,那裡的太陽燒灼了所有的船帆。,
+story_c01_rs_c3001,是另一位乘客。,Là một hành khách khác của chuyến tàu đó.,駅長さんが言ってた、もうひとりのお客さんだね。,다른 승객도 있네.,是另一位乘客。,EM_Hero01_Happy_01
+DLG_C01_RS_Normal_StationMaster_001,与旅客们的每一次相遇，都是我的工作。,Mỗi lần gặp gỡ với hành khách đều là công việc của tôi.,乗客たちとの出会いの数々が、私の軌跡でございますから。,승객 여러분과의 모든 만남은 제 업무입니다.,與旅客們的每一次相遇，都是我的工作。,EM_Mnpc4_Please_01
+DLG_C01_RS_Normal_StationMaster_002,希望这不是我最后一次为你服务，薇³小姐。,"Hy vọng đây không phải lần cuối cùng tôi được phục vụ cô, tiểu thư Vi³.",これが最後にならないことを祈りますよ。Vi³お嬢さん。,전 이것이 당신에게 드리는 마지막 서비스가 아니길 바랍니다. 비³ 씨.,希望這不是我最後一次為你服務，薇³小姐。,
+DLG_C01_RS_Normal_StationMaster_003,我已经在这个车站工作了许久，从未遇到过如此巨大的事故。,"Tôi đã làm việc ở nhà ga này rất lâu rồi, chưa từng gặp vụ tai nạn nào lớn đến thế.",長年この駅で働いていますが、このような大きな事故は初めてです。,이 역에서 오랜 시간 일해왔지만 이렇게 큰 규모의 사고는 처음입니다.,我已經在這個車站工作了許久，從未遇到過如此巨大的事故。,EM_Mnpc4_Sad_01
+DLG_C01_RS_Normal_StationMaster_004,......唉，希望其他旅客也像你们一样平安无事。,Haiz... Chỉ mong những hành khách khác cũng bình an vô sự như hai cô.,……他の乗客たちも、お二人みたいに無事だといいのですが。,"...아, 다른 승객분들도 여러분처럼 안전했으면 좋겠습니다.",......唉，希望其他旅客也像你們一樣平安無事。,
+DLG_C01_RS_Normal_StationMaster_005,怎么了？是找不到启动器吗？,Sao thế? Không tìm thấy bộ kích hoạt à?,何かお困りのようですね。もしかして起動器が見つからないのですか？,무슨 일이시죠? 아직 기동기를 찾지 못하셨습니까?,怎麼了？是找不到啟動器嗎？,EM_Mnpc4_Confused_01
+DLG_C01_RS_Normal_StationMaster_006,它就在二楼的房间里。通过闸门后上楼梯，应该很快就能找到。,"Nó ở trong căn phòng trên tầng hai. Đi qua cửa soát vé rồi lên cầu thang, chắc sẽ tìm thấy ngay thôi.",それなら二階の部屋にあります。シャッターを抜けて階段を上がれば、すぐ見つかるはずです。,기동기는 2층 방 안에 있습니다. 출입문을 지나 계단을 타고 올라가면 빨리 찾으실 수 있을 겁니다.,它就在二樓的房間裡。通過閘門後上樓梯，應該很快就能找到。,
+DLG_C01_RS_Normal_StationMaster_007,先生，您好。听说您也遭遇了列车事故，站长先生给你准备了药物。,"Chào ngài. Nghe nói ngài cũng gặp tai nạn tàu hỏa, ông Trưởng ga có chuẩn bị thuốc cho ngài đây.",こんにちは。あなたも列車事故に遭ったんだよね。駅長さんが色々薬を用意してくれたよ。,안녕하세요. 듣기로는 열차 사고를 당하셨다던데 역장님께서 약품을 준비해 주셨어요.,先生，您好。聽說您也遭遇了列車事故，站長先生給你準備了藥物。,EM_Hero01_Worry_01
+DLG_C01_RS_Normal_Hearth_001,去做你们的事，不要靠近我。,"Đi làm việc của các cô đi, đừng lại gần ta.",放っておいてくれ。,너희들 볼일 보러 가거라. 내게 다가오지 말고.,去做你們的事，不要靠近我。,
+DLG_C01_RS_Normal_Hearth_002,不需要。,Không cần.,必要ない。,필요 없다.,不需要。,
+DLG_C01_RS_Normal_Hearth_003,……,......,……,...,……,
+DLG_C01_RS_Normal_Hearth_004,这不是你该来的地方，地球人。,"Đây không phải nơi cô nên đến, người Trái Đất.",地球人、ここはお前のような奴が来るべきところじゃない。,"지구인, 이곳은 당신이 올 곳이 아니야.",這不是你該來的地方，地球人。,
+DLG_C01_RS_Normal_Hearth_005,……,......,……,...,……,
+DLG_C01_RS_Normal_Hearth_006,哇哦，场面一触即发。,"Chà, bầu không khí căng như dây đàn rồi đây.",おやおや、一触即発ですね。,"와우, 분위가 아슬아슬한데.",哇哦，場面一觸即發。,EM_Drone1_Surprise_01
+DLG_C01_RS_Normal_Hearth_007,我去哪里与你无关。,Tôi đi đâu không liên quan đến ông.,私がどこに行こうと関係ないだろう。,내가 어디를 가던 그쪽이랑은 상관없지 않나요.,我去哪裡與你無關。,EM_Hero02_Mock_01
+DLG_C01_RS_Normal_Hearth_008,风声……我听到了。是你……,Tiếng gió... ta đã nghe thấy. Là cô...,風の音……聞こえたぞ、お前が……,바람 소리에... 내게 들렸던 건. 너였구나...,風聲……我聽到了。是你……,
+DLG_C01_RS_Normal_Hearth_009,我说了，离开这里，地球人。,"Ta đã bảo rồi, rời khỏi đây đi, người Trái Đất.",ここを去れと言ったんだ、地球人。,"내가 말했지, 이곳에서 당장 떠나라. 지구인.",我說了，離開這裡，地球人。,
+CT_C01_RS_Normal_NearTarget_001,到二楼了，启动器应该就在附近。,"Lên tới tầng hai rồi, bộ kích hoạt chắc ở ngay gần đây thôi.",二階に来たよ。起動器はこの辺りにあるはずだよね。,2층에 도착했어. 기동기가 이 근처에 있을 거야.,到二樓了，啟動器應該就在附近。,EM_Hero01_Confirm_01
+story_c01_mf_sq_c7001,调查员小姐，我们走远了哦。,"Cô điều tra viên ơi, chúng ta đi hơi xa rồi đấy.",調査員さん、行き過ぎちゃったみたい。,"조사원 아가씨, 우리 너무 멀리 간 것 같아.",調查員小姐，我們走遠了哦。,EM_Hero01_Deny_01
+story_c01_mf_sq_c7002,控制台在中央的位置呢。,Bảng điều khiển nằm ở khu vực trung tâm cơ mà.,操作盤は中央にあるよ。,조작판은 중앙에 있어.,控制台在中央的位置呢。,EM_Hero01_Confirm_01
+story_c01_mf_c22001,又是一座控制台。,Lại một bảng điều khiển nữa.,また操作盤です。,또 조작판이네.,又是一座控制台。,EM_Drone1_Tip_01
+story_c01_mf_c22002,也是空的。,Cũng trống không luôn.,これも空だ。,역시 비어있어.,也是空的。,EM_Hero02_Unhappy_01
+story_c01_mf_c31001,这里也被动物入侵了。,Nơi này cũng bị động vật xâm chiếm rồi.,ここも動物に侵入されたみたいだね。,이곳도 동물들의 침입을 당했어.,這裡也被動物入侵了。,EM_Hero01_Sigh_01_B
+story_c01_mf_c31002,所以研究所才会撤离吧。,Chắc vì thế mà viện nghiên cứu mới phải sơ tán.,だから研究員は皆脱出したんだな。,그래서 연구소가 할 수 없이 다 철수했겠지.,所以研究所才會撤離吧。,
+story_c01_mf_c32001,看，是控制台。,"Nhìn kìa, bảng điều khiển.",見て、操作盤だよ。,"저기 봐, 조작판이야.",看，是控制台。,EM_Hero01_Interesting_01
+story_c01_mf_c43001,好了。,Xong rồi.,よし。,됐다.,好了。,
+story_c01_mf_c43002,严丝合缝，非常完美——又有什么东西打开了。,Khớp khít hoàn hảo—lại có thứ gì đó vừa mở ra rồi.,ぴったり、完璧です。また何かが開いたようです。,"딱 맞아, 완벽해─ 또 무언가가 열렸어.",嚴絲合縫，非常完美——又有什麼東西打開了。,EM_Drone1_Acknowledge_01
+DLG_C01_RS_Normal_Mn_001,好好待在这里哦。保护好站长，一会儿就带你去吃好吃的。,"Ở yên đây ngoan nhé. Bảo vệ Trưởng ga cho tốt, lát nữa chị dẫn đi ăn đồ ngon.",マンガンはここで待ってて。駅長さんをお願い！ 後でご褒美をあげるからね。,여기서 기다려. 역장님을 잘 지켜줘. 이따가 맛있는 거 먹으러 데리고 갈게.,好好待在這裡哦。保護好站長，一會兒就帶你去吃好吃的。,EM_Hero01_Praise_01
+DLG_C01_RS_Normal_Mn_002,咕哩咕！,Gù-ri-gù!,グゥーグリグゥー！,구리구!,咕哩咕！,EM_Hero03_Confirm_01
+DLG_C01_RS_Normal_Mn_003,它还能保护别人？,Nó còn bảo vệ được người khác cơ à?,マンガンに駅長さんが守れるのか？,얘가 누굴 지킬 실력이 있어?,牠還能保護別人？,EM_Hero02_Questioning_01
+DLG_C01_RS_Normal_Mn_004,嘿嘿，一会儿你就知道啦。,"Hì hì, lát nữa cậu sẽ biết ngay thôi.",へへっ。こう見えてもマンガンは強いんだよ。,"헤헤, 곧 알게 될 거야.",嘿嘿，等一下你就知道啦。,EM_Hero01_Smile_01
+DLG_C01_RS_Normal_YanStationMasterAltConvo_001,列车的事情……真的是很不幸。,Chuyện chuyến tàu... thật sự quá đáng tiếc.,列車のことは……本当に残念でした。,열차 사고는... 정말 안타깝게 됐습니다.,列車的事情……真是很不幸。,
+DLG_C01_RS_Normal_YanStationMasterAltConvo_002,没想到风暴已经变得如此不稳定。,Không ngờ Cơn Bão đã trở nên bất ổn đến mức này.,暴風が既にこれほど不安定な状態になっていたとは。,스톰이 이렇게 불안정해질 줄이야...,沒想到風暴已經變得如此不穩定。,
+DLG_C01_RS_Normal_YanStationMasterAltConvo_003,站长对这其中的原因有什么头绪吗？,Trưởng ga có manh mối gì về nguyên nhân chuyện này không?,原因に、思い当たることはないのか？,역장님은 사고의 원인을 알고 계신 겁니까?,站長對這其中的原因有什麼頭緒嗎？,
+DLG_C01_RS_Normal_YanStationMasterAltConvo_004,老夫也拿不准。,Lão già này cũng không chắc chắn được.,私にも、さっぱりわかりません。,저도 확실치는 않습니다.,老夫也拿不準。,
+DLG_C01_RS_Normal_YanStationMasterAltConvo_005,也许在风暴另一边发生的事情，无形中加速了重启的日程吧？,Có lẽ những gì xảy ra ở phía bên kia Cơn Bão đã vô hình trung đẩy nhanh tiến trình Tái Khởi chăng?,暴風の向こう側で起こっていることが、知らぬ間にリセットまでの時間を短くしているのかもしれません。,다만 스톰의 반대편에서 일어난 일이 리셋을 앞당긴 것일 거라는 생각이 듭니다.,也許在風暴另一邊發生的事情，無形中加速了重啟的速度吧？,
+DLG_C01_RS_Normal_YanStationMasterAltConvo_006,哦对了，启动器就在二楼的房间里，通过闸门后上楼梯，应该很快就能找到。,"À phải rồi, bộ kích hoạt ở trong phòng trên tầng hai. Đi qua cửa soát vé rồi lên cầu thang là sẽ thấy ngay thôi.",そうそう、ゼオライト号の起動器は2階にあります。その奥から階段を上がればすぐに見つかるでしょう。,"아아, 기동기는 2층 방 안에 있습니다. 출입문을 지나 계단을 타고 올라가시면 금방 찾으실 수 있을 겁니다.",哦對了，啟動器就在二樓的房間裡，通過閘門後上樓梯，應該很快就能找到。,
+DLG_C01_VI_Normal_ConvoAboutTrain_001,我长这么大头一回听说都燃的列车出事。,"Sống từng này tuổi, đây là lần đầu tôi nghe tin tàu hỏa của Doran gặp nạn đấy.",ドランで列車事故なんて、生まれて初めてだよ。,여태껏 살아오면서 도란의 열차가 사고 난 건 이번에 처음 봐요.,我長這麼大頭一回聽說都燃的列車出事。,
+DLG_C01_VI_Normal_ConvoAboutTrain_002,听说整条列车都被掀飞出去了！,Nghe bảo cả đoàn tàu bị hất văng ra khỏi đường ray luôn!,列車がそのまま飛ばされていったとな……！,듣자 하니 열차가 통째로 날아갔다고 하더군!,聽說整條列車都被掀飛出去了！,
+DLG_C01_VI_Normal_ConvoAboutTrain_003,太可怕了，那车上的人怎么样了？,"Đáng sợ quá, thế những người trên tàu ra sao rồi?",なんてことなの……乗客が皆無事だと良いのだけど……,너무 끔찍하네요. 승객들은 어떻게 됐을까요?,太可怕了，那車上的人怎麼樣了？,
+DLG_C01_VI_Normal_ConvoAboutTrain_004,哎，恐怕是……,"Chà, e là họ...",それは、多分……,"어휴, 아마...",唉，恐怕是……,
+DLG_C01_VI_Normal_ConvoAboutTrain_005,咱们村好像有不少人在那车上吧？,Làng mình hình như cũng có kha khá người đi chuyến tàu đó đúng không?,満汐湖の人もかなり乗っていたはずだ……,우리 마을 사람들도 그 열차에 꽤 많이 타고 있지 않나요?,我們村好像有不少人在那車上吧？,
+DLG_C01_VI_Normal_ConvoAboutTrain_006,是啊，莎那孩子的父母好像就在车上……,"Phải đấy, bố mẹ con bé Sharr hình như cũng ở trên tàu...",ええ、サキちゃんの両親も列車に乗っていたはずよ。,"맞아요. 샤, 그 아이의 부모님도 열차에 타고 있다던데...",是啊，莎那孩子的父母好像就在車上……,
+DLG_C01_VI_Normal_ConvoAboutTrain_007,先是满汐奇点，现在又是都燃列车……哎……都乱套了！,"Trước là Kỳ Điểm Mãn Tịch, giờ lại đến tàu của Doran... ôi... loạn hết cả lên rồi!",満汐特異点に続いて、今度はドランの列車……ああ、どうなっているのか……,"풀타이드 싱귤래리티에, 이제는 도란의 열차까지... 어휴, 정말 난리도 아니구먼!",先是滿汐奇點，現在又是都燃列車……唉……都亂套了！,
+DLG_C01_VI_Normal_SellsmanFraud_001,听我说！末世浩劫即将席卷阿尔林铎！我们每个人都要做好准备！,Hãy nghe tôi nói! Thảm họa tận thế sắp càn quét khắp Allindo rồi! Mọi người đều phải chuẩn bị sẵn sàng!,良く聞け！　終末の災禍はまもなくアリンドを襲い、すべてを破壊する……全員来たるべき日に向けて備えなければならない！,제 말 좀 들어보십시오! 종말이 곧 알린도를 휩쓸 것입니다! 우리 모두 사태에 대비해야 합니다!,聽我說！末世浩劫即將席捲阿爾林鐸！我們每個人都要做好準備！,
+DLG_C01_VI_Normal_SellsmanFraud_002,这次列车的失事就是铁证！它证明了风暴正在逐渐吞噬这颗星球！,Vụ tai nạn tàu hỏa lần này chính là bằng chứng thép! Nó chứng minh Cơn Bão đang dần nuốt chửng hành tinh này!,今回の列車事故こそ、まさにその証拠だ！　暴風は少しずつこの星を呑み込んでいるんだ！,이번 열차 사고가 바로 증거입니다! 스톰이 점차 이 행성을 집어삼키고 있습니다!,這次列車的失事就是鐵證！它證明了風暴正在逐漸吞噬這顆星球！,
+DLG_C01_VI_Normal_SellsmanFraud_003,真的吗？怎么周围的景色看起来不太像啊？,Thật không đấy? Sao nhìn cảnh vật xung quanh chẳng giống chút nào thế?,本当にそうなの？　今の状況を見てると、全然そんなふうに思えないんだけど。,정말인가요? 하지만 주변을 봐도 그렇게 보이지는 않는데요?,真的嗎？怎麼周圍的景色看起來不太像啊？,
+DLG_C01_VI_Normal_SellsmanFraud_004,应该没你说得那么夸张吧？,Chắc không đến mức nghiêm trọng như anh nói đâu nhỉ?,ちょっと大げさなんじゃないか？,너무 과장하는 거 아닙니까?,應該沒你說得那麼誇張吧？,
+DLG_C01_VI_Normal_SellsmanFraud_005,假象！都是假象！不要被表面的岁月静好蒙蔽了双眼！,Ảo ảnh! Toàn là ảo ảnh! Đừng để vẻ yên bình giả tạo bề ngoài che mắt!,それは見せかけにすぎない……まやかしだ！　表面的な事象に騙されるな！,거짓! 지금 보이는 것은 모두 거짓입니다! 이 거짓된 풍경에 속으면 안 됩니다!,假像！都是假像！不要被表面的歲月靜好蒙蔽了雙眼！,
+DLG_C01_VI_Normal_SellsmanFraud_006,那风暴什么时候会影响到这里呀？,Thế bao giờ Cơn Bão mới ảnh hưởng tới đây?,それなら、暴風の影響がここにくるのはいつなんだい？,그럼 스톰은 언제 온단 말이우?,那風暴什麼時候會影響到這裡呀？,
+DLG_C01_VI_Normal_SellsmanFraud_007,就快了！但是大家不用担心！,Sắp rồi! Nhưng mọi người đừng lo!,もうすぐだ！　しかし皆、心配はいらない！,곧입니다! 하지만 모두 걱정하지 마십시오!,就快了！但是大家不用擔心！,
+DLG_C01_VI_Normal_SellsmanFraud_008,只要来我家中购买风暴避险课程，就可以安然度过危机！,Chỉ cần đến nhà tôi mua khóa học phòng tránh và sinh tồn trong Cơn Bão là có thể bình an vượt qua khủng hoảng!,うちに来て、暴風避難の授業を受ければ、安心してこの危機を乗り越えられる！,"저의 집으로 오셔서 스톰 대피 요령 강의를 구매하시면, 무사히 위기를 넘길 수 있습니다!",只要來我家中購買風暴避險課程，就可以安然度過危機！,
+DLG_C01_VI_Normal_SellsmanFraud_009,啊……我就知道。,À... tôi biết ngay mà.,まあ……そうだと思ったよ。,아... 이럴 줄 알았어.,啊……我就知道。,
+DLG_C01_VI_Normal_SellsmanFraud_010,搞了半天是卖东西啊……,Hô hào nãy giờ hóa ra để bán hàng...,結局、商売か……,결국은 장사를 하는 거였군...,搞了半天是賣東西啊……,
+DLG_C01_VI_Normal_SellsmanFraud_011,这样真的能卖出去吗？,Làm thế này bán được thật không đấy?,このやり方で売れるのかね？,그렇게 해서 팔리기는 하는 거우?,這樣真的能賣出去嗎？,
+DLG_C01_VI_Normal_SellsmanFraud_012,等等！乡亲们！第一节课半价！半价啊！,Khoan đã! Bà con ơi! Buổi học đầu tiên giảm một nửa! Giảm giá 50% đấy!,待ってくれ……郷友よ！　今なら初回の授業は半額、通常の半額だぞ！,잠시만요! 주민 여러분! 첫 강의는 반값! 반값에 해드리겠습니다!,等等！鄉親們！第一節課半價！半價啊！,
+DLG_C01_VI_Normal_TwinsFriendMeltDown_001,外乡人，你们来时有没有见到一对双胞胎姐妹？,"Người nơi khác ơi, lúc đến đây hai vị có gặp một cặp chị em sinh đôi không?",異星から来た方、道中で双子の女の子を見かけませんでしたか？,"타지에서 오신 분들, 혹시 오시는 길에 쌍둥이 자매를 보신 적이 있나요?",外鄉人，你們來時有沒有見到一對雙胞胎姐妹？,
+DLG_C01_VI_Normal_TwinsFriendMeltDown_002,我们本来相约在这里见面……很久以前就说好了的……,Chúng tôi vốn hẹn gặp nhau ở đây... đã hẹn từ rất lâu trước đây rồi...,ここで待ち合わせをしていて……ずっと前に約束したんです……,여기에서 원래 만나기로 약속했었는데... 오래전에 분명히 약속했는데...,我們本來相約在這裡見面……很久以前就說好了的……,
+DLG_C01_VI_Normal_TwinsFriendMeltDown_003,他们坐特快列车来的，应该快到了。,"Họ đi tàu tốc hành tới, chắc sắp đến nơi rồi.",特急列車に乗って、もうすぐ到着するはずなんです。,"특급 열차를 타고 오기로 했으니, 곧 도착하겠죠.",他們坐特快列車來的，應該快到了。,
+DLG_C01_VI_Normal_TwinsFriendMeltDown_004,……,......,……,...,……,
+DLG_C01_VI_Normal_TwinsFriendMeltDown_005,嗯……是啊。,Ừm... đúng rồi đấy.,あ……そう、だね……,아... 그랬군요.,嗯……是啊。,
+DLG_C01_VI_Normal_TwinsFriendMeltDown_006,快了吧……快了吧……,Sắp đến rồi... sắp đến rồi...,もうすぐ……もうすぐ来るはず……,곧 올 거예요... 곧...,快了吧……快了吧……,
+DLG_C01_VI_Normal_ConnectingShadarraWithStorm_001,扩张的的风暴、满汐奇点的事故，到现在列车的失事。,"Nào là Cơn Bão lan rộng, sự cố ở Kỳ Điểm Mãn Tịch, giờ lại đến vụ tai nạn tàu hỏa.",広がる暴風、満汐特異点での出来事、そして今回の列車事故……,"스톰의 확장, 풀타이드 싱귤래리티의 사고, 그리고 이제는 열차 사고까지.",擴張的的風暴、滿汐奇點的事故，到現在列車的失事。,
+DLG_C01_VI_Normal_ConnectingShadarraWithStorm_002,我看这一切的源头，都与前不久夏塔拉的毁灭有关。,"Theo tôi thấy, nguồn cơn của mọi chuyện đều có liên quan đến việc Shadarra bị hủy diệt cách đây không lâu.",すべては、先日シャダラが壊滅したことに繋がっているのだろう……,이 모든 사태의 근원은 얼마 전 샤다라의 멸망과 관련이 있다고 생각하네.,我看這一切的源頭，都與前不久夏塔拉的毀滅有關。,
+DLG_C01_VI_Normal_ConnectingShadarraWithStorm_003,这怎么说？,Sao anh lại nói vậy?,どういうことだ？,왜 그렇게 생각하시죠?,這怎麼說？,
+DLG_C01_VI_Normal_ConnectingShadarraWithStorm_004,他们一定是触犯了天空的禁忌，才导致一夜亡国。,Họ nhất định đã phạm vào điều cấm kỵ của bầu trời nên mới vong quốc chỉ sau một đêm.,おそらく、空の禁忌に触れたのだ……一夜にして滅んだのだから。,그들이 하늘의 금기를 어겨 한순간에 멸망하게 된 것이 분명해.,他們一定是觸犯了天空的禁忌，才導致一夜亡國。,
+DLG_C01_VI_Normal_ConnectingShadarraWithStorm_005,这只是你的无端猜测吧，听上去不怎么经得起推敲。,"Đó chỉ là suy đoán vô căn cứ của anh thôi, nghe chẳng thuyết phục chút nào.",それは根拠もない憶測だろ？　少し考えれば、そんなことはあり得ないとわかる話だ。,그건 어르신의 근거 없는 추측일 뿐이잖아요. 설득력이 떨어지는데요.,這只是你的無端猜測吧，聽上去不怎麼禁得起推敲。,
+DLG_C01_VI_Normal_ConnectingShadarraWithStorm_006,到也不能完全否定这样的可能性。,Nhưng cũng không thể phủ nhận hoàn toàn khả năng đó.,……でも、その可能性を完全に否定することもできません。,하지만 가능성을 완전히 배제할 수는 없어요.,倒也不能完全否定這樣的可能性。,
+DLG_C01_VI_Normal_ConnectingShadarraWithStorm_007,也许夏塔拉的毁灭，在无形之中，加速了重启的进程呢？,Biết đâu sự diệt vong của Shadarra đã vô hình trung đẩy nhanh tiến trình Tái Khởi thì sao?,シャダラが滅んだことで、いつの間にかリセットを加速させてしまったかもしれないですよね？,어쩌면 샤다라의 멸망이 리셋을 앞당겼을지도 모르죠.,也許夏塔拉的毀滅，在無形之中，加速了重啟的進度呢？,
+DLG_C01_VI_Normal_DebateAboutRebootTruthB_001,我们再重启之后，会去往哪里？,"Sau khi Tái Khởi, chúng ta sẽ đi về đâu nhỉ?",リセットが起こったら、俺たちはどこに行くんだろう？,리셋이 되면 우리는 어디로 가게 되는 걸까?,我們在重啟之後，會去往哪裡？,
+DLG_C01_VI_Normal_DebateAboutRebootTruthB_002,会转生为新的生命吗？,Liệu có chuyển sinh thành sinh mệnh mới không?,新しく生まれ変わるのかな？,새로운 생명체로 환생하게 되는 걸까?,會轉生為新的生命嗎？,
+DLG_C01_VI_Normal_DebateAboutRebootTruthB_003,也许吧，我不确定。,"Có lẽ vậy, tôi cũng không chắc.",そうかもしれないね。確証があるわけではないけれど。,아마도. 사실 나도 잘 모르겠어.,也許吧，我不確定。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthB_004,转生后还会有现在的记忆吗？,Sau khi chuyển sinh thì còn giữ được ký ức bây giờ không?,生まれ変わっても、今の記憶は残るのかな……,환생하게 되면 전생의 기억이 남아 있을까?,轉生後還會有現在的記憶嗎？,
+DLG_C01_VI_Normal_DebateAboutRebootTruthB_005,也许不会吧？,Chắc là không đâu?,多分、残らないんじゃないかな。,아마 없겠지?,也許不會吧？,
+DLG_C01_VI_Normal_DebateAboutRebootTruthB_006,那我不就记不得你了。,Thế thì tôi sẽ quên mất cậu mất rồi.,それじゃあ、俺は君のことを忘れてしまうの？,그러면 널 기억하지 못하게 되잖아.,那我不就記不得你了！,
+DLG_C01_VI_Normal_DebateAboutRebootTruthB_007,我不喜欢那样的来世。,Tôi chẳng thích một kiếp sau như thế chút nào.,そんなのは嫌だよ……,난 그런 다음 생은 원하지 않아.,我不喜歡那樣的來世。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthB_008,哪怕是只有模糊的前世记忆，也好。,Giá mà giữ lại được chút ký ức mơ hồ của kiếp trước thôi cũng tốt.,ぼんやりとした記憶だけでも、いいんだ……,희미하게나마 전생의 기억이 있으면 좋겠어.,哪怕是只有模糊的前世記憶，也好。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthB_009,是啊……那样就好。,Phải đấy... được thế thì tốt biết mấy.,そうだね……それだけでも……,그래... 그럴 수만 있다면 좋겠다.,是啊……那樣就好。,
+DLG_C01_VI_Normal_DudeIsInLove_001,地球人说的“一见钟情”，是不是一种转世后带有前世记忆的表现？,"Cái câu ""yêu từ cái nhìn đầu tiên"" mà người Trái Đất hay nói ấy, có phải là biểu hiện của việc còn vương vấn ký ức kiếp trước sau khi đầu thai không nhỉ?",地球人がいう「一目惚れ」ってやつは、転生しても前世の記憶があるってことなのか？,"지구인들이 말하는 ""첫눈에 반한다""라는 건, 전생의 기억을 가지고 환생한 표현이 아닐까요?",地球人說的「一見鍾情」，是不是一種轉世後帶有前世記憶的表現？,
+DLG_C01_VI_Normal_DudeIsInLove_002,不是这么一回事吧……,Không phải thế đâu...,そういうわけじゃないと思うが……,그건 아닌 것 같은데요...,不是這麼一回事吧……,
+DLG_C01_VI_Normal_DudeIsInLove_003,欸？我……我不太了解哇。,Hở? Tôi... tôi cũng không rành chuyện đó lắm.,えっ？　よ……よくわからないよ。,에? 저... 저는 잘 모르겠어요.,欸？我……我不太瞭解啊。,
+DLG_C01_VI_Normal_DudeIsInLove_004,一定是这样！我第一次看见旅馆老板娘就觉得很亲切、很眼熟！,"Chắc chắn là thế rồi! Lần đầu gặp bà chủ quán trọ, tôi đã thấy vừa thân thiết vừa quen mắt lắm!",俺はそうだと思っているんだ！　初めてホテルの綺麗なオーナーさんに出会った時、すごく親しみやすいし、見覚えがある感じがしたんだ！,틀림없어요! 제가 처음으로 호텔 사장님을 봤을 때 정말 친근하고 익숙한 느낌을 받았거든요!,一定是這樣！我第一次看見旅館老闆娘就覺得很親切、很眼熟！,
+DLG_C01_VI_Normal_DudeIsInLove_005,我们在前世一定是很要好的朋友。,Kiếp trước hai chúng tôi nhất định là bạn rất thân.,前世はきっといい関係だったに違いない！,전생에 분명히 절친한 친구 사이였을 거예요.,我們在前世一定是很要好的朋友。,
+DLG_C01_VI_Normal_DudeIsInLove_006,这种话还是当面对她说吧。,Mấy lời đó anh để dành mà nói thẳng với bà ấy đi.,その話は直接本人にしたらどうだ。,그런 얘기는 그분 앞에서 직접 하시는 게 좋겠네요.,這種話還是當面對她說吧。,
+DLG_C01_VI_Normal_DudeIsInLove_007,嗯嗯！好朋友！,Ừm ừm! Bạn thân!,うん！　きっとそうだよ！,그래요! 친구!,嗯嗯！好朋友！,
+DLG_C01_VI_Normal_DudeIsInLove_008,也许我们在前世都是风利利。,Biết đâu kiếp trước cả hai chúng tôi đều là Furinrin thì sao.,前世の俺とオーナーさんは仲良しフリリンだったのかもな！,어쩌면 우린 전생에 다 푸린린이었을 거예요!,也許我們在前世都是風利利。,
+DLG_C01_VI_Normal_DudeIsInLove_009,……,......,……,...,……,
+DLG_C01_VI_Normal_DudeIsInLove_010,啊哈哈......嗯......,A ha ha... ừm... chà...,ははは……,아하하... 네...,啊哈哈……嗯……,
+DLG_C01_VI_Normal_DebateAboutRebootTruthC_001,啊？莱拉的本体在星球之外？,Hả? Bản thể của Laylah nằm ngoài hành tinh này á?,え？　ライラの本体はこの星の外にあるのか？,에? 라일라 님의 본체가 행성 밖에 있다고?,啊？萊拉的本體在星球之外？,
+DLG_C01_VI_Normal_DebateAboutRebootTruthC_002,嗯，但这只是一个都燃学者的猜测，莱拉到底在哪儿还不知道呢。,"Ừ, nhưng đó chỉ là giả thuyết của một học giả Doran thôi, thực chất Laylah ở đâu chẳng ai biết cả.",ああ。だがこれもドランの学者の推測にすぎない。ライラがどこにあるかはわかっていないんだ。,"음. 근데 이것도 어느 도란 학자의 추측일 뿐이고, 라일라 님이 정확히 어디에 있는지는 아직 그 누구도 몰라.",嗯，但這只是一個都燃學者的猜測，萊拉到底在哪還不知道呢。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthC_003,准确地说，他认为我们的莱拉类似于一棵大树最末梢的树枝。,"Chính xác hơn, ông ta cho rằng Laylah của chúng ta giống như nhánh cây ngoài cùng của một đại thụ.",厳密にいえば、ライラは1本の大樹の枝の先端だと思われているらしい。,"정확히 말하자면, 그 학자는 우리가 생각하는 라일라 님은 큰 나무의 가지 끝과 비슷하다고 해.",準確地說，他認為我們的萊拉類似於一棵大樹最末梢的樹枝。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthC_004,树干立于世界之外，我们的星球则类似于果实。,"Thân cây đứng ngoài thế giới này, còn hành tinh của chúng ta giống như trái cây trên đó vậy.",木の幹は世界の外側にあり、俺たちの星は枝の先端になる「実」の一つだとか。,"나무 본체는 세계 밖에 있고, 우리의 이 행성은 나무에 달린 열매와 유사하다고 주장하고 있어.",樹幹立於世界之外，我們的星球則類似於果實。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthC_005,那不就是说，还有千万个和阿尔林铎一样的世界，都受到莱拉影响？,"Thế chẳng phải có hàng ngàn vạn thế giới giống Allindo, tất cả đều chịu ảnh hưởng của Laylah sao?",それはつまり、幾千万の星がアリンドのように、ライラの影響を受けている――ってことか？,"그 뜻은, 알린도와 같은 수많은 행성들이 모두 라일라 님의 영향을 받는다는 말이야?",那不就是說，還有千萬個和阿爾林鐸一樣的世界，都受到萊拉影響？,
+DLG_C01_VI_Normal_DebateAboutRebootTruthC_006,大概是这样。这个学者还从地球人那里学到一个叫“起源之树”的词，用来形容他所猜想的莱拉本体。,"Đại khái là vậy. Vị học giả đó còn học được từ người Trái Đất khái niệm ""Cây Sự Sống"", định dùng nó để mô tả bản thể Laylah trong giả thuyết của mình.",おそらくな。その学者は地球人から「ユグドラシル」という言葉を学び、彼が想像するライラの本体をそう呼んでいるんだ。,"대충 그런 거 같아. 그 학자는 지구인에게서 ""위그드라실""이라는 단어를 배워, 자신이 추측하는 라일라 님의 본체를 묘사하는 데 사용했어.",大概是這樣。這個學者還從地球人那裡學到一個叫「生命樹」的詞，用來形容他所猜想的萊拉本體。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthC_007,可地球人不用经历重启吧？看上去似乎与莱拉没有关系。,Nhưng người Trái Đất đâu có phải trải qua Tái Khởi nhỉ? Xem ra họ chẳng liên quan gì đến Laylah.,でも地球人はリセットしないのだろう？　ライラと関係があるように思えないが。,하지만 지구인들은 리셋을 하지 않잖아? 라일라 님과는 별로 관련이 없어 보이는데.,可地球人不用經歷重啟吧？看上去似乎與萊拉沒有關係。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthC_008,谁知道呢，也许他们很久以前就已经摆脱莱拉了，之后慢慢就忘记了。,"Ai mà biết được, biết đâu từ rất lâu trước kia họ đã thoát khỏi Laylah rồi, sau đó dần dần quên sạch.",どうだろうな。はるか昔、すでにライラの束縛から抜け出したのかもしれない。それから少しずつ忘れ去られていったのかもな。,"누가 알겠어. 어쩌면 그들은 오래전에 라일라 님에게서 벗어났고, 점점 이 일에 대해 잊어버렸을 수도 있지.",誰知道呢，也許他們很久以前就已經擺脫萊拉了，之後慢慢就忘記了。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthD_001,老一辈总说， 如果阿尔林铎不经历重启，\n就会不堪重负，彻底毁灭。,"Các bậc tiền bối luôn bảo rằng nếu Allindo không trải qua Tái Khởi, cả thế giới sẽ không chịu nổi gánh nặng mà bị hủy diệt hoàn toàn.",上の世代の人たちは、アリンドはリセットをしないと負荷に耐えられず滅亡するっていつも言っていたわ。,어르신들이 항상 그런 말씀을 하시잖아. 알린도가 리셋을 하지 않으면 더 이상 견디지 못하고 완전히 멸망할 거라고.,老一輩總說， 如果阿爾林鐸不經歷重啟，就會不堪重負、徹底毀滅。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthD_002,听上去没什么道理。,Nghe chẳng có lý chút nào.,よくわからない理屈だな。,그다지 일리가 있어 보이진 않아.,聽上去沒什麼道理。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthD_003,毕竟是一代代口口相传的古训，传到我们这一辈的时候，难免会丢失很多原有的信息。,"Dù sao cũng là cổ huấn truyền miệng qua bao thế hệ, đến đời chúng ta khó tránh khỏi thất lạc nhiều ý nghĩa ban đầu.",昔からある言い伝えだからね。この代まで伝えられているから、色々大事な箇所が抜け落ちてしまうのも無理はないわ。,"대대로 전해져오는 교훈이니까, 지금 세대까지 이르게 되면서 많은 정보가 사라질 수밖에.",畢竟是一代代口口相傳的古訓，傳到我們這一輩的時候，難免會丟失很多原有的訊息。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthD_004,我倒是想看看不重启到底会发生什么。,Tôi thì muốn xem thử không Tái Khởi thì rốt cuộc sẽ xảy ra chuyện gì.,リセットがもし無かったとしたら、一体どうなるんだろう。,나는 사실 리셋을 안 하면 무슨 일이 일어나는지 보고 싶기는 해.,我倒是想看看不重啟到底會發生什麼。,
+DLG_C01_VI_Normal_DebateAboutRebootTruthD_005,宁可信其有，不可信其无啊。,"Có thể nghi ngờ, nhưng tốt nhất đừng gạt bỏ hoàn toàn.",そんなこと考えても仕方ないから、信じるべきだと思うわ。,그럴 가능성을 배제하는 것보단 그럴 가능성도 염두에 두는 게 낫지.,寧可信其有，不可信其無啊。,
+DLG_C01_VI_Normal_NoOneKnowsWutHappenedInTheMine_001,似乎没人知道当时在满汐奇点究竟发生了什么。,Hình như chẳng ai biết rốt cuộc lúc đó đã xảy ra chuyện gì ở Kỳ Điểm Mãn Tịch.,満汐特異点で何が起きたか誰も知らないようね。,당시 풀타이드 싱귤래리티에서 무슨 일이 일어났는지 아는 사람은 아무도 없대요.,似乎沒人知道當時在滿汐奇點究竟發生了什麼。,
+DLG_C01_VI_Normal_NoOneKnowsWutHappenedInTheMine_002,几乎整个矿场都被淹没了。,Gần như toàn bộ khu mỏ đều bị ngập nước.,採掘場のほとんどが水没してるっていうのに。,광산 전체가 거의 물에 잠겼다 하더라고요.,幾乎整個礦場都被淹沒了。,
+DLG_C01_VI_Normal_NoOneKnowsWutHappenedInTheMine_003,研究所的人怎么不想想办法把水排掉呢？,Sao người của viện nghiên cứu không nghĩ cách bơm nước ra nhỉ?,どうして研究所の人たちは水を抜く方法も考えてくれないのかしら？,연구소 사람들은 물 빼낼 생각을 왜 안 하는 걸까요?,研究所的人怎麼不想想辦法把水排掉呢？,
+DLG_C01_VI_Normal_NoOneKnowsWutHappenedInTheMine_004,那里面现在都被狂暴的星尘生物占领了，可危险了，谁敢进去啊？,"Bên trong đó giờ bị đám Sinh Vật Tinh Trần cuồng bạo chiếm đóng hết rồi, nguy hiểm lắm, ai dám chui vào chứ?",中はもう凶暴なアストラモーフに占拠されちゃって……危なくて誰も入れないわ。,지금 광폭한 아스트라몰프들이 그곳을 점령하고 있어서 너무 위험하니까요. 감히 누가 그 안으로 들어갈 수 있겠어요?,那裡面現在都被狂暴的星塵生物佔領了，可危險了，誰敢進去啊？,
+DLG_C01_VI_Normal_TalkShitAboutHearth_001,那个红衣服的家伙，是叫赫吧？我记得他是那个失踪的女研究员的丈夫。,Cái gã mặc áo đỏ kia tên là Hearth phải không? Tôi nhớ hắn là chồng của nữ nghiên cứu viên mất tích đó.,あの赤い服を着てる方は、確か「ハース」さんよね。失踪した女性研究員のご主人でしたっけ。,"그 새빨간 옷을 입은 사람 말이야, 하스라고 했지? 내가 알기론 그 실종된 여자 연구원의 남편이었던 것 같은데.",那個紅衣服的傢伙，是叫赫吧？我記得他是那個失蹤女研究員的丈夫。,
+DLG_C01_VI_Normal_TalkShitAboutHearth_002,啊对，不过我一直不清楚他妻子是怎么失踪的。,"À đúng rồi, nhưng tôi vẫn chưa rõ vợ hắn mất tích thế nào.",あら、そうね。奥さんがどうして行方不明になったかは知らないけど……,"아, 맞네요. 그런데 그 아내가 어떻게 실종됐는지는 잘 몰라요.",啊對，不過我一直不清楚他妻子是怎麼失蹤的。,
+DLG_C01_VI_Normal_TalkShitAboutHearth_003,好像是他们一家人四处去寻找莱拉，结果在薪格森走散了。,"Hình như cả nhà họ đi khắp nơi tìm Laylah, kết quả bị lạc nhau ở Zin-Gerzen.",どうやらあの一家はあちこちライラを探し回った挙句、ジングゼンではぐれてしまったようじゃな。,"그들 가족은 라일라 님을 찾아다니다가, 진 거젠에서 흩어진 것 같더라고.",好像是他們一家人四處去尋找萊拉，結果在薪格森走散了。,
+DLG_C01_VI_Normal_TalkShitAboutHearth_004,自打那件事后，赫就跟丢了魂似的，满世界去找他妻子。,"Từ sau chuyện đó, Hearth cứ như kẻ mất hồn, lang thang khắp thế giới đi tìm vợ.",それからハースさんは、魂が抜けたみたいに世界中を回って奥さんを探しているんだって……,"그 후, 하스는 정신줄을 놓고 자기 아내를 찾아서 전 세계를 돌아다닌다지.",自打那件事後，赫就跟丟了魂似的，滿世界去找他妻子,
+DLG_C01_VI_Normal_TalkShitAboutHearth_005,哎……风信是他们的女儿吧？从此就被一个人丢在村子里，就跟莎一样，真可怜。,"Haiz... Hyacinth là con gái họ phải không? Từ đó con bé bị bỏ lại một mình trong làng, y như Sharr vậy, tội nghiệp thật.",えぇ？　……ヒヤシンスってあの人たちの娘だよね？　これで集落に置き去りにするなんて、サキと同じじゃん。かわいそうに。,어머나 세상에... 딸 이름이 히아신스라고 했죠? 샤처럼 그 후부터 홀로 마을에 버려지다니. 아이고... 너무 안쓰럽네.,唉……風信是他們的女兒吧？從此就一個人被丟在村子裡，就跟莎一樣，真可憐。,
+DLG_C01_VI_Normal_TalkShitAboutHearth_006,可不是么。现在风信在满汐奇点出事儿了，这当爸爸的才知道回来。,Chứ còn gì nữa. Giờ Hyacinth gặp chuyện ở Kỳ Điểm Mãn Tịch thì ông bố này mới chịu quay về.,そうねえ。ヒヤシンスが満汐特異点で何かあったって後にやっと帰ってきたんだから。,그러게 말이야. 아버지라는 사람은 자기 딸이 풀타이드 싱귤래리티에서 변을 당한 후에야 돌아왔다지.,可不是嗎！現在風信在滿汐奇點出事了，這當爸爸的才知道回來。,
+DLG_C01_VI_Normal_TalkShitAboutDaBigAssMoth_001,嗯？游客吗？,Ừm? Khách du lịch à?,ん？　観光客か？,음? 여행하러 오셨나요?,嗯？遊客嗎？,
+DLG_C01_VI_Normal_TalkShitAboutDaBigAssMoth_002,不算吧，只是路过来办点事。,"Không hẳn, chỉ đi ngang qua giải quyết chút việc thôi.",違う。用事があって通りがかっただけだ。,아니요. 그냥 지나는 길에 일 좀 보러 온 거예요.,不算吧，只是路過來辦點事。,
+DLG_C01_VI_Normal_TalkShitAboutDaBigAssMoth_003,算是吧！,Chắc cũng tính là vậy!,まあ、観光客かな！,그런 셈이죠!,算是吧！,
+DLG_C01_VI_Normal_TalkShitAboutDaBigAssMoth_004,要放在以前我是会很欢迎你们来的，只是现在确实不是好时候。,"Nếu là trước đây tôi sẽ nhiệt liệt chào đón hai người đấy, nhưng giờ thật sự không phải lúc thích hợp.",ちょっと前なら大歓迎だったんだが、今はあんまりタイミングがよくなくてね。,예전이었다면 여러분을 환영했을 텐데 요즘은 별로 때가 좋지 않네요.,要放在以前我是會很歡迎你們來的，只是現在確實不是好時候。,
+DLG_C01_VI_Normal_TalkShitAboutDaBigAssMoth_005,你们路上应该有看到一个飞在天上的大怪物吧？,Trên đường tới đây hai người chắc có thấy một con quái vật khổng lồ bay trên trời nhỉ?,来る途中で空を飛ぶデカい怪物を見ただろう？,여러분도 오시는 길에 하늘을 날아다니는 큰 몬스터를 보셨죠?,你們路上應該有看到一個飛在天上的大怪物吧？,
+DLG_C01_VI_Normal_TalkShitAboutDaBigAssMoth_006,满汐奇点出事后不久，那个家伙就出现在附近了，周围的星尘生物不知怎么也变得狂暴起来。,"Không lâu sau sự cố Kỳ Điểm Mãn Tịch, gã khổng lồ đó xuất hiện gần đây, đám Sinh Vật Tinh Trần quanh vùng chẳng hiểu sao cũng trở nên cuồng bạo.",満汐特異点で何かあってから、この辺に現れるようになったんだ。それからなぜか周りのアストラモーフたちも凶暴になってね。,"풀타이드 싱귤래리티에서 사건이 발생한 후 얼마 지나지 않아, 그놈이 근처에 나타났어요. 그리고 어찌 된 영문인지 주변의 아스트라몰프들도 갑자기 난폭해졌어요.",滿汐奇點出事後不久，那個傢伙就出現在附近了，周圍的星塵生物不知怎麼也變得狂暴起來。,
+DLG_C01_VI_Normal_TalkShitAboutDaBigAssMoth_007,听上去很棘手。,Nghe có vẻ rắc rối đấy.,厄介な話だな。,쉽지 않아 보이는데.,聽上去很棘手。,
+DLG_C01_VI_Normal_TalkShitAboutDaBigAssMoth_008,研究所的人会帮忙解决这些问题的吧？,Người của viện nghiên cứu sẽ giúp giải quyết mấy chuyện này chứ?,研究所の人たちはなんとかしてくれないの？,연구소 사람들이 나서서 해결해 주지 않았나요?,研究所的人會幫忙解決這些問題的吧？,
+DLG_C01_VI_Normal_TalkShitAboutDaBigAssMoth_009,别提了，研究所的人讨论解决方案已经好久了，就是不行动。,"Đừng nhắc nữa, đám người ở viện nghiên cứu bàn bạc phương án mãi rồi mà có chịu hành động đâu.",解決するための議論ばかりで動かないんだよ。呆れるさ。,"말도 마세요. 연구소 사람들이 해결책을 논의한 지 꽤 오래됐는데, 도통 움직일 낌새도 없어요.",別提了，研究所的人討論解決方案已經好久了，就是不行動。,
+DLG_C01_VI_Normal_TalkShitAboutDaBigAssMoth_010,我也知道着其中的危险，只是村子里除了他们，没有别人能指望了。,"Tôi cũng biết chuyện đó nguy hiểm, nhưng trong làng ngoài họ ra chẳng còn ai để trông cậy cả.",危険なのは重々承知しているが、ここでは彼ら以外に当てもないんだよ。,"저도 위험하다는 것쯤은 알고 있지만, 마을에 믿을 수 있는 사람들은 오직 그분들 밖에는 없다고요.",我也知道這其中的危險，只是村子裡除了他們，沒有別人能指望了。,
+DLG_C01_VI_Normal_ThankTheeForThyService_001,周边的星尘生物好像都安静下来了，多亏了你们和研究所的人帮忙啊！,"Đám Sinh Vật Tinh Trần quanh đây có vẻ đều bình tĩnh lại rồi, tất cả là nhờ hai người và người của viện nghiên cứu giúp đỡ đấy!",この辺りのアストラモーフはおとなしくなったようだ。君たちや研究所の皆のおかげだよ！,주변에 있는 아스트라몰프들이 모두 차분해진 거 같아요. 당신들과 연구소 사람들 덕분이에요!,周邊的星塵生物好像都安靜下來了，多虧了你們和研究所的人幫忙啊！,
+DLG_C01_VI_Normal_ThankTheeForThyService_002,举手之劳。,Chuyện nên làm thôi.,大したことじゃない。,별거 아니에요.,舉手之勞。,
+DLG_C01_VI_Normal_ThankTheeForThyService_003,哈哈~不用客气！,Ha ha! Không có gì đâu!,ふふっ――どういたしまして！,헤헤~ 별말씀을요!,哈哈~不用客氣！,
+DLG_C01_VI_Normal_WatchOutForThemGangsters_001,据说最近在日风港一带，出现了一伙儿夏塔拉暴徒，专挑经过的商队和车辆袭击。,"Nghe đồn gần đây ở khu vực Cảng Nhật Phong xuất hiện một băng côn đồ người Shadarra, chuyên rình rập tấn công các đoàn thương buôn và xe cộ đi ngang qua.",ここ最近、日風港一帯で行商や車両を襲うシャダラの荒くれ者が増えているそうよ。,"최근 윈드워드 포트 일대에서 샤다라 불량배들이 나타난대, 지나가는 상인단과 차량들만 골라 공격한다고 하더라고.",據說最近在日風港一帶，出現了一夥夏塔拉暴徒，專挑經過的商隊和車輛襲擊。,
+DLG_C01_VI_Normal_WatchOutForThemGangsters_002,啊？日风港不是还接纳了很多夏塔拉的难民吗？怎么能恩将仇报呢？,Hả? Không phải Cảng Nhật Phong đã tiếp nhận rất nhiều người tị nạn Shadarra sao? Sao lại lấy oán báo ân thế?,なんですって？　日風港はシャダラの難民をたくさん受け入れたんでしょう？　恩を仇で返すとはねえ。,"에? 윈드워드 포트에서 그렇게나 많은 샤다라 피난민들을 받아주었는데, 은혜를 원수로 갚다니!",啊？日風港不是還接納了很多夏塔拉的難民嗎？怎麼能恩將仇報呢？,
+DLG_C01_VI_Normal_WatchOutForThemGangsters_003,大部分难民还是善良的，也就那一小部分极端分子在祸害一方吧。,"Phần lớn người tị nạn vẫn là người lương thiện, chỉ có một nhóm nhỏ phần tử cực đoan đi gây họa thôi.",ほとんどの難民はそんなことしないはず。きっと害をなしているのは一部の過激派だけよ。,대부분 피난민은 착한데 소수의 극단적인 놈들이 주변에 해를 입히고 있는 것 같아.,大部分難民還是善良的，也就那一小部分極端分子在禍害一方吧。,
+DLG_C01_VI_Normal_WatchOutForThemGangsters_004,那日风港管事儿的不得想想办法解决这个麻烦？,Thế những người quản lý Cảng Nhật Phong không nghĩ cách dẹp đám gây rối này à?,それなら日風港の責任者はなんとかして早く解決してくれないとねえ？,그럼 윈드워드 포트 책임자들은 무슨 대책이라도 세워서 문제를 해결해야 되는 거 아니야?,那日風港管事的不得想想辦法解決這個麻煩？,
+DLG_C01_VI_Normal_WatchOutForThemGangsters_005,甭提了，听说现在那里挺乱的，能别去还是别去了。,"Bỏ đi, nghe nói trong cảng giờ cũng rối tung lên rồi, tránh được thì tốt nhất đừng tới đó.",そうは言っても、他にも色々ごたごたしているから大変よ。行かなくて済むなら行かないほうがいいわね。,말도 마. 지금 거기가 꽤나 혼란스럽다고 하니까 최대한 가까이 가지 않는 게 좋을 거야.,別提了，聽說現在那裡蠻亂的，能別去還是別去了。,
+DLG_C01_VI_Normal_NoSkyForNoDr_001,“天空不可触及”，这是阿尔林铎的古训。,"""Bầu trời bất khả xâm phạm"", đó là cổ huấn của Allindo.",「空に触れるべからず」ーーアリンドに昔からある言い伝えだ。,"""하늘은 범접할 수 없다"", 이는 알린도에서 예로부터 전해지는 교훈이지.",「天空不可觸及」， 這是阿爾林鐸的古訓。,
+DLG_C01_VI_Normal_NoSkyForNoDr_002,夏塔拉的统治者一定是触犯了禁忌，才会招致国家的毁灭。,Đấng thống trị Shadarra nhất định đã phạm vào điều cấm kỵ này nên mới chuốc lấy diệt vong cho cả đất nước.,シャダラの領主は禁忌に触れてしまったがために国の滅亡を招いたのだろう。,분명 샤다라의 지배자가 금기를 어겨서 나라의 멸망을 불러온 것이야.,夏塔拉的統治者一定是觸犯了禁忌，才會招致國家的毀滅。,
+DLG_C01_VI_Normal_NoSkyForNoDr_003,如果地球人没有从天外来到阿尔林铎，也许夏塔拉的统治者就不会有离开这个星球的想法。,"Nếu người Trái Đất không từ ngoài vũ trụ đến Allindo, có lẽ đấng thống trị Shadarra đã chẳng bao giờ nảy sinh ý định rời khỏi hành tinh này.",地球人が空の向こうからアリンドに来ていなければ、シャダラの領主もこの星を去ろうとは思わなかったかもしれないが……,"지구인들이 알린도에 오지 않았다면, 아마 샤다라의 지배자도 이 행성을 떠나려는 생각을 갖지 않았겠지.",如果地球人沒有從天外來到阿爾林鐸，也許夏塔拉的統治者就不會有離開這個星球的想法。,
+DLG_C01_VI_Normal_NoSkyForNoDr_004,真是傲慢。,Thật quá ngạo mạn.,それでも、傲慢の極みだ。,참으로 오만하구나.,真是傲慢。,
