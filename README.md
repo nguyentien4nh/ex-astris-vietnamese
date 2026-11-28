@@ -2,7 +2,7 @@
 
 Dự án Việt hóa dành cho tựa game **Ex Astris** trên Android (thử nghiệm trên phiên bản `v1.3.1`). Bản mod hoạt động trực tiếp trên bản game gốc mua từ Google Play thông qua cơ chế nạp dữ liệu ngoài, không cần chỉnh sửa hay ký lại file APK nên vẫn giữ nguyên đồng bộ dữ liệu đám mây (Cloud Save) và Achievements.
 
-## Lời nói đầu
+## LNĐ
 
 > Dự án được thực hiện với công cụ AI hỗ trợ, xin hãy hiểu rằng mình không có nhiều thời gian hay kỹ năng để có thể tự mình thực toàn bộ bản dịch một cách tốt nhất. Nếu bạn muốn đóng góp xin hãy fork repo này.
 
